@@ -6,7 +6,7 @@ compatibility_date = "2026-11-01"
 # 2. Paste the id it prints here.
 [[kv_namespaces]]
 binding = "REPORTS"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "aeab397549f7496b94aba7717d421730"
 
 [vars]
 HIDE_AFTER = "2"
