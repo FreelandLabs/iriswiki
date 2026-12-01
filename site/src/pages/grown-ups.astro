@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import ParentGate from '../components/ParentGate.astro';
+const contact = import.meta.env.PUBLIC_CONTACT_EMAIL || 'the site owner';
+---
+<Base title="Grown-ups" noindex>
+  <h1>For grown-ups</h1>
+  <ParentGate target="#grownup-content" />
+  <div id="grownup-content" hidden>
+    <h2>About Iris</h2>
+    <p>
+      Iris is a free encyclopedia for young children. Every article comes from Wikipedia, is screened and rewritten
+      for an 8-year-old reader, and is checked before it is published. Children never leave this site: there are no
+      links to Wikipedia or anywhere else.
+    </p>
+    <h2>Reading level</h2>
+    <p>This library is written for about age 8. More levels may come later.</p>
+
+    <h2>Privacy</h2>
+    <ul>
+      <li>No accounts, no ads, no cookies, no analytics, no tracking.</li>
+      <li>Text size and similar settings are kept only on this device.</li>
+      <li>The “Something's wrong?” buttons send only the page name and the reason tapped. No names, no typing, no device details are stored.</li>
+      <li>Read-aloud uses your device's built-in voice; nothing is sent to a server.</li>
+    </ul>
+    <button type="button" data-action="clear">Clear everything Iris saved on this device</button>
+
+    <h2>Credits and licensing</h2>
+    <p>Articles are adapted from Wikipedia under CC BY-SA 4.0. See the <a href="/credits/">Credits page</a> for sources, authors and image licenses.</p>
+
+    <h2>Contact</h2>
+    <p>Spotted a problem? Contact {contact}.</p>
+  </div>
+</Base>

@@ -1,0 +1,59 @@
+name: Monthly refresh
+
+# Re-checks articles in published packs for Wikipedia edits. Changed articles come back for review;
+# the last approved version stays live until you approve the new one.
+on:
+  schedule:
+    - cron: "17 9 3 * *" # 09:17 UTC on the 3rd of each month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: content
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      IRIS_LLM_MODEL: ${{ vars.IRIS_LLM_MODEL || 'claude-haiku-5-5' }}
+      IRIS_CONTACT: ${{ vars.IRIS_CONTACT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "pipeline[dev]"
+      - name: Refresh published packs
+        run: iris refresh | tee refresh.log
+      - name: Upload new images to R2
+        env:
+          RCLONE_CONFIG_R2_TYPE: s3
+          RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+          RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          RCLONE_CONFIG_R2_ENDPOINT: https://${{ vars.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+        run: |
+          if [ -d content/images ] && [ -n "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" ] && [ -n "$R2_BUCKET" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+            rclone copy content/images "r2:$R2_BUCKET" --size-only --header-upload "Cache-Control: public, max-age=31536000, immutable"
+          fi
+      - name: Write PR body
+        run: |
+          { echo "# Monthly refresh"; echo; echo '```'; cat refresh.log; echo '```'; echo;
+            echo "Review changed articles with \`streamlit run pipeline/review/app.py\` on this branch, then merge."; } > refresh-body.md
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: refresh/monthly
+          title: "Monthly refresh"
+          body-path: refresh-body.md
+          commit-message: "Monthly refresh of published packs"
+          add-paths: |
+            content/articles/**
+          labels: content-review

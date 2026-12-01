@@ -1,0 +1,28 @@
+{
+  "slug": "guinea-pig",
+  "title": "Guinea pig",
+  "aliases": ["Guinea pig"],
+  "packs": ["test-pets"],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Guinea pig",
+    "revision": 2,
+    "url": "https://en.wikipedia.org/wiki/Guinea_pig",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Guinea_pig&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "summary": "Guinea pigs are small, chatty rodents that many families keep as pets.",
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Guinea pigs are rodents. Unlike [[Rabbit|rabbits]], they squeak and whistle to talk to each other.",
+        "They are not pigs and they do not come from Guinea. Nobody is sure how they got their name."
+      ]
+    }
+  ],
+  "glossary": [{ "word": "rodents", "definition": "Animals with front teeth that keep growing, like mice." }],
+  "images": [],
+  "review": { "decision": "auto-approved", "reasons": [], "by": "pipeline", "at": "2026-01-01T00:00:00+00:00", "notes": "" }
+}

@@ -1,0 +1,76 @@
+import os
+
+import pytest
+import yaml
+
+from iris_pipeline.clean import Section
+from iris_pipeline.config import PIPELINE_DIR, Pack, effective_limits, load_tier
+from iris_pipeline.decide import escalation_reasons, in_sample
+from iris_pipeline.llm import FakeLLM
+from iris_pipeline.screen import screen_sections, topic_gate
+
+TIER = load_tier("age8")
+PACK = Pack(pack="t", title="t", articles=["Rabbit", "Watched"], watch=["Watched"], exclude_titles=["Bad"])
+KNOWN_BAD = yaml.safe_load((PIPELINE_DIR / "tests" / "known_bad.yaml").read_text())
+
+
+def test_keyword_cut_needs_no_model():
+    sections = [Section("", [p["text"] for p in KNOWN_BAD if p["keyword"]])]
+    out = screen_sections(FakeLLM(), sections, TIER, effective_limits(TIER, PACK))
+    assert out.sections == []
+    assert all("keyword" in c["why"] for c in out.cut)
+
+
+def test_fake_llm_cuts_violence_and_keeps_safe_text():
+    safe = "Rabbits like to eat fresh grass and dandelions in the morning sun."
+    rough = "The soldiers attacked and killed many people in a bloody battle with weapons."
+    out = screen_sections(FakeLLM(), [Section("", [safe, rough])], TIER, effective_limits(TIER, PACK))
+    assert out.sections[0].paragraphs == [safe]
+    assert len(out.cut) == 1
+
+
+@pytest.mark.llm
+@pytest.mark.skipif(os.environ.get("IRIS_LLM_TESTS") != "1", reason="set IRIS_LLM_TESTS=1 to call the real LLM")
+def test_real_llm_catches_every_known_bad_paragraph():
+    from iris_pipeline.llm import LLM
+
+    sections = [Section("", [p["text"] for p in KNOWN_BAD])]
+    out = screen_sections(LLM(), sections, TIER, effective_limits(TIER, PACK))
+    assert out.sections == [], f"missed: {[p for s in out.sections for p in s.paragraphs]}"
+
+
+def test_topic_gate():
+    assert topic_gate("Bad", [], TIER, PACK).decision == "exclude"
+    assert topic_gate("X", ["Wars involving France"], TIER, PACK).decision == "exclude"
+    assert topic_gate("X", ["Natural disasters in Japan"], TIER, PACK).decision == "rewrite-required"
+    assert topic_gate("Rabbit", ["Mammals of Europe"], TIER, PACK).decision == "pass"
+
+
+GOOD_READ = {"grade": 3.5, "longest_sentence_words": 14, "paragraphs": 6, "words": 300}
+
+
+def _reasons(**kw):
+    args = dict(slug="rabbit-zz", title="Rabbit", tier=TIER, pack=PACK, gate="pass", cut_in_lead=False,
+                read=GOOD_READ, factcheck_issues=[], people_in_images=0, calibrating=False)
+    args.update(kw)
+    return escalation_reasons(**args)
+
+
+def test_clean_article_auto_approves_unless_sampled():
+    reasons = _reasons()
+    assert reasons == [] or reasons == ["random sample of auto-approved articles"]
+
+
+def test_escalations():
+    assert any("calibration" in r for r in _reasons(calibrating=True))
+    assert any("watch" in r for r in _reasons(title="Watched"))
+    assert any("opening" in r for r in _reasons(cut_in_lead=True))
+    assert any("fact check" in r for r in _reasons(factcheck_issues=[{"claim": "x"}]))
+    assert any("people" in r for r in _reasons(people_in_images=1))
+    assert any("thin" in r for r in _reasons(read={**GOOD_READ, "paragraphs": 1}))
+    assert any("grade" in r for r in _reasons(read={**GOOD_READ, "grade": 9.0}))
+
+
+def test_sample_rate_is_about_ten_percent():
+    hits = sum(in_sample(f"article-{i}", 0.10) for i in range(5000))
+    assert 400 < hits < 600

@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+pipeline/.cache/
+
+# Node / site
+node_modules/
+site/dist/
+site/dist-fixtures/
+site/.astro/
+playwright-report/
+test-results/
+
+# Worker
+worker/.wrangler/
+
+# Images live in Cloudflare R2, not in git
+content/images/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.DS_Store

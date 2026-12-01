@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Iris from '../components/Iris.astro';
+---
+<Base title="Page not found" noindex>
+  <section class="hero">
+    <Iris pose="curious" size={170} />
+    <div class="bubble">
+      <h1>Hmm? I can't find that page.</h1>
+      <p>Let's go back and pick a topic.</p>
+      <p><a class="btn primary" href="/">Back to topics</a></p>
+    </div>
+  </section>
+</Base>

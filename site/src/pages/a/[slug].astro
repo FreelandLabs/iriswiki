@@ -1,0 +1,85 @@
+---
+import Base from '../../layouts/Base.astro';
+import Iris from '../../components/Iris.astro';
+import { imgSrc, livePacks, liveArticles, readNext, renderText, type Article } from '../../lib/content';
+
+export function getStaticPaths() {
+  return liveArticles().map((article) => ({ params: { slug: article.slug }, props: { article } }));
+}
+const { article: a } = Astro.props as { article: Article };
+const pack = livePacks().find((p) => p.pack === a.packs[0])!;
+const used = new Set<string>();
+const sections = a.sections.map((s) => ({
+  heading: s.heading,
+  html: s.paragraphs.map((p) => renderText(p, a.slug, a.glossary, used)),
+}));
+const images = a.images;
+const next = readNext(a);
+const reasons = [
+  { id: 'scary', label: 'Scary' },
+  { id: 'confusing', label: 'Confusing' },
+  { id: 'wrong', label: 'Something is wrong' },
+  { id: 'not_for_kids', label: 'Not for kids' },
+];
+---
+<Base title={a.title} description={a.summary}>
+  <div class="article">
+    <p class="crumb"><a href={`/pack/${pack.pack}/`}>← {pack.title}</a></p>
+    <div class="checking" data-checking hidden>
+      <Iris pose="curious" size={90} />
+      <p>A grown-up is checking this page. Let's read something else for now! <a href="/">Back to topics</a></p>
+    </div>
+    <article data-slug={a.slug} data-readable data-pagefind-body>
+      <h1>{a.title}</h1>
+      <div class="tools" data-pagefind-ignore>
+        <button type="button" data-action="read" data-target="[data-readable]">Read to me</button>
+        <button type="button" data-action="size">Aa Text size</button>
+      </div>
+      {a.summary && <p class="lead">{a.summary}</p>}
+      {sections.map((s, i) => (
+        <section>
+          {s.heading && <h2>{s.heading}</h2>}
+          {s.html.map((p) => <p set:html={p} />)}
+          {images[i] && (
+            <figure data-pagefind-ignore>
+              <img
+                src={imgSrc(images[i])}
+                srcset={`${imgSrc(images[i], '320')} 320w, ${imgSrc(images[i])} 640w`}
+                sizes="(max-width: 700px) 92vw, 640px"
+                width={images[i].width}
+                height={images[i].height}
+                alt={images[i].alt}
+                loading={i === 0 ? 'eager' : 'lazy'}
+              />
+              {images[i].caption && <figcaption>{images[i].caption}</figcaption>}
+            </figure>
+          )}
+        </section>
+      ))}
+    </article>
+
+    {next.length > 0 && (
+      <section class="next" data-pagefind-ignore>
+        <h2><Iris pose="point" size={48} /> Read next</h2>
+        <ul class="cards">
+          {next.map((n) => (
+            <li><a class="card" href={`/a/${n.slug}/`}><span class="t">{n.title}</span><span class="s">{n.summary}</span></a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section class="report" data-report={a.slug} data-rev={String(a.source.revision)} data-pagefind-ignore>
+      <strong>Something's wrong with this page?</strong> Tap one:
+      <div class="reasons">
+        {reasons.map((r) => <button type="button" data-reason={r.id}>{r.label}</button>)}
+      </div>
+      <p class="msg" role="status"></p>
+    </section>
+
+    <p class="where" data-pagefind-ignore>
+      Where this came from: adapted and simplified from the article “{a.source.title}” by Wikipedia contributors,
+      under the CC BY-SA 4.0 license. Grown-ups can find details on the <a href="/credits/">Credits page</a>.
+    </p>
+  </div>
+</Base>

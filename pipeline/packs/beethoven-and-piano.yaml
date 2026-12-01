@@ -1,0 +1,38 @@
+# Topic pack: Beethoven and the piano
+# Titles are English Wikipedia titles; the pipeline prefers the Simple English
+# version when one exists and reports any title it cannot find.
+pack: beethoven-and-piano
+title: "Beethoven and the piano"
+tier: age8
+status: draft            # draft -> in-review -> published
+iris_pose: reading
+articles:
+  - "Ludwig van Beethoven"
+  - "Piano"
+  - "Grand piano"
+  - "Upright piano"
+  - "Fortepiano"
+  - "Harpsichord"
+  - "Pianist"
+  - "Composer"
+  - "Classical period (music)"
+  - "Symphony"
+  - "Sonata"
+  - "Orchestra"
+  - "Symphony No. 5 (Beethoven)"
+  - "Symphony No. 9 (Beethoven)"
+  - "Ode to Joy"
+  - "Für Elise"
+  - "Piano Sonata No. 14 (Beethoven)"   # Moonlight Sonata
+  - "Piano Sonata No. 8 (Beethoven)"    # Pathétique
+  - "Wolfgang Amadeus Mozart"
+  - "Joseph Haydn"
+  - "Bonn"
+  - "Vienna"
+  - "Metronome"
+  - "Sheet music"
+  - "Musical note"
+  - "Hearing loss"
+# Always shown to a human, whatever the LLM says:
+watch:
+  - "Ludwig van Beethoven"   # father's drinking, illness and death sections

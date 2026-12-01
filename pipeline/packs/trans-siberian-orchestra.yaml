@@ -1,0 +1,29 @@
+# Topic pack: Trans-Siberian Orchestra
+pack: trans-siberian-orchestra
+title: "Trans-Siberian Orchestra"
+tier: age8
+status: draft
+iris_pose: hello
+articles:
+  - "Trans-Siberian Orchestra"
+  - "Paul O'Neill (producer)"
+  - "Beethoven's Last Night"        # links to the Beethoven pack
+  - "Christmas Eve and Other Stories"
+  - "The Christmas Attic"
+  - "The Lost Christmas Eve"
+  - "Night Castle"
+  - "Letters from the Labyrinth"
+  - "Christmas Eve/Sarajevo 12/24"
+  - "Wizards in Winter"
+  - "Carol of the Bells"
+  - "Rock opera"
+  - "Symphonic rock"
+  - "Electric guitar"
+  - "Violin"
+  - "Keyboard instrument"
+  - "Jon Oliva"
+  - "Al Pitrelli"
+watch:
+  - "Christmas Eve/Sarajevo 12/24"  # origin story is about the Bosnian War (hard history: cut)
+  - "Paul O'Neill (producer)"       # death section
+  - "Beethoven's Last Night"        # story has the devil coming for Beethoven: check tone

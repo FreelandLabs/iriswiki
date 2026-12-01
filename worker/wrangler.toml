@@ -1,0 +1,20 @@
+name = "iris-report"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# 1. Create the KV namespace once:  npx wrangler kv namespace create REPORTS
+# 2. Paste the id it prints here.
+[[kv_namespaces]]
+binding = "REPORTS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+HIDE_AFTER = "2"
+
+# 3. Serve the worker on your own domain so the site never calls a third-party address.
+#    Replace yourdomain.org with your domain (it must be on Cloudflare).
+routes = [
+  { pattern = "yourdomain.org/api/*", zone_name = "yourdomain.org" },
+]
+
+# Optional: npx wrangler secret put REPORTS_TOKEN   (lets you read counts at /api/reports)

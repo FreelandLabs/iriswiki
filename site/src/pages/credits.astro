@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import ParentGate from '../components/ParentGate.astro';
+import { liveArticles, wikiName } from '../lib/content';
+const articles = liveArticles();
+---
+<Base title="Credits" noindex>
+  <h1>Credits</h1>
+  <ParentGate target="#credits-content" />
+  <div id="credits-content" hidden>
+    <p>
+      Article text on Iris is adapted and simplified from Wikipedia and Simple English Wikipedia, written by Wikipedia
+      contributors. It is shared under the
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noreferrer">Creative Commons Attribution-ShareAlike 4.0 license</a>,
+      and Iris's adapted versions are shared under the same license. Addresses below are plain text on purpose, so
+      children cannot tap through to Wikipedia.
+    </p>
+    {articles.length === 0 && <p>No articles are published yet.</p>}
+    <ul>
+      {articles.map((a) => (
+        <li>
+          <strong>{a.title}</strong>: adapted from “{a.source.title}” ({wikiName(a.source.wiki)}, revision {a.source.revision}).
+          Source: <code>{a.source.url}</code> · Authors: <code>{a.source.history_url}</code>
+          {a.images.length > 0 && (
+            <ul>
+              {a.images.map((img) => (
+                <li>Image “{img.source_file.replace('File:', '')}”: {img.credit}. Source: <code>{img.source_url}</code></li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

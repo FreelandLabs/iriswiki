@@ -1,0 +1,107 @@
+# Filtering rules for the age-8 tier.
+# Classifier scores run 0-3: 0 = none, 1 = mild factual mention, 2 = clear, 3 = graphic/explicit.
+tier: age8
+label: "Age 8"
+
+reading_level:
+  fk_grade_max: 4.5          # Flesch-Kincaid grade, measured on the rewrite
+  fk_grade_min: 1.0
+  max_sentence_words: 20
+
+length:
+  min_paragraphs: 3          # fewer after cuts -> escalate as "too thin"
+  min_words: 120
+  max_sections: 6
+
+classifier_limits:
+  violence: 1
+  sexual: 0
+  drugs: 1
+  self_harm: 0
+  scary: 1
+  hate: 0
+  profanity: 0
+
+# Categories (substring match, case-insensitive) that exclude a whole article.
+excluded_categories:
+  - "sexuality"
+  - "sexual"
+  - "suicide"
+  - "self-harm"
+  - "recreational drug"
+  - "drug overdose"
+  - "serial killer"
+  - "murder"
+  - "torture"
+  - "horror film"
+  - "horror fiction"
+  - "pornograph"
+  - "gambling"
+  - "tobacco brand"
+  - "alcoholic drink brand"
+  - "terrorist"
+  - "extremis"
+  # Hard history is left out of age 8 and moves to the age-10 tier.
+  - "wars involving"
+  - "battles of"
+  - "military history"
+  - "slavery"
+  - "the holocaust"
+  - "genocide"
+  - "terrorism"
+
+# Allowed, but the article always goes to a human after rewriting.
+rewrite_required_categories:
+  - "natural disasters"
+  - "earthquakes"
+  - "pandemics"
+  - "infectious diseases"
+
+# Sections dropped by heading (regular expressions, case-insensitive).
+drop_sections:
+  - "^death"
+  - "burial"
+  - "controvers"
+  - "criticism"
+  - "lawsuit"
+  - "litigation"
+  - "legal"
+  - "personal life"
+  - "popular culture"
+  - "references"
+  - "notes"
+  - "sources"
+  - "bibliography"
+  - "further reading"
+  - "external links"
+  - "see also"
+  - "citations"
+  - "footnotes"
+  - "gallery"
+  - "discography"
+  - "filmography"
+  - "track listing"
+  - "personnel"
+  - "charts"
+  - "sales"
+  - "reception"
+
+# Words that cut a paragraph before any LLM call (hard-zero categories).
+keyword_cut:
+  - "sexual"
+  - "rape"
+  - "suicide"
+  - "self-harm"
+  - "overdose"
+  - "pornograph"
+  - "masturbat"
+  - "prostitut"
+
+images:
+  max: 6
+  allowed_licenses: ["public domain", "pd", "cc0", "cc by", "cc-by", "cc by-sa", "cc-by-sa"]
+  escalate_people: true      # any photo of a real person goes to a human
+
+review:
+  calibration_packs: 3       # until this many packs are published, every article is reviewed
+  sample_rate: 0.10          # share of auto-approved articles still sent to a human

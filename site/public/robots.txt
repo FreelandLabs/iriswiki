@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /grown-ups/
+Disallow: /credits/
+Disallow: /api/

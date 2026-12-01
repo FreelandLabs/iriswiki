@@ -1,0 +1,46 @@
+# Topic pack: The Lord of the Rings
+# Fictional battles are allowed with rewrites (violence <= 1); the
+# hard-history exclusion is for real-world history only.
+# Film stills and book covers are non-free, so expect few pictures.
+pack: lord-of-the-rings
+title: "The Lord of the Rings"
+tier: age8
+status: draft
+iris_pose: reading
+articles:
+  - "J. R. R. Tolkien"
+  - "The Hobbit"
+  - "The Lord of the Rings"
+  - "The Fellowship of the Ring"
+  - "The Two Towers"
+  - "The Return of the King"
+  - "Middle-earth"
+  - "Hobbit"
+  - "The Shire"
+  - "Rivendell"
+  - "Bilbo Baggins"
+  - "Frodo Baggins"
+  - "Samwise Gamgee"
+  - "Gandalf"
+  - "Aragorn"
+  - "Legolas"
+  - "Gimli (Middle-earth)"
+  - "Gollum"
+  - "One Ring"
+  - "Elf (Middle-earth)"
+  - "Ent"
+  - "Treebeard"
+  - "Tom Bombadil"
+  - "Smaug"
+  - "The Lord of the Rings (film series)"
+  - "Howard Shore"
+# Darker topics held back for a later pack or the age-10 tier:
+later:
+  - "Sauron"
+  - "Nazgûl"
+  - "Balrog"
+  - "Mordor"
+watch:
+  - "J. R. R. Tolkien"   # World War I service (real history)
+  - "Gollum"
+  - "The Return of the King"

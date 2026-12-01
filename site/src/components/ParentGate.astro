@@ -1,0 +1,19 @@
+---
+// A speed bump for young children, not security: nothing behind it is dangerous.
+interface Props { target: string }
+const { target } = Astro.props;
+const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'back', '0', 'ok'];
+---
+<div class="gate" data-gate={target}>
+  <p><strong>This part is for grown-ups.</strong></p>
+  <p class="q" aria-live="polite">Loading a question…</p>
+  <output aria-live="polite">&nbsp;</output>
+  <div class="keypad">
+    {keys.map((k) => (
+      <button type="button" data-key={k} class={k === 'ok' ? 'primary' : ''} aria-label={k === 'back' ? 'Delete last digit' : undefined}>
+        {k === 'back' ? '⌫' : k === 'ok' ? 'OK' : k}
+      </button>
+    ))}
+  </div>
+  <p class="msg" role="status"></p>
+</div>

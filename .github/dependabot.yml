@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /pipeline
+    schedule: { interval: monthly }
+  - package-ecosystem: npm
+    directory: /site
+    schedule: { interval: monthly }
+    groups:
+      site: { patterns: ["*"] }
+  - package-ecosystem: npm
+    directory: /worker
+    schedule: { interval: monthly }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }

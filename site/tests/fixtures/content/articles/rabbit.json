@@ -1,0 +1,38 @@
+{
+  "slug": "rabbit",
+  "title": "Rabbit",
+  "aliases": ["Rabbit", "Rabbits"],
+  "packs": ["test-pets"],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Rabbit",
+    "revision": 1,
+    "url": "https://simple.wikipedia.org/wiki/Rabbit",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Rabbit&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "summary": "Rabbits are small, furry animals with long ears and fluffy tails.",
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Rabbits are [[Mammal|mammals]]. They have long ears that help them hear well. Their back legs are strong, so they can hop fast.",
+        "Many people keep rabbits as pets. A pet rabbit needs space to run and a safe place to rest."
+      ]
+    },
+    {
+      "heading": "Food",
+      "paragraphs": [
+        "Rabbits are herbivores. They eat grass, hay and leafy plants. Their front teeth never stop growing, so chewing keeps them short.",
+        "A rabbit's best friend at home might be a [[Guinea pig|guinea pig]], but they need different food."
+      ]
+    }
+  ],
+  "glossary": [
+    { "word": "herbivores", "definition": "Animals that eat only plants." },
+    { "word": "mammals", "definition": "Animals with fur or hair that feed their babies milk." }
+  ],
+  "images": [],
+  "review": { "decision": "approved", "reasons": [], "by": "test", "at": "2026-01-01T00:00:00+00:00", "notes": "" }
+}

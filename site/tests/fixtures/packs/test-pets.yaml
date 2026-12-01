@@ -1,0 +1,8 @@
+# Test fixture only. Not real content.
+pack: test-pets
+title: "Test pets"
+tier: age8
+status: published
+published_on: "2099-01-01"
+iris_pose: hello
+articles: ["Rabbit", "Guinea pig", "Hamster"]

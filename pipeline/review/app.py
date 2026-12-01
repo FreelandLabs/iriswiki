@@ -1,0 +1,139 @@
+"""Local review tool: streamlit run pipeline/review/app.py
+
+Shows each escalated article side by side with its source, lets you edit the kid version,
+and records Approve / Reject in the article file. Commit the changed files afterwards.
+"""
+
+from __future__ import annotations
+
+import getpass
+import os
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import streamlit as st
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from iris_pipeline import store  # noqa: E402
+from iris_pipeline.config import IMAGES_DIR, all_packs  # noqa: E402
+
+st.set_page_config(page_title="Iris review", layout="wide")
+IMG_BASE = os.environ.get("IRIS_IMG_BASE", "").rstrip("/")
+
+
+def image_src(name: str) -> str | None:
+    local = IMAGES_DIR / name
+    if local.exists():
+        return str(local)
+    return f"{IMG_BASE}/{name}" if IMG_BASE else None
+
+
+packs = all_packs()
+if not packs:
+    st.warning("No pack files found in pipeline/packs/.")
+    st.stop()
+
+with st.sidebar:
+    st.title("Iris review")
+    pack = st.selectbox("Topic pack", packs, format_func=lambda p: f"{p.title} ({p.status})")
+    show_all = st.checkbox("Show all articles, not just ones waiting", value=False)
+    articles = [a for a in store.all_articles() if pack.pack in a.get("packs", [])]
+    waiting = [a for a in articles if a["review"]["decision"] == "pending"]
+    st.write(f"{len(waiting)} waiting · {len(articles)} processed · {len(pack.articles)} in pack")
+    listing = articles if show_all else waiting
+    if not listing:
+        st.success("Nothing waiting for review in this pack.")
+        st.stop()
+    choice = st.radio("Article", listing, format_func=lambda a: f"{a['title']} [{a['review']['decision']}]")
+
+a = store.load(choice["slug"])
+st.header(a["title"])
+st.caption(f"Source: {a['source']['url']} (revision {a['source']['revision']}) · decision: {a['review']['decision']}")
+
+if a["review"].get("reasons"):
+    st.warning("Why you're seeing this:\n\n" + "\n".join(f"- {r}" for r in a["review"]["reasons"]))
+
+checks = a.get("checks", {})
+with st.expander("Checks: cuts, fact check, readability", expanded=bool(checks.get("factcheck_issues"))):
+    if checks.get("factcheck_issues"):
+        st.error("Fact check issues")
+        for i in checks["factcheck_issues"]:
+            st.write(f"- **{i.get('claim')}** — {i.get('problem')}")
+    st.write("Readability:", checks.get("readability"))
+    st.write("Highest scores:", checks.get("max_scores"), "Limits:", checks.get("limits"))
+    if checks.get("cut"):
+        st.write("Paragraphs cut automatically:")
+        for c in checks["cut"]:
+            st.write(f"- _{c['why']}_: {c['paragraph'][:300]}")
+    if checks.get("dropped_sections"):
+        st.write("Sections dropped:", ", ".join(checks["dropped_sections"]))
+    if checks.get("images_dropped"):
+        st.write("Images dropped:", checks["images_dropped"])
+
+left, right = st.columns(2)
+with left:
+    st.subheader("Source (after cleanup)")
+    for s in a.get("original", {}).get("sections", []):
+        if s["heading"]:
+            st.markdown(f"**{s['heading']}**")
+        for p in s["paragraphs"]:
+            st.write(p)
+
+with right:
+    st.subheader("Kid version (editable)")
+    summary = st.text_area("Summary", a.get("summary", ""), height=80)
+    new_sections = []
+    for n, s in enumerate(a.get("sections", [])):
+        heading = st.text_input(f"Section {n + 1} heading", s["heading"], key=f"h{n}")
+        body = st.text_area(f"Section {n + 1} paragraphs (blank line between paragraphs)",
+                            "\n\n".join(s["paragraphs"]), height=180, key=f"b{n}")
+        paras = [p.strip() for p in body.split("\n\n") if p.strip()]
+        if paras:
+            new_sections.append({"heading": heading.strip(), "paragraphs": paras})
+    gloss_text = st.text_area("Glossary (one per line: word: definition)",
+                              "\n".join(f"{g['word']}: {g['definition']}" for g in a.get("glossary", [])), height=100)
+    st.caption("Links look like [[Target title|words]]. Keep or delete them as you like.")
+
+    new_images = []
+    if a.get("images"):
+        st.subheader("Images")
+        for n, img in enumerate(a["images"]):
+            src = image_src(img["files"]["640"])
+            if src:
+                st.image(src, width=320)
+            st.caption(f"{img.get('caption', '')} — {img['credit']}" + (" — PHOTO OF A PERSON" if img.get("has_person") else ""))
+            keep = st.checkbox("Keep this image", value=img.get("keep", True), key=f"img{n}")
+            new_images.append({**img, "keep": keep})
+
+notes = st.text_input("Notes (optional)", a["review"].get("notes", ""))
+
+
+def save(decision: str) -> None:
+    a["summary"] = summary.strip()
+    a["sections"] = new_sections
+    a["glossary"] = [
+        {"word": w.strip(), "definition": d.strip()}
+        for line in gloss_text.splitlines() if ":" in line
+        for w, d in [line.split(":", 1)]
+    ]
+    a["images"] = new_images or a.get("images", [])
+    a.pop("previous_approved", None) if decision in ("approved", "rejected") else None
+    a["review"].update({
+        "decision": decision,
+        "by": getpass.getuser(),
+        "at": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
+        "notes": notes,
+    })
+    store.save(a)
+    st.success(f"Saved: {decision}. Remember to commit the change.")
+
+
+c1, c2, c3 = st.columns(3)
+if c1.button("Approve", type="primary"):
+    save("approved")
+if c2.button("Reject (leave this article out)"):
+    save("rejected")
+if c3.button("Save edits, decide later"):
+    save("pending")

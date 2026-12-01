@@ -1,0 +1,76 @@
+name: Process a topic pack
+
+# Run by hand: Actions → "Process a topic pack" → Run workflow → type the pack name (e.g. pokemon).
+on:
+  workflow_dispatch:
+    inputs:
+      pack:
+        description: "Pack file name without .yaml (e.g. beethoven-and-piano)"
+        required: true
+      limit:
+        description: "Optional: only process the first N articles (for a trial run)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: content
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PACK: ${{ inputs.pack }}
+      LIMIT: ${{ inputs.limit }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      IRIS_LLM_MODEL: ${{ vars.IRIS_LLM_MODEL || 'claude-haiku-5-5' }}
+      IRIS_CONTACT: ${{ vars.IRIS_CONTACT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pipeline
+        run: pip install -e "pipeline[dev]"
+      - name: Validate inputs
+        run: |
+          [[ "$PACK" =~ ^[a-z0-9-]+$ ]] || { echo "Pack name may only use a-z, 0-9 and -"; exit 1; }
+          [[ -z "$LIMIT" || "$LIMIT" =~ ^[0-9]+$ ]] || { echo "Limit must be a number"; exit 1; }
+          test -f "pipeline/packs/$PACK.yaml" || { echo "No such pack: pipeline/packs/$PACK.yaml"; exit 1; }
+      - name: Check titles
+        run: iris check-pack "pipeline/packs/$PACK.yaml" || echo "::warning::Some titles were not found; they will be skipped."
+      - name: Process articles
+        run: |
+          if [ -n "$LIMIT" ]; then iris run-pack "pipeline/packs/$PACK.yaml" --limit "$LIMIT"; else iris run-pack "pipeline/packs/$PACK.yaml"; fi
+      - name: Upload images to R2
+        env:
+          RCLONE_CONFIG_R2_TYPE: s3
+          RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+          RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          RCLONE_CONFIG_R2_ENDPOINT: https://${{ vars.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+        run: |
+          if [ -d content/images ] && [ -n "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" ] && [ -n "$R2_BUCKET" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+            rclone copy content/images "r2:$R2_BUCKET" --size-only --header-upload "Cache-Control: public, max-age=31536000, immutable"
+          else
+            echo "::warning::Skipping image upload (no images or R2 not configured)."
+          fi
+      - name: Open a pull request for review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: pack/${{ inputs.pack }}
+          title: "Topic pack: ${{ inputs.pack }}"
+          body-path: content/reports/${{ inputs.pack }}.md
+          commit-message: "Process topic pack ${{ inputs.pack }}"
+          add-paths: |
+            content/articles/**
+            content/reports/**
+            pipeline/packs/**
+          labels: content-review

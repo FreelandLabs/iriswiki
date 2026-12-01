@@ -1,0 +1,32 @@
+name: Pipeline tests
+
+on:
+  push:
+    paths: ["pipeline/**", ".github/workflows/pipeline-tests.yml"]
+  pull_request:
+    paths: ["pipeline/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "pipeline[dev]"
+      - name: Unit tests (offline)
+        working-directory: pipeline
+        run: pytest -q
+      - name: Known-bad test set against the real LLM
+        if: ${{ vars.RUN_LLM_TESTS == '1' }}
+        working-directory: pipeline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IRIS_LLM_MODEL: ${{ vars.IRIS_LLM_MODEL || 'claude-haiku-5-5' }}
+          IRIS_LLM_TESTS: "1"
+        run: pytest -q -m llm

@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import Iris from '../../components/Iris.astro';
+import { articlesInPack, imgSrc, livePacks, type Pack } from '../../lib/content';
+
+export function getStaticPaths() {
+  return livePacks().map((pack) => ({ params: { pack: pack.pack }, props: { pack } }));
+}
+const { pack } = Astro.props as { pack: Pack };
+const articles = articlesInPack(pack.pack);
+---
+<Base title={pack.title}>
+  <p class="crumb"><a href="/">← All topics</a></p>
+  <section class="hero">
+    <Iris pose="point" size={120} />
+    <div>
+      <h1>{pack.title}</h1>
+      <p>Iris found {articles.length} things to read about. Tap one!</p>
+    </div>
+  </section>
+  <ul class="cards">
+    {articles.map((a) => (
+      <li>
+        <a class="card" href={`/a/${a.slug}/`}>
+          {a.images[0] && <img src={imgSrc(a.images[0], '320')} alt="" width="320" height="240" loading="lazy" />}
+          <span class="t">{a.title}</span>
+          <span class="s">{a.summary}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>

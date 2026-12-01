@@ -1,0 +1,20 @@
+{
+  "slug": "hamster",
+  "title": "Hamster",
+  "aliases": ["Hamster"],
+  "packs": ["test-pets"],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Hamster",
+    "revision": 3,
+    "url": "https://en.wikipedia.org/wiki/Hamster",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Hamster&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "summary": "PENDING ARTICLE THAT MUST NOT BE PUBLISHED",
+  "sections": [{ "heading": "", "paragraphs": ["This article is still waiting for review and must never appear on the site."] }],
+  "glossary": [],
+  "images": [],
+  "review": { "decision": "pending", "reasons": ["calibration"], "by": "", "at": "", "notes": "" }
+}

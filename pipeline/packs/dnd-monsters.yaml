@@ -1,0 +1,48 @@
+# Topic pack: D&D monsters and magical creatures
+# Replaces the earlier Mephistopheles and demons pack. Friendly or silly monsters
+# plus classic mythical creatures; fiends and creepy undead are left out.
+pack: dnd-monsters
+title: "D&D monsters and magical creatures"
+tier: age8
+status: draft            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  # Dungeons & Dragons basics
+  - "Dungeons & Dragons"
+  - "Gary Gygax"
+  - "Dave Arneson"
+  - "Dungeon Master"
+  - "Tabletop role-playing game"
+  - "Dice"
+  - "Monster Manual"
+  # D&D monsters
+  - "Owlbear"
+  - "Beholder (Dungeons & Dragons)"
+  - "Dragon (Dungeons & Dragons)"
+  - "Gelatinous cube"
+  - "Mimic (Dungeons & Dragons)"
+  - "Displacer beast"
+  - "Rust monster"
+  - "Bulette"
+  - "Tarrasque"
+  - "Flumph"
+  - "Treant"
+  - "Kobold (Dungeons & Dragons)"
+  # Magical creatures from myths and legends
+  - "Dragon"
+  - "Unicorn"
+  - "Griffin"
+  - "Pegasus"
+  - "Phoenix (mythology)"
+  - "Centaur"
+# Never include, even if the LLM suggests them:
+exclude_titles:
+  - "Demon (Dungeons & Dragons)"
+  - "Devil (Dungeons & Dragons)"
+  - "Mind flayer"
+  - "Lich (Dungeons & Dragons)"
+  - "Satanic panic"
+  - "Dungeons & Dragons controversies"
+watch:
+  - "Dungeons & Dragons"   # history section covers the 1980s moral panic
+  - "Gary Gygax"           # personal life section

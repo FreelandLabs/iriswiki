@@ -1,0 +1,36 @@
+# Topic pack: Pokémon
+# Pokémon images on Wikipedia are non-free, so these articles will have no
+# pictures; use Iris illustrations instead.
+pack: pokemon
+title: "Pokémon"
+tier: age8
+status: draft
+iris_pose: hello
+articles:
+  - "Pokémon"
+  - "Pokémon (video game series)"
+  - "Pokémon Red and Blue"
+  - "Pokémon Trading Card Game"
+  - "Pokémon (TV series)"
+  - "Pokémon Go"
+  - "Satoshi Tajiri"
+  - "Ken Sugimori"
+  - "Game Freak"
+  - "The Pokémon Company"
+  - "Nintendo"
+  - "Game Boy"
+  - "Nintendo Switch"
+  - "Pikachu"
+  - "Eevee"
+  - "Bulbasaur"
+  - "Charmander"
+  - "Squirtle"
+  - "Jigglypuff"
+  - "Snorlax"
+  - "Psyduck"
+  - "Mew (Pokémon)"
+  - "Mewtwo"
+  - "Ash Ketchum"
+  - "Detective Pikachu (film)"
+watch:
+  - "Pokémon"   # criticism/controversy and lawsuit sections

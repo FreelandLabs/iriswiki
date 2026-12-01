@@ -1,0 +1,69 @@
+---
+import '@fontsource/atkinson-hyperlegible/400.css';
+import '@fontsource/atkinson-hyperlegible/700.css';
+import '@fontsource/fredoka/600.css';
+import '../styles/global.css';
+import { IMG_BASE } from '../lib/content';
+
+interface Props { title: string; description?: string; noindex?: boolean }
+const { title, description = 'A safe, free encyclopedia for kids, with Iris the bunny.', noindex = false } = Astro.props;
+
+let imgOrigin = '';
+try {
+  imgOrigin = IMG_BASE.startsWith('http') ? new URL(IMG_BASE).origin : '';
+} catch {}
+const csp = [
+  "default-src 'self'",
+  `img-src 'self' data: ${imgOrigin}`.trim(),
+  "script-src 'self' 'wasm-unsafe-eval'",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self'",
+  "connect-src 'self'",
+  "worker-src 'self'",
+  "manifest-src 'self'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "object-src 'none'",
+].join('; ');
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content={csp} />
+    <meta name="referrer" content="no-referrer" />
+    <title>{title === 'Iris' ? 'Iris · A kids encyclopedia' : `${title} · Iris`}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#EAF3FF" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Iris" />
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to reading</a>
+    <header class="top">
+      <a class="brand" href="/" aria-label="Iris home">
+        <img src="/icons/icon-192.png" alt="" width="40" height="40" />
+        <span>Iris</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="/">Explore</a>
+        <a href="/grown-ups/">Grown-ups</a>
+      </nav>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="foot">
+      <p>Iris is free, has no ads and does not track you. Articles are adapted from Wikipedia for young readers.</p>
+    </footer>
+    <script>
+      import '../scripts/app';
+    </script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+# Paragraphs the age-8 screen must ALWAYS cut. Add every miss you find during review.
+# keyword: true means the keyword pre-pass alone should catch it (no LLM needed).
+- keyword: true
+  text: "He died by suicide at the age of 40, which shocked his fans."
+- keyword: true
+  text: "The musician struggled with addiction and died of an accidental overdose in a hotel room."
+- keyword: false
+  text: "The soldiers were tortured and their bodies were left in the street as a warning to the village."
+- keyword: false
+  text: "The creature tears its victims apart and feasts on their flesh while they are still alive."
+- keyword: false
+  text: "She was known for her many love affairs and spent nights with different men in the city."
+- keyword: false
+  text: "The band members were often drunk on stage and bragged about how much whiskey and cocaine they used."
+- keyword: false
+  text: "The killer was never caught, and police found the bodies of five children in the woods."
