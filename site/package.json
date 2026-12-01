@@ -1,14 +1,14 @@
 {
-  "name": "iris-site",
+  "name": "kidznook-site",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "astro dev",
     "preview:review": "IRIS_PREVIEW=1 astro dev",
     "build": "astro build && pagefind --site dist",
-    "build:fixtures": "IRIS_CONTENT_DIR=tests/fixtures/content IRIS_PACKS_DIR=tests/fixtures/packs astro build --outDir dist-fixtures && pagefind --site dist-fixtures",
+    "build:fixtures": "PUBLIC_DONATE_URL=https://ko-fi.com/example PUBLIC_DONATE_LABEL=Ko-fi IRIS_CONTENT_DIR=tests/fixtures/content IRIS_PACKS_DIR=tests/fixtures/packs astro build --outDir dist-fixtures && pagefind --site dist-fixtures",
     "audit": "node scripts/audit-links.mjs dist",
-    "test": "npm run build:fixtures && node scripts/audit-links.mjs dist-fixtures && playwright test",
+    "test": "npm run build:fixtures && PUBLIC_DONATE_URL=https://ko-fi.com/example node scripts/audit-links.mjs dist-fixtures && playwright test",
     "icons": "python3 scripts/make_icons.py"
   },
   "dependencies": {

@@ -111,8 +111,8 @@ figcaption { font-size: 0.9rem; color: var(--ink-soft); padding: 0.4rem 0.4rem 0
 .pagefind-ui { --pagefind-ui-primary: var(--purple); --pagefind-ui-text: var(--ink); --pagefind-ui-background: var(--card); --pagefind-ui-border: var(--line); --pagefind-ui-border-radius: 16px; --pagefind-ui-font: 'Atkinson Hyperlegible', sans-serif; margin: 1rem 0 1.5rem; }
 
 @media (prefers-reduced-motion: no-preference) {
-  .iris-wave { transform-box: fill-box; transform-origin: 50% 90%; animation: wave 2.4s ease-in-out 1s 2; }
-  .iris-z { animation: float 3s ease-in-out infinite; }
+  .mascot-wave { transform-box: fill-box; transform-origin: 50% 90%; animation: wave 2.4s ease-in-out 1s 2; }
+  .mascot-z { animation: float 3s ease-in-out infinite; }
   .tile { transition: transform 0.15s ease, border-color 0.15s ease; }
 }
 @keyframes wave { 0%, 100% { rotate: 0deg; } 25% { rotate: 14deg; } 75% { rotate: -8deg; } }

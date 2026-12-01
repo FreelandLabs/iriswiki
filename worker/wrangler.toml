@@ -1,4 +1,4 @@
-name = "iris-report"
+name = "kidznook-report"
 main = "src/index.ts"
 compatibility_date = "2026-11-01"
 
@@ -12,9 +12,9 @@ id = "REPLACE_WITH_KV_NAMESPACE_ID"
 HIDE_AFTER = "2"
 
 # 3. Serve the worker on your own domain so the site never calls a third-party address.
-#    Replace yourdomain.org with your domain (it must be on Cloudflare).
+#    Replace kidznook.org with your domain (it must be on Cloudflare).
 routes = [
-  { pattern = "yourdomain.org/api/*", zone_name = "yourdomain.org" },
+  { pattern = "kidznook.org/api/*", zone_name = "kidznook.org" },
 ]
 
 # Optional: npx wrangler secret put REPORTS_TOKEN   (lets you read counts at /api/reports)

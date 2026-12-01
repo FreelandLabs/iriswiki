@@ -119,7 +119,7 @@ document.querySelectorAll<HTMLElement>('[data-report]').forEach((box) => {
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ slug, rev, reason: btn.dataset.reason }),
         });
-        if (msg) msg.textContent = res.ok ? 'Thank you! A grown-up will take a look.' : 'Iris could not send that right now. Please tell a grown-up.';
+        if (msg) msg.textContent = res.ok ? 'Thank you! A grown-up will take a look.' : 'Jasper could not send that right now. Please tell a grown-up.';
       } catch {
         if (msg) msg.textContent = 'You seem to be offline. Please tell a grown-up.';
       }
@@ -213,7 +213,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-action="clear"]').forEach((b
     try { localStorage.clear(); sessionStorage.clear(); } catch { /* ignore */ }
     if ('caches' in window) for (const k of await caches.keys()) await caches.delete(k);
     if ('serviceWorker' in navigator) for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
-    btn.textContent = 'Cleared. Nothing from Iris is saved on this device now.';
+    btn.textContent = 'Cleared. Nothing from KidzNook is saved on this device now.';
     btn.disabled = true;
   }),
 );

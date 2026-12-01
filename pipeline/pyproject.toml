@@ -1,7 +1,7 @@
 [project]
 name = "iris-pipeline"
 version = "0.1.0"
-description = "Builds the kid-safe article corpus for Iris Wiki"
+description = "Builds the kid-safe article corpus for KidzNook"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

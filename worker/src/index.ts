@@ -1,4 +1,4 @@
-// Iris report endpoint. Stores only counts per article and reason: no IPs, no text, no identifiers.
+// KidzNook report endpoint. Stores only counts per article and reason: no IPs, no text, no identifiers.
 //   POST /api/report  {"slug": "rabbit", "rev": "123", "reason": "scary"}  -> 204
 //   GET  /api/hidden  -> ["slug", ...]  (articles with 2+ "not_for_kids" reports, hidden until a grown-up checks)
 //   GET  /api/reports -> counts, only with header "authorization: Bearer <REPORTS_TOKEN>"

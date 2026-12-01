@@ -2,14 +2,16 @@
 import Base from '../layouts/Base.astro';
 import ParentGate from '../components/ParentGate.astro';
 const contact = import.meta.env.PUBLIC_CONTACT_EMAIL || 'the site owner';
+const donateUrl = import.meta.env.PUBLIC_DONATE_URL || '';
+const donateLabel = import.meta.env.PUBLIC_DONATE_LABEL || 'our support page';
 ---
 <Base title="Grown-ups" noindex>
   <h1>For grown-ups</h1>
   <ParentGate target="#grownup-content" />
   <div id="grownup-content" hidden>
-    <h2>About Iris</h2>
+    <h2>About KidzNook</h2>
     <p>
-      Iris is a free encyclopedia for young children. Every article comes from Wikipedia, is screened and rewritten
+      KidzNook is a free encyclopedia for young children, with Jasper the jerboa as a guide. Every article comes from Wikipedia, is screened and rewritten
       for an 8-year-old reader, and is checked before it is published. Children never leave this site: there are no
       links to Wikipedia or anywhere else.
     </p>
@@ -23,10 +25,25 @@ const contact = import.meta.env.PUBLIC_CONTACT_EMAIL || 'the site owner';
       <li>The “Something's wrong?” buttons send only the page name and the reason tapped. No names, no typing, no device details are stored.</li>
       <li>Read-aloud uses your device's built-in voice; nothing is sent to a server.</li>
     </ul>
-    <button type="button" data-action="clear">Clear everything Iris saved on this device</button>
+    <button type="button" data-action="clear">Clear everything KidzNook saved on this device</button>
 
     <h2>Credits and licensing</h2>
     <p>Articles are adapted from Wikipedia under CC BY-SA 4.0. See the <a href="/credits/">Credits page</a> for sources, authors and image licenses.</p>
+
+    {donateUrl && (
+      <>
+        <h2>Support this site</h2>
+        <p>
+          This site is free, has no ads and never will. It costs a little each year to run (a domain name and the
+          AI checks that screen every article). If you'd like to help, you can chip in. Gifts are optional, come
+          with no perks, and are not tax-deductible.
+        </p>
+        <p>
+          <a class="btn" href={donateUrl} target="_blank" rel="noopener noreferrer">Support us on {donateLabel} (opens another website)</a>
+        </p>
+        <p>This site exists because of Wikipedia's volunteers. Please consider supporting the Wikimedia Foundation too.</p>
+      </>
+    )}
 
     <h2>Contact</h2>
     <p>Spotted a problem? Contact {contact}.</p>

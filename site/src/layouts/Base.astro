@@ -6,7 +6,7 @@ import '../styles/global.css';
 import { IMG_BASE } from '../lib/content';
 
 interface Props { title: string; description?: string; noindex?: boolean }
-const { title, description = 'A safe, free encyclopedia for kids, with Iris the bunny.', noindex = false } = Astro.props;
+const { title, description = 'A safe, free encyclopedia for kids, with Jasper the jerboa.', noindex = false } = Astro.props;
 
 let imgOrigin = '';
 try {
@@ -33,7 +33,7 @@ const csp = [
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta http-equiv="Content-Security-Policy" content={csp} />
     <meta name="referrer" content="no-referrer" />
-    <title>{title === 'Iris' ? 'Iris · A kids encyclopedia' : `${title} · Iris`}</title>
+    <title>{title === 'KidzNook' ? 'KidzNook · A kids encyclopedia' : `${title} · KidzNook`}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#EAF3FF" />
@@ -41,15 +41,15 @@ const csp = [
     <link rel="icon" href="/icons/icon-192.png" type="image/png" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Iris" />
+    <meta name="apple-mobile-web-app-title" content="KidzNook" />
     <slot name="head" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to reading</a>
     <header class="top">
-      <a class="brand" href="/" aria-label="Iris home">
+      <a class="brand" href="/" aria-label="KidzNook home">
         <img src="/icons/icon-192.png" alt="" width="40" height="40" />
-        <span>Iris</span>
+        <span>KidzNook</span>
       </a>
       <nav aria-label="Main">
         <a href="/">Explore</a>
@@ -60,7 +60,7 @@ const csp = [
       <slot />
     </main>
     <footer class="foot">
-      <p>Iris is free, has no ads and does not track you. Articles are adapted from Wikipedia for young readers.</p>
+      <p>KidzNook is free, has no ads and does not track you. Articles are adapted from Wikipedia for young readers.</p>
     </footer>
     <script>
       import '../scripts/app';

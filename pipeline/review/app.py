@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from iris_pipeline import store  # noqa: E402
 from iris_pipeline.config import IMAGES_DIR, all_packs  # noqa: E402
 
-st.set_page_config(page_title="Iris review", layout="wide")
+st.set_page_config(page_title="KidzNook review", layout="wide")
 IMG_BASE = os.environ.get("IRIS_IMG_BASE", "").rstrip("/")
 
 
@@ -36,7 +36,7 @@ if not packs:
     st.stop()
 
 with st.sidebar:
-    st.title("Iris review")
+    st.title("KidzNook review")
     pack = st.selectbox("Topic pack", packs, format_func=lambda p: f"{p.title} ({p.status})")
     show_all = st.checkbox("Show all articles, not just ones waiting", value=False)
     articles = [a for a in store.all_articles() if pack.pack in a.get("packs", [])]

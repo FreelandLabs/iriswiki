@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-test('home shows Iris and published topics only', async ({ page }) => {
+test('home shows Jasper and published topics only', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: "Hi! I'm Iris." })).toBeVisible();
+  await expect(page.getByRole('heading', { name: "Hi! I'm Jasper." })).toBeVisible();
   await expect(page.getByRole('link', { name: /Test pets/ })).toBeVisible();
   await expect(page.getByText('New!')).toHaveCount(0); // published_on is in the future in the fixture
 });
@@ -16,7 +16,7 @@ test('pending articles never appear', async ({ page }) => {
   expect(res?.status()).toBe(404);
 });
 
-test('article links stay inside Iris and glossary works', async ({ page }) => {
+test('article links stay inside the site and glossary works', async ({ page }) => {
   await page.goto('/a/rabbit/');
   await expect(page.getByRole('heading', { level: 1, name: 'Rabbit' })).toBeVisible();
   // Mammal is not published, so it is plain text; Guinea pig is published, so it links.
@@ -68,7 +68,7 @@ test('search finds approved articles under the strict CSP', async ({ page }) => 
   const errors: string[] = [];
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
   await page.goto('/');
-  await page.getByLabel('Search Iris’s library').fill('herbivores');
+  await page.getByLabel('Search Jasper’s library').fill('herbivores');
   await expect(page.locator('.pagefind-ui__result-link').first()).toHaveText('Rabbit', { timeout: 10_000 });
   expect(errors.filter((e) => /Content Security Policy/i.test(e))).toEqual([]);
 });
@@ -77,4 +77,15 @@ test('the "being checked" notice stays hidden unless the page was reported', asy
   await page.goto('/a/rabbit/');
   await expect(page.locator('[data-checking]')).toBeHidden();
   await expect(page.locator('article')).toBeVisible();
+});
+
+test('donation link appears only behind the grown-up gate', async ({ page }) => {
+  for (const path of ['/', '/pack/test-pets/', '/a/rabbit/']) {
+    await page.goto(path);
+    await expect(page.locator('a[href*="ko-fi.com"]')).toHaveCount(0);
+  }
+  await page.goto('/grown-ups/');
+  const link = page.locator('a[href="https://ko-fi.com/example"]');
+  await expect(link).toBeHidden();
+  await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
 });

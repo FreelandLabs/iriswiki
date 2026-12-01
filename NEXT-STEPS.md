@@ -5,11 +5,11 @@ Work through these in order. Times are rough estimates.
 ## 1. Put the project on GitHub (15 min)
 
 ```bash
-cd iris-wiki
+cd kidznook   # optional: rename the iris-wiki folder to kidznook first
 git init -b main
 git add .
-git commit -m "Iris Wiki: initial project"
-gh repo create iris-wiki --public --source . --push   # or create the repo on github.com and push
+git commit -m "KidzNook: initial project"
+gh repo create kidznook --public --source . --push   # or create the repo on github.com and push
 ```
 
 A public repository keeps GitHub Pages free. The content is openly licensed anyway; keys go in secrets, never in files.
@@ -39,6 +39,7 @@ Variables:
 | `IRIS_LLM_MODEL` | Optional. Defaults to `claude-haiku-5-5` |
 | `SITE_URL` | `https://yourdomain.org` (or your github.io address for now) |
 | `CONTACT_EMAIL` | Shown to grown-ups on the site |
+| `DONATE_URL`, `DONATE_LABEL` | Optional. Your support page (e.g. `https://ko-fi.com/yourname`, `Ko-fi`). Shown only behind the grown-up gate; leave empty to hide it. |
 | `IMG_BASE` | `https://img.yourdomain.org` (from step 4) |
 | `R2_BUCKET`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID` | From step 4 |
 

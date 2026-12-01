@@ -6,7 +6,8 @@ import path from 'node:path';
 const dir = process.argv[2] || 'dist';
 const imgBase = process.env.PUBLIC_IMG_BASE || '';
 const imgOrigin = imgBase.startsWith('http') ? new URL(imgBase).origin : null;
-const ALLOWED_LINKS = new Set(['https://creativecommons.org/licenses/by-sa/4.0/']);
+const LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/';
+const DONATE = process.env.PUBLIC_DONATE_URL || '';
 
 const files = [];
 (function walk(d) {
@@ -30,8 +31,12 @@ for (const file of files) {
       if (/^(https?:)?\/\//i.test(u)) {
         const abs = u.startsWith('//') ? 'https:' + u : u;
         const origin = new URL(abs).origin;
-        if (ALLOWED_LINKS.has(abs)) {
+        if (abs === LICENSE && name.toLowerCase() === 'href') {
           if (!/credits/.test(file)) problems.push(`${file}: license link outside the Credits page`);
+          continue;
+        }
+        if (DONATE && abs === DONATE && name.toLowerCase() === 'href') {
+          if (!/grown-ups/.test(file)) problems.push(`${file}: donation link outside the grown-ups page`);
           continue;
         }
         if (imgOrigin && origin === imgOrigin && ['src', 'srcset'].includes(name.toLowerCase())) continue;

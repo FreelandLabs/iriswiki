@@ -1,4 +1,4 @@
-// Loads Pagefind's search box (built after the site, served from /pagefind/). Searches only Iris articles.
+// Loads Pagefind's search box (built after the site, served from /pagefind/). Searches only KidzNook articles.
 const el = document.querySelector<HTMLElement>('[data-pagefind-ui]');
 if (el) {
   const s = document.createElement('script');
@@ -11,8 +11,8 @@ if (el) {
       showSubResults: false,
       resetStyles: false,
       translations: {
-        placeholder: 'Search Iris’s library',
-        zero_results: 'Iris couldn’t find “[SEARCH_TERM]”. Try another word, or pick a topic below.',
+        placeholder: 'Search Jasper’s library',
+        zero_results: 'Jasper couldn’t find “[SEARCH_TERM]”. Try another word, or pick a topic below.',
       },
     });
     // Connect our visible label to Pagefind's input once it renders.

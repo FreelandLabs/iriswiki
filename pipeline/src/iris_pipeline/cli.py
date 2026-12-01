@@ -14,7 +14,7 @@ from .llm import get_llm
 from .process import process_article
 from .store import APPROVED, DECIDED
 
-app = typer.Typer(add_completion=False, help="Iris Wiki content pipeline")
+app = typer.Typer(add_completion=False, help="KidzNook content pipeline (the iris command is named after the mascot)")
 
 
 def _calibrating(tier_name: str) -> bool:

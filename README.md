@@ -1,6 +1,6 @@
-# Iris Wiki
+# KidzNook
 
-A free, ad-free, sign-up-free encyclopedia for kids, adapted from Wikipedia, with Iris the bunny as a guide. Children never leave the site: every article is screened, rewritten for an 8-year-old and approved before it goes live.
+A free, ad-free, sign-up-free encyclopedia for kids, adapted from Wikipedia, with Jasper the jerboa as a guide. Children never leave the site: every article is screened, rewritten for an 8-year-old and approved before it goes live.
 
 | Folder | What it is |
 | --- | --- |
@@ -40,7 +40,7 @@ npm test                                       # build fixture site, audit links
 
 - Only articles marked `approved` or `auto-approved` in a `published` pack are built.
 - A link audit fails the build if any page links outside the site (the only exception is the license link on the parent-gated Credits page) or contains an inline script.
-- Browser tests on iPad and Android phone sizes check that pending articles never appear, that links stay inside Iris, the parent gate, the report button and accessibility (axe).
+- Browser tests on iPad and Android phone sizes check that pending articles never appear, that links stay inside the site, the parent gate, the report button and accessibility (axe).
 - A strict Content Security Policy blocks loading anything from other sites, both as a meta tag and (once Cloudflare is set up) as a header.
 
 ## Licenses

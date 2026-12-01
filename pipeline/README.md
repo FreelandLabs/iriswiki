@@ -1,4 +1,4 @@
-# Iris Wiki content pipeline
+# KidzNook content pipeline
 
 Turns a topic pack (`packs/*.yaml`) into kid-safe article files in `../content/articles/`.
 

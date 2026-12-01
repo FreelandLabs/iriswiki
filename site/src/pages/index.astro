@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import Iris from '../components/Iris.astro';
+import Jasper from '../components/Jasper.astro';
 import { articlesInPack, isNew, liveArticles, livePacks, PREVIEW } from '../lib/content';
 
 const packs = livePacks();
@@ -8,15 +8,15 @@ const facts = liveArticles()
   .filter((a) => a.summary)
   .map((a) => ({ t: a.title, s: a.summary, u: `/a/${a.slug}/` }));
 ---
-<Base title="Iris">
+<Base title="KidzNook">
   <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" />
   {PREVIEW && <p class="bubble"><strong>Preview mode:</strong> showing packs and articles still in review.</p>}
   <section class="hero">
-    <Iris pose={packs.length ? 'hello' : 'nap'} size={170} />
+    <Jasper pose={packs.length ? 'hello' : 'nap'} size={170} />
     <div class="bubble">
-      <h1>Hi! I'm Iris.</h1>
+      <h1>Hi! I'm Jasper.</h1>
       {packs.length ? (
-        <p>What do you want to explore today? Pick a topic, or search for something you love.</p>
+        <p>I'm a jerboa: a little desert animal with giant ears and long legs for hopping. What do you want to explore today? Pick a topic, or search for something you love.</p>
       ) : (
         <p>I'm getting the first topics ready. Check back soon!</p>
       )}
@@ -25,7 +25,7 @@ const facts = liveArticles()
 
   {packs.length > 0 && (
     <>
-      <label class="search-label" for="iris-search">Search Iris’s library</label>
+      <label class="search-label" for="iris-search">Search Jasper’s library</label>
       <div id="search" class="search" data-pagefind-ui></div>
       <h2>Topics</h2>
       <ul class="tiles">
@@ -33,7 +33,7 @@ const facts = liveArticles()
           <li>
             <a class="tile" href={`/pack/${p.pack}/`}>
               {isNew(p) && <span class="badge">New!</span>}
-              <Iris pose={p.iris_pose} size={96} />
+              <Jasper pose={p.iris_pose} size={96} />
               <span class="name">{p.title}</span>
               <span class="count">{articlesInPack(p.pack).length} articles</span>
             </a>

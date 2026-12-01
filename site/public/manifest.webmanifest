@@ -1,7 +1,7 @@
 {
-  "name": "Iris · A kids encyclopedia",
-  "short_name": "Iris",
-  "description": "A safe, free encyclopedia for kids, with Iris the bunny.",
+  "name": "KidzNook · A kids encyclopedia",
+  "short_name": "KidzNook",
+  "description": "A safe, free encyclopedia for kids, with Jasper the jerboa.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

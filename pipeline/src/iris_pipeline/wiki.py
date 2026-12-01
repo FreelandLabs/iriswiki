@@ -21,7 +21,7 @@ def user_agent() -> str:
         raise RuntimeError(
             "Set IRIS_CONTACT (an email or URL). Wikimedia's User-Agent policy requires contact info."
         )
-    return f"IrisWikiBot/{__version__} (child-friendly reader; {contact}) httpx"
+    return f"KidzNookBot/{__version__} (child-friendly reader; {contact}) httpx"
 
 
 _client: httpx.Client | None = None

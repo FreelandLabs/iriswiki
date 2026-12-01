@@ -1,5 +1,5 @@
 {
-  "name": "iris-report-worker",
+  "name": "kidznook-report-worker",
   "private": true,
   "type": "module",
   "scripts": {

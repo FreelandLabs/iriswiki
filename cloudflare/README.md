@@ -15,11 +15,11 @@ GitHub Pages hosts the site; Cloudflare's free plan sits in front for HTTPS, cac
 
 ## 2. Security headers (Rules → Transform Rules → Modify Response Header)
 
-Create one rule, "Iris security headers", matching **All incoming requests**, with **Set static** headers:
+Create one rule, "KidzNook security headers", matching **All incoming requests**, with **Set static** headers:
 
 | Header | Value |
 | --- | --- |
-| `Content-Security-Policy` | `default-src 'self'; img-src 'self' data: https://img.YOURDOMAIN; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none'` |
+| `Content-Security-Policy` | `default-src 'self'; img-src 'self' data: https://img.kidznook.org; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none'` |
 | `Referrer-Policy` | `no-referrer` |
 | `Permissions-Policy` | `camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()` |
 | `X-Content-Type-Options` | `nosniff` |
@@ -29,12 +29,12 @@ The site also sends the same CSP as a `<meta>` tag, so it is protected even befo
 
 ## 3. Cache rule (Rules → Cache Rules)
 
-Rule "Cache Iris pages": hostname equals `YOURDOMAIN` **and** URI path does not start with `/api/` → **Eligible for cache**, Edge TTL **4 hours**, Browser TTL **respect origin**. The publish workflow purges the cache after each deploy.
+Rule "Cache KidzNook pages": hostname equals `kidznook.org` **and** URI path does not start with `/api/` → **Eligible for cache**, Edge TTL **4 hours**, Browser TTL **respect origin**. The publish workflow purges the cache after each deploy.
 
 ## 4. R2 images
 
-1. **R2 → Create bucket** (e.g. `iris-images`).
-2. Bucket **Settings → Custom Domains → Connect Domain** → `img.YOURDOMAIN`.
+1. **R2 → Create bucket** (e.g. `kidznook-images`).
+2. Bucket **Settings → Custom Domains → Connect Domain** → `img.kidznook.org`.
 3. **R2 → Manage API tokens → Create API token** with *Object Read & Write* on that bucket. Save the Access Key ID and Secret as GitHub secrets `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`.
 
 ## 5. Report worker
@@ -44,7 +44,7 @@ cd worker
 npm install
 npx wrangler login
 npx wrangler kv namespace create REPORTS   # paste the id into wrangler.toml
-# edit wrangler.toml: replace yourdomain.org in the route
+# edit wrangler.toml: replace kidznook.org in the route
 npx wrangler deploy
 ```
 

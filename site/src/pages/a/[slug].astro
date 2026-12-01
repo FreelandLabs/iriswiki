@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Iris from '../../components/Iris.astro';
+import Jasper from '../../components/Jasper.astro';
 import { imgSrc, livePacks, liveArticles, readNext, renderText, type Article } from '../../lib/content';
 
 export function getStaticPaths() {
@@ -26,7 +26,7 @@ const reasons = [
   <div class="article">
     <p class="crumb"><a href={`/pack/${pack.pack}/`}>← {pack.title}</a></p>
     <div class="checking" data-checking hidden>
-      <Iris pose="curious" size={90} />
+      <Jasper pose="curious" size={90} />
       <p>A grown-up is checking this page. Let's read something else for now! <a href="/">Back to topics</a></p>
     </div>
     <article data-slug={a.slug} data-readable data-pagefind-body>
@@ -60,7 +60,7 @@ const reasons = [
 
     {next.length > 0 && (
       <section class="next" data-pagefind-ignore>
-        <h2><Iris pose="point" size={48} /> Read next</h2>
+        <h2><Jasper pose="point" size={48} /> Read next</h2>
         <ul class="cards">
           {next.map((n) => (
             <li><a class="card" href={`/a/${n.slug}/`}><span class="t">{n.title}</span><span class="s">{n.summary}</span></a></li>

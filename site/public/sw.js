@@ -1,5 +1,5 @@
-// Iris service worker: pages you open keep working offline. No data leaves the device.
-const VERSION = 'iris-v1';
+// KidzNook service worker: pages you open keep working offline. No data leaves the device.
+const VERSION = 'kidznook-v1';
 const SHELL = ['/', '/offline/', '/manifest.webmanifest', '/icons/icon-192.png'];
 
 self.addEventListener('install', (event) => {

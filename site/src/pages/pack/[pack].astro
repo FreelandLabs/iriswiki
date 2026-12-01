@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Iris from '../../components/Iris.astro';
+import Jasper from '../../components/Jasper.astro';
 import { articlesInPack, imgSrc, livePacks, type Pack } from '../../lib/content';
 
 export function getStaticPaths() {
@@ -12,10 +12,10 @@ const articles = articlesInPack(pack.pack);
 <Base title={pack.title}>
   <p class="crumb"><a href="/">← All topics</a></p>
   <section class="hero">
-    <Iris pose="point" size={120} />
+    <Jasper pose="point" size={120} />
     <div>
       <h1>{pack.title}</h1>
-      <p>Iris found {articles.length} things to read about. Tap one!</p>
+      <p>Jasper found {articles.length} things to read about. Tap one!</p>
     </div>
   </section>
   <ul class="cards">
