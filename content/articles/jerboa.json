@@ -1,0 +1,138 @@
+{
+  "slug": "jerboa",
+  "title": "Jerboa",
+  "aliases": [
+    "Jerboa"
+  ],
+  "packs": [
+    "jerboas-gerbils-and-kangaroos"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Jerboa",
+    "revision": 10887601,
+    "url": "https://simple.wikipedia.org/wiki/Jerboa",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Jerboa&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T00:29:58+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A jerboa is a small desert rodent that lives in parts of Asia and Northern Africa. It is known for its long legs and its jumping.",
+  "sections": [
+    {
+      "heading": "What a Jerboa Is",
+      "paragraphs": [
+        "A jerboa is a small [[Desert|desert]] [[Rodent|rodent]] of [[Asia|Asia]] and [[North Africa|Northern Africa]].",
+        "It looks like a [[Mouse|mouse]], but it has a long [[Tail|tail]] and very long back [[Leg|legs]].",
+        "Jerboas move by jumping. Their highest jump is over 6 feet high.",
+        "There are 33 species of jerboa. They tend to live in hot deserts."
+      ]
+    },
+    {
+      "heading": "Speed and Hearing",
+      "paragraphs": [
+        "Jerboas have a top speed of 24 [[Kilometre|kilometers]] per [[Hour|hour]] which they can reach when they're being chased.",
+        "Some jerboa species are food for [[Little owl|little owls]] in central Asia.",
+        "Most jerboa species have very good [[Hearing|hearing]]. Good hearing helps them avoid [[Predation|predators]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "rodent",
+      "definition": "A small animal with sharp front teeth that it uses to chew, like a mouse or a squirrel."
+    },
+    {
+      "word": "desert",
+      "definition": "A dry place with very little rain, where few plants grow."
+    },
+    {
+      "word": "species",
+      "definition": "A group of living things that are alike and can have young together."
+    },
+    {
+      "word": "predators",
+      "definition": "Animals that hunt and eat other animals."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "350e6750c6a156a5-640.webp",
+        "320": "350e6750c6a156a5-320.webp"
+      },
+      "width": 500,
+      "height": 370,
+      "alt": "A small jerboa with big ears, long thin back legs and a tufted tail stands on a blue patterned carpet, with a person's legs and arms blurred in the background.",
+      "caption": "A jerboa hopping across the carpet on its long back legs!",
+      "has_person": false,
+      "credit": "Syt55, Public domain",
+      "source_file": "File:Four-toes-jerboa.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Four-toes-jerboa.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [
+      {
+        "claim": "Jerboas can run up to 24 kilometers per hour.",
+        "problem": "The source says jerboas can run up to 24 km/h only when they are being chased. The rewrite drops that condition, so the speed sounds like their normal top speed."
+      }
+    ],
+    "readability": {
+      "grade": 3.3,
+      "longest_sentence_words": 16,
+      "paragraphs": 7,
+      "words": 86
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A jerboa is a small desert rodent of Asia and Northern Africa. It looks like a mouse, but it has a long tail and very long back legs. The jerboa moves by jumping, and their highest jump is over 6 feet high. They have long tails, long hind legs, and short front legs. There are 33 species of jerboa, which tend to live in hot deserts.",
+          "When they are being chased, jerboas can run up to 24 kilometers per hour. Some jerboa species are preyed on by little owls in central Asia. Most species of jerboas have very good hearing. Their hearing helps them avoid being attacked by predators."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed",
+      "too thin after cuts (7 paragraphs, 86 words)",
+      "fact check found 1 new or changed claim(s)"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-02T01:00:13+00:00",
+    "notes": ""
+  }
+}

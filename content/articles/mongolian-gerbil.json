@@ -1,0 +1,379 @@
+{
+  "slug": "mongolian-gerbil",
+  "title": "Mongolian gerbil",
+  "aliases": [
+    "Mongolian gerbil"
+  ],
+  "packs": [
+    "jerboas-gerbils-and-kangaroos"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Mongolian gerbil",
+    "revision": 1389031984,
+    "url": "https://en.wikipedia.org/wiki/Mongolian_gerbil",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Mongolian_gerbil&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T00:30:14+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The Mongolian gerbil is a small rodent. People keep it as a pet, and scientists have also used it for research.",
+  "sections": [
+    {
+      "heading": "About gerbils",
+      "paragraphs": [
+        "The Mongolian gerbil is also called the Mongolian jird. It is a [[Rodent|rodent]] that belongs to the gerbil group.",
+        "A gerbil's body is usually 110 to 135 mm long. Its tail is 95 to 120 mm long. Adult males are larger than females."
+      ]
+    },
+    {
+      "heading": "Where they live",
+      "paragraphs": [
+        "Mongolian gerbils live in grasslands, shrublands, and deserts. They live in China, Mongolia, and Russia.",
+        "The [[Steppe|steppes]] where they live have sandy soil. Winters are cool and dry, and summers are hot. The average temperature for most of the year is around 20 °C.",
+        "A group of gerbils lives in a central [[Burrow|burrow]] with 10 to 20 exits. Some deeper burrows have only one to three exits."
+      ]
+    },
+    {
+      "heading": "Gerbils in science",
+      "paragraphs": [
+        "Scientists have used gerbils in research for a long time. Today, they are rarely used. In the United Kingdom in 2017, about 300 Mongolian gerbils were used. Over 2 million [[Mouse|mice]] were used in the same year."
+      ]
+    },
+    {
+      "heading": "What gerbils eat",
+      "paragraphs": [
+        "In nature, gerbils eat grass seeds, leaves, bulbs, and [[Herb|herbs]].",
+        "As pets, gerbils eat fruits like pears, melons, apples, and oranges. They also eat vegetables like carrots and cucumbers."
+      ]
+    },
+    {
+      "heading": "Gerbils as pets",
+      "paragraphs": [
+        "The Mongolian gerbil is a gentle and hardy animal. It has become a popular [[Small pet|small house pet]].",
+        "Gerbils were first brought from China to Paris in the late 1800s. They later came to the United States in 1954. They became popular pets in the United Kingdom after 1964.",
+        "Gerbils are usually not aggressive. They are sociable and enjoy the company of people and other gerbils. They are also clean and have very little odor.",
+        "It is illegal to keep a gerbil as a pet in the U.S. state of California. It is also illegal to bring them into New Zealand and Australia."
+      ]
+    },
+    {
+      "heading": "Gerbil colors",
+      "paragraphs": [
+        "Pet shops today sell many colors of gerbils. Years of [[Selective breeding|selective breeding]] made this possible.",
+        "Over 20 coat colors occur in the Mongolian gerbil. It has been bred in captivity longer than other gerbil types."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "rodent",
+      "definition": "A small animal with sharp front teeth that it uses to gnaw on things."
+    },
+    {
+      "word": "steppes",
+      "definition": "Large, flat areas of dry land with grasses and few trees."
+    },
+    {
+      "word": "burrow",
+      "definition": "A hole or tunnel that an animal digs in the ground to live in."
+    },
+    {
+      "word": "sociable",
+      "definition": "Liking to be around other animals or people."
+    },
+    {
+      "word": "selective breeding",
+      "definition": "Choosing certain animals to have babies together so their young show wanted traits."
+    },
+    {
+      "word": "hardy",
+      "definition": "Strong and able to live well in tough conditions."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "12cfbf3887d63e3e-640.webp",
+        "320": "12cfbf3887d63e3e-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A small tan and white gerbil stands upright on its back legs on dry, sandy ground, holding its front paws together near its chest.",
+      "caption": "A Mongolian gerbil standing tall on its hind legs, looking very alert!",
+      "has_person": false,
+      "credit": "Alastair Rae from London, United Kingdom, Public domain",
+      "source_file": "File:Meriones unguiculatus (wild).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meriones_unguiculatus_(wild).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "796034351c50dc30-640.webp",
+        "320": "796034351c50dc30-320.webp"
+      },
+      "width": 640,
+      "height": 468,
+      "alt": "A huddle of small brown Mongolian gerbils with fluffy fur and big dark eyes, piled together on a gnarled wooden branch.",
+      "caption": "A cozy pile of gerbils snuggling up together on a wooden branch!",
+      "has_person": false,
+      "credit": "H. Zell, CC BY-SA 3.0",
+      "source_file": "File:Meriones unguiculatus - Wilhelma.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meriones_unguiculatus_-_Wilhelma.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "45340cc6b402392e-640.webp",
+        "320": "45340cc6b402392e-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A cream and light-brown gerbil stands up on its back legs on a grey carpet, looking up with its front paws tucked in, near a green wire fence.",
+      "caption": "This gerbil is standing tall on its back legs to see what is going on!",
+      "has_person": false,
+      "credit": "FlowerCrow, CC BY-SA 4.0",
+      "source_file": "File:PiedCream Gerbil 2021.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PiedCream_Gerbil_2021.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "d874557462fcb41f-640.webp",
+        "320": "d874557462fcb41f-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Several tiny, pink, hairless newborn gerbil pups are huddled together on a bed of straw and wood shavings.",
+      "caption": "Baby Mongolian gerbils snuggle together in their cozy nest!",
+      "has_person": false,
+      "credit": "Tedi11, Public domain",
+      "source_file": "File:2-day-old Mongolian gerbils.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2-day-old_Mongolian_gerbils.jpg",
+      "keep": false
+    },
+    {
+      "files": {
+        "640": "1314a3ac5713675b-640.webp",
+        "320": "1314a3ac5713675b-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Four small gerbils, two white and two black, huddle together on a pile of millet and straw bedding.",
+      "caption": "Pet gerbils enjoying a snack of millet!",
+      "has_person": false,
+      "credit": "No machine-readable author provided. Mausmac assumed (based on copyright claims)., Public domain",
+      "source_file": "File:4rennmaeuse.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4rennmaeuse.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "222f9e25f71a41ad-640.webp",
+        "320": "222f9e25f71a41ad-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A black gerbil with its front paws up, nibbling on a strip of white paper.",
+      "caption": "This curious pet gerbil is busy chewing on some toilet paper!",
+      "has_person": false,
+      "credit": "Gophi, CC BY-SA 4.0",
+      "source_file": "File:2008-02-16 Mongolian gerbil eating toilet paper roll.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2008-02-16_Mongolian_gerbil_eating_toilet_paper_roll.jpg",
+      "keep": false
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 2,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 2,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "In the wild, Mongolian gerbils breed in February and October. Males do not become sexually mature for about 70–80 days, while the vaginal opening occurs in females about 33–50 days after birth. For other gerbils such as the hairy footed gerbil, sexual maturity has a slightly earlier and longer window of 60–90 days in comparison with a later and shorter window for Mongolian gerbils, 70–84 days. Females reach sexual maturity shortly after this opening occurs. They experience oestrus cycles every 4–6 days. Mongolian gerbils are regarded as monogamous within science. Even with this said, many Mongolian gerbils have still been found in laboratory tests regarding their sexual reproduction behavior to have shown signs of promiscuity and mating with other females while their monogamous partner is absent in laboratory setting.",
+        "why": "keyword 'sexual'"
+      },
+      {
+        "paragraph": "In the wild, these gerbils live in patriarchal groups generally consisting of one parental pair, the most recent litter, and a few older pups; sometimes the dominant female's sister(s) also live with them. Only the dominant females will produce pups, and will mostly mate with the dominant male while in estrus (heat), female gerbils are generally more loyal than male gerbils. One group of gerbils generally ranges over 325–1,550 square metres (400–1,900 sq yd).",
+        "why": "sexual=1 (Brief mention of mating and estrus, basic animal reproduction.)"
+      },
+      {
+        "paragraph": "Gerbils are for the most part selective when it comes to picking a mate for copulation. An average litter size for the Mongolian gerbil is around 4–8 pups. If the litter only contains around 1–2 young then the mother will neglect them and they will die from starvation. Mongolian gerbils are monogamous and mate with their selected partner for life. When their mate dies, many gerbils refrain from seeking other mates to reproduce with. Males generally find new mates whereas females may not. When older females lose their mate they almost always give up on seeking reproduction. Their behavior tends to vary when faced with different settings; in the wild, the large population of gerbils means that finding and selecting a mate is not a problem. Within a laboratory setting, though, many gerbils tend to keep to themselves and refrain from copulation.",
+        "why": "sexual=2 (Detailed copulation and mating behavior; pups dying from neglect.)"
+      },
+      {
+        "paragraph": "Gerbils are social animals and live in groups in the wild. They rely on their sense of smell to identify other members of their clan. Gerbils are known to attack and often kill those carrying an unfamiliar scent. Groups of gerbils often have a \"dominant\" gerbil which may \"bully\" the others by humping them.",
+        "why": "violence=2, sexual=1 (Gerbils attack and kill others; bullying by humping.)"
+      },
+      {
+        "paragraph": "A common problem for all small rodents is neglect, which can cause the gerbils to not receive adequate food and water, causing serious health concerns, including dehydration, starvation, stomach ulcers, eating of bedding material, and cannibalism.",
+        "why": "violence=2 (Mentions cannibalism among gerbils and starvation.)"
+      },
+      {
+        "paragraph": "Gerbils can lose their tails due to improper handling, being attacked by another animal, or getting their tails stuck. The first sign is a loss of fur from the tip of the tail, then the skinless tail dies off and sloughs, with the stump usually healing without complications.",
+        "why": "scary=2 (Describes tail dying and sloughing off skinless.)"
+      }
+    ],
+    "dropped_sections": [
+      "References",
+      "External links"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [
+      {
+        "claim": "Gerbils were first brought from China to Paris in the 1900s.",
+        "problem": "The source says gerbils were first sent to Paris in the 19th century (the first known mention was 1866 by Father Armand David). The 1900s date is wrong."
+      }
+    ],
+    "readability": {
+      "grade": 4.4,
+      "longest_sentence_words": 14,
+      "paragraphs": 14,
+      "words": 312
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Mongolian gerbil, also referred to as the Mongolian jird (Meriones unguiculatus), is a rodent belonging to the subfamily Gerbillinae. Their body size is typically 110–135 mm (4+1⁄4–5+1⁄4 in), with a 95–120 mm (3+3⁄4–4+3⁄4 in) tail, and body weight 60–130 g (2–4+1⁄2 oz), with adult males larger than females. The animal is used in science for research or kept as a small house pet. Their use in science dates back to the later half of the 19th century, but they only started to be kept as pets in the English-speaking world after 1954, when they were brought to the United States. However, their use in scientific research has declined."
+        ]
+      },
+      {
+        "heading": "Taxonomy and evolution",
+        "paragraphs": [
+          "The first known mention of gerbils came in 1866, by Father Armand David, who sent \"yellow rats\" to the French National Museum of Natural History in Paris, from northern China. They were named Gerbillus unguiculatus by the scientist Alphonse Milne-Edwards in 1867.",
+          "There is a popular misconception about the meaning of this scientific name, appearing both in printed works and in websites, due to the genus Meriones sharing the name with Greek warrior Meriones in Homer's Iliad; however, translations like \"clawed warrior\" are incorrect. The genus was named by Johann Karl Wilhelm Illiger in 1811, deriving from the Greek word μηρος (femur). Combined with 'unguiculate', meaning to have claws or nails in Latin, the name can be loosely translated as 'clawed femur'."
+        ]
+      },
+      {
+        "heading": "Habitat",
+        "paragraphs": [
+          "Mongolian gerbils inhabit grassland, shrubland and desert, including semidesert and steppes in China, Mongolia, and Russia.",
+          "Soil on the steppes is sandy and is covered with grasses, herbs, and shrubs. The steppes have cool, dry winters and hot summers. The temperature can get up to 50 °C (122 °F), but the average temperature for most of the year is around 20 °C (68 °F).",
+          "In the wild, these gerbils live in patriarchal groups generally consisting of one parental pair, the most recent litter, and a few older pups; sometimes the dominant female's sister(s) also live with them. Only the dominant females will produce pups, and will mostly mate with the dominant male while in estrus (heat), female gerbils are generally more loyal than male gerbils. One group of gerbils generally ranges over 325–1,550 square metres (400–1,900 sq yd).",
+          "A group lives in a central burrow with 10–20 exits. Some deeper burrows with only one to three exits in their territory may exist. These deeper burrows are used to escape from predators when they are too far from the central burrow."
+        ]
+      },
+      {
+        "heading": "In science",
+        "paragraphs": [
+          "Gerbils have a long history of use in scientific research, although nowadays they are rarely used. For example, in the United Kingdom in 2017, only around 300 Mongolian gerbils were used in experimental procedures, compared to over 2 million mice."
+        ]
+      },
+      {
+        "heading": "Tumblebrook Farm",
+        "paragraphs": [
+          "Most gerbils used in scientific research are derived from the Tumblebrook Farm strain, which has its origins in 20 pairs of wild-caught Mongolian gerbils sent to Japan in 1935. Eleven of these animals were subsequently sent to Dr. V. Schwentker's Tumblebrook Farm in Brant Lake, New York, United States in 1954, with additional animals later sent to Charles River Ltd in Italy in 1996."
+        ]
+      },
+      {
+        "heading": "Hearing",
+        "paragraphs": [
+          "Gerbils have a wide hearing range, from detection of low frequency foot drumming to higher frequency chirps and therefore may be a more suitable model of human hearing loss than mice and rats, which are high-frequency specialists."
+        ]
+      },
+      {
+        "heading": "Vocal",
+        "paragraphs": [
+          "Male gerbils can produce ultrasonic sounds with frequencies ranging from approximately 27 to 35 kHz and amplitudes ranging from approximately 0 to 70 dBa. Their larynx is involved in the production of these ultrasonic sounds. Experimentation revealed five findings of interest, which are that adults only emit ultrasonic sounds when stimulated socially, males signal more frequently than females, dominant males are more active in vocalizations than subordinate males, ultrasounds are triggered by conspecific odors, and that d-amphetamine, a central nervous system stimulant, contributes high levels of ultrasounds while chlorpromazine, an antipsychotic medication, lowers the emission rate."
+        ]
+      },
+      {
+        "heading": "Epilepsy",
+        "paragraphs": [
+          "10–20% of gerbils exhibit spontaneous epileptiform seizures, typically in response to a stressor such as handling or cage cleaning. Epilepsy in gerbils has a genetic basis, and seizure-prone and seizure-resistant lines have been bred."
+        ]
+      },
+      {
+        "heading": "Diabetes",
+        "paragraphs": [
+          "Like other desert rodents such as fat sand rats, Mongolian gerbils are susceptible to diet-induced diabetes, although incidence is low. A diabetes-prone line has recently been generated, showing that gerbil diabetes has at least some genetic basis."
+        ]
+      },
+      {
+        "heading": "Genetics and genomics",
+        "paragraphs": [
+          "Laboratory gerbils are derived from a small number of founders, and so genetic diversity was generally assumed to be low. Initial genetic studies based on small numbers of genetic markers appeared to support this, but more recent genome-wide Genotyping-by-Sequencing (GBS) data has shown that genetic diversity is actually quite high. It has been suggested that laboratory gerbils should be considered domesticated, and designated \"M. unguiculatus forma domestica\" to differentiate them from wild animals. A Mongolian gerbil genome sequence was published in 2018 and a genetic map comprising 22 linkage groups (one per chromosome) in 2019."
+        ]
+      },
+      {
+        "heading": "Reproduction",
+        "paragraphs": [
+          "In the wild, Mongolian gerbils breed in February and October. Males do not become sexually mature for about 70–80 days, while the vaginal opening occurs in females about 33–50 days after birth. For other gerbils such as the hairy footed gerbil, sexual maturity has a slightly earlier and longer window of 60–90 days in comparison with a later and shorter window for Mongolian gerbils, 70–84 days. Females reach sexual maturity shortly after this opening occurs. They experience oestrus cycles every 4–6 days. Mongolian gerbils are regarded as monogamous within science. Even with this said, many Mongolian gerbils have still been found in laboratory tests regarding their sexual reproduction behavior to have shown signs of promiscuity and mating with other females while their monogamous partner is absent in laboratory setting.",
+          "Gerbils are for the most part selective when it comes to picking a mate for copulation. An average litter size for the Mongolian gerbil is around 4–8 pups. If the litter only contains around 1–2 young then the mother will neglect them and they will die from starvation. Mongolian gerbils are monogamous and mate with their selected partner for life. When their mate dies, many gerbils refrain from seeking other mates to reproduce with. Males generally find new mates whereas females may not. When older females lose their mate they almost always give up on seeking reproduction. Their behavior tends to vary when faced with different settings; in the wild, the large population of gerbils means that finding and selecting a mate is not a problem. Within a laboratory setting, though, many gerbils tend to keep to themselves and refrain from copulation."
+        ]
+      },
+      {
+        "heading": "Behavior",
+        "paragraphs": [
+          "Gerbils are social animals and live in groups in the wild. They rely on their sense of smell to identify other members of their clan. Gerbils are known to attack and often kill those carrying an unfamiliar scent. Groups of gerbils often have a \"dominant\" gerbil which may \"bully\" the others by humping them."
+        ]
+      },
+      {
+        "heading": "Diet",
+        "paragraphs": [
+          "Gerbils naturally eat seeds of grasses, leaves, bulbs, and herbs. As pets, gerbils eat fruits such as pears, melons, apples, oranges and vegetables such as carrots, pumpkins, cucumbers, and fennels."
+        ]
+      },
+      {
+        "heading": "As pets",
+        "paragraphs": [
+          "A gentle and hardy animal, the Mongolian gerbil has become a popular small house pet. It was first brought from China to Paris in the 19th century, and became a popular house pet there. It was later brought to the United States in 1954 by Dr. Victor Schwentker for use in research. Dr. Schwentker soon recognized their potential as pet animals. Selective breeding for the pet trade has resulted in a wide range of different color and pattern varieties. Gerbils became popular pets in the US around the late 1950s and were imported to the United Kingdom in 1964, where they became popular pets too. They are now found in pet shops throughout the UK and the US.",
+          "However, due to the threat they pose to indigenous ecosystems and existing agricultural operations, it is illegal to purchase, import, or keep a gerbil as a pet in the U.S. state of California. It is also illegal to import the animal into New Zealand and Australia.",
+          "Gerbils are typically not aggressive, and they rarely bite unprovoked or without stress. They are small and easy to handle, since they are sociable creatures that enjoy the company of humans and other gerbils. Gerbils also have adapted their kidneys to produce a minimum of waste to conserve body fluids, which makes them very clean with little odor. Gerbils have many different aesthetic coat patterns, such as pied slate, described below."
+        ]
+      },
+      {
+        "heading": "Health concerns",
+        "paragraphs": [
+          "Misalignment of incisors due to injury or malnutrition may result in overgrowth, which can cause injury to the roof of the mouth. Symptoms include a dropped or loss of appetite, drooling, weight loss, or foul breath.",
+          "Common injuries are caused by gerbils being dropped or falling, often while inside of a hamster ball, which can cause broken limbs or a fractured spine (for which there is no treatment).",
+          "A common problem for all small rodents is neglect, which can cause the gerbils to not receive adequate food and water, causing serious health concerns, including dehydration, starvation, stomach ulcers, eating of bedding material, and cannibalism.",
+          "Between 20 and 50% of pet gerbils have the seizure disorder epilepsy. The seizures are thought to be caused by fright, handling, or a new environment. The attacks can be mild to severe, but do not typically appear to have any long-term effects, except for rare cases where death results from very severe seizures. A way to prevent a gerbil from having a seizure is to refrain from blowing in the animal's face (often used to \"train\" the pet not to bite). This technique is used in a lab environment to induce seizures for medical research.",
+          "Tumors, both benign and malignant, are fairly common in pet gerbils, and are most common in females over the age of two. Usually, the tumors involve the ovaries, causing an extended abdomen, or the skin, with tumors most often developing around the ears, feet, mid-abdomen, and base of the tail, appearing as a lump or abscess.",
+          "Gerbils can lose their tails due to improper handling, being attacked by another animal, or getting their tails stuck. The first sign is a loss of fur from the tip of the tail, then the skinless tail dies off and sloughs, with the stump usually healing without complications.",
+          "The most common infectious disease that gerbils experience are Tyzzer's disease, a bacterial disease, which stress can make animals more susceptible to. It produces symptoms such as ruffled fur, lethargy, hunched posture, poor appetite, diarrhea, and often death. It quickly spreads between gerbils in close contact.",
+          "A problem with the inner ear may cause a gerbil to lean noticeably to one side. This may be caused by ear infections. Gerbils with \"extreme white spotting\" colouring are susceptible to deafness; this is thought to be due to the lack of pigmentation in and around the ear."
+        ]
+      },
+      {
+        "heading": "Captive-bred gerbils",
+        "paragraphs": [
+          "Many color varieties of gerbils are available in pet shops today, generally the result of years of selective breeding.",
+          "Over 20 different coat colors occur in the Mongolian gerbil, which has been captive-bred the longest.",
+          "The fat-tailed gerbil or duprasi is also kept as a pet. They are smaller than the common Mongolian gerbils, and have long, soft coats and short, fat tails, appearing more like a hamster. The variation on the normal duprasi coat is more gray in color, which may be a mutation, or it may be the result of hybrids between the Egyptian and Algerian subspecies of duprasi.",
+          "White spotting has been reported in not only the Mongolian gerbil, but also the pallid gerbil and possibly Sundervall's jird.",
+          "A long-haired mutation, a grey agouti or chinchilla mutation, white spotting, and possibly a dilute mutation have also appeared in Shaw's jirds, and white spotting and a dilute mutation have shown up in bushy-tailed jirds."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed",
+      "fact check found 1 new or changed claim(s)"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-02T01:31:44+00:00",
+    "notes": ""
+  }
+}

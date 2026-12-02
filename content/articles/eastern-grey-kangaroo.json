@@ -1,0 +1,241 @@
+{
+  "slug": "eastern-grey-kangaroo",
+  "title": "Eastern grey kangaroo",
+  "aliases": [
+    "Eastern grey kangaroo"
+  ],
+  "packs": [
+    "jerboas-gerbils-and-kangaroos"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Eastern grey kangaroo",
+    "revision": 11015276,
+    "url": "https://simple.wikipedia.org/wiki/Eastern_grey_kangaroo",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Eastern_grey_kangaroo&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T00:32:05+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The eastern grey kangaroo is a large animal. It lives in south and east Australia and in Tasmania.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "paragraphs": [
+        "The eastern grey kangaroo is a [[Marsupial|marsupial]]. It lives in south and east [[Australia|Australia]]. It also lives in [[Tasmania|Tasmania]].",
+        "People also call it the great grey kangaroo. It is also called the forester kangaroo.",
+        "A male eastern grey weighs about 66 kilograms (145 pounds). It is almost 2 meters (7 feet) tall.",
+        "Its scientific name is Macropus giganteus. It means gigantic large-foot.",
+        "The eastern grey is the second-biggest marsupial on Earth. The [[Red kangaroo|red kangaroo]] is the largest."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "[[Indigenous Australians|Indigenous Australians]] have names for the eastern grey. These include iyirrbir and kucha.",
+        "[[Europe|Europeans]] first saw the eastern grey near [[Cooktown, Queensland|Cooktown, Queensland]]. Captain [[James Cook|James Cook]] was fixing his ship there.",
+        "He took a sample of this unknown animal back to [[England|England]] to be studied. The eastern grey is also on the Australian Coat of Arms.",
+        "Captain [[John Hunter|John Hunter]] was later the Governor of [[New South Wales|New South Wales]]. In 1788, he painted a [[Watercolour|watercolour]] of the eastern grey.",
+        "His painting was published in his book about birds and flowers of New South Wales."
+      ]
+    },
+    {
+      "heading": "Where it lives",
+      "paragraphs": [
+        "The eastern grey is the [[Species|species]] most often seen in Australia. It lives near the big cities on the south and east coast.",
+        "It likes open [[Grassland|grassland]] with areas of bush. It can rest in the bush during the day.",
+        "Like all [[Kangaroo|kangaroos]], it is mainly [[Nocturnal|nocturnal]]. That means it is active mostly at night.",
+        "It is also [[Crepuscular|crepuscular]]. This means it is active early in the morning and early in the evening.",
+        "They live in large groups of up to 100 kangaroos. These groups are called mobs."
+      ]
+    },
+    {
+      "heading": "What it eats",
+      "paragraphs": [
+        "The eastern grey is a [[Herbivore|herbivore]]. That means it eats plants. It eats grass and small shrubs.",
+        "It mainly eats during early morning and evening. They do not need to drink water.",
+        "They get enough moisture from the plants they eat."
+      ]
+    },
+    {
+      "heading": "Speed",
+      "paragraphs": [
+        "The eastern grey kangaroo can travel very fast over land. It can jump up to 9 meters (30 feet) in one leap.",
+        "The fastest speed recorded for any kangaroo was 64 kilometers per hour (40 miles per hour). A large female eastern grey set that record.",
+        "Kangaroos use less energy when they travel faster.",
+        "When they go slowly, they walk on all four legs. They also use their [[Tail|tail]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "marsupial",
+      "definition": "An animal that carries and feeds its babies in a pouch on its body."
+    },
+    {
+      "word": "species",
+      "definition": "One kind of living thing, such as one type of animal."
+    },
+    {
+      "word": "watercolour",
+      "definition": "A painting made with thin, see-through paint mixed with water."
+    },
+    {
+      "word": "nocturnal",
+      "definition": "Active mostly at night."
+    },
+    {
+      "word": "crepuscular",
+      "definition": "Active in the early morning and early evening."
+    },
+    {
+      "word": "herbivore",
+      "definition": "An animal that eats only plants."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "bb592264eca23f2e-640.webp",
+        "320": "bb592264eca23f2e-320.webp"
+      },
+      "width": 640,
+      "height": 853,
+      "alt": "A grey-brown kangaroo stands upright on its hind legs in tall grass beside a charred tree trunk, looking toward the camera.",
+      "caption": "An Eastern grey kangaroo standing tall in the grass.",
+      "has_person": false,
+      "credit": "Benjamint444, CC BY-SA 3.0",
+      "source_file": "File:Kangaroo - eastern grey joey444.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kangaroo_-_eastern_grey_joey444.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "2e336bad3433049c-640.webp",
+        "320": "2e336bad3433049c-320.webp"
+      },
+      "width": 640,
+      "height": 1080,
+      "alt": "An Eastern grey kangaroo stands upright on dry grass, looking toward the camera with its front paws held close to its chest.",
+      "caption": "An Eastern grey kangaroo standing tall on the grass.",
+      "has_person": false,
+      "credit": "KeresH, CC BY-SA 3.0",
+      "source_file": "File:Eastern grey kangaroo maria island.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eastern_grey_kangaroo_maria_island.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "The eastern grey has a soft grey, or sometimes brown fur. The fur on the chest and stomach is more pale, sometimes white. They have a small head and large ears. Their tails are about 120 cm (47 in) long. The male is much larger than the female. They have long eyelashes which protect their eyes from the sun. They live for around 15–20 years. Because they are marsupials, the female carries its young in special pouch. Babies are born about five weeks after mating. The tiny baby which is only about 15 millimetres long, and weighs less than one gram, crawls up into the pouch. Inside the pouch there are four nipples. The baby kangaroo, called a joey, will only use one of the nipples. It lives in the pouch for about eight months. It still drinks milk from its mother until about 18 months of age. The mother is able to have another joey in the pouch, which feeds from a different nipple. The mother provides a different mix of milk to each nipple. A joey can remain with its mother until it becomes an adult, at about four years old.",
+        "why": "sexual=1 (Basic mammal reproduction (mating, birth, nipples) described factually)"
+      },
+      {
+        "paragraph": "It is often said that kangaroo numbers have increased since the Europen settlement of Australia. There are more areas of grassland and less forest, less dingos, and more man-made watering holes. The current population of the species is about two million. Because of this the eastern grey has been killed in some parts of Australia to stop them from eating all the grass and then dying from starvation.",
+        "why": "violence=2 (Kangaroos are killed by people to prevent starvation; mentions animals dying of starvation)"
+      }
+    ],
+    "dropped_sections": [
+      "Gallery",
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Kangaroo and joey03.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      },
+      {
+        "file": "Eastern grey kangaroo dec07 02.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      },
+      {
+        "file": "Wild kangaroos.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "readability": {
+      "grade": 4.0,
+      "longest_sentence_words": 16,
+      "paragraphs": 22,
+      "words": 366
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The eastern grey kangaroo (Macropus giganteus) is a marsupial that lives in south and east Australia, including Tasmania. It is also called the great grey kangaroo and the forester kangaroo. An eastern grey male weighs about 66 kg (145 lb) and is almost 2 m (7 ft) tall. Its scientific name, Macropus giganteus means gigantic (huge) large-foot, and the eastern grey is the second-biggest marsupial on earth. The red kangaroo is the largest."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "Indigenous Australian names for the eastern grey include iyirrbir and kucha. The eastern grey kangaroo was first seen by Europeans when Captain James Cook was fixing his ship near Cooktown, Queensland. He took a sample of this unknown aminal back to England to be examined. The eastern grey is also the kangaroo on the Australian Coat of Arms. Captain John Hunter, later Governor of New South Wales painted a watercolour in 1788, of the eastern grey which was published in his book, \"Birds and Flowers of New South Wales, painted on the spot in 1788, 1789 and 1790\". This painting can be seen online here."
+        ]
+      },
+      {
+        "heading": "Description",
+        "paragraphs": [
+          "The eastern grey has a soft grey, or sometimes brown fur. The fur on the chest and stomach is more pale, sometimes white. They have a small head and large ears. Their tails are about 120 cm (47 in) long. The male is much larger than the female. They have long eyelashes which protect their eyes from the sun. They live for around 15–20 years. Because they are marsupials, the female carries its young in special pouch. Babies are born about five weeks after mating. The tiny baby which is only about 15 millimetres long, and weighs less than one gram, crawls up into the pouch. Inside the pouch there are four nipples. The baby kangaroo, called a joey, will only use one of the nipples. It lives in the pouch for about eight months. It still drinks milk from its mother until about 18 months of age. The mother is able to have another joey in the pouch, which feeds from a different nipple. The mother provides a different mix of milk to each nipple. A joey can remain with its mother until it becomes an adult, at about four years old."
+        ]
+      },
+      {
+        "heading": "Where it lives",
+        "paragraphs": [
+          "The eastern grey is the species most commonly seen in Australia. It lives near the big cities of the south and east coast. It likes open grassland with areas of bush for daytime shelter. Like all kangaroos, it is mainly a nocturnal animal, and it is crepuscular, which means it is active early in the morning, and early in the evening. They live in large groups of up to 100 kangaroos, called \"mobs'."
+        ]
+      },
+      {
+        "heading": "What it eats",
+        "paragraphs": [
+          "The eastern grey is a herbivore, which means it grass and small shrubs. It mainly eats during early morning and evening. They do not need to drink water as they can get enough moisture from the plants that they eat."
+        ]
+      },
+      {
+        "heading": "Speed",
+        "paragraphs": [
+          "The eastern grey kangaroo can travel very fast over land. They can jump up to 9 m (30 ft) in a single leap. The fastest recorded speed of any kangaroo was 64 kilometres per hour (40 mph), set by a large female eastern grey kangaroo. Kangaroos use less energy if they travel faster. When they go slowly, they walk on all four legs, and use their tail as well."
+        ]
+      },
+      {
+        "heading": "Numbers",
+        "paragraphs": [
+          "It is often said that kangaroo numbers have increased since the Europen settlement of Australia. There are more areas of grassland and less forest, less dingos, and more man-made watering holes. The current population of the species is about two million. Because of this the eastern grey has been killed in some parts of Australia to stop them from eating all the grass and then dying from starvation."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-02T00:57:52+00:00",
+    "notes": ""
+  }
+}
