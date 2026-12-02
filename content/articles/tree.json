@@ -211,13 +211,7 @@
       "Other websites"
     ],
     "images_dropped": [],
-    "factcheck_issues": [
-      {
-        "claim": "The oldest known tree in the UK is the Llangernyw yew in Wales, which is estimated to be 4,000 to 5,000 years old.",
-        "problem": "The source calls the Llangernyw yew the oldest known European yew, not the oldest tree in the UK. The source also says the oldest tree from the UK is about 1,000 years old, which contradicts this claim.",
-        "fix": "The oldest known European yew is the Llangernyw yew in North Wales, which is estimated to be 4,000 to 5,000 years old."
-      }
-    ],
+    "factcheck_issues": [],
     "fixes_applied": [
       {
         "claim": "The oldest tree from the UK is about 1,000 years old.",
@@ -233,6 +227,11 @@
         "claim": "The leaves use sunlight, water and food from the roots to help the tree grow. This is called photosynthesis.",
         "problem": "The source says leaves use sunlight, carbon dioxide from the air, and water from the roots to make glucose (sugar) and oxygen. Food does not come from the roots, and carbon dioxide is left out.",
         "fix": "The leaves use sunlight, carbon dioxide from the air, and water from the roots to make sugar and oxygen. This is called photosynthesis."
+      },
+      {
+        "claim": "The oldest known tree in the UK is the Llangernyw yew in Wales, which is estimated to be 4,000 to 5,000 years old.",
+        "problem": "The source calls the Llangernyw yew the oldest known European yew, not the oldest tree in the UK. The source also says the oldest tree from the UK is about 1,000 years old, which contradicts this claim.",
+        "fix": "The oldest known European yew is the Llangernyw yew in North Wales, which is estimated to be 4,000 to 5,000 years old."
       }
     ],
     "readability": {
@@ -415,12 +414,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "fact check found 1 new or changed claim(s)"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T19:44:11+00:00",
     "notes": ""
   }
 }

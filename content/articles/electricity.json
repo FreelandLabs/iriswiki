@@ -291,12 +291,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "reading grade 5.3 outside 1.0-4.5"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T17:04:48+00:00",
     "notes": ""
   }
 }

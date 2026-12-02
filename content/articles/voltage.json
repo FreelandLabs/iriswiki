@@ -132,7 +132,7 @@
       "credit": "Delondiny, CC BY-SA 4.0",
       "source_file": "File:20030230-01 Connecting High Voltage Cable - Bonny Nigeria.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:20030230-01_Connecting_High_Voltage_Cable_-_Bonny_Nigeria.jpg",
-      "keep": true
+      "keep": false
     }
   ],
   "checks": {
@@ -217,12 +217,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "1 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T17:04:57+00:00",
     "notes": ""
   }
 }

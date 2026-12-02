@@ -57,12 +57,6 @@
         "Moderate-vertical clouds are medium thick. They can form from near the ground up to 10,000 feet. They often make rain and snow. Their names include [[Cumulus cloud|Cumulus]] and Nimbostratus.",
         "Towering clouds are very tall, with tops usually higher than 20,000 feet. They can make heavy rain and snow showers. The biggest ones, [[Cumulonimbus cloud|Cumulonimbus]], can also make thunderstorms. The tops of very large ones are often made of ice crystals."
       ]
-    },
-    {
-      "heading": "As a sign",
-      "paragraphs": [
-        "In the [[Bible|Bible]], clouds are often a sign of [[God|God]]'s presence."
-      ]
     }
   ],
   "glossary": [
@@ -175,18 +169,17 @@
         "why": "license 'GFDL 1.2' not allowed"
       }
     ],
-    "factcheck_issues": [
-      {
-        "claim": "Clouds appear as visible shapes high above the ground.",
-        "problem": "The source says clouds appear in visible shapes above the ground, not 'high above.' Adding 'high' implies they are always high up, which contradicts the source's note that low clouds form from near ground level, and fog is very low stratus.",
-        "fix": "Clouds appear as visible shapes above the ground."
-      }
-    ],
+    "factcheck_issues": [],
     "fixes_applied": [
       {
         "claim": "When water changes from gas to droplets, it gives off heat. This helps the tiny droplets stick to the warm air.",
         "problem": "The source says the droplets stick to the warm air because they are very small. It does not say that the heat released when water condenses makes them stick. The rewrite gives a different cause.",
         "fix": "Cloud droplets are very small, so they can stick to the warm air around them."
+      },
+      {
+        "claim": "Clouds appear as visible shapes high above the ground.",
+        "problem": "The source says clouds appear in visible shapes above the ground, not 'high above.' Adding 'high' implies they are always high up, which contradicts the source's note that low clouds form from near ground level, and fog is very low stratus.",
+        "fix": "Clouds appear as visible shapes above the ground."
       }
     ],
     "readability": {
@@ -264,12 +257,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "fact check found 1 new or changed claim(s)"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T19:45:15+00:00",
     "notes": ""
   }
 }
