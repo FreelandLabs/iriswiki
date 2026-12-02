@@ -1,0 +1,194 @@
+{
+  "slug": "hanukkah",
+  "title": "Hanukkah",
+  "aliases": [
+    "Hanukkah"
+  ],
+  "packs": [
+    "winter-holidays"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Hanukkah",
+    "revision": 10364191,
+    "url": "https://simple.wikipedia.org/wiki/Hanukkah",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Hanukkah&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T04:26:00+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Hanukkah is a Jewish holiday that celebrates a victory and a miracle. It lasts eight days and is celebrated with candles.",
+  "sections": [
+    {
+      "heading": "What Hanukkah Is",
+      "paragraphs": [
+        "Hanukkah is a [[Jewish|Jewish holiday]]. It celebrates the victory of the [[Maccabees|Maccabees]] over the larger [[Seleucid Empire|Greek]] army.",
+        "It also celebrates a [[Miracle|miracle]]. A day's supply of [[Olive oil|oil]] kept the [[Menorah (Temple)|menorah]] lit for eight days. This happened in the [[Second Temple|Temple]] in [[Jerusalem|Jerusalem]].",
+        "Jewish people celebrate Hanukkah for eight days. It begins on the 25th day of [[Kislev|Kislev]] in the [[Hebrew calendar|Hebrew calendar]].",
+        "On the [[Gregorian calendar|Gregorian calendar]], Hanukkah falls in late November or December. In 2013, it started on November 27. The [[Hebrew language|Hebrew]] word hanukkah means rededication."
+      ]
+    },
+    {
+      "heading": "The Hanukiah",
+      "paragraphs": [
+        "The [[Hanukiah|hanukiah]] is a candle holder. It is an important Hanukkah symbol. It has nine branches.",
+        "Usually, one candle is set higher than the other eight. This candle is called the shamash, which means “attendant.”",
+        "On the first night, one candle is lit. It is on the right side. On the second night, a second candle is added.",
+        "The candles are lit from left to right. The hanukiah is filled from right to left. This goes on for all eight nights.",
+        "The candles are never lit directly. The shamash is lit first, and then it lights the rest. Blessings are said while the candles are lit."
+      ]
+    },
+    {
+      "heading": "The Dreidel Game",
+      "paragraphs": [
+        "Jewish children often play a game with a [[Dreidel|dreidel]]. A dreidel is a four-sided spinning top. Each side has a Hebrew letter.",
+        "The four letters are nun, gimel, hey, and shin. They stand for a Hebrew phrase: “Nes gadol haya shaam.” It means “A great miracle happened there.”",
+        "In Israel, the dreidel reads “Po” instead of “shaam.” It means “here.” So in Israel, the phrase means “A great miracle happened here.”"
+      ]
+    },
+    {
+      "heading": "History of Hanukkah",
+      "paragraphs": [
+        "The Maccabees found their [[Second Temple|Temple]] unclean. The Greeks had worshipped [[Zeus|Zeus]] there. The Maccabees wanted to rededicate it to [[God|God]].",
+        "They needed to relight the [[Menorah (Temple)|menorah]]. Its fuel was olive oil. According to the [[Talmud|Talmud]], they found only one jar of clean oil.",
+        "That oil was only enough to last one day. The Jewish people lit the menorah anyway. To their surprise, it stayed lit for eight days.",
+        "That was seven more days than they expected. They gave the surprising time to [[God|God]], as a miracle.",
+        "Hanukkah is an eight-day celebration. Each day remembers one day the oil lasted. Each night, a branch of the nine-branch [[Hanukkah menorah|Hanukkah menorah]] is lit. The shamash sits on the middle branch."
+      ]
+    },
+    {
+      "heading": "Dates of Hanukkah",
+      "paragraphs": [
+        "Here are some dates for Hanukkah. In 2017, it ran from 12 to 20 December. In 2018, it ran from 2 to 10 December.",
+        "In 2019, it ran from 22 to 30 December. In 2020, it ran from 10 to 18 December. In 2021, it ran from 28 November to 6 December.",
+        "In 2022, it ran from 18 to 26 December. In 2023, it ran from 7 to 15 December."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "rededication",
+      "definition": "Giving something new care and making it special again for a holy purpose."
+    },
+    {
+      "word": "menorah",
+      "definition": "A special candle holder with branches that is used in Jewish holidays."
+    },
+    {
+      "word": "shamash",
+      "definition": "The helper candle that is used to light the other candles."
+    },
+    {
+      "word": "dreidel",
+      "definition": "A four-sided spinning top that Jewish children play with."
+    },
+    {
+      "word": "miracle",
+      "definition": "An amazing thing that happens and seems hard to explain."
+    },
+    {
+      "word": "Talmud",
+      "definition": "An old and important book of Jewish teachings and stories."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "2e569eb7134482be-640.webp",
+        "320": "2e569eb7134482be-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Several young people stand around a table in a dim room, lighting the candles of a menorah with small candles in their hands.",
+      "caption": "Friends gather together to light the candles of the menorah.",
+      "has_person": true,
+      "credit": "Photo taken for DC Minyan by Rebecca Israel., CC BY-SA 3.0",
+      "source_file": "File:DCMinyan Hanukkah.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DCMinyan_Hanukkah.JPG",
+      "keep": false
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "About 2,200 years ago, there was a war between the Greeks and the Jews. The Greeks won. They forced their culture on the Jews.",
+        "why": "after rewrite: violence=2 (war between peoples; winners forced their culture on others)"
+      },
+      {
+        "paragraph": "A group of Jewish people called the Maccabees fought back. Their leader was Matityahu. After he died, his son Judah Maccabee beat the Greeks. He freed Jerusalem.",
+        "why": "after rewrite: violence=2 (fighting back in battle, a leader dies, a war to beat and free a city)"
+      }
+    ],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "They stand for a Hebrew phrase: “Nes gadol haya shaam.” It means “A great miracle happened there.” In Israel, the dreidel reads “Po” instead of “shaam.” It means “here.” So in Israel, the phrase means “A great miracle happened here.” The Maccabees found their Temple unclean.",
+      "grade": 2.3,
+      "longest_sentence_words": 46,
+      "paragraphs": 20,
+      "words": 448
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Hanukkah is a Jewish holiday which celebrates the victory of the Maccabees over the larger Greek army. It also celebrates a miracle that happened during this time, where just a day's supply of oil allowed the menorah (Hanukkiah or Hanukkah Menorah) in the rededicated Temple in Jerusalem to remain lit for eight days. Therefore, Jewish people celebrate Hanukkah for eight days. Hanukkah begins on the 25th day of Kislev according to the Hebrew calendar, which on the Gregorian calendar is late November or December. For example, in 2013 it started on November 27. The Hebrew word hanukkah means rededication.",
+          "The hanukiah (or hanukkah menorah) is a candle holder, an important Hanukkah symbol. It has nine branches. Traditionally, one candle is separated from the rest, usually by being higher than the other eight. On the first night, only one candle is lit, on the right side of the hanukiah. On the second night, a second candle is added, and they are lit from left to right -- but the Hanukkiah is filled from right to left. This continues for all eight nights. The candles are never lit directly - instead, the higher candle, (called a shamash, meaning \"attendant\") is lit first, and then used to light the rest of the candles. While the candles are lit, blessings are said over them.",
+          "Jewish children often play a game called dreidel. The dreidel is a four-sided spinning top, each side having a Hebrew letter. The four letters (nun, gimel, hey, and shin) stand for the Hebrew phrase, \"Nes gadol haya shaam,\" meaning, \"A great miracle happened there.\" In Israel, by contrast, the dreidel reads \"Po\" instead of \"shaam,\" meaning \"here.\" So in Israel the phrase is, \"a great miracle happened here.\""
+        ]
+      },
+      {
+        "heading": "History of Hanukkah",
+        "paragraphs": [
+          "Approximately 2,200 years ago, there was a war between the Greeks and the Jews. The Greeks won and forced their culture on the Jews. A group of Jewish people called the Maccabees led by someone named Matityahu revolted against the Greeks and after he died his son Judah Maccabee beat them and liberated Jerusalem. The Maccabees found their Temple defiled. They wanted to rededicate it to God, as the Greeks had been worshipping Zeus there. As part of the rededication, they needed to relight the menorah, whose source of fuel was olive oil.",
+          "According to the Talmud, the Jewish people only found a single jar of undefiled oil, and that oil was only enough to last a single day. The Jewish people took a leap of faith and relit the menorah. To their surprise, the menorah stayed lit for eight days, which was seven more days than they expected. The Jewish people attributed the surprising amount of time that the oil lasted to God (a miracle).",
+          "Hanukkah is an eight-day celebration, and each day commemorates each day that the oil lasted. On each day, a branch of the nine-branch Hanukkah menorah is lit with the shamash (\"helper\" candle), which sits on the middle branch."
+        ]
+      },
+      {
+        "heading": "Dates",
+        "paragraphs": [
+          "2017: 12-20 December; 2018: 2-10 December; 2019: 22-30 December; 2020: 10-18 December; 2021: 28 November-6 December; 2022: 18-26 December; 2023: 7-15 December."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "a sentence has 46 words: \"They stand for a Hebrew phrase: “Nes gadol haya shaam.” It means …\"",
+      "1 photo(s) of real people"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-02T04:50:00+00:00",
+    "notes": ""
+  }
+}

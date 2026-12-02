@@ -1,0 +1,128 @@
+{
+  "slug": "lucid-dream",
+  "title": "Lucid dream",
+  "aliases": [
+    "Lucid dream"
+  ],
+  "packs": [
+    "dreams"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Lucid dream",
+    "revision": 11081736,
+    "url": "https://simple.wikipedia.org/wiki/Lucid_dream",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Lucid_dream&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T04:27:05+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A lucid dream is a dream in which the person knows they are dreaming. Lucid dreaming is the art of controlling what happens in a dream.",
+  "sections": [
+    {
+      "heading": "What a lucid dream is",
+      "paragraphs": [
+        "A lucid dream is a dream where the person is aware that he or she is in the dream. The dreamer does not need to control the dream to be lucid.",
+        "Lucid dreamers can usually control everything that happens in their dreams. They can teleport, fly, or make things appear or disappear. Regular lucid dreamers usually do this for spiritual reasons. Some people do it for fun, or to avoid bad dreams."
+      ]
+    },
+    {
+      "heading": "Ways to lucid dream",
+      "paragraphs": [
+        "Some people have lucid dreams without trying. Most people do not have them often. It helps to remember your dreams. If you do not remember a dream, you cannot tell if it was lucid.",
+        "Writing down your dreams in a dream [[Diary|diary]] when you wake up can make remembering easier.",
+        "Stephen LaBerge is a [[Psychologist|psychologist]] who studies lucid dreams. He made the MILD technique. In MILD, you wake up after a dream. You picture yourself in that dream again, now knowing it is a dream. Then you think, \"The next time I am dreaming, I want to remember I am dreaming.\" Concentrate on this as you return to [[Sleep|sleep]].",
+        "Another way is called WILD, or wake induced lucid dreaming. You fall asleep while keeping your mind awake. It is easiest after waking up from a few hours of sleep."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "lucid",
+      "definition": "Clear and awake inside a dream, knowing you are dreaming."
+    },
+    {
+      "word": "aware",
+      "definition": "Knowing that something is happening or that you are doing something."
+    },
+    {
+      "word": "psychologist",
+      "definition": "A person who studies how people think, feel, and act."
+    },
+    {
+      "word": "diary",
+      "definition": "A book where you write about your days or your dreams."
+    },
+    {
+      "word": "technique",
+      "definition": "A special way of doing something that takes practice."
+    },
+    {
+      "word": "concentrate",
+      "definition": "To keep your mind focused on one thing."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Then you think, \"The next time I am dreaming, I want to remember I am dreaming.\" Concentrate on this as you return to sleep.",
+      "grade": 4.0,
+      "longest_sentence_words": 24,
+      "paragraphs": 6,
+      "words": 211
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A lucid dream is essentially a dream in which the person is aware that he or she is in the dream. In a lucid dream, the person does not have to be in control of his or her surroundings for the dream to be lucid, and only being aware of the dream itself is sufficient condition for the dream to be described as lucid.",
+          "The art of lucid dreaming is the art of being able to control your surroundings in the dream itself. People who lucid dream can usually control everything that happens in their dream. They can teleport, fly, make something appear, or even make everything disappear. Regular lucid dreamers usually do so for spiritual reasons but there certainly are people who do it for fun or to avoid bad dreams."
+        ]
+      },
+      {
+        "heading": "Ways to lucid dream",
+        "paragraphs": [
+          "Although some people can have lucid dreams without trying, most people do not have them often. It is important to be able to remember dreams, because if the dreamer does not remember them, he or she will not know if they were lucid dreams or not. Remembering dreams becomes easier if they are written in a dream diary upon waking up.",
+          "There are some ways that help make lucid dreams more likely. Stephen LaBerge, a psychologist who studies lucid dreams, made the MILD (mnemonic induction of lucid dreaming) technique. To do this, the dreamer must wake up after having a dream, and visualise himself or herself being in the dream again, except now knowing it is a dream. The dreamer should think \"the next time I am dreaming, I want to remember I am dreaming\", and should concentrate on this while returning to sleep. There are many other ways to help someone lucid dream. One other way is to fall asleep while keeping the mind awake. This is called the WILD (wake induced lucid dreaming) technique. It is easiest to perform after waking up from a few hours of sleep."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T04:27:18+00:00",
+    "notes": ""
+  }
+}

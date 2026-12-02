@@ -1,0 +1,199 @@
+{
+  "slug": "dream",
+  "title": "Dream",
+  "aliases": [
+    "Dream"
+  ],
+  "packs": [
+    "dreams"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Dream",
+    "revision": 10566218,
+    "url": "https://simple.wikipedia.org/wiki/Dream",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Dream&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T04:22:02+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Dreams are what a person sees and hears in their mind during sleep. Many people have ideas about why we dream.",
+  "sections": [
+    {
+      "heading": "What dreams are",
+      "paragraphs": [
+        "Dreams are what a person sees and hears in their mind during [[Sleep|sleep]]. Dreams are often like real life in some ways. They can also be very strange.",
+        "Dreams can feel so real. The dreamer may not believe they are awake. A person has about 4 to 6 dreams each night. Most people only keep the last two in mind.",
+        "Sometimes a person knows they are dreaming. But they keep on dreaming. This is called a [[Lucid dream|lucid dream]]. This does not happen often for most people. In a lucid dream, a person usually has full control of their dream body. They also usually control what is around them."
+      ]
+    },
+    {
+      "heading": "Nightmares and theories",
+      "paragraphs": [
+        "[[Nightmare|Nightmares]] are dreams that make people have strong feelings like fear or shock.",
+        "There are many ideas about why people dream. Each person has dreams that are not the same. Some [[Psychologist|people who study the mind]] believe dreams show the [[Unconscious mind|unconscious mind]]. That is the part of the mind that works by itself. Others think the people, places, and objects in dreams are [[Symbols|symbols]] for things in real life."
+      ]
+    },
+    {
+      "heading": "Ancient ideas on dreams",
+      "paragraphs": [
+        "Ancient peoples mostly thought dreams were messages from the gods. Some thought they were a kind of [[Prophecy|prophecy]]. They knew dreams often fooled the dreamer. They had different reasons to explain this.",
+        "[[Aristotle|Aristotle]] started out with ideas like this. Later, he changed his mind. He said dreams did not come from the gods."
+      ]
+    },
+    {
+      "heading": "Freudian theory",
+      "paragraphs": [
+        "[[Sigmund Freud|Sigmund Freud]] linked dreams to his ideas about [[Psychotherapy|psychotherapy]]. In his book, *The Interpretation of Dreams*, he described dreams as \"wish fulfillment.\" Dreams were tries by the unconscious to settle a conflict.",
+        "Freud described three main kinds of dreams. The first kind gives direct prophecies. The second kind shows a future event. The third kind uses symbols. It needs to be explained.",
+        "Some writers, such as [[Hans Eysenck|Hans Eysenck]], say Freud's dream examples do not really prove his ideas. Eysenck says the examples actually show his dream idea is wrong."
+      ]
+    },
+    {
+      "heading": "Modern work",
+      "paragraphs": [
+        "Since Freud, the focus has been on the biology of dreaming. Finding [[REM|REM]] (rapid eye movement) and non-REM sleep has been important.",
+        "In studies, people were woken up in both stages. They were asked what they were thinking. Most dreams happen when the brain is in REM. Dreams and [[Daydream|daydreams]] may be linked. Both seem to follow a cycle of 90 to 110 minutes.",
+        "If sleep is stopped, people get worse at every waking task. So one big job of sleep is keeping the brain working well. Somehow, the brain is restored during sleep.",
+        "Sleep is found in all [[Vertebrates|vertebrates]] as far as is known. This suggests sleep is very important. It is not known if dreaming helps this repair. Or it may just happen."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "REM",
+      "definition": "The stage of sleep when the eyes move quickly. Most dreams happen during this stage."
+    },
+    {
+      "word": "lucid dream",
+      "definition": "A dream where you know you are dreaming while it is still happening."
+    },
+    {
+      "word": "unconscious mind",
+      "definition": "The part of your mind that works by itself, without you thinking about it."
+    },
+    {
+      "word": "symbols",
+      "definition": "Things that stand for other things, like a picture that means something else."
+    },
+    {
+      "word": "vertebrates",
+      "definition": "Animals that have a backbone inside their body."
+    },
+    {
+      "word": "prophecy",
+      "definition": "A message that says what will happen in the future."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "0f35d26e2d7a83be-640.webp",
+        "320": "0f35d26e2d7a83be-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A young child in a red top lies asleep on a colorful patterned blanket, with eyes closed and one hand resting near their face.",
+      "caption": "Dreams can happen when people sleep.",
+      "has_person": true,
+      "credit": "Alessandro Zangrilli, Public domain",
+      "source_file": "File:A child sleeping.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_child_sleeping.jpg",
+      "keep": false
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "In a lucid dream, a person has full control of their body. They also control what is around them.",
+        "problem": "The source says a person usually has full control over their body and environment. The rewrite drops 'usually', which overstates how reliable this is.",
+        "fix": "In a lucid dream, a person usually has full control of their body. They also usually control what is around them."
+      },
+      {
+        "claim": "Later, he became more unsure. He said dreams did not come from the gods.",
+        "problem": "The source says Aristotle became more skeptical, not 'unsure'. Skepticism is a specific position, so 'unsure' changes its meaning.",
+        "fix": "Later, he became more skeptical. He said dreams did not come from the gods."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "In his book, *The Interpretation of Dreams*, he described dreams as \"wish fulfillment.\" Dreams were tries by the unconscious to settle a conflict.",
+      "grade": 3.2,
+      "longest_sentence_words": 23,
+      "paragraphs": 14,
+      "words": 463
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Dreams are what a person sees and hears in their mind when they are sleeping. They are often similar to real life in some ways but can also be very strange. Dreams can feel so real that the person dreaming may not believe they are awake. This tends to happen during a false awakening, where a person dreams of waking up. A person has around 4 - 6 dreams per night and tends to only remember the last two.",
+          "Sometimes, a person realizes during a dream that they are dreaming but keeps having the dream. This is called a lucid dream. This rarely happens for most people. During a lucid dream, a person usually has full control over their body as well as the environment around them. There are no limits in lucid dreams, sometimes not even the imagination.",
+          "Most people remember their dreams in some way or another, even if it is only a small part, but children are more likely to remember most of their dream clearly. It is often easier for people to remember dreams if they write down what happened in the dream just after they wake up. Because of this, many people have dream diaries where they describe each dream they have. This is called dream recall. The more it is done, the better they remember their dreams. If a person is woken up during a dream, they tend to have a much more reliable memory of it.",
+          "Nightmares are dreams which scare or shock people. Nightmares are usually based around a person's everyday fears, like spiders or dark places, but even a dream that's not about those things can feel unpleasant. Nightmares are caused by many different things: being uncomfortable or in pain while sleeping, sickness, stress, or even eating right before sleeping.",
+          "There are many different theories about why people dream and what their dreams mean. Every person has different dreams. Some psychologists believe that dreams reflect what is happening in the unconscious mind (the part of the mind that works by itself). Others think that people, places, and objects in dreams are symbols for other things in the dreamer's real life. Throughout history, people have tried to make sense of dreams to learn things from them and have often used them for divination or fortune-telling. Today, there are still many books and websites devoted to making sense of dreams."
+        ]
+      },
+      {
+        "heading": "Ancient ideas on dreams",
+        "paragraphs": [
+          "Generally speaking, ancient civilizations thought dreams were messages from the gods (see the works of Homer) or some kind of prophecy. However, they knew that often dreams misled the dreamer, and invented various explanations for this. Aristotle started off with ideas like this but later became more skeptical and denied the divine origin of dreams."
+        ]
+      },
+      {
+        "heading": "Freudian theory",
+        "paragraphs": [
+          "In his Interpretation of Dreams, Sigmund Freud connected them to his ideas on psychotherapy. Dreams, in Freud's view, are forms of \"wish fulfillment.\" They are attempts by the unconscious to resolve a conflict of some sort. Because the information in the unconscious is in an unruly and often disturbing form, a \"censor\" in the preconscious will not allow it to pass unaltered into the conscious.",
+          "Freud describes three main types of dreams: 1. Direct prophecies received in the dream; 2. The foretelling of a future event; 3. The symbolic dream, which requires interpretation.",
+          "Some authors, such as Hans Eysenck, have argued that the dreams Freud cites do not really support his theories. Eysenck argues that Freud's examples actually disprove his dream theory."
+        ]
+      },
+      {
+        "heading": "Modern work",
+        "paragraphs": [
+          "Since Freud, the emphasis has been on the biology of dreaming.",
+          "The discovery of REM (rapid eye movement) and non-REM sleep has been important. Researchers have done many studies on this. Subjects have been woken up in both stages and asked what they were thinking about. It is clear that the reports from non-REM stages were different from REM stages. In particular, dreams occur mostly when the brain is in the REM state. There is also some relationship between dreaming and daydreams. Both seem to occur in a cycle of 90–110 minutes.",
+          "Apparently, \"there is no evidence that a more useful understanding of personality can be gained from them than can be divined from the realities of waking behavior.\"",
+          "If sleep is prevented, people suffer and get worse at every kind of waking activity. From this, it is clear that one important function of sleep is to maintain normal brain activity during awake time. Somehow, during sleep the brain gets restored to its normal functioning. Sleep is, so far as is known, universal amongst vertebrates. That also argues for its great importance. However, it is not known whether dreaming supports this repair function of sleep or whether it is something that just happens."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "1 photo(s) of real people"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-02T04:40:45+00:00",
+    "notes": ""
+  }
+}
