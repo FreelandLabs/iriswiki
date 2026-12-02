@@ -48,15 +48,13 @@
       "heading": "Christmas traditions",
       "paragraphs": [
         "Christmas is celebrated in many places around the world. Some people celebrate it as a religious holiday. In some places, it is a time of celebration for Christians and non-Christians alike.",
-        "Traditions are different in each country. They almost always include a feast. People also give gifts or cards, and enjoy church or public festivities."
+        "Traditions are different in each country.  Having a feast, leaving cookies and milk for Santa Claus, and carol singing are examples of traditions people enjoy at this time of year."
       ]
     },
     {
       "heading": "Cards and presents",
       "paragraphs": [
-        "Many people give gifts at Christmas. One idea is that God gave his son, Jesus, to the world at Christmas.",
-        "The story of the Wise Men with their gifts is another reason. Over time, this tradition became linked to [[Santa Claus|Santa Claus]].",
-        "Santa Claus is based on [[Saint Nicholas|Saint Nicholas]]. He was a Christian saint of Greek origin who lived in the 4th century.",
+        "Many people give gifts at Christmas as part of their tradition.",
         "Another Christmas tradition is sending cards to friends and relatives. These cards contain warm greetings."
       ]
     }
@@ -127,7 +125,7 @@
       "credit": "Jonathunder, CC BY-SA 3.0",
       "source_file": "File:Advent2007candlelight.JPG",
       "source_url": "https://commons.wikimedia.org/wiki/File:Advent2007candlelight.JPG",
-      "keep": true
+      "keep": false
     },
     {
       "files": {
@@ -142,7 +140,7 @@
       "credit": "Per Palmkvist Knudsen, CC BY 2.5",
       "source_file": "File:SanktaLuciaProcession.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:SanktaLuciaProcession.jpg",
-      "keep": true
+      "keep": false
     },
     {
       "files": {
@@ -395,13 +393,13 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "fact check found 1 new or changed claim(s)",
       "2 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T04:48:50+00:00",
     "notes": ""
   }
 }

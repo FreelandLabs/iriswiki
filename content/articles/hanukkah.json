@@ -106,7 +106,7 @@
       "credit": "Photo taken for DC Minyan by Rebecca Israel., CC BY-SA 3.0",
       "source_file": "File:DCMinyan Hanukkah.JPG",
       "source_url": "https://commons.wikimedia.org/wiki/File:DCMinyan_Hanukkah.JPG",
-      "keep": true
+      "keep": false
     }
   ],
   "checks": {
@@ -182,13 +182,13 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "a sentence has 46 words: \"They stand for a Hebrew phrase: “Nes gadol haya shaam.” It means …\"",
       "1 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T04:50:00+00:00",
     "notes": ""
   }
 }

@@ -55,8 +55,7 @@
         "In 1952, a military coup overthrew Farouk. Mohamed Naguib and Gamal Abdel Nasser led the coup. After that, Egypt had military rulers or rulers backed by the army.",
         "Nasser was president from 1956 to 1970. Later rulers included Anwar Sadat and Hosni Mubarak.",
         "In January 2011, many people gathered in Cairo. They wanted Mubarak to leave office. In February 2011, he agreed to leave.",
-        "In 2012, Mohamed Morsi won a democratic election for president. In 2013, a military coup council removed him. In 2014, Abdel Fattah el-Sisi became president after an election.",
-        "The events that followed are still controversial."
+        "In 2012, Mohamed Morsi won a democratic election for president. In 2013, a military coup council removed him. In 2014, Abdel Fattah el-Sisi became president after an election."
       ]
     },
     {
@@ -130,7 +129,7 @@
       "credit": "Kounosu, CC BY-SA 3.0",
       "source_file": "File:Cairo Metro Sadat plathome.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_Metro_Sadat_plathome.jpg",
-      "keep": true
+      "keep": false
     }
   ],
   "checks": {
@@ -266,12 +265,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "1 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T04:41:52+00:00",
     "notes": ""
   }
 }

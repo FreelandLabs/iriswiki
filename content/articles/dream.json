@@ -25,13 +25,13 @@
       "paragraphs": [
         "Dreams are what a person sees and hears in their mind during [[Sleep|sleep]]. Dreams are often like real life in some ways. They can also be very strange.",
         "Dreams can feel so real. The dreamer may not believe they are awake. A person has about 4 to 6 dreams each night. Most people only keep the last two in mind.",
-        "Sometimes a person knows they are dreaming. But they keep on dreaming. This is called a [[Lucid dream|lucid dream]]. This does not happen often for most people. In a lucid dream, a person usually has full control of their body. They also usually control what is around them."
+        "Sometimes a person knows they are dreaming. But they keep on dreaming. This is called a [[Lucid dream|lucid dream]]. This does not happen often for most people. In a lucid dream, a person usually has full control of their dream body. They also usually control what is around them."
       ]
     },
     {
       "heading": "Nightmares and theories",
       "paragraphs": [
-        "[[Nightmare|Nightmares]] are dreams that scare or shock people. They are often about common fears. Fears can be about [[Spiders|spiders]] or [[Dark|dark]] places. Stress can cause nightmares. So can eating right before sleep.",
+        "[[Nightmare|Nightmares]] are dreams that make people have strong feelings like fear or shock.",
         "There are many ideas about why people dream. Each person has dreams that are not the same. Some [[Psychologist|people who study the mind]] believe dreams show the [[Unconscious mind|unconscious mind]]. That is the part of the mind that works by itself. Others think the people, places, and objects in dreams are [[Symbols|symbols]] for things in real life."
       ]
     },
@@ -39,7 +39,7 @@
       "heading": "Ancient ideas on dreams",
       "paragraphs": [
         "Ancient peoples mostly thought dreams were messages from the gods. Some thought they were a kind of [[Prophecy|prophecy]]. They knew dreams often fooled the dreamer. They had different reasons to explain this.",
-        "[[Aristotle|Aristotle]] started out with ideas like this. Later, he became more skeptical. He said dreams did not come from the gods."
+        "[[Aristotle|Aristotle]] started out with ideas like this. Later, he changed his mind. He said dreams did not come from the gods."
       ]
     },
     {
@@ -47,7 +47,7 @@
       "paragraphs": [
         "[[Sigmund Freud|Sigmund Freud]] linked dreams to his ideas about [[Psychotherapy|psychotherapy]]. In his book, *The Interpretation of Dreams*, he described dreams as \"wish fulfillment.\" Dreams were tries by the unconscious to settle a conflict.",
         "Freud described three main kinds of dreams. The first kind gives direct prophecies. The second kind shows a future event. The third kind uses symbols. It needs to be explained.",
-        "Some writers, such as [[Hans Eysenck|Hans Eysenck]], say Freud's dream examples do not really back up his ideas. Eysenck says the examples actually show his dream idea is wrong."
+        "Some writers, such as [[Hans Eysenck|Hans Eysenck]], say Freud's dream examples do not really prove his ideas. Eysenck says the examples actually show his dream idea is wrong."
       ]
     },
     {
@@ -100,7 +100,7 @@
       "credit": "Alessandro Zangrilli, Public domain",
       "source_file": "File:A child sleeping.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:A_child_sleeping.jpg",
-      "keep": true
+      "keep": false
     }
   ],
   "checks": {
@@ -188,12 +188,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "1 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T04:40:45+00:00",
     "notes": ""
   }
 }

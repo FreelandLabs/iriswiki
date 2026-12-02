@@ -68,8 +68,7 @@
     {
       "heading": "Cultural events",
       "paragraphs": [
-        "The Spirit of Kwanzaa is a yearly event. It is held at the [[John F. Kennedy Center for the Performing Arts|John F. Kennedy Center for the Performing Arts]].",
-        "It has interpretive dance, African dance, songs, and poems."
+        "The Spirit of Kwanzaa is a yearly event.  It has interpretive dance, African dance, songs, and poems."
       ]
     }
   ],
@@ -109,7 +108,7 @@
       "credit": "Apavlo at English Wikipedia, Public domain",
       "source_file": "File:Kwanza-RonKarenga.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Kwanza-RonKarenga.jpg",
-      "keep": true
+      "keep": false
     },
     {
       "files": {
@@ -124,7 +123,7 @@
       "credit": "photo by Christopher Myers, Public domain",
       "source_file": "File:Kwanzaa-Myers.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Kwanzaa-Myers.jpg",
-      "keep": true
+      "keep": false
     }
   ],
   "checks": {
@@ -208,13 +207,13 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "reading grade 4.7 outside 1.0-4.5",
       "2 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T04:51:14+00:00",
     "notes": ""
   }
 }
