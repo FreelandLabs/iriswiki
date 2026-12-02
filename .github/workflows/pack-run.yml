@@ -84,6 +84,7 @@ jobs:
             echo "::warning::Skipping image upload (no images or R2 not configured)."
           fi
       - name: Open a pull request for review
+        id: pr
         uses: peter-evans/create-pull-request@v7
         with:
           branch: pack/${{ steps.pack.outputs.slug }}
@@ -95,3 +96,22 @@ jobs:
             content/reports/**
             pipeline/packs/**
           labels: content-review
+      - name: Post the review checklist
+        if: steps.pr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+          PACK_FILES: ${{ steps.pack.outputs.paths }}
+          LINK_BASE: ${{ github.server_url }}/${{ github.repository }}/blob/pack/${{ steps.pack.outputs.slug }}
+        run: |
+          # One checklist comment per pull request, written by this workflow; re-runs update it and keep your unticks.
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
+                 --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- kidznook-review -->")))][0].id // empty')
+          if [ -n "$id" ]; then gh api "repos/$GITHUB_REPOSITORY/issues/comments/$id" --jq .body > previous.md; fi
+          # shellcheck disable=SC2086
+          iris review-comment $PACK_FILES --out review-comment.md --previous previous.md --link-base "$LINK_BASE"
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@review-comment.md > /dev/null
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -F body=@review-comment.md > /dev/null
+          fi

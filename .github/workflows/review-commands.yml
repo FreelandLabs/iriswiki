@@ -1,0 +1,44 @@
+name: Review checklist commands
+
+# Comment "/check all" or "/uncheck all" on a pack's pull request to tick or untick every article
+# in its review checklist at once. Only people with write access to the repository can do this.
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  toggle:
+    if: >-
+      github.event.issue.pull_request &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association) &&
+      (startsWith(github.event.comment.body, '/check all') || startsWith(github.event.comment.body, '/uncheck all'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.issue.number }}
+      COMMAND: ${{ github.event.comment.body }}
+      COMMENT_ID: ${{ github.event.comment.id }}
+    steps:
+      - name: Tick or untick every article
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
+                 --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- kidznook-review -->")))][0].id // empty')
+          if [ -z "$id" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content=confused > /dev/null
+            echo "No review checklist on this pull request."; exit 0
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/issues/comments/$id" --jq .body > checklist.md
+          case "$COMMAND" in /uncheck*) box=" " ;; *) box="x" ;; esac
+          BOX="$box" python3 - <<'PY'
+          import os, re
+          body = open("checklist.md", encoding="utf-8").read()
+          box = os.environ["BOX"]
+          body = re.sub(r"^(\s*- )\[[ xX]\](?=.*\(`[a-z0-9-]+`\))", lambda m: f"{m.group(1)}[{box}]", body, flags=re.M)
+          open("checklist.md", "w", encoding="utf-8").write(body)
+          PY
+          gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@checklist.md > /dev/null
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content=+1 > /dev/null

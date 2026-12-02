@@ -11,6 +11,8 @@ on:
 permissions:
   contents: write
   actions: write
+  pull-requests: read
+  issues: read
 
 concurrency:
   group: content
@@ -29,12 +31,22 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -e pipeline
+      - name: Apply the review checklist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          # Only the checklist comment this repository's workflow wrote counts.
+          gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
+            --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- kidznook-review -->")))][0].body // ""' > checklist.md
+          if [ -s checklist.md ]; then iris apply-review checklist.md --by "merged by ${{ github.event.pull_request.merged_by.login }}" > reviewed.txt; fi
+          touch reviewed.txt; cat reviewed.txt
       - name: Publish fully reviewed packs
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           MERGED: ${{ github.event.pull_request.merge_commit_sha }}
         run: |
-          git diff --name-only "$BASE" "$MERGED" -- pipeline/packs content/articles > changed.txt
+          { git diff --name-only "$BASE" "$MERGED" -- pipeline/packs content/articles; cat reviewed.txt; } | sort -u > changed.txt
           cat changed.txt
           # shellcheck disable=SC2046
           iris publish-ready $(cat changed.txt) | tee published.txt
@@ -42,11 +54,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- pipeline/packs; then echo "Nothing to publish."; exit 0; fi
+          if git diff --quiet -- pipeline/packs content/articles; then echo "Nothing to save."; exit 0; fi
           git config user.name "kidznook-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pipeline/packs
-          git commit -m "Go live: $(grep -o '^[a-z0-9-]*: published' published.txt | cut -d: -f1 | paste -sd, -)"
+          git add pipeline/packs content/articles
+          live=$(grep -o '^[a-z0-9-]*: published' published.txt | cut -d: -f1 | paste -sd, -)
+          git commit -m "Apply review checklist${live:+; go live: $live}"
           git pull --rebase origin main
           git push origin HEAD:main
           # Pushes made by this workflow don't start other workflows, so start the site deploy directly.

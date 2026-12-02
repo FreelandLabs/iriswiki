@@ -121,9 +121,10 @@ def _write_report(pack, results: list[dict], llm) -> Path:
         "",
         "## How to review",
         "",
-        "1. Check out this branch, then run `streamlit run pipeline/review/app.py`.",
-        "2. Approve, edit or reject each escalated article (or use *Approve all*); commit and push.",
-        "3. Merge this pull request. The pack goes live by itself once nothing in it is waiting for review.",
+        "1. Use the **Review checklist** comment below: untick any article to leave out "
+        "(comment `/check all` or `/uncheck all` to flip every box).",
+        "2. For wording changes, edit the article files on this branch (or use the review app).",
+        "3. Merge. Ticked articles are approved, unticked ones left out, and the pack goes live.",
     ]
     out = REPORTS_DIR / f"{pack.pack}.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -192,6 +193,36 @@ def publish_ready(
         else:
             set_pack_status(pack, "published", published_on=date.today().isoformat())
             typer.echo(f"{pack.pack}: published with {live} articles")
+
+
+@app.command("review-comment")
+def review_comment(
+    pack_paths: list[str] = typer.Argument(..., help="The pack files in this pull request."),
+    out: str = typer.Option("review-comment.md", help="Where to write the comment."),
+    previous: Optional[str] = typer.Option(None, help="The current comment, to keep boxes you unticked."),
+    link_base: str = typer.Option("", help="Link articles to their files, e.g. https://github.com/o/r/blob/branch"),
+) -> None:
+    """Write the review checklist comment for a pull request."""
+    from .review_actions import build_review_comment
+
+    packs = [load_pack(p) for p in pack_paths]
+    prev = Path(previous).read_text(encoding="utf-8") if previous and Path(previous).exists() else ""
+    body = build_review_comment([p.pack for p in packs], {p.pack: p.title for p in packs}, prev, link_base)
+    Path(out).write_text(body, encoding="utf-8")
+    typer.echo(f"Wrote {out}")
+
+
+@app.command("apply-review")
+def apply_review_cmd(
+    comment_file: str,
+    by: str = typer.Option("pull request", help="Recorded as the reviewer."),
+) -> None:
+    """Apply a review checklist: ticked articles approved, unticked left out. Prints the changed article files."""
+    from .review_actions import apply_review, parse_review
+
+    decisions = parse_review(Path(comment_file).read_text(encoding="utf-8"))
+    for slug in apply_review(decisions, by):
+        typer.echo(f"content/articles/{slug}.json")
 
 
 @app.command("approve-pack")

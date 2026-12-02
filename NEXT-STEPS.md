@@ -58,7 +58,7 @@ Variables:
    ```bash
    git add content && git commit -m "Review Beethoven pack" && git push
    ```
-6. Merge the pull request. **Go live after merge** publishes every pack in it that has nothing left waiting, and the site redeploys. A pack with articles still waiting stays hidden until a later merge.
+6. Merge the pull request. **Go live after merge** applies the **Review checklist** comment (ticked = approved with the fact checker's fixes, unticked = left out), publishes every pack with nothing left waiting, and redeploys the site. Comment `/check all` or `/uncheck all` on the pull request to flip every box at once.
 
 Images are skipped until R2 is set up (the run warns and carries on). Articles still work without pictures.
 

@@ -129,3 +129,25 @@ def test_llm_retries_when_cut_off(monkeypatch):
     llm.client = SimpleNamespace(messages=SimpleNamespace(create=create)); llm.model = "x"; llm.calls = 0
     assert llm.json("s", "u", max_tokens=4000) == {"a": [1, 2, 3]}
     assert calls == [4000, 8000]
+
+
+def test_review_checklist_round_trip(tmp_path, monkeypatch):
+    import json
+    from iris_pipeline import review_actions, store
+    arts = tmp_path / "articles"; arts.mkdir()
+    monkeypatch.setattr(store, "ARTICLES_DIR", arts)
+    def art(slug, decision, reasons=()):
+        (arts / f"{slug}.json").write_text(json.dumps({"slug": slug, "title": slug.title(), "packs": ["volcanoes"],
+            "sections": [], "checks": {}, "review": {"decision": decision, "reasons": list(reasons)}}))
+    art("volcano", "pending", ["calibration: x", "reading grade 5.1 outside 1.0-4.5"])
+    art("lava", "pending"); art("magma", "approved")
+    body = review_actions.build_review_comment(["volcanoes"], {"volcanoes": "Volcanoes"})
+    assert "- [x] **Lava** (`lava`)" in body and "reading grade 5.1" in body and "calibration" not in body
+    assert "magma" not in body and "1 already decided" in body
+    body = body.replace("- [x] **Lava**", "- [ ] **Lava**")
+    # A re-run keeps the box you unticked.
+    assert "- [ ] **Lava** (`lava`)" in review_actions.build_review_comment(["volcanoes"], {}, previous=body)
+    changed = review_actions.apply_review(review_actions.parse_review(body), "test")
+    assert sorted(changed) == ["lava", "volcano"]
+    assert store.load("volcano")["review"]["decision"] == "approved"
+    assert store.load("lava")["review"]["decision"] == "rejected"
