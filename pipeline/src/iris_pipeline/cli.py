@@ -9,7 +9,7 @@ from typing import Optional
 import typer
 
 from . import store, wiki
-from .config import REPORTS_DIR, all_packs, load_pack, load_prompt, load_tier, set_pack_status
+from .config import PACKS_DIR, REPORTS_DIR, all_packs, load_pack, load_prompt, load_tier, set_pack_status, slugify
 from .llm import get_llm
 from .process import process_article
 from .store import APPROVED, DECIDED
@@ -156,6 +156,56 @@ def refresh() -> None:
                     new["previous_approved"] = {k: previous[k] for k in ("summary", "sections", "glossary", "images", "source")}
                     store.save(new)
     typer.echo(f"{changed} article(s) changed.")
+
+
+def _suggest_titles(topic: str) -> list[str]:
+    llm = get_llm()
+    out = llm.json(load_prompt("suggest", topic=topic), f"Topic: {topic}")
+    titles = [t.strip() for t in out.get("titles", []) if isinstance(t, str) and t.strip()]
+    found = wiki.titles_exist(titles) if titles else {}
+    real: list[str] = []
+    for t in titles:
+        resolved = found.get(t)
+        if resolved and resolved not in real:
+            real.append(resolved)
+    return real[:50]
+
+
+@app.command("prepare-pack")
+def prepare_pack(
+    name_or_topic: str,
+    github_output: Optional[str] = typer.Option(None, envvar="GITHUB_OUTPUT", help="Where to write slug/path for Actions."),
+) -> None:
+    """Use an existing pack, or create a new draft pack for a topic written in plain words."""
+    slug = slugify(name_or_topic)
+    path = PACKS_DIR / f"{slug}.yaml"
+    if path.exists():
+        typer.echo(f"Using existing pack {path.name}")
+    else:
+        titles = _suggest_titles(name_or_topic)
+        if not titles:
+            typer.secho(f"Could not find Wikipedia articles for '{name_or_topic}'. Try different words.", fg="red")
+            raise typer.Exit(1)
+        title = name_or_topic.strip()
+        title = title[:1].upper() + title[1:]
+        lines = [
+            f"# Topic pack: {title}",
+            f"# Created from a topic typed into the workflow on {date.today().isoformat()}.",
+            "# Titles were suggested by the LLM and checked to exist on Wikipedia.",
+            "# Trim anything you don't want before publishing.",
+            f"pack: {slug}",
+            f'title: "{title.replace(chr(34), chr(39))}"',
+            "tier: age8",
+            "status: draft            # draft -> in-review -> published",
+            "iris_pose: curious",
+            "articles:",
+            *[f'  - "{t.replace(chr(34), chr(39))}"' for t in titles],
+        ]
+        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        typer.echo(f"Created {path.name} with {len(titles)} articles")
+    if github_output:
+        with open(github_output, "a", encoding="utf-8") as fh:
+            fh.write(f"slug={slug}\npath=pipeline/packs/{slug}.yaml\n")
 
 
 @app.command()
