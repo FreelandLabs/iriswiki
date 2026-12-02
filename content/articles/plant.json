@@ -1,0 +1,301 @@
+{
+  "slug": "plant",
+  "title": "Plant",
+  "aliases": [
+    "Plant"
+  ],
+  "packs": [
+    "plants"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Plant",
+    "revision": 10939710,
+    "url": "https://simple.wikipedia.org/wiki/Plant",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Plant&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:43:26+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Plants are one of six big groups of living things. They make their own food and usually cannot move.",
+  "sections": [
+    {
+      "heading": "What is a plant?",
+      "paragraphs": [
+        "Plants are one of six big groups of living things. They make their own food. Usually, they cannot move, except when they grow.",
+        "Plants need sunlight, soil and water. Seeds need warmth.",
+        "Plants include trees, herbs, bushes, grasses, vines, ferns, mosses, and green algae. Scientists have identified about 391,000 living kinds of plants.",
+        "Most plants grow in the ground. Their stems reach up into the air, and their [[Root|roots]] stay below the surface. Some plants float on water."
+      ]
+    },
+    {
+      "heading": "The plant food factory",
+      "paragraphs": [
+        "A plant needs sunlight, carbon dioxide, minerals from the soil, and water to make food. This process is called [[Photosynthesis|photosynthesis]].",
+        "A green substance called [[Chlorophyll|chlorophyll]] traps energy from the Sun. It is mostly found in [[Leaf|leaves]]. The leaf can be thought of as a food factory.",
+        "Plants make oxygen while they make food. Once the food is made, it moves to other parts of the plant, like stems and roots.",
+        "Plant nutrition is the study of the chemical elements plants need to grow. Plants need nutrients such as nitrogen, potassium, phosphorus, iron, and magnesium."
+      ]
+    },
+    {
+      "heading": "Roots",
+      "paragraphs": [
+        "Roots do two main jobs. First, they hold the plant in the ground. Second, they soak up water and nutrients from the soil.",
+        "Plants without enough water become limp. Their stems cannot hold up their leaves.",
+        "Water moves from the roots through the plant. When it reaches the leaves, some of it evaporates into the air. This movement is called [[Transpiration|transpiration]].",
+        "Many plants need help from fungi to make their roots work well."
+      ]
+    },
+    {
+      "heading": "Flowers and pollination",
+      "paragraphs": [
+        "Some flowers use wind to carry pollen. Their pollen is light, and the flowers are usually small."
+      ]
+    },
+    {
+      "heading": "Seed travelers",
+      "paragraphs": [
+        "A plant can make many seeds or spores. Ferns and mosses make spores.",
+        "If all the seeds fell beside the plant, the area might be too crowded. There might not be enough water and minerals for them all.",
+        "Seeds need ways to reach new places. Wind and water can carry them. Seeds in juicy fruits spread after animals eat the fruit. Some seeds stick to animals."
+      ]
+    },
+    {
+      "heading": "Fossils",
+      "paragraphs": [
+        "The answer about the earliest plant fossils depends on what counts as a plant.",
+        "The earliest known red algae lived about 1.6 billion years ago. Some of their fossils were recently found in India.",
+        "The first land plant fossils are from the Silurian period. By then, fossils of whole plants were preserved.",
+        "Wattieza was a fern-like tree from the Devonian period. It had a trunk with fronds, and it produced spores.",
+        "Coal is the remains of fossilised plants. Coal mine spoil heaps are good places to look for plant fossils."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "photosynthesis",
+      "definition": "The way plants use sunlight, water, and air to make their own food."
+    },
+    {
+      "word": "chlorophyll",
+      "definition": "The green stuff in plants that catches energy from sunlight."
+    },
+    {
+      "word": "transpiration",
+      "definition": "The movement of water up through a plant and out into the air from its leaves."
+    },
+    {
+      "word": "pollination",
+      "definition": "Moving pollen from one flower to another so the plant can make seeds."
+    },
+    {
+      "word": "nutrients",
+      "definition": "Useful things, like minerals, that plants and other living things need to grow."
+    },
+    {
+      "word": "fossils",
+      "definition": "The remains or marks of plants and animals that lived long ago, kept in rock."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "85114143a422a06a-640.webp",
+        "320": "85114143a422a06a-320.webp"
+      },
+      "width": 640,
+      "height": 951,
+      "alt": "A grid of many different plants, including a yellow rose, raspberries, a flowering tree, ferns, mosses, an orchid, a purple aster flower, and blue-grey cones.",
+      "caption": "Plants come in all sorts of shapes, sizes and colours!",
+      "has_person": false,
+      "credit": "Rkitko, CC BY-SA 4.0",
+      "source_file": "File:Diversity of plants (Streptophyta) version 2.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diversity_of_plants_(Streptophyta)_version_2.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "91db44f181f825e7-640.webp",
+        "320": "91db44f181f825e7-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Several bright yellow daffodil flowers with long green leaves growing in a garden.",
+      "caption": "Yellow daffodils and green leaves growing together in the garden!",
+      "has_person": false,
+      "credit": "Kropsoq, CC BY-SA 3.0",
+      "source_file": "File:Narcissus 2005 spring 002.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Narcissus_2005_spring_002.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "cef3fc7294e9d131-640.webp",
+        "320": "cef3fc7294e9d131-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A magnified view of plant cells with many round green chloroplasts sitting inside cell walls that form a honeycomb pattern.",
+      "caption": "Tiny green chloroplasts inside the cells of a moss leaf!",
+      "has_person": false,
+      "credit": "Kristian Peters -- Fabelfroh, CC BY-SA 3.0",
+      "source_file": "File:Plagiomnium affine laminazellen.jpeg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plagiomnium_affine_laminazellen.jpeg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "0e20d6e04ebaf3c7-640.webp",
+        "320": "0e20d6e04ebaf3c7-320.webp"
+      },
+      "width": 640,
+      "height": 960,
+      "alt": "Close-up of a white lily's reproductive parts, with a green stalk, orange dusty stamens, and white petals, numbered 1 to 5 for labels.",
+      "caption": "Look at the lily's special flower parts! Can you find the stigma, style, stamens, filament and petal?",
+      "has_person": false,
+      "credit": "JJ Harrison (https://www.jjharrison.com.au/), CC BY-SA 3.0",
+      "source_file": "File:Lillium Stamens.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lillium_Stamens.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "90d79e191be064b8-640.webp",
+        "320": "90d79e191be064b8-320.webp"
+      },
+      "width": 640,
+      "height": 1008,
+      "alt": "A branching family tree of plants, with labelled groups such as conifers, flowering plants, ferns, mosses and algae, and small pictures of a pine branch, a red poppy, a fern, a moss, a green seaweed and a pink red alga.",
+      "caption": "A family tree of plants, showing how different kinds of plants are related, from tiny algae to flowering plants.",
+      "has_person": false,
+      "credit": "Maulucioni, CC BY-SA 4.0",
+      "source_file": "File:Plant phylogeny.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plant_phylogeny.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Flowers are the reproductive part of flowering plants. Petals are often bright and scented. They attract insects and other helpers.",
+        "why": "after rewrite: sexual=1 (Basic mention of flowers as the reproductive part of plants.)"
+      },
+      {
+        "paragraph": "The stamen is the male part of a flower. It makes pollen, which plants need to make seeds. The ovary is the female part at the bottom, and it makes seeds.",
+        "why": "after rewrite: sexual=1 (Basic plant reproduction described as male and female parts.)"
+      },
+      {
+        "paragraph": "Moving pollen from one flower to another is called pollination. Bees help with this. Pollen sticks to a bee's back legs when it gathers nectar.",
+        "why": "after rewrite: sexual=1 (Basic description of pollination by bees.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Once the food is made, it moves to other parts of the plant, like stems and roots.",
+      "grade": 2.8,
+      "longest_sentence_words": 17,
+      "paragraphs": 21,
+      "words": 418
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Plants are one of six big groups (kingdoms) of living things. They are autotrophic eukaryotes, this means they have complex cells, and make their own food. Usually, they cannot move (not counting growth). Plants need sunlight, soil and water whereas seeds need warmth.",
+          "Plants include familiar types such as trees, herbs, bushes, grasses, vines, ferns, mosses, and green algae. The scientific study of plants, known as botany, has identified about 391,000 extant (living) species of plants.",
+          "Most plants grow in the ground, with stems in the air and roots below the surface. Some float on water. The root part absorbs water and some nutrients the plant needs to live and grow. These climb the stem and reach the leaves. The evaporation of water from pores in the leaves pulls water through the plant. This is called transpiration.",
+          "A plant needs sunlight, carbon dioxide, minerals from the soil and water to make food by photosynthesis. A green substance in plants called chlorophyll traps the energy from the Sun needed to make food. Chlorophyll is mostly found in leaves, inside plastids, which are inside the leaf cells. The leaf can be thought of as a food factory. Leaves of plants vary in shape and size, but they are always the plant organ best suited to capture solar energy. Once the food is made in the leaf, it is transported to the other parts of the plant such as stems and roots.",
+          "The word \"plant\" can also mean the action of putting something in the ground. For example, farmers plant seeds in the field."
+        ]
+      },
+      {
+        "heading": "Types of plants",
+        "paragraphs": [
+          "Chlorophyta; Charophyta."
+        ]
+      },
+      {
+        "heading": "The plant food factory",
+        "paragraphs": [
+          "At least some plant cells contain photosynthetic organelles (plastids) which enable them to make food for themselves. With sunlight, water, and carbon dioxide, the plastids make sugars, the basic molecules needed by the plant. Free oxygen (O2) is produced as a by-product of photosynthesis.",
+          "Later, in the cell cytoplasm, the sugars may be turned into amino acids for proteins, nucleotides for DNA and RNA, and carbohydrates such as starch. This process needs certain minerals: nitrogen, potassium, phosphorus, iron and magnesium."
+        ]
+      },
+      {
+        "heading": "Plant nutrients",
+        "paragraphs": [
+          "Plant nutrition is the study of the chemical elements that are necessary for plant growth.",
+          "N = Nitrogen (Carbohydrates, amino acids & glycolipids); P = Phosphorus (ATP and the energy cycle); K = Potassium (water regulation, opening and closing of stomata in some plant species); Ca = Calcium (transport of other nutrients); Mg = Magnesium (major constituent of chlorophyll, activator to various enzymes); S = Sulfur (some amino acids); Si = Silicon (cell walls).",
+          "Micronutrients (trace elements) include:",
+          "Cl = Chlorine (osmosis and ion balance); Fe = Iron (photosynthesis ans enzyme co-factor); B = Boron (sugar transport and cell division); Mn = Manganese (building chloroplasts); Na = Sodium (various); Zn = Zinc (activator to many enzymes); Cu = Copper (photosynthesis); Ni= Nickel (an enzyme); Mo = Molybdenum (enzyme co-factors)."
+        ]
+      },
+      {
+        "heading": "Roots",
+        "paragraphs": [
+          "The roots of plants perform two main functions. First, they anchor the plant to the ground. Second, they absorb water and various nutrients dissolved in water from the soil. Plants use the water to make food. The water also provides the plant with support. Plants that lack water become very limp and their stems cannot support their leaves. Plants which specialise in desert areas are called xerophytes or phreatophytes, depending on the type of root growth.",
+          "Water is transported from the roots to the rest of the plant through special vessels in the plant. When the water reaches the leaves, some of it evaporates into the air. Many plants need the help of fungi to make their roots work properly. This plant/fungi symbiosis is called mycorrhiza. Rhizobia bacteria in root nodules help some plants get nitrogen."
+        ]
+      },
+      {
+        "heading": "Flowers and pollination",
+        "paragraphs": [
+          "Flowers are the reproductive organ only of flowering plants (Angiosperms). The petals of a flower are often brightly colored and scented to attract insects and other pollinators. The stamen is the male part of the plant. It is composed of the filament (a stalk) that holds the anther, which produces the pollen. Pollen is needed for plants to produce seeds. The carpel is the female part of the flower. The top part of the carpel contains the stigma. The style is the neck of the carpel. The ovary is the swollen area at the bottom of the carpel. The ovary produces the seeds. The sepal is a leaf that protects a flower as a bud.",
+          "How pollen moves from one flower to another flower is called pollination. This transfer can happen in different ways. Insects such as bees are attracted to bright, scented flowers. When bees go into the flower to gather nectar, the spiky pollen sticks to their back legs. The sticky stigma on another flower catches the pollen when the bee lands or flies nearby it.",
+          "Some flowers use the wind to carry pollen. Their dangling stamens produce lots of pollen that is light enough to be carried by the wind. Their flowers are usually small and not highly coloured. The stigmas of these flowers are feathery and hang outside the flower to catch the pollen as it falls."
+        ]
+      },
+      {
+        "heading": "Seed travelers",
+        "paragraphs": [
+          "A plant produces many spores or seeds. Lower plants such as moss and ferns produce spores. The seed plants are the Gymnosperms and Angiosperms. If all the seeds fell to the ground beside the plant, the area might become overcrowded. There might not be enough water and minerals for all the seeds. Seeds usually have some way to get to new places. Some seeds can be dispersed by the wind or by water. Seeds inside juicy fruits are dispersed after being eaten. Sometimes, seeds stick to animals and are dispersed that way."
+        ]
+      },
+      {
+        "heading": "Fossils",
+        "paragraphs": [
+          "The question of the earliest plant fossils depends on what is meant by the word \"plant\".",
+          "If by plants we include all types of algae, then the earliest known red algae lived 1.6 billion years ago. Fossils of them were recently found in India.; Acritarchs (a group of organic-walled microfossils) may be reproductive cysts of green algae. If so, they are present in the Neoproterozoic era, 1000 mya.; Otherwise, there is a large increase in planktonic algae around 540 mya in the Cambrian period.; If by plants we mean land plants, the first fossils are in the Silurian..",
+          "By the Silurian, fossils of whole plants are preserved, including the lycophyte Baragwanathia. From the Devonian, detailed fossils of rhyniophytes have been found. Early fossils of these ancient plants show the individual cells within the plant tissue. The Devonian period also saw the evolution of the first tree in the fossil record, Wattieza. This fern-like tree had a trunk with fronds, and produced spores.",
+          "The coal measures are a major source of Palaeozoic plant fossils, with many groups of plants in existence at this time. The spoil heaps of coal mines are the best places to collect; coal itself is the remains of fossilised plants, though structural detail of the plant fossils is rarely visible in coal. In the Fossil Forest at Victoria Park in Glasgow the stumps of Lepidodendron trees are found in their original growth positions."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T13:44:08+00:00",
+    "notes": ""
+  }
+}

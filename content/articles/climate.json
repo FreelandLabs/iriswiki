@@ -1,0 +1,187 @@
+{
+  "slug": "climate",
+  "title": "Climate",
+  "aliases": [
+    "Climate"
+  ],
+  "packs": [
+    "weather"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Climate",
+    "revision": 10901873,
+    "url": "https://simple.wikipedia.org/wiki/Climate",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Climate&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:48:54+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Climate is the usual conditions of a place over a long time. It is the average condition for about thirty years.",
+  "sections": [
+    {
+      "heading": "What Is Climate?",
+      "paragraphs": [
+        "Climate means the usual conditions of temperature, humidity, air pressure, wind, and rainfall in an area. These conditions last for a long time.",
+        "Climate and [[Weather|weather]] are different. Weather is the day to day conditions in the air."
+      ]
+    },
+    {
+      "heading": "Types of Climate",
+      "paragraphs": [
+        "There are five main types of climate. They are tropical, desert or dry, temperate, polar, and Mediterranean."
+      ]
+    },
+    {
+      "heading": "Examples of Climates",
+      "paragraphs": [
+        "A [[Polar climate|polar climate]] is also called boreal climate. It has long, very cold winters and short summers. It is found near the north and south poles.",
+        "A [[Temperate zone|temperate climate]] has four [[Season|seasons]]. Most [[Europe|European]] countries have a temperate climate.",
+        "[[Desert climate|Deserts]] are very dry. They have only one or two seasons. [[Saudi Arabia|Saudi Arabia]] and many [[Africa|African]] countries are examples.",
+        "[[Tropical climate|Tropical climates]] are warm. They have only two seasons, wet and dry. The [[Amazon Rainforest|Amazon Rainforest]] in [[Brazil|Brazil]] is an example.",
+        "A [[Mediterranean climate|Mediterranean climate]] is hot and dry in summer. It is cool and wet in winter. [[Spain|Spain]] is an example."
+      ]
+    },
+    {
+      "heading": "How Climates Are Studied",
+      "paragraphs": [
+        "The [[Latitude|latitude]], ground, and [[Elevation|height]] of a place can change its climate. Nearby oceans or large bodies of water also matter.",
+        "Climates are most often sorted by [[Temperature|temperature]] and [[Precipitation|precipitation]]. The most used system is the [[Köppen climate classification|Köppen climate classification]]. Wladimir Köppen first made it.",
+        "The Thornthwaite system was used from 1948. It also uses [[Evapotranspiration|evapotranspiration]]. This helps scientists study [[Biodiversity|kinds of animal species]] and what could happen when climates change.",
+        "The Bergeron and [[Spatial Synoptic Classification system|Spatial Synoptic Classification systems]] focus on where the [[Air mass|air masses]] that shape climates come from."
+      ]
+    },
+    {
+      "heading": "Climate Change",
+      "paragraphs": [
+        "[[Climate change|Climates can change]] after a long time. Today, [[Global warming|people are making the world warmer]] in many places, but not in all.",
+        "In December 2023, Beijing had its coldest December on record. North Korea and Japan were also unusually cold."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "humidity",
+      "definition": "How much water is in the air."
+    },
+    {
+      "word": "precipitation",
+      "definition": "Rain, snow, or other water that falls from the sky."
+    },
+    {
+      "word": "evapotranspiration",
+      "definition": "Water that goes into the air from plants and soil."
+    },
+    {
+      "word": "latitude",
+      "definition": "How far north or south a place is from the equator."
+    },
+    {
+      "word": "air masses",
+      "definition": "Large amounts of air that have similar temperature and wetness."
+    },
+    {
+      "word": "boreal",
+      "definition": "Describing cold northern lands with long, cold winters."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "022dd1cffde4c606-640.webp",
+        "320": "022dd1cffde4c606-320.webp"
+      },
+      "width": 640,
+      "height": 414,
+      "alt": "A world map with colored regions showing different climate types, with a legend listing tropical, dry, moderate, continental, and polar climates.",
+      "caption": "This map shows the different climate zones around the world, each marked with its own color.",
+      "has_person": false,
+      "credit": "Original uploader was Waitak at en.wikipedia Later version(s) were uploaded by Splette at en.wikipedia., CC BY-SA 3.0",
+      "source_file": "File:ClimateMap World.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ClimateMap_World.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "1ca873c9592be545-640.webp",
+        "320": "1ca873c9592be545-320.webp"
+      },
+      "width": 640,
+      "height": 320,
+      "alt": "A colourful world map where each region is shaded in a different colour to show its climate type, with deserts in red and cold northern areas in teal and purple.",
+      "caption": "This colourful map shows the different climates around the world!",
+      "has_person": false,
+      "credit": "Monthly temperature and precipitation gridded data are sourced from: Beck, H.E., McVicar, T.R., Vergopolan, N., Alexis, B., Lutsko, N.J., Dufour, A., Zeng, Z., Jian, X., van Dijk, A.I.J.M., Miralles, D.G., CC BY 4.0",
+      "source_file": "File:Koppen classification world map 1991-2020 -3C borderless.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koppen_classification_world_map_1991-2020_-3C_borderless.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Climate is the usual weather of a place over a long time.",
+        "problem": "The source explicitly says climate and weather are different. Calling climate the \"usual weather\" blurs that distinction. The source defines climate as the usual condition of meteorological patterns over a long time.",
+        "fix": "Climate is the usual conditions of a place over a long time."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "The Bergeron and Spatial Synoptic Classification systems focus on where the air masses that shape climates come from.",
+      "grade": 4.3,
+      "longest_sentence_words": 18,
+      "paragraphs": 14,
+      "words": 280
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Climate means the usual condition of the temperature, humidity, atmospheric pressure, wind, rainfall, and other meteorological patterns in an area of the Earth's surface for a long time. In simple terms, climate is the average condition for about thirty years. Climate and weather are different: weather is the day to day conditions in the atmosphere.",
+          "The types of climates are: Tropical, Desert/dry, Temperate, Polar, Mediterranean.",
+          "Polar climate (also called boreal climate), has long, usually very cold winters, and short summers. For example, near the north and south poles.; Temperate climates have four seasons. Some of the countries which have a temperate climate are: most of the European countries.; Deserts are very dry. They just have one or two seasons such as: Saudi Arabia and many African countries.; Tropical climates have warm temperature and only two seasons; wet and dry. An example of a place with a tropical climate is the Amazon Rainforest in Brazil.; The Mediterranean climate is usually hot and dry in summer, and is cool and wet in winter. An example of a country with a Mediterranean climate is Spain..",
+          "The latitude, ground, and height can change the climate of a location. It is also important to note if oceans or other large bodies of water are nearby. Climates are most commonly classified by temperature and precipitation. The most commonly used classification was the Köppen climate classification, first made by Wladimir Köppen. The Thornthwaite system, which was used from 1948, not only uses temperature and precipitation information, but evapotranspiration too. This makes it useful for studying how many different kinds of animal species there are, and about the things that could happen when climates change. The Bergeron and Spatial Synoptic Classification systems focus more on where the air masses which help make climates come from.",
+          "Climates can change after a long time. Nowadays people are making the world warmer in many places, but not in all: 12/2023 \"Beijing shivers through coldest December on record\" (BBC). North Korea and Japan are also unusually cold, Decenber 2023."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "random sample of auto-approved articles"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

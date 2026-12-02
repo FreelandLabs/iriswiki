@@ -1,0 +1,225 @@
+{
+  "slug": "rain",
+  "title": "Rain",
+  "aliases": [
+    "Rain"
+  ],
+  "packs": [
+    "weather"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Rain",
+    "revision": 10633726,
+    "url": "https://simple.wikipedia.org/wiki/Rain",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Rain&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:54:09+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Rain is a kind of precipitation. It is water that falls from clouds in the sky.",
+  "sections": [
+    {
+      "heading": "What Rain Is",
+      "paragraphs": [
+        "Rain is a kind of [[Precipitation|precipitation]]. Precipitation is any water that falls from clouds in the sky.",
+        "Other kinds are [[Hail|hail]], [[Sleet|sleet]] and [[Snow|snow]]. Rain is measured by a [[Rain gauge|rain gauge]]."
+      ]
+    },
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Rain is part of the [[Water cycle|water cycle]]. Some places get rain often. This makes [[Rainforest|rainforests]].",
+        "Some places have little rain. This makes [[Desert|deserts]]."
+      ]
+    },
+    {
+      "heading": "Convectional Rain",
+      "paragraphs": [
+        "The [[Sun|Sun]] heats the Earth's surface. The ground then heats the air above it. [[Convection|Convection]] makes the air rise and cool.",
+        "When the air cools to the [[Dew point|dew point]], clouds form. Then rain follows. This usually happens on flat land.",
+        "This kind of rain often causes summer showers and [[Thunderstorm|thunderstorms]]."
+      ]
+    },
+    {
+      "heading": "Relief Rain",
+      "paragraphs": [
+        "Relief rain usually happens in coastal areas. A line of [[Hill|hills]] runs along the [[Coast|coast]].",
+        "Wet [[Onshore wind|onshore wind]] blows in from the sea. It meets a [[Mountain|mountain]], a [[Hill|hill]] or another [[Barrier|barrier]]. The wind is forced to rise along the [[Slope|slope]] and cools.",
+        "When the air reaches its dew point, water vapour condenses to form clouds. When clouds cannot hold the water, rain falls on the [[Windward slope|windward slope]].",
+        "On the [[Leeward slope|leeward slope]], air sinks. It is warmed and dried by [[Compression|compression]]. So this side is known as a [[Rain shadow|rain shadow]].",
+        "Places that get a lot of rain have relief rainfall."
+      ]
+    },
+    {
+      "heading": "Frontal Rain",
+      "paragraphs": [
+        "Frontal rain is also known as cyclonic rain. It happens when cooler air and warmer, humid air meet at a [[Weather front|weather front]].",
+        "The less dense warm air rises and condenses, forming clouds. These clouds grow and eventually make rain.",
+        "In parts of the northern [[Temperate zone|temperate zone]], the cold air front tends to come from the northwest. The warm air front tends to come from the southwest."
+      ]
+    },
+    {
+      "heading": "Collection",
+      "paragraphs": [
+        "Rain is often collected in a [[Rainwater tank|rainwater tank]]. People use it for watering [[Plant|plants]], [[Cleaning|cleaning]] the house, [[Shower|bathing]], or drinking.",
+        "It is not always safe to drink rainwater. It can have [[Bacteria|bacteria]], [[Parasitism|parasites]], viruses, and [[Chemical substance|chemicals]] that could make people sick."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "precipitation",
+      "definition": "Any kind of water that falls from clouds, like rain, hail, sleet or snow."
+    },
+    {
+      "word": "convection",
+      "definition": "When warm air rises and cooler air sinks, moving heat around."
+    },
+    {
+      "word": "dew point",
+      "definition": "The temperature where air has held as much water as it can, so clouds start to form."
+    },
+    {
+      "word": "condenses",
+      "definition": "Changes from a gas into tiny drops of water, like when clouds form."
+    },
+    {
+      "word": "rainforest",
+      "definition": "A forest where it rains often and many plants and animals live."
+    },
+    {
+      "word": "bacteria",
+      "definition": "Tiny living things, too small to see, that can sometimes make people sick."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "c8f34689877efdb4-640.webp",
+        "320": "c8f34689877efdb4-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Heavy rain falls through a leafy green tree, with trees, a house and a wet road blurred in the grey background.",
+      "caption": "Rain falling on the trees during a heavy shower.",
+      "has_person": false,
+      "credit": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com], CC BY 3.0",
+      "source_file": "File:22 Regen ubt.jpeg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:22_Regen_ubt.jpeg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "6effeecaa9aa7872-640.webp",
+        "320": "6effeecaa9aa7872-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Dark storm clouds drop rain over green mountains, with a small town and grassy fields in the valley below.",
+      "caption": "Rain clouds gathering over the mountains and valley on a rainy day.",
+      "has_person": false,
+      "credit": "Cassini83, Public domain",
+      "source_file": "File:Selo Kostenets rain.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Selo_Kostenets_rain.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 2,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "A rainstorm is a sudden heavy fall of rain. It may cause flash floods in valleys. Heavy rain for a long time may make floods that destroy houses and cause drowning. Also, landslides may happen.",
+        "why": "scary=2 (Floods destroying houses, drowning, and landslides are described as dangerous and frightening events.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "In parts of the northern temperate zone, the cold air front tends to come from the northwest.",
+      "grade": 2.6,
+      "longest_sentence_words": 17,
+      "paragraphs": 17,
+      "words": 311
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Rain is a kind of precipitation. Precipitation is any kind of water that falls from clouds in the sky, like rain, hail, sleet and snow. It is measured by a rain gauge."
+        ]
+      },
+      {
+        "heading": "Overview",
+        "paragraphs": [
+          "Rain is part of the water cycle. Clouds will often absorb smoke to create rain, commonly referred to as \"nature's laundry\" due to this process. Some places have frequent rain. This makes rainforests. Some have little rain. This makes deserts."
+        ]
+      },
+      {
+        "heading": "Rainstorm",
+        "paragraphs": [
+          "A rainstorm is a sudden heavy fall of rain. It may cause flash floods in valleys. Heavy rain for a long time may make floods that destroy houses and cause drowning. Also, landslides may happen."
+        ]
+      },
+      {
+        "heading": "Convectional rain",
+        "paragraphs": [
+          "When the Sun heats the Earth's surface, the ground heats the air above it. Convection makes the air rise and cool. When it cools to the dew point, clouds form and rain follows. This usually occurs on flat land. This type of rainfall often causes summer showers and thunderstorms."
+        ]
+      },
+      {
+        "heading": "Relief rain",
+        "paragraphs": [
+          "Relief rain typically occurs along coastal areas where a line of hills runs along the coast. Wet onshore wind from the sea meets a mountain, hill or any other sort of barrier, it is forced to rise along the slope and cools. When the air temperature falls to its dew point, water vapour condenses to form clouds. When the clouds can no longer hold the water droplets, relief rain begins to fall on the windward slope of the mountain. On the leeward slope, air sinks, it is warmed and further dried by compression. Therefore, the leeward slope is known as rain shadow. Moist winds blow in from the sea and are forced to rise over the land. The air cools and the water vapour condenses, forming raindrops. Places that reactive a lot of rain in the world are places that have relief rainfall."
+        ]
+      },
+      {
+        "heading": "Frontal rain",
+        "paragraphs": [
+          "Frontal rain, also known as cyclonic rain, happens when cooler air and warmer, humid air meet in a weather front. The less dense warm air rises and condenses forming clouds. These clouds grow and eventually create rain. In some places on the northern temperate zone the cold air front tends to come from the north west and the warm air front comes from the south west."
+        ]
+      },
+      {
+        "heading": "Collection",
+        "paragraphs": [
+          "Rain is often collected in a rainwater tank, which is used for watering plants, cleaning the house, bathing, or drinking. It is not always safe to drink rainwater. It can have bacteria, parasites, viruses, and chemicals that could make people sick."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T13:54:38+00:00",
+    "notes": ""
+  }
+}

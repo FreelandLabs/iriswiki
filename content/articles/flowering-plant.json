@@ -1,0 +1,38 @@
+{
+  "slug": "flowering-plant",
+  "title": "Flowering plant",
+  "aliases": [
+    "Flowering plant"
+  ],
+  "packs": [
+    "plants"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Flowering plant",
+    "revision": 10939817,
+    "url": "https://simple.wikipedia.org/wiki/Flowering_plant",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Flowering_plant&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:50:13+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "",
+  "sections": [],
+  "glossary": [],
+  "images": [],
+  "checks": {
+    "gate": "exclude",
+    "gate_reason": "category 'plant sexuality' matches excluded 'sexuality'"
+  },
+  "review": {
+    "decision": "excluded",
+    "reasons": [
+      "category 'plant sexuality' matches excluded 'sexuality'"
+    ],
+    "by": "pipeline",
+    "at": "2026-12-02T13:50:13+00:00",
+    "notes": ""
+  }
+}
