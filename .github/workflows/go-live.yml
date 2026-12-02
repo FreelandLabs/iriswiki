@@ -53,14 +53,27 @@ jobs:
       - name: Save and deploy
         env:
           GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          MERGED: ${{ github.event.pull_request.merge_commit_sha }}
         run: |
-          if git diff --quiet -- pipeline/packs content/articles; then echo "Nothing to save."; exit 0; fi
-          git config user.name "kidznook-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pipeline/packs content/articles
-          live=$(grep -o '^[a-z0-9-]*: published' published.txt | cut -d: -f1 | paste -sd, -)
-          git commit -m "Apply review checklist${live:+; go live: $live}"
-          git pull --rebase origin main
-          git push origin HEAD:main
-          # Pushes made by this workflow don't start other workflows, so start the site deploy directly.
-          gh workflow run publish.yml --ref main
+          saved=false
+          if git diff --quiet -- pipeline/packs content/articles; then
+            echo "Nothing to save."
+          else
+            git config user.name "kidznook-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add pipeline/packs content/articles
+            live=$(grep -o '^[a-z0-9-]*: published' published.txt | cut -d: -f1 | paste -sd, -)
+            git commit -m "Apply review checklist${live:+; go live: $live}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            saved=true
+          fi
+          # "Test and publish the site" skips the push a merged pull request makes, and pushes made by this
+          # workflow don't start other workflows, so start the one site deploy here.
+          if [ "$saved" = true ] || git diff --name-only "$BASE" "$MERGED" \
+               | grep -qE '^(content/articles|pipeline/packs|site)/|^\.github/workflows/publish\.yml$'; then
+            gh workflow run publish.yml --ref main
+          else
+            echo "Nothing that changes the site; no deploy needed."
+          fi
