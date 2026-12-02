@@ -287,12 +287,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "calibration: fewer than 3 packs published, so every article is reviewed"
     ],
-    "by": "",
-    "at": "",
-    "notes": ""
+    "by": "merged by saranicole",
+    "at": "2026-12-02T03:33:44+00:00",
+    "notes": "approved from the pull request checklist"
   }
 }

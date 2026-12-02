@@ -4,7 +4,8 @@
 pack: beethoven-and-piano
 title: "Beethoven and the piano"
 tier: age8
-status: in-review            # draft -> in-review -> published
+status: published            # draft -> in-review -> published
+published_on: "2026-12-02"
 iris_pose: reading
 articles:
   - "Ludwig van Beethoven"
