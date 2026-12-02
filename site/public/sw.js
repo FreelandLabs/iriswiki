@@ -1,5 +1,5 @@
 // KidzNook service worker: pages you open keep working offline. No data leaves the device.
-const VERSION = 'kidznook-v1';
+const VERSION = 'kidznook-v2'; // bumping this clears every device's old cache
 const SHELL = ['/', '/offline/', '/manifest.webmanifest', '/icons/icon-192.png'];
 
 self.addEventListener('install', (event) => {
@@ -35,17 +35,20 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Scripts, styles, fonts, search index and images: cache first.
+  // Pictures come from img.kidznook.org, and the browser hides whether those responses worked
+  // ("opaque"). A failed one cached once would show as a missing picture forever, so a cached
+  // opaque response is always refreshed in the background and fixes itself on the next view.
+  const save = (res) => {
+    if (res.ok || res.type === 'opaque') {
+      const copy = res.clone();
+      caches.open(VERSION).then((c) => c.put(req, copy));
+    }
+    return res;
+  };
   event.respondWith(
-    caches.match(req).then(
-      (hit) =>
-        hit ||
-        fetch(req).then((res) => {
-          if (res.ok || res.type === 'opaque') {
-            const copy = res.clone();
-            caches.open(VERSION).then((c) => c.put(req, copy));
-          }
-          return res;
-        }),
-    ),
+    caches.match(req).then((hit) => {
+      if (hit && hit.type === 'opaque') event.waitUntil(fetch(req).then(save).catch(() => {}));
+      return hit || fetch(req).then(save);
+    }),
   );
 });
