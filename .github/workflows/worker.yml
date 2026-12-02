@@ -21,6 +21,17 @@ jobs:
           if grep -q REPLACE_WITH_KV_NAMESPACE_ID worker/wrangler.toml; then
             echo "::notice::Set the KV namespace id in worker/wrangler.toml first."; echo "go=false" >> "$GITHUB_OUTPUT"
           else echo "go=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v4
+        if: steps.ready.outputs.go == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: worker/package-lock.json
+      # Install the project's own Wrangler so the action uses it instead of its old default (3.x).
+      - name: Install Wrangler
+        if: steps.ready.outputs.go == 'true'
+        working-directory: worker
+        run: npm ci
       - uses: cloudflare/wrangler-action@v3
         if: steps.ready.outputs.go == 'true'
         with:
