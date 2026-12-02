@@ -5,7 +5,8 @@
 pack: plants
 title: "Plants"
 tier: age8
-status: in-review            # draft -> in-review -> published
+status: published            # draft -> in-review -> published
+published_on: "2026-12-02"
 iris_pose: curious
 articles:
   - "Plant"
