@@ -154,8 +154,10 @@ def readability(rewrite_out: dict) -> dict:
     paras = [strip_links(p) for s in rewrite_out["sections"] for p in s["paragraphs"]]
     text = " ".join(paras)
     sentences = [x for x in re.split(r"(?<=[.!?])\s+", text) if x.strip()]
-    longest = max((len(x.split()) for x in sentences), default=0)
+    longest_text = max(sentences, key=lambda x: len(x.split()), default="")
+    longest = len(longest_text.split())
     return {
+        "longest_sentence": longest_text,
         "grade": round(fk_grade(text, _glossary_words(rewrite_out)), 1) if text else 0.0,
         "longest_sentence_words": longest,
         "paragraphs": len(paras),
