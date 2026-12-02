@@ -1,5 +1,5 @@
 // KidzNook service worker: pages you open keep working offline. No data leaves the device.
-const VERSION = 'kidznook-v2'; // bumping this clears every device's old cache
+const VERSION = 'kidznook-v3'; // bumping this clears every device's old cache
 const SHELL = ['/', '/offline/', '/manifest.webmanifest', '/icons/icon-192.png'];
 
 self.addEventListener('install', (event) => {
@@ -18,6 +18,10 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // Pictures on img.kidznook.org: leave them to the browser. This worker's security policy
+  // (connect-src 'self') forbids it from fetching other sites, and the browser's own cache keeps
+  // them anyway: they're sent as cacheable for a year.
+  if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith('/api/')) return; // reports and hidden list: always live
 
   if (req.mode === 'navigate') {
@@ -34,21 +38,18 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Scripts, styles, fonts, search index and images: cache first.
-  // Pictures come from img.kidznook.org, and the browser hides whether those responses worked
-  // ("opaque"). A failed one cached once would show as a missing picture forever, so a cached
-  // opaque response is always refreshed in the background and fixes itself on the next view.
-  const save = (res) => {
-    if (res.ok || res.type === 'opaque') {
-      const copy = res.clone();
-      caches.open(VERSION).then((c) => c.put(req, copy));
-    }
-    return res;
-  };
+  // Scripts, styles, fonts, icons and the search index (all on this site): cache first.
   event.respondWith(
-    caches.match(req).then((hit) => {
-      if (hit && hit.type === 'opaque') event.waitUntil(fetch(req).then(save).catch(() => {}));
-      return hit || fetch(req).then(save);
-    }),
+    caches.match(req).then(
+      (hit) =>
+        hit ||
+        fetch(req).then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(VERSION).then((c) => c.put(req, copy));
+          }
+          return res;
+        }),
+    ),
   );
 });
