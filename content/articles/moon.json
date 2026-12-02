@@ -50,7 +50,7 @@
     {
       "heading": "Water and phases",
       "paragraphs": [
-        "In 2009, India's first lunar mission, [[Chandrayaan-1|Chandrayaan-1]], found a lot of water on the Moon. The water is not liquid. It is in forms called hydrates and hydroxides.",
+        "In 2009, India's first lunar mission, [[Chandrayaan-1|Chandrayaan-1]], found a lot of water on the Moon. The water is not liquid. Its forms on the Moon are called hydrates and hydroxides.",
         "Liquid water cannot last on the Moon. Sunlight quickly breaks down its molecules. Still, data from Chandrayaan-1 suggests liquid surface water may have once existed there.",
         "Half of the Moon is always lit up by the [[Sun|Sun]]. The Moon does not make its own light. As it [[Orbit|orbits]] Earth, we see different amounts of the lit side.",
         "These changing shapes are called [[Phases of the Moon|phases of the Moon]]. A full cycle takes about a month: 29 days, 12 hours, and 44 minutes.",
@@ -61,8 +61,8 @@
       "heading": "Visiting the Moon",
       "paragraphs": [
         "The Moon always shows the same side to Earth. [[Astronomer|Astronomers]] call this [[Tidal locking|tidal locking]]. The far side is still lit by the Sun. We just never see it lit.",
-        "Before people landed, the United States and the USSR sent [[Satellite (artificial)|robots]] to the Moon. Some orbited it, and others landed. They were the first made objects to touch the Moon.",
-        "On July 21, 1969, humans landed on the Moon. [[Neil Armstrong|Neil Armstrong]] and [[Buzz Aldrin|Buzz Aldrin]] landed the lunar ship Eagle. Armstrong was the first human to touch the Moon.",
+        "Before people landed, the United States and the USSR sent [[Satellite (artificial)|robots]] to the Moon. Some orbited it, and others landed. They were the first objects made by people to touch the Moon.",
+        "On July 21, 1969, humans landed on the Moon. [[Neil Armstrong|Neil Armstrong]] and [[Buzz Aldrin|Buzz Aldrin]] landed the lunar ship Eagle. Armstrong was the first human on the Moon.",
         "He said, \"That's one small step for a man, one giant leap for mankind.\" Footprints left there could last for millions of years, because there is no wind or rain.",
         "Ten more astronauts landed on the Moon between 1969 and 1972. All were part of the [[Apollo program|Apollo program]]. The last ship to land was [[Apollo 17|Apollo 17]]. [[Eugene Cernan|Eugene Cernan]] was the last person to touch its surface."
       ]
@@ -314,13 +314,13 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "calibration: fewer than 3 packs published, so every article is reviewed",
       "a sentence has 30 words"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T03:30:41+00:00",
     "notes": ""
   }
 }
