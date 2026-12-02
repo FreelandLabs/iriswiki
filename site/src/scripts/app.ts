@@ -30,38 +30,121 @@ document.querySelectorAll<HTMLButtonElement>('[data-action="size"]').forEach((bt
 );
 
 // ---- Read aloud (on-device speech, nothing sent to a server) ----------------------------
+// Uses the best English voice the device has (Premium/Enhanced/Natural ones sound far less robotic),
+// or the one a grown-up picked on the Grown-ups page. Reads one paragraph at a time for natural pauses.
+const VOICE_KEY = 'kn-voice';
+function englishVoices(): SpeechSynthesisVoice[] {
+  if (!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter((v) => /^en([-_]|$)/i.test(v.lang));
+}
+function voiceScore(v: SpeechSynthesisVoice): number {
+  const n = v.name;
+  let s = 0;
+  if (/premium/i.test(n)) s += 60;
+  if (/enhanced/i.test(n)) s += 50;
+  if (/natural|neural/i.test(n)) s += 45;
+  if (/^google/i.test(n)) s += 25;
+  if (/\b(ava|samantha|allison|susan|zoe|evan|nathan|joelle|noelle|serena|kate|karen|moira|tessa|aria|jenny)\b/i.test(n)) s += 10;
+  if (/novelty|whisper|bad news|good news|bells|boing|bubbles|cellos|jester|organ|superstar|trinoids|zarvox|albert|fred|junior|ralph|wobble|grandma|grandpa|rocko|shelley|flo|eddy|reed|sandy/i.test(n)) s -= 100;
+  if (/en[-_]us/i.test(v.lang)) s += 5;
+  if (v.localService) s += 3;
+  return s;
+}
+function chooseVoice(): SpeechSynthesisVoice | null {
+  const voices = englishVoices();
+  const saved = store.get(VOICE_KEY);
+  return voices.find((v) => v.name === saved) || [...voices].sort((a, b) => voiceScore(b) - voiceScore(a))[0] || null;
+}
+function speakParts(parts: string[], onDone: () => void) {
+  const synth = window.speechSynthesis;
+  const voice = chooseVoice();
+  parts.forEach((text, i) => {
+    const u = new SpeechSynthesisUtterance(text);
+    if (voice) { u.voice = voice; u.lang = voice.lang; }
+    u.rate = 0.92;
+    u.pitch = 1.08;
+    if (i === parts.length - 1) u.onend = onDone;
+    synth.speak(u);
+  });
+}
+if ('speechSynthesis' in window) speechSynthesis.getVoices(); // starts loading the voice list early
+
 document.querySelectorAll<HTMLButtonElement>('[data-action="read"]').forEach((btn) => {
   if (!('speechSynthesis' in window)) {
     btn.hidden = true;
     return;
   }
+  const reset = () => (btn.textContent = 'Read to me');
   btn.addEventListener('click', () => {
     const synth = window.speechSynthesis;
-    if (synth.speaking) {
+    if (synth.speaking || synth.pending) {
       synth.cancel();
-      btn.textContent = 'Read to me';
+      reset();
       return;
     }
     const target = document.querySelector<HTMLElement>(btn.dataset.target || '[data-readable]');
     if (!target) return;
-    const text = Array.from(target.querySelectorAll('h1, h2, p')).map((n) => n.textContent?.trim()).filter(Boolean).join('. ');
-    const utter = new SpeechSynthesisUtterance(text);
-    utter.rate = 0.9;
-    utter.onend = () => (btn.textContent = 'Read to me');
+    const parts = Array.from(target.querySelectorAll('h1, h2, p, figcaption'))
+      .filter((n) => !n.closest('[data-pagefind-ignore]') || n.tagName === 'FIGCAPTION')
+      .map((n) => n.textContent?.replace(/\s+/g, ' ').trim())
+      .filter((t): t is string => !!t);
+    if (!parts.length) return;
     btn.textContent = 'Stop reading';
-    synth.speak(utter);
+    speakParts(parts, reset);
+  });
+});
+window.addEventListener('pagehide', () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); });
+
+// Grown-ups page: choose and try the reading voice. Saved on this device only.
+document.querySelectorAll<HTMLSelectElement>('select[data-voice-picker]').forEach((select) => {
+  const box = select.closest<HTMLElement>('[data-voice-box]');
+  if (!('speechSynthesis' in window)) {
+    if (box) box.hidden = true;
+    return;
+  }
+  const fill = () => {
+    const voices = englishVoices().sort((a, b) => voiceScore(b) - voiceScore(a) || a.name.localeCompare(b.name));
+    if (!voices.length) return;
+    const current = chooseVoice()?.name;
+    select.replaceChildren(
+      ...voices.map((v) => {
+        const o = document.createElement('option');
+        o.value = v.name;
+        o.textContent = `${v.name} (${v.lang})${voiceScore(v) >= 40 ? ' – best quality' : ''}`;
+        o.selected = v.name === current;
+        return o;
+      }),
+    );
+  };
+  fill();
+  speechSynthesis.addEventListener('voiceschanged', fill);
+  select.addEventListener('change', () => store.set(VOICE_KEY, select.value));
+  box?.querySelector<HTMLButtonElement>('[data-voice-try]')?.addEventListener('click', () => {
+    speechSynthesis.cancel();
+    speakParts(["Hi! I'm Jasper. Jerboas hop on their long back legs, like tiny kangaroos."], () => {});
   });
 });
 
-// ---- Jasper hops when you point at him (hover) or tap him (iPad, phones) --------------------------
+// ---- Jasper plays when you point at him (mouse) or tap him (iPad, phones): a random move each time ----
+const MOVES = ['hop', 'double', 'twirl', 'ears', 'side', 'hello', 'stretch'];
 document.querySelectorAll<SVGElement>('.jasper-play').forEach((el) => {
-  el.addEventListener('click', () => {
-    el.classList.remove('is-playing');
-    void el.getBoundingClientRect(); // restart the animation on every tap
-    el.classList.add('is-playing');
-  });
+  let last = '';
+  let playing = '';
+  const play = () => {
+    if (playing) el.classList.remove(`move-${playing}`);
+    const choices = MOVES.filter((m) => m !== last);
+    const move = choices[Math.floor(Math.random() * choices.length)];
+    void el.getBoundingClientRect(); // lets the same element start a new animation straight away
+    el.classList.add(`move-${move}`);
+    el.dataset.move = move;
+    last = playing = move;
+  };
+  el.addEventListener('mouseenter', () => { if (!playing) play(); });
+  el.addEventListener('click', play);
   el.addEventListener('animationend', (e) => {
-    if ((e as AnimationEvent).animationName === 'jasper-hop') el.classList.remove('is-playing');
+    if (e.target !== el || !playing) return;
+    el.classList.remove(`move-${playing}`);
+    playing = '';
   });
 });
 
@@ -104,8 +187,12 @@ document.querySelectorAll<HTMLButtonElement>('[data-random]').forEach((btn) => {
     btn.hidden = true;
     return;
   }
-  btn.addEventListener('click', () => {
-    const f = facts[Math.floor(Math.random() * facts.length)];
+  let shown = -1;
+  const show = () => {
+    let i = Math.floor(Math.random() * facts.length);
+    if (facts.length > 1 && i === shown) i = (i + 1) % facts.length; // never the same fact twice in a row
+    shown = i;
+    const f = facts[i];
     out.replaceChildren();
     const p = document.createElement('p');
     p.textContent = f.s + ' ';
@@ -114,7 +201,11 @@ document.querySelectorAll<HTMLButtonElement>('[data-random]').forEach((btn) => {
     a.textContent = `Read about ${f.t}`;
     p.appendChild(a);
     out.appendChild(p);
-  });
+  };
+  out.removeAttribute('aria-live'); // don't announce the first fact on page load
+  show();
+  out.setAttribute('aria-live', 'polite');
+  btn.addEventListener('click', show);
 });
 
 // ---- Report a page ---------------------------------------------------------------------------

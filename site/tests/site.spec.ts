@@ -155,3 +155,19 @@ test('reading an article counts one anonymous view', async ({ page }) => {
   expect(views.length).toBe(1);
 });
 
+
+test('home shows a real fact straight away, and Jasper picks a new move each time', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('#fact a')).toHaveAttribute('href', /^\/a\//);
+  const jasper = page.locator('svg.jasper-play');
+  const moves = new Set<string>();
+  let last = '';
+  for (let i = 0; i < 6; i++) {
+    await jasper.click();
+    const move = (await jasper.getAttribute('data-move'))!;
+    expect(move).not.toBe(last);
+    last = move;
+    moves.add(move);
+  }
+  expect(moves.size).toBeGreaterThan(1);
+});

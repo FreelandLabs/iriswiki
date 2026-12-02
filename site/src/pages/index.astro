@@ -7,6 +7,8 @@ const packs = livePacks();
 const facts = liveArticles()
   .filter((a) => a.summary)
   .map((a) => ({ t: a.title, s: a.summary, u: `/a/${a.slug}/` }));
+// A fact is shown straight away (picked when the site is built); the page then swaps in a random one.
+const firstFact = facts.length ? facts[Math.floor(Math.random() * facts.length)] : null;
 ---
 <Base title="KidzNook" sidebar>
   <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" />
@@ -42,8 +44,10 @@ const facts = liveArticles()
         ))}
       </ul>
       <h2>Did you know?</h2>
-      <div id="fact" aria-live="polite"><p>Tap the button for a surprise fact.</p></div>
-      <button type="button" class="primary" data-random="#fact" data-facts={JSON.stringify(facts)}>Surprise me</button>
+      <div id="fact" aria-live="polite">
+        {firstFact && <p>{firstFact.s} <a href={firstFact.u}>Read about {firstFact.t}</a></p>}
+      </div>
+      <button type="button" class="primary" data-random="#fact" data-facts={JSON.stringify(facts)}>Another fact!</button>
       <p class="ask-idea">Have an idea for a new topic? <a href="/ask/">Ask Jasper</a></p>
     </>
   )}

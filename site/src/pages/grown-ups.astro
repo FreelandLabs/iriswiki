@@ -18,6 +18,21 @@ const donateLabel = import.meta.env.PUBLIC_DONATE_LABEL || 'our support page';
     <h2>Reading level</h2>
     <p>This library is written for about age 8. More levels may come later.</p>
 
+    <h2>Read-aloud voice</h2>
+    <div data-voice-box>
+      <p>“Read to me” uses the voices built into this device, so nothing is sent anywhere. KidzNook picks the most natural-sounding one it finds; you can choose another here.</p>
+      <p class="voice-row">
+        <label for="voice-picker">Voice</label>
+        <select id="voice-picker" data-voice-picker><option>Loading voices…</option></select>
+        <button type="button" data-voice-try>Try it</button>
+      </p>
+      <p class="help">
+        For a much more natural voice on an iPad or iPhone: Settings → Accessibility → Spoken Content → Voices → English, then download a
+        voice marked <strong>Enhanced</strong> or <strong>Premium</strong> (for example Ava or Zoe), and come back here. On Android: Settings →
+        search “Text-to-speech” → install voice data for English.
+      </p>
+    </div>
+
     <h2>Privacy</h2>
     <ul>
       <li>No accounts, no ads, no cookies, and nothing that follows a child from page to page or site to site.</li>
