@@ -74,3 +74,19 @@ def test_escalations():
 def test_sample_rate_is_about_ten_percent():
     hits = sum(in_sample(f"article-{i}", 0.10) for i in range(5000))
     assert 400 < hits < 600
+
+
+def test_simple_redirect_to_other_topic_falls_back_to_english(monkeypatch):
+    from iris_pipeline import wiki
+
+    pages = {
+        ("en", "Grand piano"): wiki.Page("en", "Grand piano", 1, "<p>x</p>" * 5),
+        ("simple", "Grand piano"): wiki.Page("simple", "Piano", 2, "<p>x</p>" * 5),  # redirect
+        ("en", "Piano"): wiki.Page("en", "Piano", 3, "<p>x</p>" * 5),
+        ("simple", "Piano"): wiki.Page("simple", "Piano", 4, "<p>x</p>" * 5),
+    }
+    monkeypatch.setattr(wiki, "parse_page", lambda w, t: pages.get((w, t)))
+    grand = wiki.fetch_article("Grand piano")
+    assert (grand.wiki, grand.title, grand.canonical_title) == ("en", "Grand piano", "Grand piano")
+    piano = wiki.fetch_article("Piano")
+    assert (piano.wiki, piano.canonical_title) == ("simple", "Piano")

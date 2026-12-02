@@ -31,7 +31,7 @@ def check_pack(pack_path: str) -> None:
     missing = [t for t, v in found.items() if v is None]
     redirected = {t: v for t, v in found.items() if v and v != t}
     for t, v in redirected.items():
-        typer.echo(f"  redirect  {t} -> {v}")
+        typer.echo(f"  redirect  {t} -> {v}  (both names point to the same article; keep one)")
     for t in missing:
         typer.secho(f"  MISSING   {t}", fg="red")
     typer.echo(f"{len(pack.articles) - len(missing)}/{len(pack.articles)} titles found.")

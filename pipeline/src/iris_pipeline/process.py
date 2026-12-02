@@ -23,17 +23,20 @@ def process_article(llm, requested_title: str, pack: Pack, tier: Tier, calibrati
     if page is None:
         return {"title": requested_title, "status": "missing"}
 
-    slug = slugify(page.title if page.wiki == "en" else requested_title)
+    canonical = page.canonical_title or page.title
+    slug = slugify(canonical)
+    redirect_note = "" if canonical.casefold() == requested_title.casefold() else f"'{requested_title}' redirects to '{canonical}'"
     existing = store.load(slug)
     if existing and not force and existing["source"]["revision"] == page.revision:
         if pack.pack not in existing["packs"]:
             existing["packs"].append(pack.pack)
             store.save(existing)
-        return {"title": page.title, "slug": slug, "status": "unchanged"}
+        return {"title": page.title, "slug": slug, "status": "unchanged",
+                "why": (redirect_note + " (already processed)") if redirect_note else ""}
 
     base = {
         "slug": slug,
-        "title": requested_title if page.wiki == "simple" else page.title,
+        "title": canonical,
         "aliases": sorted({requested_title, page.title, page.requested_title} - {""}),
         "packs": sorted(set((existing or {}).get("packs", [])) | {pack.pack}),
         "tier": tier.tier,

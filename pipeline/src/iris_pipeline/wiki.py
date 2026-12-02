@@ -64,6 +64,7 @@ class Page:
     html: str
     categories: list[str] = field(default_factory=list)
     requested_title: str = ""
+    canonical_title: str = ""  # the English Wikipedia article this page stands for
 
     @property
     def url(self) -> str:
@@ -97,17 +98,28 @@ def _paragraph_count(html: str) -> int:
 
 
 def fetch_article(title: str) -> Page | None:
-    """Prefer Simple English Wikipedia when it has a real article; fall back to English."""
+    """Prefer Simple English Wikipedia when it has its own article on the same topic; otherwise English.
+
+    Simple English often redirects a narrower topic to a broader one (e.g. "Grand piano" -> "Piano").
+    Following that would give the wrong article, so a Simple page is used only when it is not a redirect
+    to a differently named page.
+    """
     en = parse_page("en", title)
-    simple_title = title
-    if en is not None:
-        simple_title = en.title
-    simple = parse_page("simple", simple_title)
-    if simple is not None and _paragraph_count(simple.html) >= 3:
+    target = en.title if en is not None else title
+    simple = parse_page("simple", target)
+    if (
+        simple is not None
+        and simple.title.casefold() == target.casefold()
+        and _paragraph_count(simple.html) >= 3
+    ):
         if en is not None:
             simple.categories = sorted(set(simple.categories) | set(en.categories))
         simple.requested_title = title
+        simple.canonical_title = target
         return simple
+    if en is not None:
+        en.requested_title = title
+        en.canonical_title = en.title
     return en
 
 
