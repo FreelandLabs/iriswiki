@@ -22,6 +22,19 @@ jobs:
       - name: Unit tests (offline)
         working-directory: pipeline
         run: pytest -q
+
+  llm-known-bad:
+    # Runs the known-bad paragraph set against the real LLM when RUN_LLM_TESTS=1 in the default environment.
+    runs-on: ubuntu-latest
+    environment: default
+    needs: pytest
+    if: github.event_name != 'pull_request'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "pipeline[dev]"
       - name: Known-bad test set against the real LLM
         if: ${{ vars.RUN_LLM_TESTS == '1' }}
         working-directory: pipeline
