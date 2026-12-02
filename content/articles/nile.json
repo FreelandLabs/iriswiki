@@ -1,0 +1,246 @@
+{
+  "slug": "nile",
+  "title": "Nile",
+  "aliases": [
+    "Nile"
+  ],
+  "packs": [
+    "egypt"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Nile",
+    "revision": 10936403,
+    "url": "https://simple.wikipedia.org/wiki/Nile",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Nile&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T04:24:07+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The Nile is a river in Africa. It is the longest river on Earth, though other rivers carry more water.",
+  "sections": [
+    {
+      "heading": "What is the Nile?",
+      "paragraphs": [
+        "The Nile is a [[River|river]] in [[Africa|Africa]]. It is estimated to be 6,682 km (4,152 miles) long.",
+        "It is the longest river on [[Earth|Earth]]. Other rivers carry more water, though.",
+        "Its longest part starts in [[Lake Victoria|Lake Victoria]]. It flows into the [[Mediterranean Sea|Mediterranean Sea]] near [[Alexandria|Alexandria]].",
+        "The name comes from the [[Greek language|Greek]] word \"Νεῖλος\"."
+      ]
+    },
+    {
+      "heading": "Where the river flows",
+      "paragraphs": [
+        "The longest part is called the White Nile. It flows from Lake Victoria in [[Uganda|Uganda]] and through [[Sudan|Sudan]] to [[Khartoum|Khartoum]].",
+        "The Blue Nile comes from [[Ethiopia|Ethiopia]] near the [[Red Sea|Red Sea]]. The two branches meet near Khartoum, in Sudan. Then the river flows through [[Egypt|Egypt]].",
+        "About 300 million cubic meters of water [[Discharge (hydrology)|flow down]] the Nile each day."
+      ]
+    },
+    {
+      "heading": "People and the Nile",
+      "paragraphs": [
+        "The Nile is important to the drier countries in the north of Africa. Many [[Boat|boats]] travel on it. It is one of the easiest ways to [[Transport|get around]].",
+        "In the past, most [[City|cities]] in Egypt were built next to the river. The [[Pyramid|pyramids]] are close to the Nile.",
+        "The Nile has always provided most of the water used to grow [[Crop|crops]] in Egypt. Much of the rest of the country is a [[Desert|desert]].",
+        "In ancient times, the Nile flooded every year. People needed enough water to grow their crops.",
+        "The [[Ancient Egypt|Ancient Egyptians]] got [[Papyrus|papyrus]] from the Nile to write on. Papyrus is a plant that grows near the Nile.",
+        "People who live there use the river for washing, as a water supply, and for watering crops.",
+        "Pyramids were built close to the Nile. They needed granite stones from [[Aswan|Aswan]]. Barges carried the stones down the Nile."
+      ]
+    },
+    {
+      "heading": "Animals along the Nile",
+      "paragraphs": [
+        "Many kinds of [[Animal|animals]] live in or near the Nile's waters. These include [[Crocodile|crocodiles]], [[Bird|birds]], and [[Fish|fish]].",
+        "Animals depend on the Nile to survive. People who live there need it for everyday jobs too."
+      ]
+    },
+    {
+      "heading": "History of the word Nile",
+      "paragraphs": [
+        "The word \"Nile\" comes from the Greek word Neilos. Neilos came from a word meaning \"river valley.\"",
+        "In the ancient [[Egyptian language|Egyptian language]], the Nile was called Ḥ'pī or iteru. Both words mean \"great river.\""
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "desert",
+      "definition": "A dry place with very little rain, where few plants grow."
+    },
+    {
+      "word": "papyrus",
+      "definition": "A tall plant that people long ago used to make paper-like sheets for writing."
+    },
+    {
+      "word": "crops",
+      "definition": "Plants that people grow on farms to eat or sell."
+    },
+    {
+      "word": "granite",
+      "definition": "A hard, strong rock that is often used for building."
+    },
+    {
+      "word": "barges",
+      "definition": "Flat boats that carry heavy things, like stones or goods, on rivers."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "bd203b9c5a0966da-640.webp",
+        "320": "bd203b9c5a0966da-320.webp"
+      },
+      "width": 640,
+      "height": 914,
+      "alt": "A white-sailed dhow glides across the deep blue Nile river, with palm trees and rocky desert hills behind it.",
+      "caption": "A traditional sailing boat crosses the Nile near Aswan.",
+      "has_person": false,
+      "credit": "Jordan Busson, Public domain",
+      "source_file": "File:Dhows on the Nile.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dhows_on_the_Nile.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "99c17fddae90aa92-640.webp",
+        "320": "99c17fddae90aa92-320.webp"
+      },
+      "width": 167,
+      "height": 55,
+      "alt": "A row of ancient Egyptian hieroglyph symbols, including a half-circle, a bird, wavy water lines, and a reed-like shape.",
+      "caption": "These are ancient Egyptian picture-writing symbols.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Iteru.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iteru.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "c0c92248e598e003-640.webp",
+        "320": "c0c92248e598e003-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A grey ferry with yellow machinery and railings sails on a wide river at dusk, with green reeds and hills in the background.",
+      "caption": "A ferry crosses the calm waters of the river as the evening light fades.",
+      "has_person": false,
+      "credit": "Kateregga1, CC BY-SA 4.0",
+      "source_file": "File:Ferry Crossing River Nile in Uganda 04.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ferry_Crossing_River_Nile_in_Uganda_04.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "718a4de12ff78338-640.webp",
+        "320": "718a4de12ff78338-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A wide waterfall pours over a rocky cliff into a green valley, with mist rising and trees and hills in the background.",
+      "caption": "The Blue Nile tumbling over its rocky cliff in a lush green valley!",
+      "has_person": false,
+      "credit": "Peter Jeschofnig, CC BY-SA 3.0",
+      "source_file": "File:BlueNileCFalls.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BlueNileCFalls.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "674bd196476b06e6-640.webp",
+        "320": "674bd196476b06e6-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A wide view of the Nile River winding between green islands and sandy desert cliffs, with a hazy city visible in the distance under a pale sky.",
+      "caption": "The Nile River winds past green islands and golden sand dunes.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Nile aswan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nile_aswan.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "697d429e26eda029-640.webp",
+        "320": "697d429e26eda029-320.webp"
+      },
+      "width": 640,
+      "height": 421,
+      "alt": "An aerial view of the Nile River winding through green fields and villages, with a bridge crossing it and sandy desert stretching across the right side.",
+      "caption": "The Nile River winds through green farmland, with golden desert on one side.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Vallee fertile du Nil a Louxor.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vallee_fertile_du_Nil_a_Louxor.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Neilos came from a word meaning \"river valley.\" In the ancient Egyptian language, the Nile was called Ḥ'pī or iteru.",
+      "grade": 2.5,
+      "longest_sentence_words": 20,
+      "paragraphs": 18,
+      "words": 324
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Nile (النيل an-nīl) is a river in Africa. It is the longest river on Earth (estimated as 6,682 km or 4,152 miles), though other rivers carry more water.",
+          "Its longest section starts in Lake Victoria, and flows into the Mediterranean Sea near Alexandria. It gets its name from the Greek word \"Νεῖλος\" (Neil's).",
+          "This longest part is called the White Nile. It flows from Lake Victoria in Uganda, and through Sudan to Khartoum. There it is joined by the Blue Nile to form the Nile proper, which then flows through Egypt. The Blue Nile comes from Ethiopia near the Red Sea. The two branches meet near Khartoum, in Sudan. About 300 million cubic meters of water flow down the Nile each day.",
+          "The Nile is essential to the drier countries in the north of Africa. On the Nile there are many boats: it is one of the easiest ways to get around. Historically, most cities in Egypt are built next to the river, and the pyramids are close to the Nile. The Nile has always provided most of the water used to grow crops in Egypt: much of the rest of the country is a desert. In ancient times the Nile flooded every year and the people would starve if there was not enough water for the crops. The Ancient Egyptians got papyrus from the Nile to write on. Papyrus is made from a plant which grows near the Nile.",
+          "Many different types of animals live in or near the waters of the Nile, including crocodiles, birds, fish and many others. Not only do animals depend on the Nile for survival, but also people who live there need it for everyday use like washing, as a water supply, keeping crops watered and other jobs.",
+          "Pyramids were built close to the Nile because they needed the granite stones from Aswan to be transported by barges down the Nile."
+        ]
+      },
+      {
+        "heading": "History of the word Nile",
+        "paragraphs": [
+          "The word \"Nile\" comes from Greek Neilos (ὁ Νεῖλος). Neilos came from the word \"river valley\". In the ancient Egyptian language, the Nile is called Ḥ'pī or iteru, meaning \"great river\", represented by the hieroglyphs shown above (literally itrw, and 'waters' determinative). In Coptic, the words piaro (Sahidic) or phiaro (Bohairic) meaning \"the river\" (lit. p(h).iar-o \"the.canal-great\") come from the same ancient name."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T04:24:45+00:00",
+    "notes": ""
+  }
+}

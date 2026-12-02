@@ -1,0 +1,156 @@
+{
+  "slug": "winter-solstice",
+  "title": "Winter solstice",
+  "aliases": [
+    "Winter solstice"
+  ],
+  "packs": [
+    "winter-holidays"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Winter solstice",
+    "revision": 10687080,
+    "url": "https://simple.wikipedia.org/wiki/Winter_solstice",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Winter_solstice&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T04:29:57+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The winter solstice is the time when the sun is farthest from the Tropic of Cancer. It is a yearly event tied to the seasons on Earth.",
+  "sections": [
+    {
+      "heading": "What is the winter solstice?",
+      "paragraphs": [
+        "The winter solstice is the time when the sun has the biggest distance to the [[Tropic of Cancer|Tropic of Cancer]].",
+        "After this, the sun starts to move back toward the [[Equator|equator]]."
+      ]
+    },
+    {
+      "heading": "How the sun moves",
+      "paragraphs": [
+        "The [[Earth|Earth]] goes around the [[Sun|Sun]]. Sunlight reaches the Earth at an angle.",
+        "At the start of [[Spring (season)|spring]] and the start of [[Autumn|autumn]], the sun passes over the [[Equator|equator]].",
+        "On the June Solstice, the sun is over the Tropic of Cancer, at 23.5 degrees north. In the [[Northern Hemisphere|Northern Hemisphere]], this is the longest day of the year.",
+        "On the December Solstice, the sun is over the [[Tropic of Capricorn|Tropic of Capricorn]], at 23.5 degrees south. In the Northern Hemisphere, this is the shortest day of the year. This is the [[Winter Solstice|Winter Solstice]]."
+      ]
+    },
+    {
+      "heading": "Dates in each half of the world",
+      "paragraphs": [
+        "For the Northern Hemisphere, the winter solstice is around [[21 December|21 December]].",
+        "For the [[Southern hemisphere|Southern Hemisphere]], the winter solstice is around [[21 June|21 June]]."
+      ]
+    },
+    {
+      "heading": "Where the name comes from",
+      "paragraphs": [
+        "The word solstice comes from [[Latin|Latin]] words. Sol means sun, and sistere means to not move.",
+        "So winter solstice means the sun standing still in winter.",
+        "The Earth moves in an [[Ellipse|elliptic]] way around the sun. Because of this, the spot where the sun shines moves between the two tropics.",
+        "The winter solstice has been celebrated around 21 December since 1582. That is when [[Pope Gregory XIII|Pope Gregory XIII]] introduced the [[Gregorian calendar|Gregorian calendar]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "solstice",
+      "definition": "The time of year when the sun is at its highest or lowest point in the sky."
+    },
+    {
+      "word": "equator",
+      "definition": "An imaginary line around the middle of Earth, halfway between the North and South Poles."
+    },
+    {
+      "word": "hemisphere",
+      "definition": "One half of the Earth, either the northern half or the southern half."
+    },
+    {
+      "word": "tropic",
+      "definition": "One of two imaginary lines on Earth, about 23.5 degrees north and south of the equator."
+    },
+    {
+      "word": "Latin",
+      "definition": "An old language that people used long ago, especially in Rome."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "650949af1d100f44-640.webp",
+        "320": "650949af1d100f44-320.webp"
+      },
+      "width": 640,
+      "height": 420,
+      "alt": "A diagram of Earth lit by sun rays from the left, with the day side shown in bright colours and the night side dark with city lights, and lines marking the Arctic Circle, Tropic of Cancer, Equator, Tropic of Capricorn and Antarctic Circle.",
+      "caption": "On the winter solstice, the northern half of Earth is tilted away from the Sun, so it gets the least sunlight of the year.",
+      "has_person": false,
+      "credit": "Image by Przemyslaw \"Blueshade\" Idzkiewicz, CC BY-SA 2.0",
+      "source_file": "File:Earth-lighting-winter-solstice EN.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Earth-lighting-winter-solstice_EN.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Related pages"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The winter solstice is the time when the sun has the biggest distance to the Tropic of Cancer.",
+      "grade": 2.3,
+      "longest_sentence_words": 18,
+      "paragraphs": 12,
+      "words": 212
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The winter solstice is the time when the sun has the biggest distance to the Tropic of Cancer. After this, the sun is going to move to back in the direction of the equator.",
+          "The Earth revolves around the Sun. The sunlight reaches the Earth at an angle. On each day of the year, the sun will be perpendicular at a given latitude. At the start of spring and at the start of autumn it passes over the equator. On the June Solstice it is over the Tropic of Cancer, at 23.5 degrees north. In the Northern Hemisphere this is the longest day of the year, which has the shortest night and is called the Summer Solstice. In the Southern Hemisphere this is the shortest day of the year, which has the longest night and is called the Winter Solstice. On the December Solstice it is over the Tropic of Capricorn, at 23.5 degrees south. In the Southern Hemisphere this is the longest day of the year, which has the shortest night and is called the Summer Solstice. In the Northern Hemisphere this is the shortest day of the year, which has the longest night and is called the Winter Solstice.",
+          "For the northern hemisphere, the Winter solstice is around 21 December. This means that the sun is at the southern tropic. For the southern Hemisphere, the winter solstice is around 21 June. This means that the sun is at the northern tropic.",
+          "The word solstice comes from Latin Sol (sun) and sistere (to not move), winter solstice meaning Sun standstill in winter.",
+          "The earth prone and moves in an elliptic way around the sun. Because of this, the point from where the sun is shining moves between the Tropic of Capricorn and the Tropic of Cancer.",
+          "The winter solstice is celebrated around 21 December since 1582, when Pope Gregory XIII introduced the Gregorian calendar."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "random sample of auto-approved articles"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

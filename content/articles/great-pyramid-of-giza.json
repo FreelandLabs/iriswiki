@@ -1,0 +1,199 @@
+{
+  "slug": "great-pyramid-of-giza",
+  "title": "Great Pyramid of Giza",
+  "aliases": [
+    "Great Pyramid of Giza"
+  ],
+  "packs": [
+    "egypt"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Great Pyramid of Giza",
+    "revision": 11005822,
+    "url": "https://simple.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Great_Pyramid_of_Giza&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T04:26:34+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The Great Pyramid of Giza is a huge pyramid in Egypt. It is very old and is one of the Seven Wonders of the Ancient World.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "The Great Pyramid of Giza is a huge [[Pyramid|pyramid]] built by the [[Ancient Egypt|Ancient Egyptians]] over 4,500 years ago. It stands 18.4 [[Kilometre|km]] from [[Cairo|Cairo]], [[Egypt|Egypt]].",
+        "It is the oldest of the [[Seven Wonders of the Ancient World|Seven Wonders of the Ancient World]]. It is also the only one still mostly intact.",
+        "When it was built, the pyramid was 146.5 [[Metre|metres]] (481 [[Foot (unit)|feet]]) tall. It was the tallest building in the world for over 3,800 years. [[Erosion|Erosion]] and other causes have shrunk it to 138.8 metres (455.4 feet)."
+      ]
+    },
+    {
+      "heading": "Construction",
+      "paragraphs": [
+        "The pyramid was built for [[Khufu|Khufu]], an Egyptian [[Pharaoh|pharaoh]]. It may have been built by Hemiunu, Khufu's [[Vizier|vizier]]. Experts believe it took about 20 years to build. It was finished between 2700 and 2500 BC.",
+        "Many ideas have been given for how it was built. Most accepted ideas say huge stones were moved from a quarry. Workers dragged and lifted them into place.",
+        "[[Archaeologists]] found that the [[Pyramids of Giza|Pyramids of Giza]] were not built by [[Slave|slaves]]. The workers were paid for their work. Their [[Grave|graves]] were found near the pyramid in 1990.",
+        "When it was built, white stones covered the pyramid. They made a smooth outer surface. Some of these stones can still be seen around the base.",
+        "Most of the pyramid you see today is its basic core. The core is 2,300,000 blocks of [[Limestone|limestone]] and [[Granite|granite]]."
+      ]
+    },
+    {
+      "heading": "Inside the pyramid",
+      "paragraphs": [
+        "There are three known rooms inside the Great Pyramid. They are called chambers. The lowest chamber is cut into the rock under the pyramid. This chamber was not finished.",
+        "The other two chambers are higher up. They are called the Queen's Chamber and the King's Chamber. These names are modern labels. Historians do not know how the Egyptians planned to use them.",
+        "The Great Pyramid has two passages. One leads up and the other leads down. It is the only Egyptian pyramid to have two passages."
+      ]
+    },
+    {
+      "heading": "The Giza Necropolis",
+      "paragraphs": [
+        "The Great Pyramid is part of a group of buildings called the [[Giza Necropolis|Giza Necropolis]]. The Necropolis includes two mortuary temples in honour of Khufu. One is close to the pyramid. The other is near the [[Nile|Nile]].",
+        "There are also three smaller pyramids for Khufu's wives. Other buildings include an even smaller \"satellite\" pyramid.",
+        "A raised [[Causeway|causeway]] joins the two temples. There are also other tombs, called [[Mastaba|mastaba]], probably for other important people."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pharaoh",
+      "definition": "A king of ancient Egypt."
+    },
+    {
+      "word": "vizier",
+      "definition": "A high helper who worked for a king in ancient Egypt."
+    },
+    {
+      "word": "archaeologists",
+      "definition": "Scientists who study old things people left behind to learn about the past."
+    },
+    {
+      "word": "necropolis",
+      "definition": "A large group of tombs and buildings for the dead."
+    },
+    {
+      "word": "causeway",
+      "definition": "A raised road or path that joins two places across low ground or water."
+    },
+    {
+      "word": "mastaba",
+      "definition": "An old flat-topped tomb built above ground in ancient Egypt."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "5c12df26714348c0-640.webp",
+        "320": "5c12df26714348c0-320.webp"
+      },
+      "width": 640,
+      "height": 426,
+      "alt": "The huge golden-brown Great Pyramid of Giza rises under a clear blue sky, with a camel and small groups of people standing on the sandy ground in front of it.",
+      "caption": "The Great Pyramid of Giza, standing tall over the sand in Egypt!",
+      "has_person": false,
+      "credit": "Berthold Werner, CC BY-SA 3.0",
+      "source_file": "File:Gizeh Cheops BW 1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gizeh_Cheops_BW_1.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "05ba7eea1b7086fc-640.webp",
+        "320": "05ba7eea1b7086fc-320.webp"
+      },
+      "width": 640,
+      "height": 479,
+      "alt": "A grey, see-through 3D model of a large pyramid with its inner rooms and passages shown, sitting on a flat base beside smaller pyramids.",
+      "caption": "A see-through model shows what is inside Khufu's great pyramid!",
+      "has_person": false,
+      "credit": "R.F.Morgan, CC BY-SA 3.0",
+      "source_file": "File:007 Khufu.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:007_Khufu.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [
+      {
+        "file": "History-Dielman-Highsmith.jpeg",
+        "why": "image check: The picture is a mosaic artwork that includes a partly nude figure (a bare-backed figure at the lower right), which counts as nudity in art."
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The Great Pyramid of Giza is a huge pyramid built by the Ancient Egyptians over 4,500 years ago.",
+      "grade": 3.0,
+      "longest_sentence_words": 18,
+      "paragraphs": 14,
+      "words": 377
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Great Pyramid of Giza is a huge pyramid built by the Ancient Egyptians over 4,500 years ago. It stands 18.4 km from Cairo, Egypt. It is the oldest of the Seven Wonders of the Ancient World, and the only one to remain mostly intact.",
+          "When it was built, the Great Pyramid was 146.5 metres (481 feet) tall. It was the tallest building in the world for over 3,800 years. Erosion and other causes have shrunk it to 138.8 metres (455.4 feet)."
+        ]
+      },
+      {
+        "heading": "Construction",
+        "paragraphs": [
+          "The pyramid was built for Khufu, an Egyptian pharaoh, perhaps by Khufu's vizier Hemiunu. Experts believe it took about 20 years to build and was completed between 2700 and 2500 BC.",
+          "There have been many different theories to explain how the pyramid was built. Most accepted building ideas are based on the idea of moving huge stones from a quarry and dragging and lifting them into place. Archaeologists found that the Pyramids of Giza were not built by slaves, but workers who were paid for working. Their graves were found near the pyramid in 1990.",
+          "When it was built, the Great Pyramid was covered by white stones that formed a smooth outer surface. Some of these stones can still be seen around the base. However, most of the visible pyramid today is its basic core 2,300,000 blocks of limestone and granite."
+        ]
+      },
+      {
+        "heading": "Inside the pyramid",
+        "paragraphs": [
+          "There are three known rooms, or chambers, inside the Great Pyramid. The lowest chamber is cut into the rock on which the pyramid was built. This chamber was not finished.",
+          "The other two chambers are higher up inside the pyramid. They are called the Queen's Chamber and the King's Chamber, but these are modern labels - historians do not know how the Egyptians planned to use them.",
+          "The Great Pyramid has two passages, one leading up, and the other down. It is the only Egyptian pyramid to have two passages."
+        ]
+      },
+      {
+        "heading": "The Giza Necropolis",
+        "paragraphs": [
+          "The Great Pyramid is part of a group of buildings called the Giza Necropolis. The Necropolis includes two mortuary temples in honour of Khufu. One is close to the pyramid and one near the Nile. There are also three smaller pyramids for Khufu's wives.",
+          "Other buildings in the Necropolis include an even smaller \"satellite\" pyramid, and a raised causeway which joins the two temples. There are also other tombs, called mastaba, probably for other important people."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T04:27:05+00:00",
+    "notes": ""
+  }
+}

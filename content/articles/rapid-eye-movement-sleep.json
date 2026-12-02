@@ -1,0 +1,148 @@
+{
+  "slug": "rapid-eye-movement-sleep",
+  "title": "Rapid eye movement sleep",
+  "aliases": [
+    "Rapid eye movement sleep"
+  ],
+  "packs": [
+    "dreams"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Rapid eye movement sleep",
+    "revision": 9617070,
+    "url": "https://simple.wikipedia.org/wiki/Rapid_eye_movement_sleep",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Rapid_eye_movement_sleep&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T04:29:32+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "REM sleep is a kind of sleep where the eyes move quickly. Most dreams happen during this phase of sleep.",
+  "sections": [
+    {
+      "heading": "Two kinds of sleep",
+      "paragraphs": [
+        "In [[Mammal|mammals]] and [[Birds|birds]], [[Sleep|sleep]] has two categories. One is called REM sleep. REM stands for rapid eye movement, because the eyes move quickly.",
+        "Nathaniel Kleitman and his student Eugene Aserinsky described rapid eye movement in 1953. They linked it to dreams. Later researchers, including William Dement and [[Michel Jouvet|Michel Jouvet]], studied it more."
+      ]
+    },
+    {
+      "heading": "Stages of sleep",
+      "paragraphs": [
+        "The other category is NREM sleep, which means non-REM sleep. The eyes do not move quickly in this kind of sleep. Dreams usually do not happen then.",
+        "NREM sleep has three or four stages. Stage I is barely sleeping, or [[Sleep|dozing]]. Stage II is also light sleep. In [[Adult|adult]] humans, about half of sleep time is light sleep.",
+        "Stages III and IV are deep sleep. Deep sleep is needed for growth and [[Healing|healing]]. It can be hard to wake someone in deep sleep.",
+        "Adult humans usually sleep in [[Sequence|cycles]] of 90 to 110 minutes. A night can have four or five cycles. Each cycle goes: stage I, stage II, stage III, stage II, then REM."
+      ]
+    },
+    {
+      "heading": "Sleep and evolution",
+      "paragraphs": [
+        "Birds and mammals both have REM and NREM sleep. This suggests the [[Trait|trait]] evolved before the two groups split apart. It suggests this feature is old and important in land vertebrates."
+      ]
+    },
+    {
+      "heading": "REM and dreams",
+      "paragraphs": [
+        "REM sleep is linked with [[Dream|dreaming]]. Waking sleepers during REM is a common way to collect dream reports. About 80% of typical people can give some kind of dream report this way.",
+        "Sleepers woken from REM tend to give longer, more [[Narrative|narrative]] descriptions. They also think their dreams lasted longer.",
+        "[[Lucid dream|Lucid dreams]] are reported much more often in REM sleep. Mental events in REM usually have dream [[Hallmark|hallmarks]]. These include a story-like structure, feeling real like waking life, and instinct-based themes.",
+        "Rapid eye movement sleep behavior disorder is a type of parasomnia. People with this disorder act out their dreams. Nothing is known about how this brain feature evolved, apart from where it is found today. Its function is not exactly known. Tests on humans suggest they need REM sleep. Without it, they may show clear mental problems."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "mammals",
+      "definition": "Warm-blooded animals that have hair or fur and feed their babies milk."
+    },
+    {
+      "word": "dozing",
+      "definition": "Sleeping lightly and not very deeply."
+    },
+    {
+      "word": "cycles",
+      "definition": "Parts of a pattern that repeat again and again in the same order."
+    },
+    {
+      "word": "evolved",
+      "definition": "Changed slowly over a very long time."
+    },
+    {
+      "word": "parasomnia",
+      "definition": "A sleep problem where a person does strange things while sleeping."
+    },
+    {
+      "word": "narrative",
+      "definition": "A story or a description of things that happen in order."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Nothing is known about how this brain feature evolved, apart from where it is found today.",
+      "grade": 3.9,
+      "longest_sentence_words": 16,
+      "paragraphs": 11,
+      "words": 337
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "In mammals and birds, sleep can be divided into two categories. In one of them, the eyes move rapidly. This is called REM-sleep (from rapid eye movement). Most dreams take place in this phase. REM-sleep occurs normally at intervals throughout the night. The periods of REM-sleep increase in length in the second half of the night. REM-sleep was first discovered in 1952–53. The function of REM sleep is not well understood.",
+          "Nathaniel Kleitman and his student Eugene Aserinsky defined rapid eye movement and linked it to dreams in 1953. REM sleep was further described by researchers including William Dement and Michel Jouvet.",
+          "The other category, where this movement of the eyes does not happen, is called NREM-sleep (Non-REM sleep). Usually, dreams do not occur during this time. There are three or four stages of NREM-sleep. Stage I is just barely sleeping, or dozing. Stage II is also light sleep. Normally, in adult humans, about half of the time spent asleep is spent in light sleep. Stages III and IV are called deep sleep. Deep sleep is necessary for growth and healing. It can be quite difficult to awaken someone who is in stage III or stage IV sleep. Sometimes stages III and IV are combined and called stage III.",
+          "Adult humans normally sleep in cycles of 90 to 110 minutes each. The night's sleep can be four or five of these cycles. Each cycle includes, in this order: stage I, stage II, stage III (IV), stage II and REM.",
+          "The fact that birds and mammals both show REM and NREM sleep suggests that the trait evolved before the two groups diverged in their evolution. That suggests that the REM/NREM feature is both early and important in the evolution of land vertebrates."
+        ]
+      },
+      {
+        "heading": "REM and dreams",
+        "paragraphs": [
+          "Rapid eye movement sleep is associated with dreaming. Waking up sleepers during a REM phase is a common way to get dream reports. 80% of typical people can give some kind of dream report under these circumstances. Sleepers awakened from REM tend to give longer more narrative descriptions of the dreams they were experiencing. They estimate the duration of their dreams as longer.",
+          "Lucid dreams are reported far more often in REM sleep. The mental events which occur during REM usually have dream 'hallmarks' including narrative structure, convincingness (like waking life), and instinctual themes.",
+          "Rapid eye movement sleep behavior disorder (RBD) is a sleep disorder (more specifically a parasomnia) in which people act out their dreams.",
+          "Apart from its present distribution, nothing is known about the evolution of this brain feature, and its function is not exactly known. Experiments on humans suggests they need REM sleep or they get obvious mental deterioration."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T04:29:57+00:00",
+    "notes": ""
+  }
+}

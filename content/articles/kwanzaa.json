@@ -1,0 +1,220 @@
+{
+  "slug": "kwanzaa",
+  "title": "Kwanzaa",
+  "aliases": [
+    "Kwanzaa"
+  ],
+  "packs": [
+    "winter-holidays"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Kwanzaa",
+    "revision": 11070412,
+    "url": "https://simple.wikipedia.org/wiki/Kwanzaa",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Kwanzaa&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T04:27:19+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Kwanzaa is a holiday. It takes place every year from December 26 to January 1.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "People light a kinara. A kinara is a candle holder with seven candles.",
+        "People also give each other gifts.",
+        "Kwanzaa takes place from December 26 to January 1. It happens every year.",
+        "Maulana Karenga created the holiday. It was first held from 1966 to 1967.",
+        "People who are not African American also take part. The greeting is \"Joyous Kwanzaa.\""
+      ]
+    },
+    {
+      "heading": "History and name of the holiday",
+      "paragraphs": [
+        "Kwanzaa began in the 1960s. It came from a [[Black nationalism|black nationalist]] movement.",
+        "It helped African Americans feel close to African culture and their past.",
+        "The name comes from the [[Swahili language|Swahili]] phrase matunda ya kwanza. It means first fruits of the harvest.",
+        "Many Christian African Americans take part in Kwanzaa. They also take part in Christmas."
+      ]
+    },
+    {
+      "heading": "Principles and symbols",
+      "paragraphs": [
+        "Kwanzaa honors seven principles. Its founder called them the Nguzo Saba.",
+        "Karenga called it an African philosophy about community.",
+        "The principles are part of Kawaida. Kawaida is a Swahili word for [[Tradition|tradition]] and [[Reason|reason]].",
+        "Each of the seven days is for one principle.",
+        "The principles are Umoja. Umoja means unity.",
+        "Kujichagulia means self-determination. It means defining, naming, creating, and speaking for yourself.",
+        "Ujima means group work and responsibility. Ujamaa means cooperative economics.",
+        "Cooperative means working together. Nia means purpose. Kuumba means creativity. Imani means faith.",
+        "Kwanzaa symbols include a decorated mat. They also include [[Corn|corn]] and other crops.",
+        "A kinara is a symbol too. So are gifts and a black, red, and green flag.",
+        "Another symbol is a shared cup for pouring [[Libation|libations]]. The symbols were made to show the seven principles."
+      ]
+    },
+    {
+      "heading": "Traditions and ceremonies",
+      "paragraphs": [
+        "Families decorate their homes with art. They use colorful African cloth such as kente.",
+        "Children take part in ceremonies. People show thanks and respect to their ancestors.",
+        "Libations are shared. Often people pass one [[Chalice|chalice]] around. The chalice is a shared cup called Kikombe cha Umoja.",
+        "A ceremony may include drumming and music. It may include lighting candles, art performances, and a feast.",
+        "The feast is called Karamu. Each day's greeting is Habari Gani? It is Swahili for \"What's the News?\""
+      ]
+    },
+    {
+      "heading": "Cultural events",
+      "paragraphs": [
+        "The Spirit of Kwanzaa is a yearly event. It is held at the [[John F. Kennedy Center for the Performing Arts|John F. Kennedy Center for the Performing Arts]].",
+        "It has interpretive dance, African dance, songs, and poems."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "kinara",
+      "definition": "A candle holder that holds seven candles for Kwanzaa."
+    },
+    {
+      "word": "Swahili",
+      "definition": "A language spoken in parts of Africa, used in many Kwanzaa words."
+    },
+    {
+      "word": "libations",
+      "definition": "Drinks that are poured out or shared as part of a ceremony."
+    },
+    {
+      "word": "chalice",
+      "definition": "A cup used for drinking or sharing during a ceremony."
+    },
+    {
+      "word": "kente",
+      "definition": "Brightly colored African cloth that is woven in strips."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "7aae4656d27ba1fd-640.webp",
+        "320": "7aae4656d27ba1fd-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A group of smiling adults and children stand behind a table with a candleholder holding red and green candles, fruit, corn, and a pineapple.",
+      "caption": "Families gather around a kinara with its colorful candles to celebrate Kwanzaa.",
+      "has_person": true,
+      "credit": "Apavlo at English Wikipedia, Public domain",
+      "source_file": "File:Kwanza-RonKarenga.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kwanza-RonKarenga.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "5c37a047a81d896b-640.webp",
+        "320": "5c37a047a81d896b-320.webp"
+      },
+      "width": 640,
+      "height": 502,
+      "alt": "A woman in a green patterned robe and matching head wrap lights a red candle on a table set with a wooden mask, green and red candles, fruit, and corn.",
+      "caption": "A woman lights candles on a table decorated with fruit, corn, and a carved wooden mask for Kwanzaa.",
+      "has_person": true,
+      "credit": "photo by Christopher Myers, Public domain",
+      "source_file": "File:Kwanzaa-Myers.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kwanzaa-Myers.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 2,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "During the early years of Kwanzaa, Karenga said that it was meant to be an alternative to Christmas, that Jesus was psychotic, and that Christianity was a white religion that black people should shun. However, as Kwanzaa became more popular, Karenga changed his position so that practicing Christians could also feel included. He stated in the 1997 Kwanzaa: A Celebration of Family, Community, and Culture, \"Kwanzaa was not created to give people an alternative to their own religion or religious holiday.\"",
+        "why": "hate=2 (Describes a founder's past claims that Jesus was 'psychotic' and that Christianity should be shunned as a 'white religion'. These are divisive, hateful ideas about a religion, though the paragraph also notes the stance later changed.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "Further reading",
+      "References",
+      "Other websites",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Kujichagulia means self-determination. It means choosing for yourself.",
+        "problem": "The source defines Kujichagulia as defining, naming, creating for, and speaking for ourselves. 'Choosing for yourself' is not what the source says and shifts the meaning.",
+        "fix": "Kujichagulia means self-determination. It means defining, naming, creating, and speaking for yourself."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "It is Swahili for \"What's the News?\" The Spirit of Kwanzaa is a yearly event.",
+      "grade": 4.7,
+      "longest_sentence_words": 15,
+      "paragraphs": 27,
+      "words": 357
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Kwanzaa is a week long celebration held in the United States to honor universal African heritage and culture. People light a kinara (candle holder with seven candles) and give each other gifts. It takes place from December 26 to January 1 every year. It was created by Maulana Karenga and was first celebrated in 1966 - 1967. Non-African Americans also celebrate Kwanzaa. The holiday greeting is \"Joyous Kwanzaa\"."
+        ]
+      },
+      {
+        "heading": "History and name of the holiday",
+        "paragraphs": [
+          "Kwanzaa is a celebration that started in the black nationalist movement of the 1960s. It was created as a way to help African Americans reconnect with their African cultural and historical heritage.",
+          "The name Kwanzaa comes from the Swahili phrase matunda ya kwanza, meaning first fruits of the harvest.",
+          "During the early years of Kwanzaa, Karenga said that it was meant to be an alternative to Christmas, that Jesus was psychotic, and that Christianity was a white religion that black people should shun. However, as Kwanzaa became more popular, Karenga changed his position so that practicing Christians could also feel included. He stated in the 1997 Kwanzaa: A Celebration of Family, Community, and Culture, \"Kwanzaa was not created to give people an alternative to their own religion or religious holiday.\"",
+          "Many Christian African Americans who celebrate Kwanzaa do so in addition to observing Christmas."
+        ]
+      },
+      {
+        "heading": "Principles and symbols",
+        "paragraphs": [
+          "Kwanzaa celebrates what its founder called the seven principles of Kwanzaa, or Nguzo Saba (originally Nguzu Saba—the seven principles of blackness). Karenga said that this \"is a communitarian African philosophy,\". It consists of what Karenga called \"the best of African thought and practice in constant exchange with the world.\" These seven principles comprise Kawaida, a Swahili term for tradition and reason. Each of the seven days of Kwanzaa is dedicated to one of the following principles, as follows:",
+          "Umoja (Unity): To strive for and to maintain unity in the family, community, nation, and race.; Kujichagulia (Self-Determination): To define ourselves, name ourselves, create for ourselves, and speak for ourselves.; Ujima (Collective Work and Responsibility): To build and maintain our community together. To make our brothers' and sisters' problems our problems, and to solve them together.; Ujamaa (Cooperative Economics): To build and maintain our own stores, shops, and other businesses and to profit from them together.; Nia (Purpose): To make our collective goal the building and developing of our community. This in order to restore our people to their traditional greatness.; Kuumba (Creativity): To do always as much as we can, in the way we can. This so that we can leave our community more beautiful and better than we inherited it.; Imani (Faith): To believe with all our heart in our people, our parents, our teachers, our leaders, and the righteousness and victory of our struggle..",
+          "Kwanzaa symbols include a decorative mat on which other symbols are placed, corn and other crops, a candle holder with seven candles, called a kinara, a communal cup for pouring libations, gifts, a poster of the seven principles, and a black, red, and green flag. The symbols were designed to convey the seven principles.",
+          "During Kwanzaa, families also decorate their households with objects of art. They use colorful African cloth such as kente, especially the wearing of kaftans by women. Fresh fruits that represent African idealism are also used. It is normal to include children in Kwanzaa ceremonies and to give respect and gratitude to ancestors. Libations are shared, generally with a common chalice (a shared cup), Kikombe cha Umoja, passed around to all people present. A Kwanzaa ceremony may include drumming and musical selections, libations, a reading of the African Pledge and the Principles of Blackness, reflection on the Pan-African colors, a discussion of the African principle of the day or a chapter in African history, a candle-lighting ritual, artistic performance, and, finally, a feast (Karamu). The greeting for each day of Kwanzaa is Habari Gani? which is Swahili for \"What's the News?\"",
+          "Cultural exhibitions include the Spirit of Kwanzaa, an annual celebration held at the John F. Kennedy Center for the Performing Arts featuring interpretive dance, African dance, song and poetry."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "reading grade 4.7 outside 1.0-4.5",
+      "2 photo(s) of real people"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
