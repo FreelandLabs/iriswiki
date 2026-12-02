@@ -19,7 +19,16 @@ def _extract_json(text: str) -> dict[str, Any]:
     start, end = text.find("{"), text.rfind("}")
     if start == -1 or end == -1:
         raise ValueError("No JSON object in model output")
-    return json.loads(text[start : end + 1])
+    try:
+        return json.loads(text[start : end + 1])
+    except json.JSONDecodeError:
+        # Small slips (an unescaped quote, a trailing comma) are common in long answers; repair them.
+        from json_repair import repair_json
+
+        fixed = repair_json(text[start:], return_objects=True)
+        if isinstance(fixed, dict) and fixed:
+            return fixed
+        raise
 
 
 class LLM:
@@ -40,18 +49,25 @@ class LLM:
                                                         "data": base64.b64encode(image).decode()}})
         content.append({"type": "text", "text": user})
         last_error: Exception | None = None
-        for _ in range(2):
+        budget = max_tokens
+        for _ in range(3):
             self.calls += 1
             msg = self.client.messages.create(
-                model=self.model, max_tokens=max_tokens, system=system,
+                model=self.model, max_tokens=budget, system=system,
                 messages=[{"role": "user", "content": content}],
             )
             text = "".join(getattr(b, "text", "") for b in msg.content)
+            if getattr(msg, "stop_reason", "") == "max_tokens":
+                # The answer was cut off, so it can't be complete JSON. Try again with more room.
+                last_error = ValueError(f"answer cut off at {budget} tokens")
+                budget = min(budget * 2, 16000)
+                continue
             try:
                 return _extract_json(text)
             except (ValueError, json.JSONDecodeError) as exc:
                 last_error = exc
-                content[-1] = {"type": "text", "text": user + "\n\nReturn ONLY valid JSON."}
+                content[-1] = {"type": "text", "text": user + "\n\nYour last answer was not valid JSON "
+                               f"({exc}). Return ONLY valid JSON, with any double quotes inside text escaped as \\\"."}
         raise RuntimeError(f"Model did not return JSON: {last_error}")
 
 

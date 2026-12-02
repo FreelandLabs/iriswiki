@@ -106,3 +106,26 @@ def test_apply_fixes_swaps_and_removes_sentences():
     kid, applied, left = apply_fixes(kid, issues)
     assert kid["sections"][0]["paragraphs"] == ["Jerboas hop on [[Leg|long legs]]. They can jump 3 metres."]
     assert len(applied) == 2 and [i["claim"] for i in left] == ["Not in the text.", "Jerboas are rodents."]
+
+
+def test_extract_json_repairs_small_slips():
+    from iris_pipeline.llm import _extract_json
+    bad = '{"summary": "A volcano is a "mountain" that erupts.", "sections": [{"heading": "Lava", "paragraphs": ["Hot rock."],}]}'
+    out = _extract_json(bad)
+    assert out["sections"][0]["paragraphs"] == ["Hot rock."]
+
+
+def test_llm_retries_when_cut_off(monkeypatch):
+    from types import SimpleNamespace
+    from iris_pipeline.llm import LLM
+    calls = []
+
+    def create(**kw):
+        calls.append(kw["max_tokens"])
+        if len(calls) == 1:
+            return SimpleNamespace(stop_reason="max_tokens", content=[SimpleNamespace(text='{"a": [1, 2')])
+        return SimpleNamespace(stop_reason="end_turn", content=[SimpleNamespace(text='{"a": [1, 2, 3]}')])
+    llm = LLM.__new__(LLM)
+    llm.client = SimpleNamespace(messages=SimpleNamespace(create=create)); llm.model = "x"; llm.calls = 0
+    assert llm.json("s", "u", max_tokens=4000) == {"a": [1, 2, 3]}
+    assert calls == [4000, 8000]
