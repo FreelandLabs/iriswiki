@@ -8,6 +8,7 @@ const imgBase = process.env.PUBLIC_IMG_BASE || '';
 const imgOrigin = imgBase.startsWith('http') ? new URL(imgBase).origin : null;
 const LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const DONATE = process.env.PUBLIC_DONATE_URL || '';
+const COMPANY = process.env.PUBLIC_COMPANY_URL || '';
 
 const files = [];
 (function walk(d) {
@@ -37,6 +38,10 @@ for (const file of files) {
         }
         if (DONATE && abs === DONATE && name.toLowerCase() === 'href') {
           if (!/grown-ups/.test(file)) problems.push(`${file}: donation link outside the grown-ups page`);
+          continue;
+        }
+        if (COMPANY && abs === COMPANY && name.toLowerCase() === 'href') {
+          if (!/grown-ups/.test(file)) problems.push(`${file}: company link outside the grown-ups page`);
           continue;
         }
         if (imgOrigin && origin === imgOrigin && ['src', 'srcset'].includes(name.toLowerCase())) continue;
