@@ -162,23 +162,35 @@ def publish_pack(pack_path: str) -> None:
     typer.secho(f"Published '{pack.title}' with {live} articles. Commit and merge to deploy.", fg="green")
 
 
-@app.command("publish-ready")
-def publish_ready(
-    changed_files: list[str] = typer.Argument(None, help="Files changed by a merged pull request (pack and article files)."),
-) -> None:
-    """Publish every pack touched by these files that is fully reviewed: nothing waiting, at least one approved.
-    Run automatically when a pull request is merged."""
-    import json as _json
-
+def _packs_touched(files: list[str]) -> set[str]:
+    """Pack ids for changed pack files, and for the packs of changed article files."""
     ids: set[str] = set()
-    for f in changed_files or []:
+    for f in files:
         p = Path(f)
         if p.suffix == ".yaml" and p.parent.name == "packs":
             ids.add(p.stem)
         elif p.suffix == ".json" and p.parent.name == "articles":
             local = store.path_for(p.stem)
             if local.exists():
-                ids.update(_json.loads(local.read_text(encoding="utf-8")).get("packs", []))
+                ids.update(json.loads(local.read_text(encoding="utf-8")).get("packs", []))
+    return ids
+
+
+@app.command("packs-touched")
+def packs_touched(files: list[str] = typer.Argument(None)) -> None:
+    """Print the pack files touched by these changed files (one per line)."""
+    for pid in sorted(_packs_touched(files or [])):
+        if (PACKS_DIR / f"{pid}.yaml").exists():
+            typer.echo(f"pipeline/packs/{pid}.yaml")
+
+
+@app.command("publish-ready")
+def publish_ready(
+    changed_files: list[str] = typer.Argument(None, help="Files changed by a merged pull request (pack and article files)."),
+) -> None:
+    """Publish every pack touched by these files that is fully reviewed: nothing waiting, at least one approved.
+    Run automatically when a pull request is merged."""
+    ids = _packs_touched(changed_files or [])
     articles = store.all_articles()
     for pack in all_packs():
         if pack.pack not in ids or pack.status == "published":

@@ -1,12 +1,15 @@
 name: Review checklist commands
 
-# Comment "/check all" or "/uncheck all" on a pack's pull request to tick or untick every article
-# in its review checklist at once. Only people with write access to the repository can do this.
+# Comments on a pack's pull request (only people with write access to the repository can use them):
+#   /check all     tick every article in the review checklist
+#   /uncheck all   untick every article
+#   /checklist     (re)build the review checklist from the articles on the branch, keeping your unticks
 on:
   issue_comment:
     types: [created]
 
 permissions:
+  contents: read
   issues: write
   pull-requests: write
 
@@ -42,3 +45,46 @@ jobs:
           PY
           gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@checklist.md > /dev/null
           gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content=+1 > /dev/null
+
+  checklist:
+    if: >-
+      github.event.issue.pull_request &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association) &&
+      startsWith(github.event.comment.body, '/checklist')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.issue.number }}
+      COMMENT_ID: ${{ github.event.comment.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/pull/${{ github.event.issue.number }}/head
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e pipeline
+      - name: Build and post the checklist
+        run: |
+          branch=$(gh pr view "$PR" --json headRefName --jq .headRefName)
+          git fetch --quiet origin main
+          # shellcheck disable=SC2046
+          packs=$(iris packs-touched $(git diff --name-only origin/main...HEAD -- pipeline/packs content/articles))
+          if [ -z "$packs" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content=confused > /dev/null
+            echo "No topic packs in this pull request."; exit 0
+          fi
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
+                 --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- kidznook-review -->")))][0].id // empty')
+          if [ -n "$id" ]; then gh api "repos/$GITHUB_REPOSITORY/issues/comments/$id" --jq .body > previous.md; fi
+          # shellcheck disable=SC2086
+          iris review-comment $packs --out review-comment.md --previous previous.md \
+            --link-base "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$branch"
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@review-comment.md > /dev/null
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -F body=@review-comment.md > /dev/null
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT_ID/reactions" -f content=+1 > /dev/null
+
