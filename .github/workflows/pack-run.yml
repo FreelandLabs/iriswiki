@@ -102,8 +102,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.pr.outputs.pull-request-number }}
           PACK_FILES: ${{ steps.pack.outputs.paths }}
+          BRANCH: pack/${{ steps.pack.outputs.slug }}
           LINK_BASE: ${{ github.server_url }}/${{ github.repository }}/blob/pack/${{ steps.pack.outputs.slug }}
         run: |
+          # The pull request step switches back to main afterwards; the new files are on the pack branch.
+          git checkout --quiet "$BRANCH"
           # One checklist comment per pull request, written by this workflow; re-runs update it and keep your unticks.
           id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
                  --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- kidznook-review -->")))][0].id // empty')
