@@ -1,0 +1,180 @@
+{
+  "slug": "water-cycle",
+  "title": "Water cycle",
+  "aliases": [
+    "Water cycle"
+  ],
+  "packs": [
+    "water"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Water cycle",
+    "revision": 11039806,
+    "url": "https://simple.wikipedia.org/wiki/Water_cycle",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Water_cycle&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:45:28+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The water cycle is the path water takes on Earth. It is also called the hydrological cycle.",
+  "sections": [
+    {
+      "heading": "What is the water cycle?",
+      "paragraphs": [
+        "The water cycle is also called the [[Hydrology|hydrological]] cycle.",
+        "It is the [[Sequence|cycle]] that [[Water|water]] goes through on [[Earth|Earth]]."
+      ]
+    },
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Water is [[Life|needed]] for life as we know it. Water is found all through the [[Solar System|Solar System]].",
+        "Water was part of Earth from the very beginning. Earth's water and its [[Rock (geology)|rock]] came from the same source.",
+        "That source was tiny [[Particle|particles]] in [[Cloud|clouds]]. They [[Condensation|condensed]] as the [[Origin of the Solar System|Solar System]] formed."
+      ]
+    },
+    {
+      "heading": "Processes",
+      "paragraphs": [
+        "This is the process water starts and ends in."
+      ]
+    },
+    {
+      "heading": "Collection",
+      "paragraphs": [
+        "Water evaporates and falls on the land. Later, it flows back in [[River|rivers]] and [[Pond|ponds]].",
+        "This whole process is called the water cycle."
+      ]
+    },
+    {
+      "heading": "How people affect the water cycle",
+      "paragraphs": [
+        "Some things people do affect the water cycle. These include [[Industry|industry]], [[Agriculture|agriculture]], and [[Deforestation|deforestation]].",
+        "Other things include building [[Dam|dams]]. They also include taking [[Groundwater|groundwater]] out of [[Well|wells]]. They also include taking water from [[River|rivers]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hydrological",
+      "definition": "Having to do with water and how it moves around."
+    },
+    {
+      "word": "essential",
+      "definition": "Something that is very needed or important."
+    },
+    {
+      "word": "condensed",
+      "definition": "Changed from a gas into a liquid, like tiny drops forming."
+    },
+    {
+      "word": "evaporates",
+      "definition": "Turns from a liquid into a gas, usually because of warmth."
+    },
+    {
+      "word": "groundwater",
+      "definition": "Water that is under the ground."
+    },
+    {
+      "word": "deforestation",
+      "definition": "Cutting down or clearing away many trees from a large area."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "ccc55013942bcf53-640.webp",
+        "320": "ccc55013942bcf53-320.webp"
+      },
+      "width": 640,
+      "height": 438,
+      "alt": "A labeled diagram of the water cycle showing mountains, oceans, rivers, clouds, the sun, and arrows for evaporation, condensation, precipitation, runoff, and groundwater.",
+      "caption": "The water cycle keeps water moving around our planet, from the sky to the land and back again.",
+      "has_person": false,
+      "credit": "John M. Even / USGS, Public domain",
+      "source_file": "File:Water cycle.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_cycle.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "It is the cycle that water goes through on Earth.",
+      "grade": 3.4,
+      "longest_sentence_words": 10,
+      "paragraphs": 10,
+      "words": 135
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The water cycle, or hydrological cycle, is the cycle that water goes through on Earth."
+        ]
+      },
+      {
+        "heading": "Overview",
+        "paragraphs": [
+          "Water is essential for life as we know it. It is present throughout the Solar System, and was part of the Earth from its formation. The source of the water was the same as the source of the Earth's rock: the cloud particles which condensed in the origin of the Solar System."
+        ]
+      },
+      {
+        "heading": "Processes",
+        "paragraphs": [
+          "This is the process that water starts and ends in the water cycle."
+        ]
+      },
+      {
+        "heading": "Collection",
+        "paragraphs": [
+          "This whole process in which water evaporates and falls on the land and later flows back in rivers and ponds is known as the water cycle"
+        ]
+      },
+      {
+        "heading": "Human activities affecting water cycle",
+        "paragraphs": [
+          "Industry; Agriculture; Deforestation; Dam construction; Removing groundwater from wells; Taking water from rivers."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T13:45:59+00:00",
+    "notes": ""
+  }
+}

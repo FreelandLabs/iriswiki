@@ -1,0 +1,302 @@
+{
+  "slug": "electricity",
+  "title": "Electricity",
+  "aliases": [
+    "Electricity"
+  ],
+  "packs": [
+    "electricity"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Electricity",
+    "revision": 11055145,
+    "url": "https://simple.wikipedia.org/wiki/Electricity",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Electricity&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:41:55+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Electricity is the presence and flow of electric current. People use it to move energy that makes machines work.",
+  "sections": [
+    {
+      "heading": "What is electricity?",
+      "paragraphs": [
+        "Electricity is the presence and flow of [[Electric charge|electric current]]. We use it to move energy. Energy makes machines work.",
+        "Its best-known form is the flow of [[Electrons|electrons]] through [[Copper|copper]] [[Wire|wires]]. Some people say electricity when they mean electrical energy. They are not quite the same.",
+        "Copper wires and other metals are good conductors. They let electricity move through them. Plastics are insulators. They do not let much electricity move.",
+        "Nature can make electrical energy, like lightning. People also make it. For example, a [[Generator|generator]] makes it. It can power [[Machine|machines]] and electronic devices.",
+        "Keep electrical items away from water. Water can carry electricity. Electrical energy reaches homes through wires. Lamps, heaters, and washing machines use it. People who work with electrical devices are called electricians."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "Long ago, a Greek thinker named Thales may have known about electricity. Long ago, a Greek thinker named Thales may have known that rubbed amber could pull light objects.",
+        "Theophrastus, a Greek thinker, wrote that other materials had this power too.",
+        "In A.D. 1600, English doctor William Gilbert did the first study of it using science. He named it electric, from the Greek word for amber. He also saw that magnetic actions and electric actions were not the same.",
+        "[[Benjamin Franklin|Ben Franklin]] did lots of electrical research. His kite test showed that electricity in the air is like the charge in a jar. He thought electricity was one fluid in all matter."
+      ]
+    },
+    {
+      "heading": "How electricity works",
+      "paragraphs": [
+        "There are two kinds of electric charges. They are positive and negative. Charges can push or pull on each other. They can do this without touching.",
+        "Each charge makes an [[Electric field|electric field]] around itself. An electric field is an area that goes around a charge.",
+        "Opposite charges attract. Like charges repel. A short way to remember this is: opposites attract, likes repel.",
+        "All matter is made of tiny [[Particles|particles]]. Positive protons and negative [[Electron|electrons]] stick together. Together they make [[Atom|atoms]] and [[Molecule|molecules]]. These are too small to see."
+      ]
+    },
+    {
+      "heading": "Electric current",
+      "paragraphs": [
+        "Electrons can move all around a material. Protons stay put in solid objects. They are heavy.",
+        "A conductor lets electrons move around. An insulator keeps each electron tightly in place. Copper, aluminum, silver, and gold are conductors. Rubber, plastic, and wood are insulators.",
+        "A battery can make an electric field inside a wire. When a wire joins both ends of a battery, it makes an [[Electrical circuit|electrical circuit]]. Electrons flow around the circuit. This flow is called electric current.",
+        "Current can make devices work. In a light bulb, current flows through a special wire called a filament. It is called a filament. The filament glows."
+      ]
+    },
+    {
+      "heading": "Some terms related to electricity",
+      "paragraphs": [
+        "[[Electronics|Electronics]] is the study of electricity. It shows how electricity makes circuits possible. Electrical engineers use electricity to make new things.",
+        "Current is the amount of electric charge that flows. When one coulomb passes a point in one second, the current is one [[Ampere|ampere]]. An [[Ammeter|ammeter]] measures current at one point.",
+        "A switch controls the flow. When the switch is on, current flows. When it is off, current stops."
+      ]
+    },
+    {
+      "heading": "Generating electrical energy",
+      "paragraphs": [
+        "Most electrical energy is made in [[Power station|power stations]]. Many use heat to boil water into [[Steam|steam]]. The steam turns a turbine. The turbine turns a [[Generator|generator]].",
+        "Inside a generator, coiled wires spin in a [[Magnetic field|magnetic field]]. This makes electricity flow through the wires. [[Michael Faraday|Michael Faraday]] discovered how to do this.",
+        "Some heat comes from renewable energy. It never runs out. Other sources use non-renewable resources. These will be used up someday.",
+        "Wind or flowing water can turn a generator directly. In that case, no heat is needed."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "conductor",
+      "definition": "A material that lets electricity move through it easily, like copper."
+    },
+    {
+      "word": "insulator",
+      "definition": "A material that does not let electricity move through it much, like plastic."
+    },
+    {
+      "word": "electrons",
+      "definition": "Tiny particles with a negative charge that move through wires to carry electricity."
+    },
+    {
+      "word": "generator",
+      "definition": "A machine that uses spinning wires and magnets to make electricity."
+    },
+    {
+      "word": "circuit",
+      "definition": "A loop that electricity can flow around, like a wire connected to both ends of a battery."
+    },
+    {
+      "word": "ampere",
+      "definition": "The unit used to measure how much electric current is flowing."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "bf3625225b52fce2-640.webp",
+        "320": "bf3625225b52fce2-320.webp"
+      },
+      "width": 128,
+      "height": 121,
+      "alt": "A simple circuit diagram with a battery, an ammeter marked A, and a resistor marked R, with an arrow labelled I showing the current flowing around the loop.",
+      "caption": "This drawing shows how electric current flows around a circuit, from the plus side back to the minus side.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Ampe ke.gif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ampe_ke.gif",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "651d0501c7d584f3-640.webp",
+        "320": "651d0501c7d584f3-320.webp"
+      },
+      "width": 640,
+      "height": 853,
+      "alt": "A tall metal electricity pylon with many wires stretching across a clear blue sky, surrounded by green trees and bushes.",
+      "caption": "Electricity is sent on wires, carried high above the trees on tall towers.",
+      "has_person": false,
+      "credit": "Aatu Liimatta, CC BY-SA 2.5",
+      "source_file": "File:Electric wiring near Helsinki.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Electric_wiring_near_Helsinki.JPG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "e61163229f415fcb-640.webp",
+        "320": "e61163229f415fcb-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A cream-coloured wall plate with a three-hole electrical socket on the left and a rectangular light switch on the right, mounted on a grey wall.",
+      "caption": "A wall socket and switch like the ones you can find in homes.",
+      "has_person": false,
+      "credit": "Akshaya govindasamy, CC BY-SA 4.0",
+      "source_file": "File:Switch box.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Switch_box.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "71537a42d4527c4f-640.webp",
+        "320": "71537a42d4527c4f-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A silver metal box with a blue label and a black rotary switch on top, with red and blue wires coming out of one end.",
+      "caption": "This is an electrical switch. It helps turn electricity on and off.",
+      "has_person": false,
+      "credit": "Asurnipal, CC BY-SA 4.0",
+      "source_file": "File:Dornbirn-Kaco-DC-switch-01ASD.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dornbirn-Kaco-DC-switch-01ASD.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "3802210caa5b28e2-640.webp",
+        "320": "3802210caa5b28e2-320.webp"
+      },
+      "width": 640,
+      "height": 551,
+      "alt": "A black and white engraving of a large old machine, with a tall tank on top, a central steam engine with pistons and rods, and a big wheel-shaped generator on each side.",
+      "caption": "A big steam engine in the middle turns two generators, one on each side, to make electricity.",
+      "has_person": false,
+      "credit": "Shoepepper, CC BY-SA 4.0",
+      "source_file": "File:Edison Central Station Dynamos and Engine.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edison_Central_Station_Dynamos_and_Engine.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Electricity is dangerous if misused. If someone or an animal comes in contact with the source of live electricity, they can get hurt or be killed depending on the intensity of the current, the voltage, skin resistance, the path that electricity takes, and duration of the contact. Electricity can cause burns, sparks, electric shocks, electrocution, fires if misused. You should be careful around electrical sockets, bare wires, and any items that carry a source of live electricity.",
+        "why": "violence=2 (Describes people or animals being hurt or killed, plus burns and electrocution, though framed as a safety warning.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "He saw that rubbed amber could pull light objects.",
+        "problem": "The source only says the idea of amber attracting light objects 'may have been known' to Thales. The rewrite states as fact that he saw it, which overstates the source's hedged claim.",
+        "fix": "Long ago, a Greek thinker named Thales may have known that rubbed amber could pull light objects."
+      },
+      {
+        "claim": "In a light bulb, current flows through a thin wire.",
+        "problem": "The source says the filament is a 'special wire'. The word 'thin' is an added detail that the source does not support.",
+        "fix": "In a light bulb, current flows through a special wire called a filament."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Long ago, a Greek thinker named Thales may have known that rubbed amber could pull light objects.",
+      "grade": 5.3,
+      "longest_sentence_words": 17,
+      "paragraphs": 24,
+      "words": 584
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Electricity is the presence and flow of electric current. Using electricity, we can transfer energy in ways that make machines work. Its best-known form is the flow of electrons through conductors such as copper wires.",
+          "The word electricity is sometimes used to mean \"electrical energy\". They are not the same thing: electricity is a transmission medium for electrical energy, like sea water is a transmission medium for wave energy. An item which allows electricity to move through it is called a conductor. Copper wires and other metal items are good conductors. These metals allow electricity to move through them and transmit electrical energy. Plastics are a poor conductor (they are insulators). Poor conductors don't allow much electricity to move through them. They stop the transmission of electrical energy.",
+          "Electrical energy can be made naturally (such as lightning), or by people (such as in a generator). It can be used to power machines and electrical devices. When electrical charges are not moving, electricity is called static electricity. When the charges are moving they are an electric current, sometimes called 'dynamic electricity'. Lightning is the most known - and dangerous - kind of electric current in nature, but sometimes static electricity causes things to stick together in nature as well.",
+          "Water and electricity don’t mix. Mixing water with electricity is dangerous, because water conducts electricity. Water and electricity create a combination that can cause injury or death. Salt water, tap water, and mineral water are good conductors of electricity. Salt water, tap water, or mineral water can help electricity flow. Since the nineteenth century, electricity has been used in every part of our lives. Until then, it was just a curiosity seen in the lightning of a thunderstorm. Electrical items should be kept away from water.",
+          "Electrical energy can be created if a magnet passes close to a metal wire. This is the method used by a generator. The biggest generators are in power stations. Electrical energy can also be released by combining chemicals in a jar with two different kinds of metal rods. This is the method used in a battery. Static electricity can be created through the friction between two materials - for instance a wool cap and a plastic ruler. This may make a spark. Electrical energy can also be created using energy from the sun, as in photovoltaic cells.",
+          "Electrical energy arrives at homes through wires from the places where it is made. It is used by electric lamps, electric heaters, etc. Many appliances such as washing machines and electric cookers use electricity. In factories, electrical energy powers machines. People who work with electricity and electrical devices in homes and factories are called \"electricians\"."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "The idea of electricity, or the fact that amber acquires the power to attract light objects when rubbed, may have been known to the Greek philosopher Thales of Miletus, who lived about 600 B.C.",
+          "Another Greek philosopher, Theophrastus, stated in a treatise that this power is possessed by other substances.",
+          "The first scientific study of electrical and magnetic happenings, however, did not appear until A.D. 1600, from research done by the English physician William Gilbert. Gilbert was the first to apply the term electric (Greek, elektron, \"amber\") to the force that substances exerted after being rubbed. He also distinguished between magnetic and electric action.",
+          "Ben Franklin spent much time in electrical research. His famous kite experiment proved that the atmospheric electricity (that causes the phenomena of lightning and thunder) is identical with the electrostatic charge on a Leyden jar. Franklin developed his theory that electricity is a single \"fluid\" existing in all matter, and that its effects can be explained by excesses and shortages of this fluid."
+        ]
+      },
+      {
+        "heading": "How electricity works",
+        "paragraphs": [
+          "There are two types of electric charges that push and pull on each other: positive charges and negative charges. Electric charges push or pull on each other if they are not touching. This is possible because each charge makes an electric field around itself. An electric field is an area that surrounds a charge. At each point near a charge, the electric field points in a certain direction. If a positive charge is put at that point, it will be pushed in that direction. If a negative charge is put at that point, it will be pushed in the exact opposite direction.",
+          "It works like magnets, and in fact, electricity creates a magnetic field, in which similar charges repel each other and opposite charges attract. This means that if you put two negatives close together and let them go, they would move apart. The same is true for two positive charges. But if you put a positive charge and a negative charge close together, they would pull towards each other. A short way to remember this is the phrase opposites attract, likes repel.",
+          "All the matter in the universe is made of tiny particles with positive, negative or neutral charges. The positive charges are called protons, and the negative charges are called electrons. Protons are much heavier than electrons, but they both have the same amount of electric charge, except that protons are positive and electrons are negative. Because \"opposites attract,\" protons and electrons stick together. A few protons and electrons can form bigger particles called atoms and molecules. Atoms and molecules are still very tiny. They are too small to see. Any large object, like your finger, has more atoms and molecules in it than anyone can count. We can only estimate how many there are.",
+          "Because negative electrons and positive protons stick together to make big objects, all big objects that we can see and feel are electrically neutral. Electrically is a word meaning \"describing electricity\", and neutral is a word meaning \"balanced.\" That is why we do not feel objects pushing and pulling on us from a distance, as they would if everything was electrically charged. All big objects are electrically neutral because there is the same amount of positive and negative charge in the world. We could say that the world is exactly balanced, or neutral. Scientists still do not know why this is so."
+        ]
+      },
+      {
+        "heading": "Electric current",
+        "paragraphs": [
+          "The electrons can move all around the material. Protons never move around a solid object because they are so heavy, at least compared to the electrons. A material that lets electrons move around is called a conductor. A material that keeps each electron tightly in place is called an insulator. Examples of conductors are copper, aluminum, silver, and gold. Examples of insulators are rubber, plastic, and wood. Copper is used very often as a conductor because it is a very good conductor and there is so much of it in the world. Copper is found in electrical wires. But sometimes, other materials are used.",
+          "Inside a conductor, electrons bounce around, but they do not keep going in one direction for long. If an electric field is set up inside the conductor, the electrons will all start to move in the direction opposite to the direction the field is pointing (because electrons are negatively charged). A battery can make an electric field inside a conductor. If both ends of a piece of wire are connected to the two ends of a battery (called the electrodes), the loop that was made is called an electrical circuit. Electrons will flow around and around the circuit as long as the battery is making an electric field inside the wire. This flow of electrons around the circuit is called electric current.",
+          "A conducting wire used to carry electric current is often wrapped in an insulator such as rubber. This is because wires that carry current are very dangerous to touch.",
+          "Electricity is dangerous if misused. If someone or an animal comes in contact with the source of live electricity, they can get hurt or be killed depending on the intensity of the current, the voltage, skin resistance, the path that electricity takes, and duration of the contact. Electricity can cause burns, sparks, electric shocks, electrocution, fires if misused. You should be careful around electrical sockets, bare wires, and any items that carry a source of live electricity.",
+          "It is possible to connect an electrical device to a circuit so that electrical current will flow through a device. This current will transmit electrical energy to make the device do something that we want it to do. Electrical devices can be very simple. For example, in a light bulb, current carries energy through a special wire called a filament, which makes it glow. Electrical devices can also be very complicated. Electrical energy can be used to drive an electric motor inside a tool like a drill or a pencil sharpener. Electrical energy is also used to power modern electronic devices, including telephones, computers, and televisions."
+        ]
+      },
+      {
+        "heading": "Some terms related to electricity",
+        "paragraphs": [
+          "Here are a few terms that a person can come across when studying how electricity works. The study of electricity and how it makes electrical circuits possible is called electronics. There is a field of engineering called electrical engineering, where people come up with new things using electricity. All of these terms are important for them to know.",
+          "Current is the amount of electric charge that flows. When 1 coulomb of electricity moves past somewhere in 1 second, the current is 1 ampere. To measure current at one point, we use an ammeter.; Switch:the switch is a device that aid in the flow of electriicity.When the switch is turned on, electrical current flows and when its turned off the electrical current stops flowing. The switch can be small for domestic purposes and large for industrial purpose for the various substations.."
+        ]
+      },
+      {
+        "heading": "Generating electrical energy",
+        "paragraphs": [
+          "Electrical energy is mostly generated in places called power stations. Most power stations use heat to boil water into steam which turns a steam engine. The steam engine's turbine turns a machine called a 'generator'. Coiled wires inside the generator are made to spin in a magnetic field. This causes electricity to flow through the wires, carrying electrical energy. This process is called electromagnetic induction. Michael Faraday discovered how to do this.",
+          "Many sources of heat can be used to boil water for generators. Heat sources may use renewable energy resources in which the supply of heat energy never runs out and non-renewable energy resources in which the supply will be eventually used up.",
+          "Sometimes a natural flow, such as wind power or water power, can be used directly to turn a generator so no heat is needed."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "reading grade 5.3 outside 1.0-4.5"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "slug": "ocean",
+  "title": "Ocean",
+  "aliases": [
+    "Ocean"
+  ],
+  "packs": [
+    "water"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Ocean",
+    "revision": 10713824,
+    "url": "https://simple.wikipedia.org/wiki/Ocean",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Ocean&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:49:16+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "An ocean is a large body of water between continents. Oceans cover 70% of Earth, and many plants and animals live in them.",
+  "sections": [
+    {
+      "heading": "What is an ocean?",
+      "paragraphs": [
+        "An ocean is a large body of water between [[Continent|continents]]. Oceans are extremely big. They join smaller [[Sea|seas]] together.",
+        "The five main oceans are the [[Pacific Ocean|Pacific]], [[Atlantic Ocean|Atlantic]], [[Indian Ocean|Indian]], [[Southern Ocean|Southern]], and [[Arctic Ocean|Arctic]] Oceans. The largest is the Pacific Ocean. The smallest is the Arctic Ocean.",
+        "Many animals live in oceans. These include carp, crabs, starfish, sharks, and [[Whale|whales]]. Different water movements separate the Southern Ocean from other oceans. It is also called the [[Antarctic Ocean|Antarctic Ocean]]. It covers the area around [[Antarctica|Antarctica]].",
+        "The deepest ocean is the Pacific Ocean. The deep ocean is cold, has high pressure, and is completely dark. Some very unusual organisms live there. They do not need energy from the sun. They use chemicals from deep inside the Earth."
+      ]
+    },
+    {
+      "heading": "Color",
+      "paragraphs": [
+        "Many people think oceans are blue because they reflect the blue sky. This is actually not true.",
+        "Water has a very slight blue color. You can only see it when there is a lot of water. The main cause of the blue or blue-green color is that water [[Absorption|absorbs]] the red part of light. It reflects the green and blue parts. We see that reflected light as the color of water."
+      ]
+    },
+    {
+      "heading": "Plants and animals",
+      "paragraphs": [
+        "Many organisms live in oceans. They can live in salt water. They are affected by sunlight, temperature, water pressure, and water movement. Some live near the surface, in shallow water, or in deep water.",
+        "Small [[Plant|plant]] organisms near the surface use sunlight to make food. They are called [[Phytoplankton|phytoplankton]]. Almost all ocean animals depend on these plants, directly or indirectly.",
+        "In shallow water, you may find lobsters and crabs. In deeper water, many kinds of marine animals swim. These include [[Fish|fish]] such as [[Tuna|tuna]] and [[Swordfish|swordfish]]. [[Marine mammal|Marine mammals]] like [[Dolphin|dolphins]] and [[Whale|whales]] live there too.",
+        "Large sea birds, such as the [[Albatross|albatross]], live over the open ocean. Many kinds of sea snakes also live under water."
+      ]
+    },
+    {
+      "heading": "Harvesting the ocean",
+      "paragraphs": [
+        "Nations like [[Russia|Russia]] and [[Japan|Japan]] have huge ships. These ships go to some of the world's best fishing areas for many months.",
+        "The large ships have libraries, hospitals, schools, and repair shops. These are needed by fishermen and their families.",
+        "Many people see the sea as a source of food, minerals, and energy."
+      ]
+    },
+    {
+      "heading": "Fishing",
+      "paragraphs": [
+        "The FishBase.org website lists 33,200 known fish species. Many of them live in the oceans. Many of these fish are a good source of [[Protein|protein]], so many people eat them.",
+        "Fishing is important. It makes jobs and gives food to millions of people. Today, the ocean supplies about 2% of the [[Calorie|calories]] that [[Human|people]] need.",
+        "Tuna, [[Anchovy|anchovies]], and herring are caught near the surface. Pollock, [[Flounder|flounder]], and cod are caught near the ocean floor. Each year, more than a million tons of herring are caught in the North Pacific and North Atlantic.",
+        "Almost eight out of ten of these fish are eaten as food. The other fish are used as [[Fertilizer|fertilizer]], [[Glue|glue]], and food for pets and other animals."
+      ]
+    },
+    {
+      "heading": "Ocean temperatures",
+      "paragraphs": [
+        "Ocean temperatures vary, both from top to bottom and across the open ocean. [[Iceberg|Icebergs]] form over very cold water at either pole. Water at the [[Equator|equator]] is fairly warm.",
+        "Water cools and warms more slowly than land. So land near the ocean has later and milder seasons than land farther away.",
+        "The top layer of the ocean is called the mixed layer. It is not much colder even when you go deeper down. Below it is a thermocline. A thermocline is a middle layer with a sudden change in temperature. It reaches down to about 2,600 feet (800 m). A thermocline may last only for a season, or it may be permanent.",
+        "Most animals and plants live in the warm upper layer. Below the thermocline, the deep zone is very cold. It is just above freezing, between 32–37.4 °F (0–3 °C)."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "organisms",
+      "definition": "Living things, such as plants, animals, and tiny creatures."
+    },
+    {
+      "word": "phytoplankton",
+      "definition": "Tiny plant-like living things that float near the top of the water and use sunlight to make food."
+    },
+    {
+      "word": "absorbs",
+      "definition": "Takes in something, like light, and keeps it."
+    },
+    {
+      "word": "thermocline",
+      "definition": "A middle layer in the ocean where the temperature changes suddenly."
+    },
+    {
+      "word": "calories",
+      "definition": "Units that measure how much energy food gives us."
+    },
+    {
+      "word": "fertilizer",
+      "definition": "A material put on soil to help plants grow better."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "30e69ecf775874c9-640.webp",
+        "320": "30e69ecf775874c9-320.webp"
+      },
+      "width": 640,
+      "height": 425,
+      "alt": "A calm blue-green ocean rolls gently onto a wide, pale sandy beach under a bright sky with a few small clouds.",
+      "caption": "The ocean meets the sandy beach shore.",
+      "has_person": false,
+      "credit": "David Marcu davidmarcu, CC0",
+      "source_file": "File:Ocean and beach shore (Unsplash).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_and_beach_shore_(Unsplash).jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The main cause of the blue or blue-green color is that water absorbs the red part of light.",
+      "grade": 4.3,
+      "longest_sentence_words": 18,
+      "paragraphs": 21,
+      "words": 621
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "An ocean is a large body of water between continents. Oceans are extremely big and they join smaller seas together. Oceans (or marine) cover 70% of Earth. There are five main oceans: the Pacific Ocean, the Atlantic Ocean, the Indian Ocean, the Southern Ocean, and the Arctic Ocean.The largest ocean is the Pacific Ocean. The smallest ocean is the Arctic Ocean. Many types of animals live in oceans, such as carp, crabs, starfish, sharks, and whales. Different water movements separate the Southern Ocean from the Atlantic, Pacific and Indian Oceans. The Southern Ocean is also called the Antarctic Ocean, because it covers the area around Antarctica.",
+          "The deepest ocean is the Pacific Ocean. The deep ocean is characterized by cold temperatures, high pressure, and complete darkness. Some very unusual organisms live in this part of the ocean. They do not require high energy from the sun to survive, because they use chemicals from deep inside the Earth."
+        ]
+      },
+      {
+        "heading": "Color",
+        "paragraphs": [
+          "Although many people believe that the oceans are blue because the water reflects the blue sky, this is actually not true. Water has a very slight blue color that can only be seen when there is a lot of water. However, the main cause of the blue or blue/green color of the oceans is that water absorbs the red part of the incoming light, and reflects the green and blue part of the light. We then see the reflected light as the color of water."
+        ]
+      },
+      {
+        "heading": "Plants and animals",
+        "paragraphs": [
+          "Many organisms live in oceans. Organisms that live in oceans can live in salt water. They are affected by sunlight, temperature, water pressure, and water movement. Different ocean organisms live near the surface, in shallow waters, and in deep waters. Small plant organisms that live near the surface and use sunlight to produce food are called phytoplankton. Almost all animals in the ocean depend directly or indirectly on these plants. In shallow water, you may find lobsters and crabs. In deeper water, marine animals of many different shapes and sizes swim through the ocean. These include many types of fish, such as tuna, swordfish and marine mammals like dolphins and whales. The skies above the open ocean are home to large sea birds, such as the albatross. In marine reptiles, there is a large number of snakes lived under water, such as Yellow-lipped Sea Krait, Beaked Sea Snake, Belcher’s Sea Snake, Bighead Sea Snake, Black Banded Sea Snake, Brooks Sea Snake, Saint Girons’ Sea Krait and many more."
+        ]
+      },
+      {
+        "heading": "Harvesting the ocean",
+        "paragraphs": [
+          "Nations like Russia and Japan have lots of huge ships that go to some of the world's best fishing areas for many months. These large ships have libraries, hospitals, schools, repair (fixing) shops and other things that are needed for fishermen and their families.",
+          "Many people look at the sea as a source of food, minerals and energy."
+        ]
+      },
+      {
+        "heading": "Fishing",
+        "paragraphs": [
+          "According to the FishBase.org website, there are 33,200 known fish species, many of which live in the oceans. Many of these fish are a fine source of protein, so many people eat them. Fishing industries is very important because they make jobs and give food to millions of people. Today, usually through ocean fishing, the ocean supplies about 2% of the calories needed by people. Tuna, anchovies, and herring are harvested close to the surface of the ocean. Pollock, flounder, and cod are caught near the ocean floor. More than a million tons of herring are caught every year in the North Pacific and North Atlantic, and almost eight fish out of ten fish are eaten as food for humans. The other fish are used as fertilizer, glue, and pet and other animal food."
+        ]
+      },
+      {
+        "heading": "Ocean temperatures",
+        "paragraphs": [
+          "There are many different ocean temperatures in the open ocean, both vertically (from top to bottom) and horizontally. Icebergs are made over very cold waters at either pole, while waters at the equator are pretty warm. Water cools and warms more slowly than land does, so land influenced by the ocean has later and milder seasons than land that is farther away from the ocean.",
+          "The surface part of the ocean, also called the mixed layer, is not much colder even when we go deeper down. Below this surface zone is a layer of sudden temperature difference, called a thermocline. This is a middle layer hat is from the surface zone down to about 2,600 feet (800 m). Thermoclines may happen only at seasons or permanently, and may change depending on where and how deep they are. As evaporation occurs, it begins to cool, and if the water evaporates very quickly, it becomes saltier. The salty, cold water is denser, so it sinks. This is why warm and cold waters do not easily mix. Most animals and plants live in the warm upper layer. Below the thermocline, the temperature in the deep zone is so cold that it is just above the freezing point - between 32–37.4 °F (0–3 °C)."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T13:49:55+00:00",
+    "notes": ""
+  }
+}

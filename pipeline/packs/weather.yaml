@@ -1,0 +1,52 @@
+# Topic pack: Weather
+# Created from a topic typed into the workflow on 2026-12-02.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: weather
+title: "Weather"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Weather"
+  - "Climate"
+  - "Cloud"
+  - "Rain"
+  - "Snow"
+  - "Fog"
+  - "Rainbow"
+  - "Thunder"
+  - "Lightning"
+  - "Wind"
+  - "Hail"
+  - "Dew"
+  - "Frost"
+  - "Atmosphere of Earth"
+  - "Water cycle"
+  - "Evaporation"
+  - "Condensation"
+  - "Precipitation"
+  - "Humidity"
+  - "Atmospheric pressure"
+  - "Meteorology"
+  - "Weather forecasting"
+  - "Weather vane"
+  - "Anemometer"
+  - "Rain gauge"
+  - "Thermometer"
+  - "Barometer"
+  - "Cirrus cloud"
+  - "Cumulus cloud"
+  - "Stratus cloud"
+  - "Snowflake"
+  - "Monsoon"
+  - "Aurora"
+  - "Season"
+  - "Jet stream"
+  - "Beaufort scale"
+  - "Wilson Bentley"
+  - "Luke Howard"
+  - "Anders Celsius"
+  - "Tundra"
+  - "Rainforest"
+  - "Mist"

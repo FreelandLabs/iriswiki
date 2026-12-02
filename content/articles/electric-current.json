@@ -1,0 +1,145 @@
+{
+  "slug": "electric-current",
+  "title": "Electric current",
+  "aliases": [
+    "Electric current"
+  ],
+  "packs": [
+    "electricity"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Electric current",
+    "revision": 9581807,
+    "url": "https://simple.wikipedia.org/wiki/Electric_current",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Electric_current&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:49:56+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Electric current is a flow of electric charge through a conductor. You can find it in wires, batteries, and lightning.",
+  "sections": [
+    {
+      "heading": "What electric current is",
+      "paragraphs": [
+        "An electric current is a flow of [[Electric charge|electric charge]] through a conductor.",
+        "The [[SI|SI]] unit of electric current is the [[Ampere|ampere]] (A). One ampere equals one [[Coulomb|coulomb]] of charge in one second.",
+        "You can find electric current in [[Wire|wires]], [[Battery|batteries]], and [[Lightning|lightning]]."
+      ]
+    },
+    {
+      "heading": "The source of current",
+      "paragraphs": [
+        "In [[Electrical conductor|conducting materials]], some electrons are only loosely bound to atoms. Many of these electrons form a cloud that hovers near the atoms.",
+        "Inside a piece of conducting material, electrons move very quickly. This motion is caused by temperature. Electrons moving one way tend to balance those moving the other way. So this motion does not cause current to flow.",
+        "Electrons pass from one atom to another. This is a bit like a bucket brigade, where buckets pass from person to person.",
+        "When an [[Electric field|electric field]] is put on a wire, the electrons respond almost instantly. They drift slightly opposite the field.",
+        "The electrons gain energy from the field. They lose that energy quickly when they bump into other electrons. As long as the field stays, they gain the energy back.",
+        "This jolt from the electric field is the source of current. The current is not the overall flow of electrons themselves."
+      ]
+    },
+    {
+      "heading": "Current in circuits",
+      "paragraphs": [
+        "When current flows in a wire circuit, it [[Acceleration|accelerates]] if there is no [[Electrical resistance|resistance]] in the circuit.",
+        "[[Resistor|Resistors]] are used to add resistance to the circuit. This slows down the current.",
+        "The link between resistance, current, and [[Voltage|voltage]] is shown by [[Ohm's law|Ohm's law]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "conductor",
+      "definition": "A material that lets electricity flow through it easily."
+    },
+    {
+      "word": "electrons",
+      "definition": "Tiny parts of atoms that carry a negative electric charge."
+    },
+    {
+      "word": "electric field",
+      "definition": "An invisible force around electric charges that can push or pull on them."
+    },
+    {
+      "word": "resistance",
+      "definition": "How much a material or circuit pushes back against the flow of electricity."
+    },
+    {
+      "word": "Resistors",
+      "definition": "Parts in a circuit that add resistance to slow down the flow of current."
+    },
+    {
+      "word": "ampere",
+      "definition": "The unit used to measure how much electric current is flowing."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "When current flows in a wire circuit, it accelerates if there is no resistance in the circuit.",
+      "grade": 4.2,
+      "longest_sentence_words": 17,
+      "paragraphs": 12,
+      "words": 237
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "An electric current is a flow of electric charge through a conductor. The equation of current is:",
+          "The SI unit of electric current is the ampere (A). This is equal to one coulomb of charge in one second. Electric current can be found in wires, batteries, and lightning."
+        ]
+      },
+      {
+        "heading": "The source of current",
+        "paragraphs": [
+          "In conducting materials, some electrons are very loosely bound to the atoms of the material. When large amounts of these atoms come together, there is a sort of electron cloud that \"hovers\" near the atoms of the material. If you examine a cross-section of the piece of conducting material, the electrons will move very quickly through it. This motion is caused by temperature, and electrons flowing in one direction tend to equal the electrons flowing from the other direction, so this is not what causes current to flow. Electrons flow from one atom to another, a process has been compared to the passing of water buckets from one person to another in a bucket brigade.",
+          "When an electric field is put on the wire, the electrons respond almost instantly by drifting slightly in the opposite direction of the field. They gain energy from the field, which is lost very quickly when they bump into other electrons in the material. As long as the field is in place, however, the electrons will gain back that energy that they lost, and the process will continue. This \"jolt\" that electrons receive from the electric field is the source of current, not the overall flow of electrons themselves. From this discussion, we can see two things that current is not:"
+        ]
+      },
+      {
+        "heading": "Current in circuits",
+        "paragraphs": [
+          "When current is flowing in a wire circuit, it accelerates when there is no resistance in the circuit. Resistors are used to increase resistance in the circuit so it slows down the current. The relationship between resistance, current, and voltage (another part of the circuit) is shown by Ohm's law."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T13:50:12+00:00",
+    "notes": ""
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "electric-charge",
+  "title": "Electric charge",
+  "aliases": [
+    "Electric charge"
+  ],
+  "packs": [
+    "electricity"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Electric charge",
+    "revision": 10941715,
+    "url": "https://simple.wikipedia.org/wiki/Electric_charge",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Electric_charge&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:45:59+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Electric charge is a basic feature of tiny particles. This article explains how charge works and shares some history.",
+  "sections": [
+    {
+      "heading": "Basics of electric charge",
+      "paragraphs": [
+        "Electric charge is a basic feature of [[Electron|electrons]], [[Proton|protons]], and other [[Subatomic particle|subatomic particles]]. Electrons have a negative charge. Protons have a positive charge.",
+        "Particles with different charges [[Attraction|attract]] each other. Particles with the same kind of charge push apart. This helps electrons and protons stick together to form [[Atom|atoms]]. The total charge also stays the same. These rules are called the Law of Charges.",
+        "[[Benjamin Franklin|Benjamin Franklin]] first studied electric charge in the 18th century. Later, [[Charles-Augustin de Coulomb|Charles-Augustin de Coulomb]] and [[Robert Mulligan|Robert Mullikan]] built on these ideas. Coulomb found a law. It is called [[Coulomb's law|Coulomb's Law]].",
+        "Something with the same number of electrons and protons is neutral. If it has extra electrons, it gets a negative charge. When electrons move from many to few, that flow is an electric current. Shuffling feet on a carpet can add extra electrons to a person. Touching a doorknob may then cause a small spark. Hair can stand up because each hair has the same charge."
+      ]
+    },
+    {
+      "heading": "An old experiment",
+      "paragraphs": [
+        "[[James Clerk Maxwell|James Clerk Maxwell]] described this [[Experiment|experiment]] in his 1873 book about [[Electricity|electricity]] and [[Magnetism|magnetism]]. Normally, [[Glass|glass]] and [[Resin|resin]] are both neutral. If they are rubbed together and then pulled apart, they can attract each other.",
+        "Rub a second glass piece with a second resin piece. The two glass pieces push apart. Each glass piece attracts each resin piece. The two resin pieces push apart. A charged and an uncharged object attract only weakly.",
+        "Objects that pull or push this way are called electrified, or charged. When two things are rubbed together, one gives electrons to the other. Their atoms pull on electrons with different strength. Glass can give or take electrons. It depends on what it rubs against.",
+        "Things that take electrons have a negative charge. Things that give up electrons have a positive charge. These names are a choice made by agreement. Besides [[Friction|friction]], objects may be electrified in many other ways."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "electrons",
+      "definition": "Tiny parts of an atom that carry a negative charge."
+    },
+    {
+      "word": "protons",
+      "definition": "Tiny parts of an atom that carry a positive charge."
+    },
+    {
+      "word": "atoms",
+      "definition": "The very small building blocks that make up everything around us."
+    },
+    {
+      "word": "attract",
+      "definition": "To pull toward something."
+    },
+    {
+      "word": "repel",
+      "definition": "To push away from something."
+    },
+    {
+      "word": "electric current",
+      "definition": "A steady flow of electric charge moving from one place to another."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "9183be5022246290-640.webp",
+        "320": "9183be5022246290-320.webp"
+      },
+      "width": 640,
+      "height": 1179,
+      "alt": "A yellow and black Fluke 175 multimeter showing 231.7 volts AC on its screen, with red and black test leads plugged into the bottom.",
+      "caption": "A Fluke 175 multimeter measuring AC voltage.",
+      "has_person": false,
+      "credit": "Christiankral, CC BY 4.0",
+      "source_file": "File:Fluke 175 measuring AC voltage.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fluke_175_measuring_AC_voltage.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "70ab304942bafcb1-640.webp",
+        "320": "70ab304942bafcb1-320.webp"
+      },
+      "width": 640,
+      "height": 956,
+      "alt": "A black-and-white engraved portrait of a bearded man with curly hair, shown in side profile and wearing a dark jacket.",
+      "caption": "James Clerk Maxwell, a scientist who studied how electric charges and magnetism work.",
+      "has_person": false,
+      "credit": "Gravure of engraving by Stodart based on photograph by Fergus., CC0",
+      "source_file": "File:James Clerk Maxwell gravure.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:James_Clerk_Maxwell_gravure.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Electric charge felt when one gets a shock from a doorknob or other object usually is between 25 thousand and 30 thousand volts. However, the electric current only flows briefly, so the flow of electrons through the person's body does not cause physical harm. On the other hand, when clouds gain electrical charges they have even higher voltages and the amperage (the number of electrons that will flow in the lightning strike) can be very high. That means that electrons can jump from a cloud to the earth (or from the earth to a cloud). If those electrons go through a person, then the electric shock can burn or kill. It is the number of amperes that is harmful not the voltage.",
+        "why": "violence=2 (Says an electric shock from lightning can burn or kill a person, a clear mention of injury and death.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "John Feeks Western Union lineman killed by AC October 11 1889.png",
+        "why": "image check: Shows a man apparently being electrocuted on a utility pole, with flames and smoke around him, which is a frightening scene for young children."
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "James Clerk Maxwell described this experiment in his 1873 book about electricity and magnetism.",
+      "grade": 3.7,
+      "longest_sentence_words": 14,
+      "paragraphs": 8,
+      "words": 313
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Electric charge is a basic property of electrons, protons and other subatomic particles. Electrons are negatively charged while protons are positively charged. Two or more particles with unlike charges attract each other and one with same type of charges repel each other. This makes electrons and protons stick together to form atoms. Charges are also conserved, that is initial charge on any body (bodies) is equal to final charges on them. These rules (or facts) are called the Law of Charges. The concept of electric charge and its behavior was first explored by Benjamin Franklin in the 18th century. Later Charles-Augustin de Coulomb and Robert Mullikan deepened the theories of Charge. The law, discovered by Coulomb, that describes how strongly charges pull and push on each other is called Coulomb's Law.",
+          "Materials with equal numbers of electrons and protons have neutral charge (not 0 charge). If the material have more electrons than proton it gains a negative charge whose strength depends on numbers of electrons present in the body. If there are just enough electrons to match the extra protons, then the two things will not attract each other anymore. When electrons move from an area of high concentration to an area of low concentration, this flow of charge is called an electric current.",
+          "When a person shuffles their feet on a carpet and then touches a brass doorknob, they may get an electrical shock. If there are enough extra electrons then the force with which those electrons push each other away may be enough to make some of the electrons jump across a gap between the person and the doorknob. The length of the spark is a measure of voltage or \"electrical pressure.\" The number of electrons that move from one place to another per unit of time measured as amperage or \"rate of electron flow.\"",
+          "If a person gets a positive or negative charge, it may make the person's hairs stand up because the charges in each hair push it away from the others, since whole body similar type of negative or positive charge.",
+          "Electric charge felt when one gets a shock from a doorknob or other object usually is between 25 thousand and 30 thousand volts. However, the electric current only flows briefly, so the flow of electrons through the person's body does not cause physical harm. On the other hand, when clouds gain electrical charges they have even higher voltages and the amperage (the number of electrons that will flow in the lightning strike) can be very high. That means that electrons can jump from a cloud to the earth (or from the earth to a cloud). If those electrons go through a person, then the electric shock can burn or kill. It is the number of amperes that is harmful not the voltage."
+        ]
+      },
+      {
+        "heading": "Historical experiment",
+        "paragraphs": [
+          "The following experiment is described by James Clerk Maxwell in his work A Treatise on Electricity and Magnetism (1873). Normally, glass and resin are both neutrally charged. However, if they are rubbed together and then separated, they will become able to attract each other.",
+          "If a second piece of glass is rubbed with a second piece of resin, the following things will be seen:",
+          "The two pieces of glass repel each other.; Each piece of glass attracts each piece of resin.; The two pieces of resin repel each other..",
+          "If a charged and an uncharged object are brought together, attraction will be very weak.",
+          "Bodies that are able to attract or repel things in this way are said to be 'electrified', or to be 'charged with electricity'. When two different substances are rubbed together, an electrical charge is produced because one of them will give electrons to the other. The reason is that the atoms in the two substances have unequal power to attract electrons. So the one that is more able to attract electrons will take electrons from the one that has a lower attractive force. If glass is rubbed against something else, it may either give or take electrons. What happens depends on what the other thing is.",
+          "Things that have taken electrons are called \"negatively charged\", and things that have given up electrons are called \"positively charged\". There is no special reason for these names. It is just an arbitrary (random choice) convention (agreement).",
+          "Besides being electrified by friction, bodies may be electrified in many other ways."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T13:46:42+00:00",
+    "notes": ""
+  }
+}

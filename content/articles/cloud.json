@@ -1,0 +1,275 @@
+{
+  "slug": "cloud",
+  "title": "Cloud",
+  "aliases": [
+    "Cloud"
+  ],
+  "packs": [
+    "weather"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Cloud",
+    "revision": 10950168,
+    "url": "https://simple.wikipedia.org/wiki/Cloud",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Cloud&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:50:13+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A cloud is water vapour in the sky that has turned into tiny droplets or ice crystals. Clouds appear as visible shapes high above the ground.",
+  "sections": [
+    {
+      "heading": "What a cloud is",
+      "paragraphs": [
+        "A cloud is [[Water vapour|water vapour]] in the [[Atmosphere|atmosphere]] that has turned into very small water droplets or ice crystals. These tiny drops form shapes we can see above the ground.",
+        "Water on the [[Earth|Earth]] [[Evaporation|evaporates]] into an invisible gas. It rises up into the sky. Higher up, where the air is colder, the water [[Condense|condenses]]. It changes from gas into drops or [[Ice|ice]] crystals. We see these drops as clouds. The drops fall back down as [[Rain|rain]]. Then the water evaporates again. This is called the \"[[Water cycle|water cycle]]\"."
+      ]
+    },
+    {
+      "heading": "How clouds form",
+      "paragraphs": [
+        "The [[Atmosphere|atmosphere]] always has some water vapour. Clouds form when the air can no longer hold all of it. Extra water vapour [[Condensation|condenses]] into very small drops.",
+        "Warm air holds more water vapour than cool air. Warm air full of water can form a cloud when it cools. Air can cool enough to form clouds in a few ways.",
+        "The sun heats the air near the ground, and the air rises to colder places. Along weather fronts, warm air cools when it runs into colder air. Air going up the side of a [[Mountain|mountain]] cools as it climbs. Warm air going over something colder, like cool water in a [[Lake|lake]], also cools. Ground that cools at night can cool the air above it."
+      ]
+    },
+    {
+      "heading": "Clouds in the sky",
+      "paragraphs": [
+        "Clouds are heavy. A cloud can have a [[Mass|mass]] of several million tons. Each cubic metre of cloud has only about 5 grams of [[Water|water]] in it. Cloud droplets are about 1000 times heavier than evaporated water. Even so, they do not fall. Warm air all around them holds them up. Cloud droplets are very small, so they can stick to the warm air around them.",
+        "Sometimes clouds look brilliant colors at sunrise or sunset. Dust particles in the air cause this."
+      ]
+    },
+    {
+      "heading": "Cloud families and heights",
+      "paragraphs": [
+        "Clouds are classified by how they look and how high their base is in the sky. This system was suggested in 1803. Clouds take different shapes because the air moves in different ways.",
+        "There are five basic families of clouds based on how they look. High clouds form from 10,000 to 25,000 feet in cold places. In mild regions, they form from 16,500 to 40,000 feet. They are too high and thin to make rain or snow. Their names include [[Cirrus cloud|Cirrus]], Cirrocumulus, and Cirrostratus.",
+        "Middle clouds usually form at about 6,500 feet in colder areas. In the hot [[Tropic|tropics]], they can form as high as 25,000 feet. They are usually made of water droplets. Their names include Altocumulus and Altostratus.",
+        "Low clouds are seen from near the ground up to about 6,500 feet. They are usually made of droplets. They may make very light rain, drizzle, or snow. Their names include Stratocumulus and [[Stratus cloud|Stratus]]. When very low stratus touches the ground, it is called [[Fog|fog]]."
+      ]
+    },
+    {
+      "heading": "Tall clouds",
+      "paragraphs": [
+        "Moderate-vertical clouds are medium thick. They can form from near the ground up to 10,000 feet. They often make rain and snow. Their names include [[Cumulus cloud|Cumulus]] and Nimbostratus.",
+        "Towering clouds are very tall, with tops usually higher than 20,000 feet. They can make heavy rain and snow showers. The biggest ones, [[Cumulonimbus cloud|Cumulonimbus]], can also make thunderstorms. The tops of very large ones are often made of ice crystals."
+      ]
+    },
+    {
+      "heading": "As a sign",
+      "paragraphs": [
+        "In the [[Bible|Bible]], clouds are often a sign of [[God|God]]'s presence."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "atmosphere",
+      "definition": "The air that surrounds the Earth, which we see as the sky."
+    },
+    {
+      "word": "water vapour",
+      "definition": "Water that has turned into an invisible gas in the air."
+    },
+    {
+      "word": "evaporates",
+      "definition": "Turns from a liquid like water into an invisible gas."
+    },
+    {
+      "word": "condenses",
+      "definition": "Changes from a gas into tiny drops of liquid or ice."
+    },
+    {
+      "word": "droplets",
+      "definition": "Very small drops of water."
+    },
+    {
+      "word": "classified",
+      "definition": "Sorted into groups based on how things look or act."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "0a248e77dbf0b702-640.webp",
+        "320": "0a248e77dbf0b702-320.webp"
+      },
+      "width": 288,
+      "height": 442,
+      "alt": "Fluffy white cumulus clouds float across a bright blue sky above a flat green landscape.",
+      "caption": "Fluffy white clouds drifting across the big blue sky!",
+      "has_person": false,
+      "credit": "Dwindrim (talk · contribs), CC BY-SA 1.0",
+      "source_file": "File:Bluesky.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bluesky.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "5fe64e6fecd8ef5e-640.webp",
+        "320": "5fe64e6fecd8ef5e-320.webp"
+      },
+      "width": 640,
+      "height": 384,
+      "alt": "Snow-covered mountain peaks rise above a sea of white clouds under a deep blue sky.",
+      "caption": "Clouds drift around the snowy mountain peaks, high above the valleys below.",
+      "has_person": false,
+      "credit": "Jack3, CC BY-SA 3.0",
+      "source_file": "File:PizBernina.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PizBernina.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "50d9c9faee5da928-640.webp",
+        "320": "50d9c9faee5da928-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "Fluffy white clouds stretch across a deep blue sky and sea, seen from an airplane window with a wing edge at the top.",
+      "caption": "Fluffy clouds drifting over the blue sea, as seen from high up in the sky!",
+      "has_person": false,
+      "credit": "Brocken Inaglory, CC BY-SA 3.0",
+      "source_file": "File:Clouds from above.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clouds_from_above.JPG",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Gallery",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [
+      {
+        "file": "Cirrus sky panorama.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      },
+      {
+        "file": "Cumulus clouds panorama.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [
+      {
+        "claim": "Clouds appear as visible shapes high above the ground.",
+        "problem": "The source says clouds appear in visible shapes above the ground, not 'high above.' Adding 'high' implies they are always high up, which contradicts the source's note that low clouds form from near ground level, and fog is very low stratus.",
+        "fix": "Clouds appear as visible shapes above the ground."
+      }
+    ],
+    "fixes_applied": [
+      {
+        "claim": "When water changes from gas to droplets, it gives off heat. This helps the tiny droplets stick to the warm air.",
+        "problem": "The source says the droplets stick to the warm air because they are very small. It does not say that the heat released when water condenses makes them stick. The rewrite gives a different cause.",
+        "fix": "Cloud droplets are very small, so they can stick to the warm air around them."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "A cloud is water vapour in the atmosphere that has turned into very small water droplets or ice crystals.",
+      "grade": 2.4,
+      "longest_sentence_words": 19,
+      "paragraphs": 14,
+      "words": 537
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A cloud is water vapour in the atmosphere (sky) that has condensed into very small water droplets or ice crystals that appear in visible shapes or formations above the ground.",
+          "Water on the Earth evaporates (turns into an invisible gas) and rises up into the sky. Higher up where the air is colder, the water condenses: it changes from a gas to drops of water or crystals of ice. We see these drops of water as clouds. The drops fall back down to earth as rain, and then the water evaporates again. This is called the \"water cycle\".",
+          "The atmosphere always has some water vapour. Clouds form when the atmosphere can no longer hold all the invisible air vapor. Any more water vapor condenses into very small water drops.",
+          "Warm air holds more water vapor than cool air. So if warm air with lots of water inside cools, it can form a cloud. These are ways air can cool enough to form clouds:",
+          "when air close to the ground is heated by the sun and rises to where the air is colder.; along weather fronts warmer air is cooled as it runs into colder air;; when air goes up the side of a mountain it cools as it goes higher;; when warm air goes over something colder (such as cool water in a lake) or ground that is cooled at night it cools..",
+          "Clouds are heavy. The water in a cloud can have a mass of several million tons. Every cubic metre (m3) of the cloud has only about 5 grams of water in it. Cloud droplets are also about 1000 times heavier than evaporated water, so they are much heavier than air. They do not fall, but stay in the air, because there is warm air all round the heavier water droplets. When water changes from gas to droplets, this makes heat. Because the droplets are very small, they \"stick\" to the warm air.",
+          "Sometimes, clouds appear to be brilliant colors at sunrise or sunset. This is due to dust particles in the air."
+        ]
+      },
+      {
+        "heading": "Cloud classification",
+        "paragraphs": [
+          "Clouds are classified according to how they look and how high the base of the cloud is in the sky. This system was suggested in 1803. There are different sorts of clouds because the air where they form can be still or moving forward or up and down at different speeds. Very thick clouds with large enough water droplets can make rain or snow, and the biggest clouds can make thunder and lightning.",
+          "There are five basic families of clouds based on how they look:",
+          "The following is a summary of the main cloud types arranged by how high they form:"
+        ]
+      },
+      {
+        "heading": "High-Level clouds",
+        "paragraphs": [
+          "High clouds form from 10,000 to 25,000 ft (3,000 to 8,000 m) in cold places, 16,500 to 40,000 ft (5,000 to 12,000 m) in mild regions and 20,000 to 60,000 ft (6,000 to 18,000 m) in the very hot tropics. They are too high and thin to produce rain or snow.",
+          "Cirrus (Ci); Cirrocumulus (Cc); Cirrostratus (Cs)."
+        ]
+      },
+      {
+        "heading": "Medium-level clouds",
+        "paragraphs": [
+          "Middle clouds usually form at 6,500 ft (2,000 m) in colder areas. However, they may form as high as 25,000 ft (8,000 m) in the tropics where it's very warm all year. Middle clouds are usually made of water droplets but may also have some ice crystals. They occasionally produce rain or snow that usually evaporates before reaching the ground.",
+          "Altocumulus (Ac); Altostratus (As)."
+        ]
+      },
+      {
+        "heading": "Low-level clouds",
+        "paragraphs": [
+          "Low-level clouds are usually seen from near ground level to as high as 6,500 ft (2,000 m). Low clouds are usually made of water droplets and may occasionally produce very light rain, drizzle, or snow.",
+          "Stratocumulus (Sc); Stratus (St).",
+          "When very low stratus cloud touches the ground, it is called fog."
+        ]
+      },
+      {
+        "heading": "Moderate-vertical clouds",
+        "paragraphs": [
+          "These are clouds of medium thickness that can form anywhere from near ground level to as high as 10,000 ft (3,000 m). Medium-level cumulus does not have alto added to its name. The tops of these clouds are usually not much higher than 20,000 ft (6,000 m). Vertical clouds often create rain and snow. They are made mostly of water droplets, but when they push up through cold higher levels they may also have ice crystals.",
+          "Cumulus (Cu); Nimbostratus (Ns)."
+        ]
+      },
+      {
+        "heading": "Towering-vertical clouds",
+        "paragraphs": [
+          "These clouds are very tall with tops usually higher than 20,000 ft (6,000 m). They can create heavy rain and snow showers. Cumulonimbus, the biggest clouds of all, can also produce thunderstorms. These clouds are mostly made of water droplets, but the tops of very large cumulonimbus clouds are often made mostly of ice crystals.",
+          "Towering cumulus (Tcu); Cumulonimbus (Cb)."
+        ]
+      },
+      {
+        "heading": "As a sign",
+        "paragraphs": [
+          "In the Bible, clouds are often a sign of God's presence."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "fact check found 1 new or changed claim(s)"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

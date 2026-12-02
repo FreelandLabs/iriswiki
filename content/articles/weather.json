@@ -1,0 +1,190 @@
+{
+  "slug": "weather",
+  "title": "Weather",
+  "aliases": [
+    "Weather"
+  ],
+  "packs": [
+    "weather"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Weather",
+    "revision": 10942452,
+    "url": "https://simple.wikipedia.org/wiki/Weather",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Weather&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:44:09+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Weather is the change in the atmosphere from day to day. It can also change from hour to hour.",
+  "sections": [
+    {
+      "heading": "About weather",
+      "paragraphs": [
+        "Weather is the change in the [[Atmosphere of Earth|atmosphere]] from day to day. It also changes from hour to hour.",
+        "Weather includes [[Wind|wind]], [[Lightning|lightning]], and [[Storm|storms]]. It also includes [[Hurricane|hurricanes]], [[Tornado|tornadoes]], [[Rain|rain]], [[Hail|hail]], and [[Snow|snow]]. It has lots more.",
+        "The Sun's energy affects the weather too.",
+        "[[Climate|Climate]] tells us what kinds of weather often happen in an area. This is true at different times of the year.",
+        "Weather can change the mood and life of many living things.",
+        "People wear different clothes in different weather. They also do different things. They choose different food in different seasons."
+      ]
+    },
+    {
+      "heading": "Measuring and forecasting",
+      "paragraphs": [
+        "[[Weather station|Weather stations]] around the [[World|world]] measure many parts of weather.",
+        "We can measure weather in many ways. These include wind speed, wind direction, how hot or cold it is, and [[Humidity|humidity]].",
+        "People use these numbers to predict the weather ahead.",
+        "These people are scientists. They are called [[Meteorology|meteorologists]]. They use [[Computer|computers]] to build big [[Mathematical model|math models]]. They use these models to follow weather patterns."
+      ]
+    },
+    {
+      "heading": "Severe weather",
+      "paragraphs": [
+        "Severe weather can hurt people. It can harm things people own. It can also be a bother.",
+        "Some examples of severe weather are [[Tropical cyclone|tropical cyclones]], [[Rainstorm|rainstorms]], and [[Drought|droughts]]. Others are [[Heat wave|heat waves]] and [[Tornadoes|tornadoes]]."
+      ]
+    },
+    {
+      "heading": "Causes of weather",
+      "paragraphs": [
+        "Weather happens for a reason. Parts of the [[Earth|Earth]] get different amounts of [[Heat|heat]] from the [[Sun|Sun]]. This makes different [[Climate|climates]].",
+        "The [[Tropics|tropics]] get the most heat. The Sun shines straight down on them.",
+        "The [[Poles|poles]] get the least heat. The Sun shines on them at a low [[Angle|angle]].",
+        "Warm [[Air|air]] is lighter than cool air. Warm air rises higher in the sky through [[Convection|convection]].",
+        "Air always has some water mixed in. This is called [[Humidity|humidity]].",
+        "When air cools, water can change from a [[Gas|gas]] to a [[Liquid|liquid]]. This happens through [[Condensation|condensation]]. Then the water can fall from the sky as [[Rain|rain]] or [[Snow|snow]].",
+        "After air rises, it gets colder. Then it moves back toward the ground. The air lost its [[Water|water]] before. So it is dry when it comes back down.",
+        "Two [[Air mass|air masses]] can be at different [[Temperature|temperatures]]. When they meet, they can form a [[Warm front|warm front]] or [[Cold front|cold front]]. The ways air moves around the Earth are called [[Atmospheric circulation|atmospheric circulation]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "atmosphere",
+      "definition": "The layer of air that wraps around Earth."
+    },
+    {
+      "word": "climate",
+      "definition": "The kinds of weather a place usually has over a long time."
+    },
+    {
+      "word": "humidity",
+      "definition": "The amount of water that is mixed into the air."
+    },
+    {
+      "word": "meteorologists",
+      "definition": "Scientists who study weather and try to predict it."
+    },
+    {
+      "word": "condensation",
+      "definition": "When a gas cools and turns into a liquid, like water droplets forming."
+    },
+    {
+      "word": "convection",
+      "definition": "The way warm air rises and cooler air moves in to take its place."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "91871b6685999097-640.webp",
+        "320": "91871b6685999097-320.webp"
+      },
+      "width": 640,
+      "height": 477,
+      "alt": "A satellite view of two large swirling storm systems over the ocean, with green land visible on the left.",
+      "caption": "Two big swirling storms seen from space!",
+      "has_person": false,
+      "credit": "NASA image courtesy the MODIS Rapid Response Team at NASA GSFC. Caption by Holli Riebeek., Public domain",
+      "source_file": "File:ParmaMelor AMO TMO 2009279 lrg.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ParmaMelor_AMO_TMO_2009279_lrg.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "24244e1e9ef420db-640.webp",
+        "320": "24244e1e9ef420db-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A tall, narrow tornado funnel reaches down from dark storm clouds toward a flat dark field, with bright sky glowing behind it and power poles on the right.",
+      "caption": "A tornado twisting down from the storm clouds.",
+      "has_person": false,
+      "credit": "Justin Hobson (Justin1569 at English Wikipedia), CC BY-SA 3.0",
+      "source_file": "File:F5 tornado Elie Manitoba 2007.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "These include wind speed, wind direction, how hot or cold it is, and humidity.",
+      "grade": 3.2,
+      "longest_sentence_words": 14,
+      "paragraphs": 20,
+      "words": 356
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Weather is the day-to-day or hour-to-hour change in the atmosphere. Weather includes wind, lightning, storms, hurricanes, tornadoes, rain, hail, snow, and lots more. Energy from the Sun affects the weather too. Climate tells us what kinds of weather usually happen in an area at different times of the year. Changes in weather can affect the mood and life of many living things. People wear different clothes and do different things in different weather conditions. They also choose different food in different seasons.",
+          "Weather stations around the world measure different parts of weather. Ways to measure weather are wind speed, wind direction, temperature and humidity. People try to use these measurements to make weather forecasts for the future. These people are scientists that are called meteorologists. They use computers to build large mathematical models to follow weather trends."
+        ]
+      },
+      {
+        "heading": "Severe weather",
+        "paragraphs": [
+          "Severe weather can hurt people and their property. It can also just be a bother. Some examples of severe weather are:",
+          "Tropical cyclones; Rainstorms; Drought; Heat waves; Tornadoes."
+        ]
+      },
+      {
+        "heading": "Causes of weather",
+        "paragraphs": [
+          "Weather happens because different parts of the Earth get different amounts of heat from the Sun. This makes different climates. The tropics get the most heat because the Sun shines straight down on them, while the poles get the least heat because the Sun shines on them from a low angle. Warmer air is lighter than cooler air and rises higher in the sky by convection.",
+          "The air always has some water mixed with it. This is called humidity. When it cools, the water can change from a gas to a liquid through condensation. Then the water can fall from the sky as rain or snow. After the air rises, it gets colder and goes back towards the ground. Because the air lost its water before, it is dry when it comes back to the ground. When two air masses of different temperatures meet, this is called a warm front or cold front. The ways that the air moves around the Earth are called atmospheric circulation."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T13:45:28+00:00",
+    "notes": ""
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "sea",
+  "title": "Sea",
+  "aliases": [
+    "Sea"
+  ],
+  "packs": [
+    "water"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Sea",
+    "revision": 9876648,
+    "url": "https://simple.wikipedia.org/wiki/Sea",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Sea&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T13:50:58+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A sea is a large body of salt water. It may be an ocean or a large saltwater lake.",
+  "sections": [
+    {
+      "heading": "What a sea is",
+      "paragraphs": [
+        "A sea is a large [[Body of water|body]] of [[Salt water|salt water]]. It may be an [[Ocean|ocean]]. It may also be a large saltwater [[Lake|lake]].",
+        "The [[Caspian Sea|Caspian Sea]] is one example. It has no natural outlet. That means water cannot flow out."
+      ]
+    },
+    {
+      "heading": "Seawater",
+      "paragraphs": [
+        "Seawater is salty. The open ocean has about 35 grams of solids in each litre. This is a [[Salinity|salinity]] of 35 parts per thousand.",
+        "The [[Mediterranean|Mediterranean]] Sea is a little higher, at 37 parts per thousand. The [[Dead Sea|Dead Sea]] has as much as 300 grams of solids in each litre.",
+        "[[Sodium chloride|Sodium chloride]] is the main salt. It makes up about 85% of the solids in the [[Solution|solution]]. Seawater also has 5 grams per litre of chlorides of other metals. These include [[Potassium|potassium]] and [[Magnesium|magnesium]].",
+        "It also has 3 grams of sulphates, carbonates and bromides. It has other salts too. About 1 kilogram of salt is in 28 litres of normal ocean water.",
+        "Salt levels differ between seas. But the mix of salts stays very steady across the world's oceans."
+      ]
+    },
+    {
+      "heading": "Temperature",
+      "paragraphs": [
+        "The sea's [[Temperature|temperature]] depends on how much sunlight reaches the surface.",
+        "In the [[Tropical climate|tropics]], the sun is almost straight above. Surface water there can reach over 30 °C (86 °F).",
+        "Near the [[Geographical pole|poles]], the water is about −2 °C (28 °F). This is in balance with sea ice.",
+        "Cold water is [[Density|denser]] than warm water. So it tends to sink.",
+        "Water moves in a steady loop through the oceans. Warm surface currents cool as they move away from the tropics. Then the water gets denser and sinks.",
+        "Cold water moves back toward the [[Equator|equator]] in a deep sea current. Changes in temperature and density drive this current. In time, it rises again toward the surface.",
+        "Deep sea water is between −2 °C (28 °F) and 5 °C (41 °F). This is true everywhere on the globe."
+      ]
+    },
+    {
+      "heading": "Oxygen",
+      "paragraphs": [
+        "The amount of [[Oxygen|oxygen]] in seawater mostly depends on plants. Most are [[Algae|algae]], including [[Phytoplankton|phytoplankton]]. Some are [[Vascular plant|vascular plants]], such as [[Seagrass|seagrasses]].",
+        "In daylight, [[Photosynthesis|photosynthesis]] by these plants makes oxygen. The oxygen mixes into the seawater. Marine animals use it. At night, photosynthesis stops. The oxygen in the water goes down.",
+        "Deep in the sea, not enough light reaches plants to grow. So there is very little oxygen in the water.",
+        "Seawater is a little [[Alkali|alkaline]]. In the past, its [[PH|pH]] was about 8.2. The pH is expected to reach 7.7 by the year 2100. That is a 320% increase in acidity in a century.",
+        "Sea animals use [[Calcium|calcium]] to build hard parts. As the sea becomes more acid, calcium can fall out of the water as [[Calcium carbonate|calcium carbonate]].",
+        "This may affect some [[Plankton|planktonic]] animals. They may be less able to form shells. These include single-celled algae called coccolithophorids. They also include foraminifera.",
+        "These are important parts of the [[Food chain|food chain]]. Having fewer of them would have big effects. In tropical areas, [[Coral|corals]] may lack calcium. This can affect other [[Coral reef|reef]] residents."
+      ]
+    },
+    {
+      "heading": "Waves",
+      "paragraphs": [
+        "Wind blowing over water forms [[Wave (physics)|waves]]. A gentle breeze on a pond causes ripples. Friction between air and water makes them form.",
+        "A strong wind over the ocean makes bigger waves. Moving air pushes against the raised ridges of water. The waves are tallest when they move nearly as fast as the wind.",
+        "Waves form at [[Right angle|right angles]] to the direction the wind blows from.",
+        "In open water, wind can blow for a long time. This happens in the [[Roaring Forties|Roaring Forties]] in the southern hemisphere. Long, orderly masses of water called swell roll across the ocean."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "salinity",
+      "definition": "How much salt is dissolved in water."
+    },
+    {
+      "word": "alkaline",
+      "definition": "Having a mix that is not acid, but the opposite of acid."
+    },
+    {
+      "word": "pH",
+      "definition": "A number that shows how acid or alkaline something is."
+    },
+    {
+      "word": "phytoplankton",
+      "definition": "Tiny plants that float in the water and are too small to see easily."
+    },
+    {
+      "word": "photosynthesis",
+      "definition": "How plants use sunlight to make their own food and give off oxygen."
+    },
+    {
+      "word": "equator",
+      "definition": "An imaginary line around the middle of Earth, halfway between the poles."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "1225ea2bc256d0ee-640.webp",
+        "320": "1225ea2bc256d0ee-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A big white wave crashes against a concrete wall beside a sandy beach, with two tiny people standing far off on a railing and some seals resting on the sand.",
+      "caption": "Big waves crash against the shore at La Jolla, California, where the sea meets the land.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Waves lajolla.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waves_lajolla.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "92ff2f8e7942ba89-640.webp",
+        "320": "92ff2f8e7942ba89-320.webp"
+      },
+      "width": 640,
+      "height": 316,
+      "alt": "A colourful world map of the oceans, with red and orange patches showing saltier water and blue and purple areas showing less salty water.",
+      "caption": "This colourful map shows how salty the sea is around the world. Red means saltier water, and purple means less salty water.",
+      "has_person": false,
+      "credit": "NASA/GSFC/JPL-Caltech, Public domain",
+      "source_file": "File:Aquarius spacecraft first global salinity map Aug-Sep 2011.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aquarius_spacecraft_first_global_salinity_map_Aug-Sep_2011.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "As the sea becomes more acid, calcium can fall out of the water as calcium carbonate.",
+      "grade": 4.2,
+      "longest_sentence_words": 16,
+      "paragraphs": 25,
+      "words": 582
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A sea is a large body of salt water. It may be an ocean, or may be a large saltwater lake which like the Caspian Sea, lacks a natural outlet."
+        ]
+      },
+      {
+        "heading": "Seawater",
+        "paragraphs": [
+          "Seawater is salty. The open ocean has about 35 grams (1.2 oz) solids per litre, a salinity of 35 part per thousand. The Mediterranean Sea is a little higher at 37part per thousand and the Dead Sea has as much as 300 grams (11 oz) dissolved solids per litre. Sodium chloride is the main salt present, making up about 85% of the solids in solution. There are also 5 grams (0.18 oz) per litre of the chlorides of other metals such as potassium and magnesium and 3 grams (0.11 oz) of sulphates, carbonates, bromides and other salts. A kilogram (2.2 lb) of salt can be found in 28 litres or one cubic foot of typical ocean water. Despite differences in the levels of salinity in different seas, the relative composition of the dissolved salts is very stable throughout the world's oceans."
+        ]
+      },
+      {
+        "heading": "Temperature",
+        "paragraphs": [
+          "The temperature of the sea depends on the amount of sunlight falling on the surface. In the tropics, with the sun nearly overhead, the temperature of the surface layers can rise to over 30 °C (86 °F). Near the poles the temperature in balance with the sea ice is about −2 °C (28 °F). Cold water is denser than warm water and tends to sink. There is a continuous circulation of water in the oceans. Warm surface currents cool as they move away from the tropics, the water becomes denser and sinks. The cold water moves back towards the equator as a deep sea current, driven by changes in the temperature and density of the water, eventually welling up again towards the surface. Deep sea water has a temperature between −2 °C (28 °F) and 5 °C (41 °F) in all parts of the globe."
+        ]
+      },
+      {
+        "heading": "Oxygen",
+        "paragraphs": [
+          "The amount of oxygen found in seawater depends mostly on the plants growing in it. These are mainly algae, including phytoplankton, but also include some vascular plants such as seagrasses. In daylight the photosynthetic activity of these plants produces oxygen which dissolves in the seawater where it is used by marine animals. At night, photosynthesis stops, and the amount of dissolved oxygen declines. In the deep sea where not enough light penetrates for plants to grow, there is very little dissolved oxygen.",
+          "Seawater is a little alkaline and during historic times has had a pH of about 8.2. The pH is expected to reach 7.7 by the year 2100, an increase of 320% in acidity in a century. One important element for the formation of skeletal material in marine animals is calcium but it is easily precipitated out in the form of calcium carbonate as the sea becomes more acid. This is likely to have profound effects on certain planktonic marine organisms because their ability to form shells will be reduced. These include single-celled algae called coccolithophorids and foraminifera. These are important parts of the food chain. Reducing their numbers will have significant results. In tropical areas, corals will be affected by a lack of calcium, with knock-on effects for other reef residents."
+        ]
+      },
+      {
+        "heading": "Waves",
+        "paragraphs": [
+          "Wind blowing over the surface of a body of water forms waves. The friction between air and water caused by a gentle breeze on a pond causes ripples to form. A strong blow over the ocean causes larger waves as the moving air pushes against the raised ridges of water. The waves reach their greatest height when the rate at which they travel nearly matches the speed of the wind. The waves form at right angles to the direction from which the wind blows. In open water, if the wind continues to blow, as happens in the Roaring Forties in the southern hemisphere, long, organized masses of water called swell roll across the ocean."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-02T13:52:25+00:00",
+    "notes": ""
+  }
+}
