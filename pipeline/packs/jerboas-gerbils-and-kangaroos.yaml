@@ -1,0 +1,48 @@
+# Topic pack: Jerboas, gerbils and kangaroos
+# Created from a topic typed into the workflow on 2026-12-02.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: jerboas-gerbils-and-kangaroos
+title: "Jerboas, gerbils and kangaroos"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Jerboa"
+  - "Mongolian gerbil"
+  - "Kangaroo"
+  - "Red kangaroo"
+  - "Eastern grey kangaroo"
+  - "Western grey kangaroo"
+  - "Wallaby"
+  - "Tree-kangaroo"
+  - "Macropodidae"
+  - "Marsupial"
+  - "Great gerbil"
+  - "Gerbillinae"
+  - "Kangaroo rat"
+  - "Hopping mouse"
+  - "Quokka"
+  - "Bettong"
+  - "Potoroo"
+  - "Desert"
+  - "Sahara"
+  - "Gobi Desert"
+  - "Outback"
+  - "Australia"
+  - "Kangaroo Island"
+  - "Burrow"
+  - "Hamster"
+  - "Rodent"
+  - "Koala"
+  - "Hibernation"
+  - "Bipedalism"
+  - "Whiskers"
+  - "Nocturnal animal"
+  - "Herbivore"
+  - "Mammal"
+  - "Pet"
+  - "Kangaroo paw"
+  - "Animal locomotion"
+  - "Steppe"
+  - "Mongolia"

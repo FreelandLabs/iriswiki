@@ -1,0 +1,213 @@
+{
+  "slug": "red-kangaroo",
+  "title": "Red kangaroo",
+  "aliases": [
+    "Red kangaroo"
+  ],
+  "packs": [
+    "jerboas-gerbils-and-kangaroos"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Red kangaroo",
+    "revision": 10202660,
+    "url": "https://simple.wikipedia.org/wiki/Red_kangaroo",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Red_kangaroo&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T00:31:38+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The red kangaroo is a large animal from Australia. It is the largest kangaroo and lives in open, dry land.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "The red kangaroo is the largest kangaroo. The word macropus means \"big foot.\" Rufus means red.",
+        "It is the largest [[Mammal|mammal]] in [[Australia|Australia]]. It is also the largest [[Marsupial|marsupial]] in the world.",
+        "It lives in [[Arid|arid]] open areas of Australia. It is not found in the south, on the east coast, or in the northern [[Rainforest|rainforests]]."
+      ]
+    },
+    {
+      "heading": "Description",
+      "paragraphs": [
+        "The red kangaroo is a very large kangaroo. Its [[Fur|fur]] is short and red to brown. It fades to a pale colour below and on the legs.",
+        "Females are smaller and blue-grey with a little brown. Females in dry areas look more like males. The kangaroo has long, pointed ears and a squared-off nose.",
+        "Its two strong back legs are used for jumping. A strong [[Tail|tail]] helps it balance when standing. The tail is also a fifth [[Leg|leg]] when walking slowly. Males can jump 9 [[Metre|m]] (30 [[Foot (unit)|ft]]) in one leap. Males grow up to 1.5 [[Metre|m]] (5 [[Foot (unit)|ft]]) tall and weigh up to 85 [[Kilogram|kg]] (187 [[Pound (mass)|lb]]).",
+        "The red kangaroo can keep its body cool, at 36 °C (96.8 °F), in a hot climate. It rests in the [[Shade|shade]] in the heat of the day. It pants, [[Sweat|sweats]], and licks its front legs to stay cool. Its eyes give it a view of about 300°. A human's view is about 180°."
+      ]
+    },
+    {
+      "heading": "Behaviour",
+      "paragraphs": [
+        "The red kangaroo is [[Nocturnal|nocturnal]] and [[Crepuscular|crepuscular]]. It spends the day sleeping or resting in the shade. It is active in the cool of the evening and at dawn."
+      ]
+    },
+    {
+      "heading": "Feeding",
+      "paragraphs": [
+        "The red kangaroo eats grasses and other [[Vegetation|vegetation]]. It can go without water. It gets enough moisture from plants."
+      ]
+    },
+    {
+      "heading": "Fighting",
+      "paragraphs": [
+        "Male kangaroos sometimes look like they are \"boxing.\" They stand up on their back legs. They try to push each other off balance. They may jab or lock front legs. They use their tail to support their weight."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "marsupial",
+      "definition": "An animal that carries its babies in a pouch on its body."
+    },
+    {
+      "word": "arid",
+      "definition": "Very dry, with little rain or water."
+    },
+    {
+      "word": "mammal",
+      "definition": "An animal with fur or hair that feeds its babies milk."
+    },
+    {
+      "word": "nocturnal",
+      "definition": "Awake and active at night."
+    },
+    {
+      "word": "crepuscular",
+      "definition": "Active mostly at dawn and dusk."
+    },
+    {
+      "word": "vegetation",
+      "definition": "Plants that grow in an area."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "26eb01b1af9d7c57-640.webp",
+        "320": "26eb01b1af9d7c57-320.webp"
+      },
+      "width": 640,
+      "height": 514,
+      "alt": "A grey-brown kangaroo stands on dry dirt in the shade of a tree, its long tail resting on the ground behind it.",
+      "caption": "A female red kangaroo standing tall on the dusty ground.",
+      "has_person": false,
+      "credit": "Bidgee, CC BY 3.0",
+      "source_file": "File:Female Red Kangaroo (Macropus rufus).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Female_Red_Kangaroo_(Macropus_rufus).jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "The red kangaroo breeds all year round. The gestation period is around 33 days. The females are also able to delay birth of their baby until their previous joey has left the pouch. The young joey leaves the pouch at around 235 days old, but will continue to suckle until it reaches 1 year of age.",
+        "why": "sexual=1 (Basic mammal breeding facts (gestation, birth timing) stated mildly.)"
+      },
+      {
+        "paragraph": "The red kangaroo is hunted in large numbers in Australia. In the year 2000, 1,173,242 animals were killed. In 2009 the government put a limit of 1,611,204 for the number of red kangaroos available for commercial use. The kangaroo industry is worth about AU$270 million each year, and employs over 4000 people. The kangaroos provide meat for both humans and pet food. Kangaroo meat is very lean with only about 2% fat. Their skins are used for leather, and makes the lightest and strongest leather. Around the world, nearly all professional soccer players wear boots made from kangaroo leather.",
+        "why": "violence=2 (Clear description of large numbers of animals being killed for meat and leather, though not graphic.)"
+      },
+      {
+        "paragraph": "It lives alone or in small groups called 'mobs'. Group members often change. Males are not territorial. The largest males control most matings and chase off other males.",
+        "why": "after rewrite: sexual=1 (Mild mention of males chasing off rivals and of matings, both basic animal behavior.)"
+      }
+    ],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Red kangaroo - melbourne zoo.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "readability": {
+      "grade": 3.2,
+      "longest_sentence_words": 17,
+      "paragraphs": 10,
+      "words": 304
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The red kangaroo (Macropus rufus) is the largest kangaroo. The word macropus means \"big foot\" and rufus means red. It is the largest mammal in Australia, and the largest marsupial in the world. It lives in the arid open areas of Australia which covers much of the country. It is not found in the south, on the east coast, or in the northern rainforests."
+        ]
+      },
+      {
+        "heading": "Description",
+        "paragraphs": [
+          "The red kangaroo is a very large kangaroo. The fur is short, red to brown in colour, fading to a pale colour below and on the legs. Females are smaller than males and are a blue-grey colour with a small amount of brown, pale grey below, although arid area females are coloured like males. The kangaroo has long, pointed ears and a squared-off nose. The kangaroo has two front legs with small claws. It has two strong back legs, which are used for jumping, and a strong tail which is often used for balance when standing upright. The tail is also used as a fifth leg when walking slowly.",
+          "The males can jump a distance of 9 m (30 ft) in one leap.",
+          "Males grow up to 1.5 m (5 ft) tall and weigh up to 85 kg (187 lb). Females are 1.1 m (4 ft) tall and weigh up to 35 kg (77 lb). The tails is about 1 m (3 ft) long. There are often reports of larger red kangaroos, with some males reaching about 2 m (7 ft) tall.",
+          "The red kangaroo is able to keep its body cool (36 °C, 96.8 °F) in a hot climate. Its fur acts to insulate the body and during the heat of the day the kangaroo will rest and stay in the shade. It also control its temperature by panting (breathing hard), sweating and licking its front legs.",
+          "The red kangaroo's range of vision is about 300° because of the position of its eyes. (A human's range of vision is about 180°)."
+        ]
+      },
+      {
+        "heading": "Behaviour",
+        "paragraphs": [
+          "The red kangaroo is nocturnal and crepuscular, and spends the day sleeping or resting in the shade. It is active in the cool of the evening and at dawn. It lives alone or in small groups called 'mobs'. Membership of these groups often changes, and males are not territorial. The largest males control most of the matings and chase off other males."
+        ]
+      },
+      {
+        "heading": "Feeding",
+        "paragraphs": [
+          "The Red Kangaroo eats grasses and other vegetation. It can go without water, as they are able to get enough moisture out of plants."
+        ]
+      },
+      {
+        "heading": "Breeding",
+        "paragraphs": [
+          "The red kangaroo breeds all year round. The gestation period is around 33 days. The females are also able to delay birth of their baby until their previous joey has left the pouch. The young joey leaves the pouch at around 235 days old, but will continue to suckle until it reaches 1 year of age."
+        ]
+      },
+      {
+        "heading": "Fighting",
+        "paragraphs": [
+          "When male kangaroos fight, they look like they are \"boxing\". They usually stand up on their back legs and attempt to push the other off balance by jabbing him or locking front legs. Using their tail to support their weight, they can also kick with their powerful back legs."
+        ]
+      },
+      {
+        "heading": "Commercial use",
+        "paragraphs": [
+          "The red kangaroo is hunted in large numbers in Australia. In the year 2000, 1,173,242 animals were killed. In 2009 the government put a limit of 1,611,204 for the number of red kangaroos available for commercial use. The kangaroo industry is worth about AU$270 million each year, and employs over 4000 people. The kangaroos provide meat for both humans and pet food. Kangaroo meat is very lean with only about 2% fat. Their skins are used for leather, and makes the lightest and strongest leather. Around the world, nearly all professional soccer players wear boots made from kangaroo leather."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "slug": "kangaroo",
+  "title": "Kangaroo",
+  "aliases": [
+    "Kangaroo"
+  ],
+  "packs": [
+    "jerboas-gerbils-and-kangaroos"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Kangaroo",
+    "revision": 10705297,
+    "url": "https://simple.wikipedia.org/wiki/Kangaroo",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Kangaroo&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T00:30:57+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A kangaroo is an Australian animal that moves by hopping. Kangaroos live mostly in Australia and can also be found in New Guinea.",
+  "sections": [
+    {
+      "heading": "What is a kangaroo?",
+      "paragraphs": [
+        "A kangaroo is an Australian [[Marsupial|marsupial]]. It belongs to the [[Genus|genus]] Macropus.",
+        "Kangaroos are common in [[Australia|Australia]]. They can also be found in [[New Guinea|New Guinea]].",
+        "Kangaroos move by [[Jumping|hopping]]. They hop to get around quickly. When moving slowly, they walk on two or four legs.",
+        "They cannot hop backwards. They can hop about three times their own height. They can also swim if needed."
+      ]
+    },
+    {
+      "heading": "Kinds of kangaroos",
+      "paragraphs": [
+        "The name kangaroo is used for four large [[Species|species]]. Another 50 species are smaller [[Macropod|macropods]]. Large male kangaroos can be 2 metres tall and weigh 90 kilograms.",
+        "[[Wallaroo|Wallaroos]] are between kangaroos and [[Wallaby|wallabies]] in size. Wallabies are small to medium-sized macropods.",
+        "Tree-kangaroos live in the tropical [[Rainforests|rainforests]] of New Guinea, far northeastern [[Queensland|Queensland]], and nearby islands.",
+        "The [[Red kangaroo|red kangaroo]] is the largest marsupial in the world. It lives in the [[Arid|arid]] centre of Australia. The eastern grey kangaroo is the one most often seen. The western grey kangaroo is a little smaller.",
+        "The antilopine kangaroo lives on grassy plains and woodlands. It lives in large groups."
+      ]
+    },
+    {
+      "heading": "Kangaroos and people",
+      "paragraphs": [
+        "Australians see the kangaroo as a [[National symbols|national symbol]]. It is shown holding the Australian [[Coat of arms|coat of arms]].",
+        "The airline [[Qantas|Qantas]] uses the kangaroo as its emblem. The [[Royal Australian Air Force|Royal Australian Air Force]] (RAAF) also has a kangaroo emblem.",
+        "The word kangaroo comes from an [[Indigenous Australian|Australian Aboriginal]] word. It came from the Guugu Yimidhirr people of north Queensland. Captain [[James Cook|James Cook]] recorded the word in August 1770. It was the name for the grey kangaroo.",
+        "Cook's ship, the [[HMS Endeavour|HMS Endeavour]], was damaged on [[Coral|coral]] on the [[Great Barrier Reef|Great Barrier Reef]]. It took seven weeks to repair the ship on a river. That river is now the [[Endeavour River|Endeavour River]]."
+      ]
+    },
+    {
+      "heading": "Long ago",
+      "paragraphs": [
+        "A [[Fossil|fossil]] of a giant kangaroo was found in New Guinea at Nombe rock shelter. It was named Nombe nombe.",
+        "There was a now-[[Extinct|extinct]] family of giant kangaroos, the Sthenurinae. They lived in [[Woodland|woodland]] areas, not open grassland.",
+        "The largest one, Procoptodon goliah, had an estimated body weight of 240 kg. That is almost three times the largest living kangaroos.",
+        "They probably could not hop, so they moved by striding. This family went extinct about 30,000 years ago."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "macropods",
+      "definition": "Animals in the kangaroo family that have large back legs for hopping or jumping."
+    },
+    {
+      "word": "arid",
+      "definition": "Very dry, with little rain."
+    },
+    {
+      "word": "fossil",
+      "definition": "The remains or marks of a plant or animal that lived very long ago, kept in rock."
+    },
+    {
+      "word": "extinct",
+      "definition": "No longer alive anywhere in the world."
+    },
+    {
+      "word": "emblem",
+      "definition": "A picture or sign that stands for a group or company."
+    },
+    {
+      "word": "rainforests",
+      "definition": "Thick, wet forests with lots of rain and tall trees."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "e3a94c080555b8c1-640.webp",
+        "320": "e3a94c080555b8c1-320.webp"
+      },
+      "width": 500,
+      "height": 330,
+      "alt": "A red kangaroo with reddish-brown fur lowers its head to graze on green grass.",
+      "caption": "A red kangaroo munching on grass.",
+      "has_person": false,
+      "credit": "Drs, Public domain",
+      "source_file": "File:Kangur.rudy.drs.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kangur.rudy.drs.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9efb3a6a85d2d998-640.webp",
+        "320": "9efb3a6a85d2d998-320.webp"
+      },
+      "width": 640,
+      "height": 639,
+      "alt": "A grey kangaroo stands tall on grass beside its smaller joey, which stands upright looking toward the viewer, with green bushes blurred in the background.",
+      "caption": "A mother kangaroo and her joey standing together in the bush.",
+      "has_person": false,
+      "credit": "JJ Harrison (https://www.jjharrison.com.au/), CC BY-SA 4.0",
+      "source_file": "File:Macropus giganteus - Brunkerville.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macropus_giganteus_-_Brunkerville.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "The kangaroo is a herbivore, eating mainly grass, but some species also eat shrubs. A female Kangaroo has three vaginas.",
+        "why": "sexual=1 (mild anatomical reproduction fact)"
+      },
+      {
+        "paragraph": "Kangaroos are marsupials: they carry their young in a special pouch on their bodies. Baby kangaroos are called joeys. Kangaroos live in large groups, called mobs. Each group is made up of breeding females, their young and several adult males. One of the males is the dominant male; he is the only one that breeds with the females in the mob.",
+        "why": "sexual=1 (mild mention of breeding)"
+      },
+      {
+        "paragraph": "Kangaroos can be dangerous because of their powerful legs. They can lean back on their tails to deliver powerful kicks. In 2009, a man went to save his dog which had chased a kangaroo into a farm dam. The kangaroo was able to hold the dog underwater nearly drowning it. The kangaroo gave the man several big kicks before he was able to grab his dog and escape from the dam. He needed hospital treatment for his injuries.",
+        "why": "violence=2 (animal attack: dog nearly drowned, man kicked repeatedly and needed hospital treatment)"
+      },
+      {
+        "paragraph": "The evolutionary ancestors of marsupials split from placental mammals during the Jurassic period about 160 million years ago (mya). The earliest known fossil macropod dates back about 11.61 to 28.4 mya, either in the Miocene or late Oligocene.. The kangaroo has an underdeveloped placenta and carries their young (a Joey) in their sack after birth, which is premature. In the sac it keeps growing in safety near the mother.",
+        "why": "sexual=1 (mild basic birth and placenta biology)"
+      }
+    ],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Kangaroo and joey03.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [
+      {
+        "claim": "They can hop about three times their own height.",
+        "problem": "The source says kangaroos can hop or jump as far as about three times their own height. The rewrite changes a horizontal distance into a vertical height, which is a meaning change."
+      }
+    ],
+    "readability": {
+      "grade": 4.5,
+      "longest_sentence_words": 15,
+      "paragraphs": 17,
+      "words": 353
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A kangaroo is an Australian marsupial. It belongs to the genus Macropus. The common name 'kangaroo' is used for the four large species, and there are another 50 species of smaller macropods.",
+          "The kangaroos are common in Australia and can also be found in New Guinea. Kangaroos move by hopping."
+        ]
+      },
+      {
+        "heading": "Common names",
+        "paragraphs": [
+          "kangaroos: large males are 2 metres tall (6ft 7 inches) and weigh 90 kg (200 lb).; wallaroos: between kangaroos and wallabies in size.; wallabies: small to medium-sized macropods.; tree-kangaroos: Dendrolagus, adapted for arboreal locomotion. They live in the tropical rainforests of New Guinea, far northeastern Queensland, and some of the islands in the region.."
+        ]
+      },
+      {
+        "heading": "Background",
+        "paragraphs": [
+          "Kangaroos hop to move around quickly, and walk on two or four legs while moving slowly. They cannot walk in any direction and cannot hop backwards. They can hop or jump as far as about three times their own height. They can also swim if necessary.",
+          "The kangaroo is a herbivore, eating mainly grass, but some species also eat shrubs. A female Kangaroo has three vaginas.",
+          "Kangaroos are marsupials: they carry their young in a special pouch on their bodies. Baby kangaroos are called joeys. Kangaroos live in large groups, called mobs. Each group is made up of breeding females, their young and several adult males. One of the males is the dominant male; he is the only one that breeds with the females in the mob.",
+          "Because they are mostly found in Australia, Australians see the kangaroo as a national symbol. The kangaroo is featured holding the Australian coat of arms. The Australian airline, Qantas, uses the kangaroo as its emblem. The Royal Australian Air Force (RAAF) also a has a kangaroo emblem.",
+          "Kangaroos can be dangerous because of their powerful legs. They can lean back on their tails to deliver powerful kicks. In 2009, a man went to save his dog which had chased a kangaroo into a farm dam. The kangaroo was able to hold the dog underwater nearly drowning it. The kangaroo gave the man several big kicks before he was able to grab his dog and escape from the dam. He needed hospital treatment for his injuries."
+        ]
+      },
+      {
+        "heading": "In New Guinea",
+        "paragraphs": [
+          "There are kangaroos in New Guinea, the large island close to Australia. It has been divided into Papua New Guinea (Australian administration), and Papua and West Irian (Indonesian province). Because the island was once closer to Australia, they have many related animals and plants in common.",
+          "A fossil of a giant kangaroo has been found on New Guinea at Nombe rock shelter. It has been named Nombe nombe."
+        ]
+      },
+      {
+        "heading": "The four species",
+        "paragraphs": [
+          "There are four large species of kangaroo (plus another 50 species of smaller macropods)."
+        ]
+      },
+      {
+        "heading": "Red",
+        "paragraphs": [
+          "The red kangaroo (Macropus rufus) is the largest marsupial anywhere in the world. The red kangaroo lives in the arid and semi-arid centre of Australia. A large male can be two metres (6 ft 7 in) tall and weigh 90 kg (200 lb)."
+        ]
+      },
+      {
+        "heading": "Eastern grey",
+        "paragraphs": [
+          "The eastern grey kangaroo (Macropus giganteus) is less well-known than the red (outside of Australia), but the most often seen, as its range covers the fertile eastern part of the continent."
+        ]
+      },
+      {
+        "heading": "Western grey",
+        "paragraphs": [
+          "The western grey kangaroo (Macropus fuliginosus) is slightly smaller again at about 54 kg (119 lb) for a large male. It is found in the south part of Western Australia, South Australia near the coast, and the Darling River basin."
+        ]
+      },
+      {
+        "heading": "Antilopine",
+        "paragraphs": [
+          "The antilopine kangaroo (Macropus antilopinus) is similar to the Eastern and Western greys. Like them, it lives on the grassy plains and woodlands. It lives in large groups."
+        ]
+      },
+      {
+        "heading": "The name",
+        "paragraphs": [
+          "The word kangaroo is an Australian Aboriginal word from the Guugu Yimidhirr people of north Queensland. The word was recorded by Captain James Cook in August 1770. It was the name for the grey kangaroo, Macropus robustus.",
+          "Cook's ship, the HMS Endeavour, had been damaged on coral on the Great Barrier Reef. It took seven weeks for the ship to be repaired on the banks of a river, now the Endeavour River, at the site of the town of Cooktown. This gave Cook, Joseph Banks and other crew members time to explore the area and the plants and animals. The skin and skull of a kangaroo was taken back to England to be put on show.",
+          "In James Boswell's book \"Life of Johnson\" he describes Dr. Samuel Johnson in 1793 hopping around the room to explain to people how a kangaroo moved. When Arthur Phillip and the First Fleet arrived in Sydney in 1788, they were surprised that the Aborigines did not know the word \"kangaroo.\" It took them a while to realize that Aborigines at Sydney spoke a different language to those from Cooktown."
+        ]
+      },
+      {
+        "heading": "Evolution",
+        "paragraphs": [
+          "The evolutionary ancestors of marsupials split from placental mammals during the Jurassic period about 160 million years ago (mya). The earliest known fossil macropod dates back about 11.61 to 28.4 mya, either in the Miocene or late Oligocene.. The kangaroo has an underdeveloped placenta and carries their young (a Joey) in their sack after birth, which is premature. In the sac it keeps growing in safety near the mother.",
+          "It was found in South Australia. Unfortunately, the fossil could not be identified any further than the family. A Queensland fossil of a species similar to Hadronomas has been dated at 5.33 to 11.61 mya, in the late Miocene or early Pliocene."
+        ]
+      },
+      {
+        "heading": "Extinct family",
+        "paragraphs": [
+          "There was a now-extinct family of giant kangaroos, the Sthenurinae. They were adapted for browsing in woodland areas, rather than open grassland. The largest (Procoptodon goliah) had an estimated body mass of 240 kg., which is almost three times the weight of the largest living kangaroos. Probably they moved at slower speeds, since hopping was not possible. They would have moved by striding (walking). The family went extinct about 30,000 years ago."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed",
+      "fact check found 1 new or changed claim(s)"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
