@@ -90,3 +90,19 @@ def test_simple_redirect_to_other_topic_falls_back_to_english(monkeypatch):
     assert (grand.wiki, grand.title, grand.canonical_title) == ("en", "Grand piano", "Grand piano")
     piano = wiki.fetch_article("Piano")
     assert (piano.wiki, piano.canonical_title) == ("simple", "Piano")
+
+
+def test_apply_fixes_swaps_and_removes_sentences():
+    from iris_pipeline.review_actions import apply_fixes
+    kid = {"summary": "Jerboas are rodents.", "sections": [{"heading": "", "paragraphs": [
+        "Jerboas hop on [[Leg|long legs]]. They can jump 30 metres.",
+        "They live on the Moon."]}]}
+    issues = [
+        {"claim": "They can jump 30 metres.", "problem": "source says 3 metres", "fix": "They can jump 3 metres."},
+        {"claim": "They live on the Moon.", "problem": "not in source", "fix": ""},
+        {"claim": "Not in the text.", "problem": "x", "fix": "y"},
+        {"claim": "Jerboas are rodents.", "problem": "no fix offered"},
+    ]
+    kid, applied, left = apply_fixes(kid, issues)
+    assert kid["sections"][0]["paragraphs"] == ["Jerboas hop on [[Leg|long legs]]. They can jump 3 metres."]
+    assert len(applied) == 2 and [i["claim"] for i in left] == ["Not in the text.", "Jerboas are rodents."]

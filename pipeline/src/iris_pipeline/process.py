@@ -9,6 +9,7 @@ from .clean import Section, clean_html, strip_links
 from .config import Pack, Tier, effective_limits, slugify
 from .decide import escalation_reasons
 from .images import process_images
+from .review_actions import apply_fixes
 from .rewrite import factcheck, readability, rewrite, simplify_again
 from .screen import screen_sections, topic_gate
 
@@ -70,6 +71,7 @@ def process_article(llm, requested_title: str, pack: Pack, tier: Tier, calibrati
     if not screened.sections:
         kid = {"summary": "", "sections": [], "glossary": []}
         issues: list[dict] = []
+        fixes_applied = []
     else:
         kid = rewrite(llm, base["title"], screened.sections, cleaned.links, tier)
         # Screen the rewrite too: the model must not reintroduce anything.
@@ -89,6 +91,12 @@ def process_article(llm, requested_title: str, pack: Pack, tier: Tier, calibrati
                 break
             kid, grade = simpler, simpler_grade
         issues = factcheck(llm, source_text, kid)
+        # Apply the fact checker's own corrections, then check once more. Only what's still wrong goes to a person.
+        fixes_applied: list[dict] = []
+        if issues:
+            kid, fixes_applied, _ = apply_fixes(kid, issues)
+            if fixes_applied:
+                issues = factcheck(llm, source_text, kid)
 
     read = readability(kid)
     img = process_images(llm, base["title"], cleaned.images, tier) if with_images and kid["sections"] else None
@@ -116,6 +124,7 @@ def process_article(llm, requested_title: str, pack: Pack, tier: Tier, calibrati
             "dropped_sections": cleaned.dropped_sections,
             "images_dropped": img.dropped if img else [],
             "factcheck_issues": issues,
+            "fixes_applied": fixes_applied,
             "readability": read,
         },
         "original": {

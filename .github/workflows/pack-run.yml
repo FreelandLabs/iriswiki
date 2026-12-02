@@ -51,16 +51,23 @@ jobs:
         continue-on-error: true
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://kidznook.org' }}
+          TOPICS: ${{ steps.pack.outputs.topics }}
         run: |
-          jq -n --arg t "$PACK" '{topics: [$t]}' | curl -fsS -X POST "$SITE_URL/api/requests/clear" \
+          jq -n --arg t "$PACK" --argjson more "$TOPICS" '{topics: ([$t] + $more)}' | curl -fsS -X POST "$SITE_URL/api/requests/clear" \
             -H "authorization: Bearer $REPORTS_TOKEN" -H "content-type: application/json" -A KidzNook-topic-requests --data-binary @-
       - name: Check titles
-        run: iris check-pack "${{ steps.pack.outputs.path }}" || echo "::warning::Some titles were not found; they will be skipped."
+        env:
+          PACK_FILES: ${{ steps.pack.outputs.paths }}
+        run: |
+          for f in $PACK_FILES; do iris check-pack "$f" || echo "::warning::$f: some titles were not found; they will be skipped."; done
       - name: Process articles
         env:
-          PACK_FILE: ${{ steps.pack.outputs.path }}
+          PACK_FILES: ${{ steps.pack.outputs.paths }}
+          RUN_SLUG: ${{ steps.pack.outputs.slug }}
         run: |
-          if [ -n "$LIMIT" ]; then iris run-pack "$PACK_FILE" --limit "$LIMIT"; else iris run-pack "$PACK_FILE"; fi
+          # A limit is shared evenly between the packs and only counts articles not processed yet.
+          # shellcheck disable=SC2086
+          iris run-pack $PACK_FILES ${LIMIT:+--limit "$LIMIT"} --report-name "$RUN_SLUG"
       - name: Upload images to R2
         env:
           RCLONE_CONFIG_R2_TYPE: s3

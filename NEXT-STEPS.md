@@ -54,12 +54,11 @@ Variables:
    streamlit run review/app.py
    ```
 4. If the titles check reported missing titles, fix them in the pack file.
-5. If the trial looks right, run the full pack (leave limit empty), review everything, then:
+5. If the trial looks right, run the full pack (leave limit empty) and review everything, then save:
    ```bash
-   iris publish-pack packs/beethoven-and-piano.yaml
-   git add -A && git commit -m "Review Beethoven pack" && git push
+   git add content && git commit -m "Review Beethoven pack" && git push
    ```
-6. Merge the pull request. **Test and publish the site** runs and deploys to GitHub Pages.
+6. Merge the pull request. **Go live after merge** publishes every pack in it that has nothing left waiting, and the site redeploys. A pack with articles still waiting stays hidden until a later merge.
 
 Images are skipped until R2 is set up (the run warns and carries on). Articles still work without pictures.
 

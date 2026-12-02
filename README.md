@@ -17,8 +17,8 @@ Start with **[NEXT-STEPS.md](NEXT-STEPS.md)**.
 
 1. You start **Actions → Process a topic pack** with a pack name.
 2. The pipeline processes it and opens a pull request listing what needs your review.
-3. On that branch, run the review app, approve or fix the escalated articles, then run `iris publish-pack`.
-4. Merge the pull request. The site rebuilds, runs its safety tests and deploys.
+3. On that branch, run the review app and approve or fix the escalated articles (or *Approve all*).
+4. Merge the pull request. Packs with nothing left waiting go live by themselves; the site rebuilds, runs its safety tests and deploys.
 
 ## Run things locally
 

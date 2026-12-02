@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import json
+import re
 from collections import Counter
 from datetime import date
+from pathlib import Path
 from typing import Optional
 
 import typer
@@ -41,33 +44,61 @@ def check_pack(pack_path: str) -> None:
 
 @app.command("run-pack")
 def run_pack(
-    pack_path: str,
-    limit: Optional[int] = typer.Option(None, help="Process at most N articles (for trying things out)."),
-    only: Optional[str] = typer.Option(None, help="Process a single title."),
+    pack_paths: list[str] = typer.Argument(..., help="One or more pack files."),
+    limit: Optional[int] = typer.Option(None, help="Process at most N new articles, shared evenly between the packs."),
+    only: Optional[str] = typer.Option(None, help="Process a single title (first pack only)."),
     force: bool = typer.Option(False, help="Reprocess even if the Wikipedia revision is unchanged."),
     images: bool = typer.Option(True, help="Process images."),
+    report_name: Optional[str] = typer.Option(None, help="Also write one combined report with this name."),
 ) -> None:
-    """Fetch, screen, rewrite, fact-check and decide every article in a pack."""
-    pack = load_pack(pack_path)
-    tier = load_tier(pack.tier)
+    """Fetch, screen, rewrite, fact-check and decide the articles in one or more packs."""
+    packs = [load_pack(p) for p in pack_paths]
     llm = get_llm()
-    calibrating = _calibrating(pack.tier)
-    titles = [only] if only else pack.articles[: limit or None]
-    results = []
-    for n, title in enumerate(titles, 1):
-        typer.echo(f"[{n}/{len(titles)}] {title}")
+    plan = _plan(packs, limit, only)
+    results: dict[str, list[dict]] = {p.pack: [] for p in packs}
+    total = len(plan)
+    for n, (pack, title) in enumerate(plan, 1):
+        tier = load_tier(pack.tier)
+        typer.echo(f"[{n}/{total}] {pack.pack}: {title}")
         try:
-            r = process_article(llm, title, pack, tier, calibrating, force=force, with_images=images)
+            r = process_article(llm, title, pack, tier, _calibrating(pack.tier), force=force, with_images=images)
         except Exception as exc:  # noqa: BLE001 - keep going, report at the end
             r = {"title": title, "status": "error", "why": str(exc)[:300]}
         typer.echo(f"    -> {r['status']}{(' — ' + r['why']) if r.get('why') else ''}")
-        results.append(r)
-    if pack.status == "draft":
-        set_pack_status(pack, "in-review")
-    _write_report(pack, results, llm)
+        results[pack.pack].append(r)
+    reports = []
+    for pack in packs:
+        if pack.status == "draft" and results[pack.pack]:
+            set_pack_status(pack, "in-review")
+        reports.append(_write_report(pack, results[pack.pack], llm))
+    if report_name:
+        out = REPORTS_DIR / f"{report_name}.md"
+        out.write_text("\n\n---\n\n".join(r.read_text(encoding="utf-8") for r in reports), encoding="utf-8")
+        typer.echo(f"Combined report written to {out}")
 
 
-def _write_report(pack, results: list[dict], llm) -> None:
+def _done_in_pack(title: str, pack) -> bool:
+    a = store.find_by_title(title)
+    return bool(a and pack.pack in a.get("packs", []))
+
+
+def _plan(packs: list, limit: Optional[int], only: Optional[str]) -> list[tuple]:
+    """Which (pack, title) pairs to process. With a limit, only titles not processed yet count, and they're
+    taken in turn from each pack so every topic gets its share."""
+    if only:
+        return [(packs[0], only)]
+    if not limit:
+        return [(p, t) for p in packs for t in p.articles]
+    queues = [[t for t in p.articles if not _done_in_pack(t, p)] for p in packs]
+    plan: list[tuple] = []
+    while len(plan) < limit and any(queues):
+        for pack, queue in zip(packs, queues):
+            if queue and len(plan) < limit:
+                plan.append((pack, queue.pop(0)))
+    return plan
+
+
+def _write_report(pack, results: list[dict], llm) -> Path:
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     counts = Counter(r["status"] for r in results)
     lines = [
@@ -91,12 +122,13 @@ def _write_report(pack, results: list[dict], llm) -> None:
         "## How to review",
         "",
         "1. Check out this branch, then run `streamlit run pipeline/review/app.py`.",
-        "2. Approve, edit or reject each escalated article; commit and push.",
-        f"3. Run `iris publish-pack pipeline/packs/{pack.pack}.yaml`, commit, push, then merge this pull request.",
+        "2. Approve, edit or reject each escalated article (or use *Approve all*); commit and push.",
+        "3. Merge this pull request. The pack goes live by itself once nothing in it is waiting for review.",
     ]
     out = REPORTS_DIR / f"{pack.pack}.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
     typer.echo(f"Report written to {out}")
+    return out
 
 
 @app.command()
@@ -127,6 +159,68 @@ def publish_pack(pack_path: str) -> None:
     live = sum(1 for a in articles if a["review"]["decision"] in APPROVED)
     set_pack_status(pack, "published", published_on=date.today().isoformat())
     typer.secho(f"Published '{pack.title}' with {live} articles. Commit and merge to deploy.", fg="green")
+
+
+@app.command("publish-ready")
+def publish_ready(
+    changed_files: list[str] = typer.Argument(None, help="Files changed by a merged pull request (pack and article files)."),
+) -> None:
+    """Publish every pack touched by these files that is fully reviewed: nothing waiting, at least one approved.
+    Run automatically when a pull request is merged."""
+    import json as _json
+
+    ids: set[str] = set()
+    for f in changed_files or []:
+        p = Path(f)
+        if p.suffix == ".yaml" and p.parent.name == "packs":
+            ids.add(p.stem)
+        elif p.suffix == ".json" and p.parent.name == "articles":
+            local = store.path_for(p.stem)
+            if local.exists():
+                ids.update(_json.loads(local.read_text(encoding="utf-8")).get("packs", []))
+    articles = store.all_articles()
+    for pack in all_packs():
+        if pack.pack not in ids or pack.status == "published":
+            continue
+        mine = [a for a in articles if pack.pack in a.get("packs", [])]
+        waiting = [a["title"] for a in mine if a["review"]["decision"] not in DECIDED]
+        live = sum(1 for a in mine if a["review"]["decision"] in APPROVED)
+        if waiting:
+            typer.echo(f"{pack.pack}: not published, still waiting for review: {', '.join(waiting)}")
+        elif not live:
+            typer.echo(f"{pack.pack}: not published, no approved articles yet")
+        else:
+            set_pack_status(pack, "published", published_on=date.today().isoformat())
+            typer.echo(f"{pack.pack}: published with {live} articles")
+
+
+@app.command("approve-pack")
+def approve_pack(
+    pack_path: str,
+    fixes: bool = typer.Option(True, help="Apply the fact checker's suggested fixes first."),
+    skip_people: bool = typer.Option(False, help="Leave articles with photos of real people for a person to check."),
+    publish: bool = typer.Option(False, help="Also mark the pack published when nothing is left waiting."),
+    dry_run: bool = typer.Option(False, help="Only list what would be approved."),
+) -> None:
+    """Approve every article waiting in a pack (after applying suggested fixes)."""
+    import getpass
+
+    from .review_actions import approve, waiting_in_pack
+
+    pack = load_pack(pack_path)
+    waiting = waiting_in_pack(pack.pack)
+    if skip_people:
+        waiting = [a for a in waiting if not any("photo" in r for r in a["review"].get("reasons", []))]
+    if not waiting:
+        typer.echo("Nothing waiting.")
+    for a in waiting:
+        if dry_run:
+            typer.echo(f"would approve {a['title']}  ({'; '.join(a['review'].get('reasons', []))})")
+            continue
+        n = approve(a, by=getpass.getuser(), notes="approved in bulk", with_fixes=fixes)
+        typer.echo(f"approved {a['title']}" + (f" ({n} fix{'es' if n != 1 else ''} applied)" if n else ""))
+    if publish and not dry_run:
+        publish_pack(pack_path)
 
 
 @app.command()
@@ -171,41 +265,98 @@ def _suggest_titles(topic: str) -> list[str]:
     return real[:50]
 
 
+def split_topics(text: str, llm=None) -> list[str]:
+    """Several topics typed at once ("volcanoes, solar system, and Beethoven") become a list.
+    Without a comma or semicolon it's one topic, so names like "Dungeons and Dragons" stay whole."""
+    text = text.strip()
+    if not re.search(r"[,;]", text):
+        return [text]
+    topics: list[str] = []
+    try:
+        out = (llm or get_llm()).json(load_prompt("split"), f"Typed: {text}")
+        topics = [str(t).strip() for t in out.get("topics", []) if str(t).strip()]
+    except Exception:  # noqa: BLE001 - fall back to the simple rule below
+        topics = []
+    if not topics:
+        topics = [re.sub(r"^(and|&)\s+", "", p.strip(), flags=re.I) for p in re.split(r"[,;]", text)]
+    seen: list[str] = []
+    for t in topics:
+        if t and slugify(t) not in [slugify(x) for x in seen]:
+            seen.append(t)
+    return seen[:6] or [text]
+
+
+def _existing_pack_for(topic: str) -> Optional[Path]:
+    """An existing pack this topic already covers: same name, or every word of the topic is in the pack's name
+    ("Beethoven" -> beethoven-and-piano)."""
+    slug = slugify(topic)
+    exact = PACKS_DIR / f"{slug}.yaml"
+    if exact.exists():
+        return exact
+    words = set(slug.split("-")) - {"and", "the", "of", "a"}
+    if not words:
+        return None
+    for p in sorted(PACKS_DIR.glob("*.yaml")):
+        if words <= set(p.stem.split("-")):
+            return p
+    return None
+
+
+def _create_pack(topic: str) -> Optional[Path]:
+    slug = slugify(topic)
+    titles = _suggest_titles(topic)
+    if not titles:
+        return None
+    title = topic.strip()
+    title = title[:1].upper() + title[1:]
+    lines = [
+        f"# Topic pack: {title}",
+        f"# Created from a topic typed into the workflow on {date.today().isoformat()}.",
+        "# Titles were suggested by the LLM and checked to exist on Wikipedia.",
+        "# Trim anything you don't want before publishing.",
+        f"pack: {slug}",
+        f'title: "{title.replace(chr(34), chr(39))}"',
+        "tier: age8",
+        "status: draft            # draft -> in-review -> published",
+        "iris_pose: curious",
+        "articles:",
+        *[f'  - "{t.replace(chr(34), chr(39))}"' for t in titles],
+    ]
+    path = PACKS_DIR / f"{slug}.yaml"
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return path
+
+
 @app.command("prepare-pack")
 def prepare_pack(
-    name_or_topic: str,
-    github_output: Optional[str] = typer.Option(None, envvar="GITHUB_OUTPUT", help="Where to write slug/path for Actions."),
+    name_or_topics: str,
+    github_output: Optional[str] = typer.Option(None, envvar="GITHUB_OUTPUT", help="Where to write the results for Actions."),
 ) -> None:
-    """Use an existing pack, or create a new draft pack for a topic written in plain words."""
-    slug = slugify(name_or_topic)
-    path = PACKS_DIR / f"{slug}.yaml"
-    if path.exists():
-        typer.echo(f"Using existing pack {path.name}")
-    else:
-        titles = _suggest_titles(name_or_topic)
-        if not titles:
-            typer.secho(f"Could not find Wikipedia articles for '{name_or_topic}'. Try different words.", fg="red")
-            raise typer.Exit(1)
-        title = name_or_topic.strip()
-        title = title[:1].upper() + title[1:]
-        lines = [
-            f"# Topic pack: {title}",
-            f"# Created from a topic typed into the workflow on {date.today().isoformat()}.",
-            "# Titles were suggested by the LLM and checked to exist on Wikipedia.",
-            "# Trim anything you don't want before publishing.",
-            f"pack: {slug}",
-            f'title: "{title.replace(chr(34), chr(39))}"',
-            "tier: age8",
-            "status: draft            # draft -> in-review -> published",
-            "iris_pose: curious",
-            "articles:",
-            *[f'  - "{t.replace(chr(34), chr(39))}"' for t in titles],
-        ]
-        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-        typer.echo(f"Created {path.name} with {len(titles)} articles")
+    """Find or create packs for what was typed: a pack name, one topic, or several topics separated by commas.
+    Each topic gets its own pack; topics an existing pack already covers reuse it."""
+    whole = PACKS_DIR / f"{slugify(name_or_topics)}.yaml"
+    topics = [name_or_topics.strip()] if whole.exists() else split_topics(name_or_topics)
+    paths: list[Path] = []
+    for topic in topics:
+        path = _existing_pack_for(topic)
+        if path:
+            typer.echo(f"'{topic}': using existing pack {path.name}")
+        else:
+            path = _create_pack(topic)
+            if not path:
+                typer.secho(f"'{topic}': could not find Wikipedia articles. Try different words.", fg="red")
+                continue
+            typer.echo(f"'{topic}': created {path.name} with {len(load_pack(str(path)).articles)} articles")
+        if path not in paths:
+            paths.append(path)
+    if not paths:
+        raise typer.Exit(1)
+    run_slug = paths[0].stem if len(paths) == 1 else slugify(name_or_topics)[:60].strip("-")
     if github_output:
         with open(github_output, "a", encoding="utf-8") as fh:
-            fh.write(f"slug={slug}\npath=pipeline/packs/{slug}.yaml\n")
+            fh.write(f"slug={run_slug}\n")
+            fh.write("paths=" + " ".join(f"pipeline/packs/{p.name}" for p in paths) + "\n")
+            fh.write("topics=" + json.dumps(topics) + "\n")
 
 
 @app.command()

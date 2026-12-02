@@ -18,6 +18,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from iris_pipeline import store  # noqa: E402
+from iris_pipeline.review_actions import accept_fixes, approve, waiting_in_pack  # noqa: E402
 from iris_pipeline.config import IMAGES_DIR, all_packs  # noqa: E402
 
 st.set_page_config(page_title="KidzNook review", layout="wide")
@@ -49,6 +50,21 @@ with st.sidebar:
     articles = [a for a in store.all_articles() if pack.pack in a.get("packs", [])]
     waiting = [a for a in articles if a["review"]["decision"] == "pending"]
     st.write(f"{len(waiting)} waiting · {len(articles)} processed · {len(pack.articles)} in pack")
+    if waiting:
+        with st.expander(f"Approve all {len(waiting)} waiting"):
+            bulk_fixes = st.checkbox("Apply suggested fixes first", value=True, key="bulk-fixes")
+            skip_people = st.checkbox("Leave articles with photos of people for me", value=False, key="bulk-people")
+            if st.button(f"Approve {len(waiting)} articles", type="primary", key="bulk-go"):
+                done = 0
+                for w in waiting_in_pack(pack.pack):
+                    if skip_people and any("photo" in r for r in w["review"].get("reasons", [])):
+                        continue
+                    approve(w, by=getpass.getuser(), notes="approved in bulk", with_fixes=bulk_fixes)
+                    done += 1
+                st.session_state["flash"] = f"Approved {done} articles. Remember to commit the changes."
+                st.rerun()
+    if st.session_state.get("flash"):
+        st.success(st.session_state.pop("flash"))
     listing = articles if show_all else waiting
     if not listing:
         st.success("Nothing waiting for review in this pack.")
@@ -70,6 +86,18 @@ with st.expander("Checks: cuts, fact check, readability", expanded=bool(checks.g
         st.error("Fact check issues")
         for i in checks["factcheck_issues"]:
             st.write(f"- **{i.get('claim')}** — {i.get('problem')}")
+            if "fix" in i:
+                st.write(f"  Suggested fix: {i['fix'] or '(remove this sentence)'}")
+        if any("fix" in i for i in checks["factcheck_issues"]) and st.button("Accept suggested fixes", key=f"{K}fix"):
+            n = accept_fixes(a)
+            store.save(a)
+            for k in [k for k in st.session_state if str(k).startswith(K)]:
+                del st.session_state[k]
+            st.session_state["flash"] = f"Applied {n} fix{'es' if n != 1 else ''}. Check the text, then approve."
+            st.rerun()
+    if checks.get("fixes_applied"):
+        st.info("Fixed automatically:\n\n" + "\n".join(
+            f"- ~~{f.get('claim')}~~ → {f.get('fix') or '(removed)'}" for f in checks["fixes_applied"]))
     st.write("Readability:", checks.get("readability"))
     st.write("Highest scores:", checks.get("max_scores"), "Limits:", checks.get("limits"))
     if checks.get("cut"):
