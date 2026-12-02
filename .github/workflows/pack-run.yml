@@ -58,8 +58,8 @@ jobs:
           R2_BUCKET: ${{ vars.R2_BUCKET }}
         run: |
           if [ -d content/images ] && [ -n "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" ] && [ -n "$R2_BUCKET" ]; then
-            sudo apt-get update -qq && sudo apt-get install -y -qq rclone
-            rclone copy content/images "r2:$R2_BUCKET" --size-only --header-upload "Cache-Control: public, max-age=31536000, immutable"
+            curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null && rclone version | head -1
+            rclone copy content/images "r2:$R2_BUCKET" --size-only --s3-no-check-bucket --header-upload "Cache-Control: public, max-age=31536000, immutable"
           else
             echo "::warning::Skipping image upload (no images or R2 not configured)."
           fi

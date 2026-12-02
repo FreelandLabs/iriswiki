@@ -35,6 +35,28 @@ def rewrite(llm, title: str, sections: list[Section], allowed_links: set[str], t
     }
 
 
+def simplify_again(llm, kid: dict, grade: float, allowed_links: set[str], tier: Tier) -> dict:
+    """Second pass when the first rewrite reads above the tier's level. Same facts, simpler words."""
+    system = load_prompt(
+        "rewrite",
+        max_sentence_words=tier.reading_level.max_sentence_words - 4,
+        max_sections=tier.length.max_sections,
+    )
+    note = (f"This text measured US grade {grade}, which is too hard. Rewrite it for a grade 2-3 reader: "
+            "shorter sentences, everyday words, the same facts and no new ones.\n\nSOURCE JSON:")
+    out = llm.json(system, note + json.dumps({"title": "", "sections": kid["sections"]}, ensure_ascii=False),
+                   max_tokens=6000)
+    sections = []
+    for s in out.get("sections", [])[: tier.length.max_sections]:
+        paras = [_keep_known_links(str(p), allowed_links) for p in s.get("paragraphs", []) if str(p).strip()]
+        if paras:
+            sections.append({"heading": str(s.get("heading", "")).strip(), "paragraphs": paras})
+    if not sections:
+        return kid
+    return {"summary": strip_links(str(out.get("summary", "")).strip()) or kid["summary"],
+            "sections": sections, "glossary": kid["glossary"]}
+
+
 def _keep_known_links(text: str, allowed: set[str]) -> str:
     allowed_low = {a.lower() for a in allowed}
 
@@ -69,7 +91,13 @@ def syllables(word: str) -> int:
 def fk_grade(text: str) -> float:
     """Flesch-Kincaid grade level (offline; no downloads needed)."""
     sentences = [s for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
-    words = re.findall(r"[A-Za-z][A-Za-z'-]*", text)
+    words = []
+    for sentence in sentences:
+        for i, w in enumerate(re.findall(r"[A-Za-z][A-Za-z'-]*", sentence)):
+            # Names (capitalised words not starting the sentence) are not "hard words" for a child.
+            if i > 0 and w[0].isupper():
+                continue
+            words.append(w)
     if not sentences or not words:
         return 0.0
     syl = sum(syllables(w) for w in words)

@@ -9,7 +9,7 @@ from .clean import Section, clean_html, strip_links
 from .config import Pack, Tier, effective_limits, slugify
 from .decide import escalation_reasons
 from .images import process_images
-from .rewrite import factcheck, readability, rewrite
+from .rewrite import factcheck, readability, rewrite, simplify_again
 from .screen import screen_sections, topic_gate
 
 
@@ -75,6 +75,11 @@ def process_article(llm, requested_title: str, pack: Pack, tier: Tier, calibrati
         )
         kid["sections"] = [{"heading": s.heading, "paragraphs": s.paragraphs} for s in rescreen.sections]
         screened.cut.extend({**c, "why": "after rewrite: " + c["why"]} for c in rescreen.cut)
+        first = readability(kid)["grade"]
+        if first > tier.reading_level.fk_grade_max:
+            simpler = simplify_again(llm, kid, first, cleaned.links, tier)
+            if readability(simpler)["grade"] < first:
+                kid = simpler
         issues = factcheck(llm, source_text, kid)
 
     read = readability(kid)
