@@ -132,3 +132,18 @@ figcaption { font-size: 0.9rem; color: var(--ink-soft); padding: 0.4rem 0.4rem 0
 .ask .msg { min-height: 1.5em; font-weight: 700; color: var(--purple-dark); margin: 0; }
 .ask-more { margin: -0.5rem 0 1.5rem; }
 .ask-idea { margin-top: 1.5rem; }
+
+/* Layout with the "More to read" sidebar: beside the page on wide screens (iPad landscape, laptops), below it on narrow ones. */
+.layout.with-side { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "main" "side"; gap: 0 2rem; max-width: 1240px; margin: 0 auto; }
+.layout.with-side > main { grid-area: main; max-width: none; margin: 0; min-width: 0; }
+.layout.with-side > .side { grid-area: side; padding: 0 1.2rem 1rem; }
+@media (min-width: 1000px) {
+  .layout.with-side { grid-template-columns: 250px minmax(0, 1fr); grid-template-areas: "side main"; }
+  .layout.with-side > .side { padding: 1.5rem 0 1rem 1.2rem; position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; }
+}
+.side section { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 0.8rem 1rem; margin-bottom: 1rem; }
+.side h2 { font-size: 1.15rem; margin: 0 0 0.4rem; }
+.side-list { margin: 0; padding-left: 1.3rem; }
+.side-list li { margin: 0.15rem 0; }
+.side-list a { display: inline-flex; align-items: center; min-height: 44px; line-height: 1.4; }
+.side-list a[aria-current='page'] { font-weight: 700; color: var(--ink); text-decoration: none; }

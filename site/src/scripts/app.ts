@@ -127,6 +127,41 @@ document.querySelectorAll<HTMLElement>('[data-report]').forEach((box) => {
   );
 });
 
+// ---- Anonymous view counts and the "Popular right now" list -------------------------------------
+// One count per article per visit; only the article's name is sent. Used just to rank "Popular".
+function countView(slug: string) {
+  const key = `kn-viewed-${slug}`;
+  try {
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, '1');
+  } catch { /* ignore */ }
+  fetch('/api/view', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ slug }), keepalive: true })
+    .catch(() => { /* offline: skip */ });
+}
+
+const popular = document.querySelector<HTMLElement>('[data-popular]');
+if (popular) {
+  const getJSON = (u: string) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  Promise.all([getJSON('/api/popular'), getJSON('/articles-index.json'), getJSON('/api/hidden')]).then(([slugs, index, hidden]) => {
+    if (!Array.isArray(slugs) || !index || typeof index !== 'object') return;
+    const skip = new Set<string>(Array.isArray(hidden) ? hidden : []);
+    const list = popular.querySelector('ol')!;
+    for (const slug of slugs) {
+      if (list.children.length >= 6) break;
+      const title = (index as Record<string, string>)[slug];
+      if (typeof slug !== 'string' || !title || skip.has(slug)) continue;
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = `/a/${encodeURIComponent(slug)}/`;
+      a.textContent = title;
+      if (slug === popular.dataset.current) a.setAttribute('aria-current', 'page');
+      li.appendChild(a);
+      list.appendChild(li);
+    }
+    if (list.children.length >= 2) popular.hidden = false; // too few to be worth showing yet
+  });
+}
+
 // ---- Pages hidden after reports ------------------------------------------------------------
 const article = document.querySelector<HTMLElement>('[data-slug]');
 if (article) {
@@ -136,7 +171,7 @@ if (article) {
       if (Array.isArray(hidden) && hidden.includes(article.dataset.slug!)) {
         article.hidden = true;
         document.querySelector<HTMLElement>('[data-checking]')?.removeAttribute('hidden');
-      }
+      } else countView(article.dataset.slug!);
     })
     .catch(() => { /* offline or no report service: show the page */ });
 }

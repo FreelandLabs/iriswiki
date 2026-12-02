@@ -8,6 +8,14 @@ compatibility_date = "2026-11-01"
 binding = "REPORTS"
 id = "aeab397549f7496b94aba7717d421730"
 
+# Optional: "Popular" articles. Counts views per article per day (no reader details) in a free D1 database.
+#   npx wrangler d1 create kidznook-views
+# then remove the # from the four lines below and paste the database_id it prints.
+# [[d1_databases]]
+# binding = "VIEWS"
+# database_name = "kidznook-views"
+# database_id = "PASTE_DATABASE_ID_HERE"
+
 [vars]
 HIDE_AFTER = "2"
 

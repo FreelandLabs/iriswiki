@@ -8,7 +8,7 @@ const facts = liveArticles()
   .filter((a) => a.summary)
   .map((a) => ({ t: a.title, s: a.summary, u: `/a/${a.slug}/` }));
 ---
-<Base title="KidzNook">
+<Base title="KidzNook" sidebar>
   <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" />
   {PREVIEW && <p class="bubble"><strong>Preview mode:</strong> showing packs and articles still in review.</p>}
   <section class="hero">

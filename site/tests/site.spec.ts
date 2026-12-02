@@ -10,7 +10,7 @@ test('home shows Jasper and published topics only', async ({ page }) => {
 
 test('pending articles never appear', async ({ page }) => {
   await page.goto('/pack/test-pets/');
-  await expect(page.getByText('Rabbit', { exact: true })).toBeVisible();
+  await expect(page.locator('main').getByText('Rabbit', { exact: true })).toBeVisible();
   await expect(page.getByText(/PENDING ARTICLE/)).toHaveCount(0);
   const res = await page.goto('/a/hamster/');
   expect(res?.status()).toBe(404);
@@ -130,3 +130,28 @@ test('a search with no results offers to ask for the topic', async ({ page }) =>
   await solveGate(page);
   await expect(page.getByLabel('What topic should Jasper add?')).toHaveValue('volcanoes');
 });
+
+test('sidebar links to popular and new articles, skipping anything unpublished', async ({ page }) => {
+  await page.goto('/');
+  const side = page.getByRole('complementary', { name: 'More to read' });
+  const popular = side.locator('[data-popular]');
+  await expect(popular).toBeVisible();
+  await expect(popular.locator('a')).toHaveText(['Rabbit', 'Guinea pig']);
+  await expect(popular.locator('a').first()).toHaveAttribute('href', '/a/rabbit/');
+  await expect(side.getByRole('heading', { name: 'New in the library' })).toBeVisible();
+  await expect(side.getByRole('link', { name: 'Hamster' })).toHaveCount(0);
+  await side.getByRole('link', { name: 'Guinea pig' }).last().click();
+  await expect(page).toHaveURL(/\/a\/guinea-pig\/$/);
+});
+
+test('reading an article counts one anonymous view', async ({ page }) => {
+  const views: unknown[] = [];
+  page.on('request', (r) => { if (r.url().endsWith('/api/view')) views.push(r.postDataJSON()); });
+  await page.goto('/a/rabbit/');
+  await expect.poll(() => views.length).toBe(1);
+  expect(views[0]).toEqual({ slug: 'rabbit' });
+  await page.reload();
+  await page.waitForTimeout(500);
+  expect(views.length).toBe(1);
+});
+

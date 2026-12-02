@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import getpass
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -21,6 +22,12 @@ from iris_pipeline.config import IMAGES_DIR, all_packs  # noqa: E402
 
 st.set_page_config(page_title="KidzNook review", layout="wide")
 IMG_BASE = os.environ.get("IRIS_IMG_BASE", "").rstrip("/")
+LINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
+
+
+def readable(text: str) -> str:
+    """Show [[Title|words]] links the way a reader sees them: just the words, in blue."""
+    return LINK.sub(lambda m: f":blue[{(m.group(2) or m.group(1)).strip()}]", text)
 
 
 def image_src(name: str) -> str | None:
@@ -49,6 +56,8 @@ with st.sidebar:
     choice = st.radio("Article", listing, format_func=lambda a: f"{a['title']} [{a['review']['decision']}]")
 
 a = store.load(choice["slug"])
+# Every edit box is keyed to this article, so switching articles never carries text across.
+K = f"{a['slug']}:"
 st.header(a["title"])
 st.caption(f"Source: {a['source']['url']} (revision {a['source']['revision']}) · decision: {a['review']['decision']}")
 
@@ -79,22 +88,32 @@ with left:
         if s["heading"]:
             st.markdown(f"**{s['heading']}**")
         for p in s["paragraphs"]:
-            st.write(p)
+            st.markdown(readable(p))
 
 with right:
+    with st.expander("Kid version, as it reads on the site", expanded=True):
+        if a.get("summary"):
+            st.markdown(f"_{readable(a['summary'])}_")
+        for s in a.get("sections", []):
+            if s["heading"]:
+                st.markdown(f"**{s['heading']}**")
+            for p in s["paragraphs"]:
+                st.markdown(readable(p))
+        st.caption("Blue words are links. On the site they only become links once that article is published; otherwise they show as plain words.")
     st.subheader("Kid version (editable)")
-    summary = st.text_area("Summary", a.get("summary", ""), height=80)
+    summary = st.text_area("Summary", a.get("summary", ""), height=80, key=f"{K}summary")
     new_sections = []
     for n, s in enumerate(a.get("sections", [])):
-        heading = st.text_input(f"Section {n + 1} heading", s["heading"], key=f"h{n}")
+        heading = st.text_input(f"Section {n + 1} heading", s["heading"], key=f"{K}h{n}")
         body = st.text_area(f"Section {n + 1} paragraphs (blank line between paragraphs)",
-                            "\n\n".join(s["paragraphs"]), height=180, key=f"b{n}")
+                            "\n\n".join(s["paragraphs"]), height=180, key=f"{K}b{n}")
         paras = [p.strip() for p in body.split("\n\n") if p.strip()]
         if paras:
             new_sections.append({"heading": heading.strip(), "paragraphs": paras})
     gloss_text = st.text_area("Glossary (one per line: word: definition)",
-                              "\n".join(f"{g['word']}: {g['definition']}" for g in a.get("glossary", [])), height=100)
-    st.caption("Links look like [[Target title|words]]. Keep or delete them as you like.")
+                              "\n".join(f"{g['word']}: {g['definition']}" for g in a.get("glossary", [])), height=100, key=f"{K}gloss")
+    st.caption("In the boxes, links look like [[Target title|words]]: kids only see the words. Keep the brackets to keep the link, "
+               "or replace the whole thing with plain words to remove it.")
 
     new_images = []
     if a.get("images"):
@@ -104,10 +123,10 @@ with right:
             if src:
                 st.image(src, width=320)
             st.caption(f"{img.get('caption', '')} — {img['credit']}" + (" — PHOTO OF A PERSON" if img.get("has_person") else ""))
-            keep = st.checkbox("Keep this image", value=img.get("keep", True), key=f"img{n}")
+            keep = st.checkbox("Keep this image", value=img.get("keep", True), key=f"{K}img{n}")
             new_images.append({**img, "keep": keep})
 
-notes = st.text_input("Notes (optional)", a["review"].get("notes", ""))
+notes = st.text_input("Notes (optional)", a["review"].get("notes", ""), key=f"{K}notes")
 
 
 def save(decision: str) -> None:

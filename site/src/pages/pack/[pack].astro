@@ -9,7 +9,7 @@ export function getStaticPaths() {
 const { pack } = Astro.props as { pack: Pack };
 const articles = articlesInPack(pack.pack);
 ---
-<Base title={pack.title}>
+<Base title={pack.title} sidebar>
   <p class="crumb"><a href="/">← All topics</a></p>
   <section class="hero">
     <Jasper pose="point" size={120} />

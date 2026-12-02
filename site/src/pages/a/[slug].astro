@@ -22,7 +22,7 @@ const reasons = [
   { id: 'not_for_kids', label: 'Not for kids' },
 ];
 ---
-<Base title={a.title} description={a.summary}>
+<Base title={a.title} description={a.summary} sidebar current={a.slug}>
   <div class="article">
     <p class="crumb"><a href={`/pack/${pack.pack}/`}>← {pack.title}</a></p>
     <div class="checking" data-checking hidden>

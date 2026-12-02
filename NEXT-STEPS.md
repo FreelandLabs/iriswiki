@@ -90,6 +90,16 @@ To see them:
 
 Every Monday the **Topic requests** workflow updates one issue labelled `topic-requests` with the most-asked topics. To add one, paste it into **Process a topic pack**; that removes it from the list. To drop one, run **Topic requests** with it in *clear*.
 
+## Popular articles (optional)
+
+Article pages have a "More to read" sidebar (beside the page on wide screens, below it on phones) with **New in the library** and **Popular right now**. "Popular" needs a free Cloudflare D1 database for the view counts:
+
+1. In `worker/`, run `npx wrangler d1 create kidznook-views`.
+2. In `worker/wrangler.toml`, remove the `#` from the four `[[d1_databases]]` lines and paste the `database_id` it printed.
+3. Commit and push. The worker redeploys and creates its table on first use.
+
+Until then, the sidebar shows only "New in the library". Each article view adds 1 to that article's count for the day (once per visit); nothing about the reader is stored, and counts older than 90 days are deleted.
+
 ## Monthly
 
 The **Monthly refresh** workflow runs on the 3rd. Review its pull request and merge. Glance at reported pages: `curl -H "authorization: Bearer $TOKEN" https://yourdomain.org/api/reports` (after setting `REPORTS_TOKEN`, see `cloudflare/README.md`).

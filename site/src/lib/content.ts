@@ -48,7 +48,7 @@ export interface Article {
   glossary: Gloss[];
   images: Image[];
   source: { wiki: string; title: string; revision: number; url: string; history_url: string; license: string };
-  review: { decision: string };
+  review: { decision: string; at?: string };
   previous_approved?: Pick<Article, 'summary' | 'sections' | 'glossary' | 'images' | 'source'>;
 }
 
@@ -168,6 +168,19 @@ export function readNext(a: Article, max = 4): Article[] {
     }
   }
   return picks.slice(0, max);
+}
+
+/** When an article went live: the later of its approval and its pack's publish date. */
+function addedOn(a: Article): string {
+  const packDates = livePacks().filter((p) => a.packs.includes(p.pack)).map((p) => p.published_on || '');
+  return [(a.review.at || '').slice(0, 10), ...packDates].sort().at(-1) || '';
+}
+
+/** Newest articles first, for the "New in the library" list. */
+export function recentlyAdded(max = 6): Article[] {
+  return [...liveArticles()]
+    .sort((x, y) => addedOn(y).localeCompare(addedOn(x)) || x.title.localeCompare(y.title))
+    .slice(0, max);
 }
 
 export function imgSrc(img: Image, width: '320' | '640' = '640'): string {

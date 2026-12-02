@@ -16,6 +16,11 @@ const types = {
 http
   .createServer((req, res) => {
     const url = new URL(req.url, 'http://x');
+    if (url.pathname === '/api/popular') {
+      // Test data: one unpublished article and one unknown slug, which the sidebar must skip.
+      res.writeHead(200, { 'content-type': 'application/json' });
+      return res.end(JSON.stringify(['hamster', 'rabbit', 'no-such-article', 'guinea-pig']));
+    }
     if (url.pathname.startsWith('/api/')) {
       res.writeHead(url.pathname === '/api/hidden' ? 200 : 204, { 'content-type': 'application/json' });
       return res.end(url.pathname === '/api/hidden' ? '[]' : '');

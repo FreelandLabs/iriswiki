@@ -1,0 +1,22 @@
+---
+import { recentlyAdded } from '../lib/content';
+interface Props { current?: string }
+const { current } = Astro.props;
+const recent = recentlyAdded(6);
+---
+<aside class="side" aria-label="More to read" data-pagefind-ignore>
+  <section data-popular data-current={current || ''} hidden>
+    <h2>Popular right now</h2>
+    <ol class="side-list"></ol>
+  </section>
+  {recent.length > 0 && (
+    <section>
+      <h2>New in the library</h2>
+      <ul class="side-list">
+        {recent.map((a) => (
+          <li><a href={`/a/${a.slug}/`} aria-current={a.slug === current ? 'page' : undefined}>{a.title}</a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+</aside>

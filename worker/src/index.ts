@@ -2,6 +2,8 @@
 //   POST /api/report  {"slug": "rabbit", "rev": "123", "reason": "scary"}  -> 204
 //   GET  /api/hidden  -> ["slug", ...]  (articles with 2+ "not_for_kids" reports, hidden until a grown-up checks)
 //   GET  /api/reports -> counts, only with header "authorization: Bearer <REPORTS_TOKEN>"
+//   POST /api/view     {"slug": "rabbit"} -> 204   (adds 1 to that article's count for today; nothing about the reader is stored)
+//   GET  /api/popular  -> ["slug", ...]  most-read articles over the last 30 days (cached 10 minutes)
 //   POST /api/request  {"topic": "jerboas"} -> 204   (sent by a grown-up from /ask/; stores the topic words and a count only)
 //   GET  /api/requests -> [{topic, count}], most asked first (token required)
 //   POST /api/requests/clear {"topics": ["jerboas"]} -> 204   (token required; removes handled topics)
@@ -10,7 +12,18 @@ export interface Env {
   REPORTS: KVNamespace;
   REPORTS_TOKEN?: string;
   HIDE_AFTER?: string;
+  VIEWS?: D1Database; // optional: without it, view counting and "Popular" are simply off
 }
+
+const SCHEMA = `CREATE TABLE IF NOT EXISTS views (
+  slug TEXT NOT NULL, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (slug, day))`;
+let schemaReady: Promise<unknown> | null = null;
+const ensureSchema = (db: D1Database) =>
+  (schemaReady ??= db.prepare(SCHEMA).run().catch((e) => {
+    schemaReady = null;
+    throw e;
+  }));
+const dayString = (offsetDays = 0) => new Date(Date.now() - offsetDays * 86_400_000).toISOString().slice(0, 10);
 
 const REASONS = new Set(['scary', 'confusing', 'wrong', 'not_for_kids']);
 const SLUG = /^[a-z0-9-]{1,120}$/;
@@ -66,6 +79,45 @@ export default {
         }
       }
       return new Response(null, { status: 204 });
+    }
+
+    if (url.pathname === '/api/view' && req.method === 'POST') {
+      if (Number(req.headers.get('content-length') || 0) > 200) return json({ error: 'too large' }, 413);
+      let body: { slug?: string };
+      try {
+        body = await req.json();
+      } catch {
+        return json({ error: 'bad json' }, 400);
+      }
+      const slug = String(body.slug || '');
+      if (!SLUG.test(slug)) return json({ error: 'bad request' }, 400);
+      if (env.VIEWS) {
+        await ensureSchema(env.VIEWS);
+        await env.VIEWS.prepare(
+          'INSERT INTO views (slug, day, n) VALUES (?1, ?2, 1) ON CONFLICT (slug, day) DO UPDATE SET n = n + 1',
+        ).bind(slug, dayString()).run();
+        // Now and then, forget counts older than 90 days.
+        if (Math.random() < 0.01) await env.VIEWS.prepare('DELETE FROM views WHERE day < ?1').bind(dayString(90)).run();
+      }
+      return new Response(null, { status: 204 });
+    }
+
+    if (url.pathname === '/api/popular' && req.method === 'GET') {
+      const cache = (caches as unknown as { default: Cache }).default;
+      const cacheKey = new Request(url.origin + '/api/popular');
+      const hit = await cache.match(cacheKey);
+      if (hit) return hit;
+      let slugs: string[] = [];
+      if (env.VIEWS) {
+        await ensureSchema(env.VIEWS);
+        const rows = await env.VIEWS.prepare(
+          'SELECT slug, SUM(n) AS total FROM views WHERE day >= ?1 GROUP BY slug ORDER BY total DESC, slug LIMIT 30',
+        ).bind(dayString(30)).all<{ slug: string }>();
+        slugs = (rows.results || []).map((r) => r.slug);
+      }
+      const res = json(slugs, 200, { 'cache-control': 'public, max-age=600' });
+      await cache.put(cacheKey, res.clone());
+      return res;
     }
 
     if (url.pathname === '/api/hidden' && req.method === 'GET') {
