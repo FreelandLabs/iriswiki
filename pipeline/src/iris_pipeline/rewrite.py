@@ -36,14 +36,25 @@ def rewrite(llm, title: str, sections: list[Section], allowed_links: set[str], t
 
 
 def simplify_again(llm, kid: dict, grade: float, allowed_links: set[str], tier: Tier) -> dict:
-    """Second pass when the first rewrite reads above the tier's level. Same facts, simpler words."""
+    """Extra pass when a rewrite reads above the tier's level. Same facts, simpler words.
+    Tells the model exactly which sentences and words are pulling the score up."""
     system = load_prompt(
         "rewrite",
-        max_sentence_words=tier.reading_level.max_sentence_words - 4,
+        max_sentence_words=max(10, tier.reading_level.max_sentence_words - 6),
         max_sections=tier.length.max_sections,
     )
-    note = (f"This text measured US grade {grade}, which is too hard. Rewrite it for a grade 2-3 reader: "
-            "shorter sentences, everyday words, the same facts and no new ones.\n\nSOURCE JSON:")
+    skip = _glossary_words(kid)
+    text = " ".join(strip_links(p) for s in kid["sections"] for p in s["paragraphs"])
+    hard = hardest_sentences(text, skip, 6)
+    words = hard_words(text, skip, 15)
+    note = (f"This text measured US grade {grade}; the target is grade {tier.reading_level.fk_grade_max} or lower. "
+            "Rewrite it for a grade 2-3 reader. Keep every fact and add none.\n"
+            "- Split long sentences into two or three short ones (about 8 to 12 words each).\n"
+            "- Swap long words for short everyday ones (\"about\" not \"approximately\", \"live\" not \"inhabit\", "
+            "\"lots of\" not \"numerous\"). Keep names and the glossary words as they are.\n"
+            + ("- These sentences are the hardest; fix them first:\n" + "\n".join(f"  * {s}" for s in hard) + "\n" if hard else "")
+            + ("- Try to replace or explain these long words: " + ", ".join(words) + "\n" if words else "")
+            + "\nSOURCE JSON:")
     out = llm.json(system, note + json.dumps({"title": "", "sections": kid["sections"]}, ensure_ascii=False),
                    max_tokens=6000)
     sections = []
@@ -88,16 +99,51 @@ def syllables(word: str) -> int:
     return max(1, len(re.findall(r"[aeiouy]+", w)))
 
 
-def fk_grade(text: str) -> float:
-    """Flesch-Kincaid grade level (offline; no downloads needed)."""
-    sentences = [s for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
-    words = []
-    for sentence in sentences:
-        for i, w in enumerate(re.findall(r"[A-Za-z][A-Za-z'-]*", sentence)):
-            # Names (capitalised words not starting the sentence) are not "hard words" for a child.
-            if i > 0 and w[0].isupper():
-                continue
-            words.append(w)
+def _sentences(text: str) -> list[str]:
+    return [s for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
+
+
+def _scored_words(sentence: str, skip: set[str]) -> list[str]:
+    out = []
+    for i, w in enumerate(re.findall(r"[A-Za-z][A-Za-z'-]*", sentence)):
+        # Names (capitalised words not starting the sentence) are not "hard words" for a child,
+        # and neither are glossary words: the page explains them with a tap.
+        if (i > 0 and w[0].isupper()) or w.lower() in skip:
+            continue
+        out.append(w)
+    return out
+
+
+def _glossary_words(kid: dict) -> set[str]:
+    words: set[str] = set()
+    for g in kid.get("glossary", []):
+        for w in re.findall(r"[A-Za-z][A-Za-z'-]*", str(g.get("word", ""))):
+            words.add(w.lower())
+    return words
+
+
+def hardest_sentences(text: str, skip: set[str] = frozenset(), n: int = 6) -> list[str]:
+    scored = []
+    for s in _sentences(text):
+        ws = _scored_words(s, set(skip))
+        if ws:
+            scored.append((0.39 * len(ws) + 11.8 * sum(syllables(w) for w in ws) / len(ws), s))
+    return [s for _, s in sorted(scored, reverse=True)[:n]]
+
+
+def hard_words(text: str, skip: set[str] = frozenset(), n: int = 15) -> list[str]:
+    seen: list[str] = []
+    for s in _sentences(text):
+        for w in _scored_words(s, set(skip)):
+            if syllables(w) >= 3 and w.lower() not in seen:
+                seen.append(w.lower())
+    return seen[:n]
+
+
+def fk_grade(text: str, skip: set[str] = frozenset()) -> float:
+    """Flesch-Kincaid grade level (offline; no downloads needed). Words in `skip` aren't scored."""
+    sentences = _sentences(text)
+    words = [w for s in sentences for w in _scored_words(s, set(skip))]
     if not sentences or not words:
         return 0.0
     syl = sum(syllables(w) for w in words)
@@ -110,7 +156,7 @@ def readability(rewrite_out: dict) -> dict:
     sentences = [x for x in re.split(r"(?<=[.!?])\s+", text) if x.strip()]
     longest = max((len(x.split()) for x in sentences), default=0)
     return {
-        "grade": round(fk_grade(text), 1) if text else 0.0,
+        "grade": round(fk_grade(text, _glossary_words(rewrite_out)), 1) if text else 0.0,
         "longest_sentence_words": longest,
         "paragraphs": len(paras),
         "words": len(text.split()),

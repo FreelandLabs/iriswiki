@@ -78,11 +78,16 @@ def process_article(llm, requested_title: str, pack: Pack, tier: Tier, calibrati
         )
         kid["sections"] = [{"heading": s.heading, "paragraphs": s.paragraphs} for s in rescreen.sections]
         screened.cut.extend({**c, "why": "after rewrite: " + c["why"]} for c in rescreen.cut)
-        first = readability(kid)["grade"]
-        if first > tier.reading_level.fk_grade_max:
-            simpler = simplify_again(llm, kid, first, cleaned.links, tier)
-            if readability(simpler)["grade"] < first:
-                kid = simpler
+        # Up to two "simpler, please" passes, each told which sentences and words are hardest. Keep the best.
+        grade = readability(kid)["grade"]
+        for _ in range(2):
+            if grade <= tier.reading_level.fk_grade_max:
+                break
+            simpler = simplify_again(llm, kid, grade, cleaned.links, tier)
+            simpler_grade = readability(simpler)["grade"]
+            if simpler_grade >= grade:
+                break
+            kid, grade = simpler, simpler_grade
         issues = factcheck(llm, source_text, kid)
 
     read = readability(kid)
