@@ -75,6 +75,7 @@ const reasons = [
         {reasons.map((r) => <button type="button" data-reason={r.id}>{r.label}</button>)}
       </div>
       <p class="msg" role="status"></p>
+      <p class="suggest-link"><a href={`/suggest/?a=${a.slug}`}>Grown-ups: suggest a change to this page</a></p>
     </section>
 
     <p class="where" data-pagefind-ignore>

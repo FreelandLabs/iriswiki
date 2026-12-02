@@ -18,6 +18,12 @@ id = "aeab397549f7496b94aba7717d421730"
 
 [vars]
 HIDE_AFTER = "2"
+# Edit suggestions from grown-ups become issues in this repository (make it private).
+# Also run once:  npx wrangler secret put GITHUB_TOKEN
+# with a fine-grained token that has only "Issues: Read and write" on this one repository.
+SUGGEST_REPO = "FreelandLabs/kidznook-suggestions"
+SITE_URL = "https://kidznook.org"
+SUGGEST_PER_DAY = "25"
 
 # 3. Serve the worker on your own domain so the site never calls a third-party address.
 #    Replace kidznook.org with your domain (it must be on Cloudflare).

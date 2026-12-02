@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import Jasper from '../components/Jasper.astro';
+import ParentGate from '../components/ParentGate.astro';
+
+const kinds = [
+  { id: 'fact', label: 'A fact is wrong' },
+  { id: 'hard', label: 'Hard to understand' },
+  { id: 'missing', label: 'Something important is missing' },
+  { id: 'kids', label: 'Not right for kids' },
+  { id: 'picture', label: 'A picture' },
+  { id: 'other', label: 'Something else' },
+];
+---
+<Base title="Suggest a change" noindex>
+  <section class="hero">
+    <Jasper pose="reading" size={150} />
+    <div class="bubble">
+      <h1>Help Jasper fix a page</h1>
+      <p>Grown-ups: spotted a mistake, or a better way to say something? Tell Jasper and a person will look at it.</p>
+    </div>
+  </section>
+  <ParentGate target="#suggest-content" />
+  <div id="suggest-content" hidden>
+    <form class="ask" data-suggest novalidate>
+      <p class="about">Page: <strong data-suggest-title>…</strong></p>
+      <fieldset>
+        <legend>What kind of change?</legend>
+        {kinds.map((k, i) => (
+          <label class="choice"><input type="radio" name="kind" value={k.id} checked={i === 0} /> {k.label}</label>
+        ))}
+      </fieldset>
+      <label for="suggest-part">Which part?</label>
+      <select id="suggest-part" name="part"><option>The whole page</option></select>
+      <label for="suggest-text">What should it say, or what's wrong?</label>
+      <textarea id="suggest-text" name="text" rows="6" maxlength="1000" aria-describedby="suggest-help"
+        placeholder="For example: The page says there are 33 kinds of jerboa. Newer sources count 34."></textarea>
+      <p id="suggest-help" class="help">
+        10 to 1,000 characters. Please don't include links, e-mail addresses, @names or anyone's personal details.
+        We can't reply, and nothing about you is sent or kept: only the page, the part and your words.
+      </p>
+      <button type="submit" class="primary">Send to Jasper</button>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+    <p><a data-suggest-back href="/">Back to the page</a></p>
+  </div>
+</Base>

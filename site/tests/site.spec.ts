@@ -55,7 +55,7 @@ test('grown-up gate hides content until answered', async ({ page }) => {
   await expect(page.locator('#grownup-content')).toBeVisible();
 });
 
-for (const path of ['/', '/pack/test-pets/', '/a/rabbit/', '/grown-ups/', '/ask/']) {
+for (const path of ['/', '/pack/test-pets/', '/a/rabbit/', '/grown-ups/', '/ask/', '/suggest/?a=rabbit']) {
   test(`no serious accessibility problems on ${path}`, async ({ page }) => {
     await page.goto(path);
     const results = await new AxeBuilder({ page }).disableRules(['region']).analyze();
@@ -118,6 +118,28 @@ test('topic requests need a grown-up and send only the topic words', async ({ pa
   await page.getByRole('button', { name: 'Send to Jasper' }).click();
   expect((await req).postDataJSON()).toEqual({ topic: 'jerboas, gerbils & kangaroos' });
   await expect(page.getByText(/Thank you! Jasper got your idea/)).toBeVisible();
+});
+
+test('edit suggestions need a grown-up and send only the page, part and words', async ({ page }) => {
+  await page.goto('/a/rabbit/');
+  await page.getByRole('link', { name: 'Grown-ups: suggest a change to this page' }).click();
+  await expect(page).toHaveURL(/\/suggest\/\?a=rabbit/);
+  await expect(page.locator('#suggest-content')).toBeHidden();
+  await solveGate(page);
+  await expect(page.locator('[data-suggest-title]')).not.toHaveText('…');
+  const box = page.getByLabel("What should it say, or what's wrong?");
+  await box.fill('see https://example.com please');
+  await page.getByRole('button', { name: 'Send to Jasper' }).click();
+  await expect(page.getByText(/leave out links/)).toBeVisible();
+  await page.getByLabel('Hard to understand').check();
+  await box.fill('The second sentence uses a word my child did not know.');
+  await page.route('**/api/suggest', (route) => route.fulfill({ status: 204 }));
+  const req = page.waitForRequest('**/api/suggest');
+  await page.getByRole('button', { name: 'Send to Jasper' }).click();
+  const sent = (await req).postDataJSON();
+  expect(Object.keys(sent).sort()).toEqual(['kind', 'part', 'rev', 'slug', 'text']);
+  expect(sent).toMatchObject({ slug: 'rabbit', kind: 'hard', part: 'The whole page' });
+  await expect(page.getByText(/Thank you! Jasper got your suggestion/)).toBeVisible();
 });
 
 test('a search with no results offers to ask for the topic', async ({ page }) => {

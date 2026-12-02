@@ -7,12 +7,18 @@
 //   POST /api/request  {"topic": "jerboas"} -> 204   (sent by a grown-up from /ask/; stores the topic words and a count only)
 //   GET  /api/requests -> [{topic, count}], most asked first (token required)
 //   POST /api/requests/clear {"topics": ["jerboas"]} -> 204   (token required; removes handled topics)
+//   POST /api/suggest  {"slug","rev","kind","part","text"} -> 204   (a grown-up's edit suggestion; opens an issue
+//                      in SUGGEST_REPO with GITHUB_TOKEN. Nothing about the sender is sent or stored.)
 
 export interface Env {
   REPORTS: KVNamespace;
   REPORTS_TOKEN?: string;
   HIDE_AFTER?: string;
   VIEWS?: D1Database; // optional: without it, view counting and "Popular" are simply off
+  SUGGEST_REPO?: string; // "owner/repo" that receives edit suggestions as issues (ideally private)
+  GITHUB_TOKEN?: string; // fine-grained token: Issues read & write on SUGGEST_REPO only
+  SITE_URL?: string;
+  SUGGEST_PER_DAY?: string;
 }
 
 const SCHEMA = `CREATE TABLE IF NOT EXISTS views (
@@ -39,6 +45,29 @@ export function normalizeTopic(raw: unknown): string | null {
     .replace(/\s+/g, ' ')
     .trim();
   return TOPIC.test(t) ? t : null;
+}
+
+// Edit suggestions from grown-ups.
+const KINDS: Record<string, string> = {
+  fact: 'A fact is wrong',
+  hard: 'Hard to understand',
+  missing: 'Something important is missing',
+  kids: 'Not right for kids',
+  picture: 'A picture',
+  other: 'Something else',
+};
+// No links, e-mail addresses or @mentions, so the issue can't be used for spam or to ping people.
+const SUGGEST_BAD = /(https?:|www\.|@|\]\()/i;
+
+export function cleanSuggestion(raw: unknown, min: number, max: number): string | null {
+  const t = String(raw ?? '')
+    .normalize('NFKC')
+    .replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, '')
+    .replace(/[`~]{3,}/g, '') // can't break out of the code block it's shown in
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+  if (t.length < min || t.length > max || SUGGEST_BAD.test(t)) return null;
+  return t;
 }
 
 const authorized = (req: Request, env: Env) =>
@@ -178,6 +207,65 @@ export default {
       if (removed) {
         const total = Number((await env.REPORTS.get('req-total')) || 0);
         await env.REPORTS.put('req-total', String(Math.max(0, total - removed)));
+      }
+      return new Response(null, { status: 204 });
+    }
+
+    if (url.pathname === '/api/suggest' && req.method === 'POST') {
+      if (!env.SUGGEST_REPO || !env.GITHUB_TOKEN) return json({ error: 'not set up' }, 503);
+      if (Number(req.headers.get('content-length') || 0) > 4000) return json({ error: 'too large' }, 413);
+      let body: { slug?: string; rev?: string; kind?: string; part?: string; text?: string };
+      try {
+        body = await req.json();
+      } catch {
+        return json({ error: 'bad json' }, 400);
+      }
+      const slug = String(body.slug || '');
+      const rev = String(body.rev || '').replace(/[^0-9]/g, '').slice(0, 15);
+      const kind = KINDS[String(body.kind || '')];
+      const part = cleanSuggestion(body.part || 'The whole page', 1, 100);
+      const text = cleanSuggestion(body.text, 10, 1000);
+      if (!SLUG.test(slug) || !kind || !part || !text) return json({ error: 'bad request' }, 400);
+
+      // A simple daily cap so a flood of spam can't fill the issue list.
+      const dayKey = `sug-day:${dayString()}`;
+      const today = Number((await env.REPORTS.get(dayKey)) || 0);
+      if (today >= Number(env.SUGGEST_PER_DAY || 25)) return json({ error: 'too many today' }, 429);
+      await env.REPORTS.put(dayKey, String(today + 1), { expirationTtl: 3 * 86_400 });
+
+      const site = (env.SITE_URL || url.origin).replace(/\/$/, '');
+      const issue = {
+        title: `Edit suggestion: ${slug} (${kind.toLowerCase()})`,
+        body: [
+          `**Article:** ${site}/a/${slug}/`,
+          `**What kind:** ${kind}`,
+          `**Which part:** ${part.replace(/[\n\r]+/g, ' ')}`,
+          rev ? `**Wikipedia revision shown:** ${rev}` : '',
+          '',
+          '**Suggestion:**',
+          '```text',
+          text,
+          '```',
+          '',
+          '_Sent from the grown-ups\' suggestion form on KidzNook. Nothing about the sender is kept. To make the change, edit_ ' +
+            `\`content/articles/${slug}.json\` _on \`main\`, then close this issue._`,
+        ].filter((l, i) => l !== '' || i > 3).join('\n'),
+        labels: ['edit-suggestion'],
+      };
+      const gh = await fetch(`https://api.github.com/repos/${env.SUGGEST_REPO}/issues`, {
+        method: 'POST',
+        headers: {
+          authorization: `Bearer ${env.GITHUB_TOKEN}`,
+          accept: 'application/vnd.github+json',
+          'x-github-api-version': '2022-11-28',
+          'user-agent': 'kidznook-suggestions',
+          'content-type': 'application/json',
+        },
+        body: JSON.stringify(issue),
+      });
+      if (!gh.ok) {
+        console.log('GitHub issue failed', gh.status, (await gh.text()).slice(0, 300));
+        return json({ error: 'could not send' }, 502);
       }
       return new Response(null, { status: 204 });
     }

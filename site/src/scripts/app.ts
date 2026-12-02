@@ -417,6 +417,73 @@ document.querySelectorAll<HTMLFormElement>('form[data-ask]').forEach((form) => {
   });
 });
 
+// ---- Suggest a change to a page (behind the grown-up gate) ----------------------------------------
+// Same rule as the report service: no links, e-mail addresses or @mentions.
+const SUGGEST_BAD = /(https?:|www\.|@|\]\()/i;
+document.querySelectorAll<HTMLFormElement>('form[data-suggest]').forEach(async (form) => {
+  const slug = new URLSearchParams(location.search).get('a') || '';
+  const titleEl = form.querySelector<HTMLElement>('[data-suggest-title]')!;
+  const part = form.querySelector<HTMLSelectElement>('select[name="part"]')!;
+  const text = form.querySelector<HTMLTextAreaElement>('textarea[name="text"]')!;
+  const msg = form.querySelector<HTMLElement>('.msg')!;
+  const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+  const back = document.querySelector<HTMLAnchorElement>('[data-suggest-back]');
+  let rev = '';
+  const index: Record<string, string> = await fetch('/articles-index.json').then((r) => r.json()).catch(() => ({}));
+  if (!/^[a-z0-9-]{1,120}$/.test(slug) || !index[slug]) {
+    titleEl.textContent = 'not found';
+    msg.textContent = 'Please open this from the bottom of the page you want to change.';
+    button.disabled = true;
+    return;
+  }
+  titleEl.textContent = index[slug];
+  if (back) back.href = `/a/${slug}/`;
+  // Offer the page's own sections as the "Which part?" choices.
+  try {
+    const html = await fetch(`/a/${slug}/`).then((r) => r.text());
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    rev = doc.querySelector<HTMLElement>('[data-report]')?.dataset.rev || '';
+    const parts = ['The opening', ...[...doc.querySelectorAll('article h2')].map((h) => (h.textContent || '').trim())];
+    if (doc.querySelector('article figure')) parts.push('A picture');
+    for (const p of parts.filter(Boolean)) part.add(new Option(p.slice(0, 100)));
+  } catch { /* "The whole page" still works */ }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const words = text.value.trim();
+    if (words.length < 10 || words.length > 1000) {
+      msg.textContent = 'Please write between 10 and 1,000 characters.';
+      text.focus();
+      return;
+    }
+    if (SUGGEST_BAD.test(words)) {
+      msg.textContent = 'Please leave out links, e-mail addresses and @names.';
+      text.focus();
+      return;
+    }
+    const kind = form.querySelector<HTMLInputElement>('input[name="kind"]:checked')?.value || 'other';
+    button.disabled = true;
+    try {
+      const res = await fetch('/api/suggest', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ slug, rev, kind, part: part.value, text: words }),
+      });
+      if (res.ok) {
+        msg.textContent = 'Thank you! Jasper got your suggestion, and a person will look at it.';
+        text.value = '';
+      } else {
+        msg.textContent = res.status === 429
+          ? 'Jasper has lots of suggestions to read today. Please try again tomorrow.'
+          : 'Jasper could not send that right now. Please try again later.';
+      }
+    } catch {
+      msg.textContent = 'You seem to be offline. Please try again later.';
+    }
+    button.disabled = false;
+  });
+});
+
 // ---- Clear everything (grown-up area) ----------------------------------------------------------
 document.querySelectorAll<HTMLButtonElement>('[data-action="clear"]').forEach((btn) =>
   btn.addEventListener('click', async () => {
