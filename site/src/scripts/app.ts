@@ -53,6 +53,18 @@ document.querySelectorAll<HTMLButtonElement>('[data-action="read"]').forEach((bt
   });
 });
 
+// ---- Jasper hops when you point at him (hover) or tap him (iPad, phones) --------------------------
+document.querySelectorAll<SVGElement>('.jasper-play').forEach((el) => {
+  el.addEventListener('click', () => {
+    el.classList.remove('is-playing');
+    void el.getBoundingClientRect(); // restart the animation on every tap
+    el.classList.add('is-playing');
+  });
+  el.addEventListener('animationend', (e) => {
+    if ((e as AnimationEvent).animationName === 'jasper-hop') el.classList.remove('is-playing');
+  });
+});
+
 // ---- Glossary bubbles -------------------------------------------------------------------
 let pop: HTMLDivElement | null = null;
 function closeGloss() {

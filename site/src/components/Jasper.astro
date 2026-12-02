@@ -8,15 +8,13 @@ const a11y = label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': 'tr
 ---
 <svg class={`mascot mascot-${p} ${cls}`} viewBox="0 0 200 250" width={size} height={h} {...a11y} focusable="false">
   {p === 'hello' && (
-    <><path d="M118 184 C150 216 178 208 186 172" fill="none" stroke="#3B3A5A" stroke-width="7" stroke-linecap="round"/>
+    <><g class="mascot-tail"><path d="M118 184 C150 216 178 208 186 172" fill="none" stroke="#3B3A5A" stroke-width="7" stroke-linecap="round"/>
 <path d="M118 184 C150 216 178 208 186 172" fill="none" stroke="#E8C9A0" stroke-width="3" stroke-linecap="round"/>
-<g transform="rotate(20 188 160)"><ellipse cx="188" cy="160" rx="9" ry="15" fill="#3B3A5A"/><ellipse cx="188" cy="149" rx="6" ry="7" fill="#FFFFFF" stroke="#3B3A5A" stroke-width="2"/></g>
-<g stroke="#3B3A5A" stroke-width="3" fill="#E8C9A0">
-<ellipse cx="50" cy="56" rx="36" ry="48" transform="rotate(-30 50 56)"/>
-<ellipse cx="150" cy="56" rx="36" ry="48" transform="rotate(30 150 56)"/>
-</g>
-<ellipse cx="51" cy="58" rx="24" ry="36" fill="#F7B7C5" opacity="0.85" transform="rotate(-30 50 56)"/>
-<ellipse cx="149" cy="58" rx="24" ry="36" fill="#F7B7C5" opacity="0.85" transform="rotate(30 150 56)"/>
+<g transform="rotate(20 188 160)"><ellipse cx="188" cy="160" rx="9" ry="15" fill="#3B3A5A"/><ellipse cx="188" cy="149" rx="6" ry="7" fill="#FFFFFF" stroke="#3B3A5A" stroke-width="2"/></g></g>
+<g class="mascot-ear-l"><ellipse cx="50" cy="56" rx="36" ry="48" transform="rotate(-30 50 56)" stroke="#3B3A5A" stroke-width="3" fill="#E8C9A0"/>
+<ellipse cx="51" cy="58" rx="24" ry="36" fill="#F7B7C5" opacity="0.85" transform="rotate(-30 50 56)"/></g>
+<g class="mascot-ear-r"><ellipse cx="150" cy="56" rx="36" ry="48" transform="rotate(30 150 56)" stroke="#3B3A5A" stroke-width="3" fill="#E8C9A0"/>
+<ellipse cx="149" cy="58" rx="24" ry="36" fill="#F7B7C5" opacity="0.85" transform="rotate(30 150 56)"/></g>
 <g stroke="#3B3A5A" stroke-width="3" stroke-linejoin="round" fill="#E8C9A0">
 <ellipse cx="80" cy="186" rx="15" ry="20"/><ellipse cx="120" cy="186" rx="15" ry="20"/>
 <rect x="71" y="196" width="6" height="42" rx="3"/><rect x="123" y="196" width="6" height="42" rx="3"/>
@@ -34,7 +32,7 @@ const a11y = label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': 'tr
 <path d="M80 126 L50 120 M80 130 L52 134 M120 126 L150 120 M120 130 L148 134" stroke="#3B3A5A" stroke-width="1.2" opacity="0.5" stroke-linecap="round"/>
 <path d="M80 146 Q100 154 120 146 L104 160 Q100 163 96 160 Z" fill="#7C5CD6" stroke="#3B3A5A" stroke-width="2.5" stroke-linejoin="round"/>
 <ellipse cx="91" cy="162" rx="4" ry="7" fill="#E8C9A0" stroke="#3B3A5A" stroke-width="2.5"/>
-<ellipse cx="132" cy="138" rx="5" ry="15" fill="#E8C9A0" stroke="#3B3A5A" stroke-width="2.5" transform="rotate(40 132 138)" class="mascot-wave"/>
+<g class="mascot-wave"><ellipse cx="132" cy="138" rx="5" ry="15" fill="#E8C9A0" stroke="#3B3A5A" stroke-width="2.5" transform="rotate(40 132 138)"/></g>
 <path d="M152 118 q7 5 5 12 M160 108 q9 6 7 16" fill="none" stroke="#7C5CD6" stroke-width="2.5" stroke-linecap="round"/></>
   )}
   {p === 'reading' && (

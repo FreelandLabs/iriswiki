@@ -54,4 +54,14 @@ Un-hide a page after checking it: `npx wrangler kv key put --binding REPORTS hid
 
 ## 6. API token for GitHub Actions
 
-**My Profile → API Tokens → Create Token** with: *Zone → Cache Purge → Edit* (your zone) and *Account → Workers Scripts → Edit*, *Account → Workers KV Storage → Edit*. Save it as the GitHub secret `CLOUDFLARE_API_TOKEN`.
+**My Profile → API Tokens → Create Token → Custom token** with these permissions:
+
+| Type | Permission | Access |
+|---|---|---|
+| Account | Workers Scripts | Edit |
+| Account | Workers KV Storage | Edit |
+| Account | D1 | Edit (only needed for "Popular" articles) |
+| Zone | Workers Routes | Edit |
+| Zone | Cache Purge | Purge |
+
+Set **Account Resources** to *Include → your account* and **Zone Resources** to *Include → Specific zone → kidznook.org*. Save it as the GitHub secret `CLOUDFLARE_API_TOKEN` (environment `default`). If you edit an existing token instead of making a new one, the secret doesn't change.

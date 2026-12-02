@@ -12,7 +12,7 @@ const facts = liveArticles()
   <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" />
   {PREVIEW && <p class="bubble"><strong>Preview mode:</strong> showing packs and articles still in review.</p>}
   <section class="hero">
-    <Jasper pose={packs.length ? 'hello' : 'nap'} size={170} />
+    <Jasper pose={packs.length ? 'hello' : 'nap'} size={170} class="jasper-play" />
     <div class="bubble">
       <h1>Hi! I'm Jasper.</h1>
       {packs.length ? (
