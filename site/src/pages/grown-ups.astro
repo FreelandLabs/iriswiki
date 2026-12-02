@@ -4,6 +4,7 @@ import ParentGate from '../components/ParentGate.astro';
 const contact = import.meta.env.PUBLIC_CONTACT_EMAIL || 'the site owner';
 const donateUrl = import.meta.env.PUBLIC_DONATE_URL || '';
 const donateLabel = import.meta.env.PUBLIC_DONATE_LABEL || 'our support page';
+const companyUrl = import.meta.env.PUBLIC_COMPANY_URL || '';
 ---
 <Base title="Grown-ups" noindex>
   <h1>For grown-ups</h1>
@@ -14,6 +15,11 @@ const donateLabel = import.meta.env.PUBLIC_DONATE_LABEL || 'our support page';
       KidzNook is a free encyclopedia for young children, with Jasper the jerboa as a guide. Every article comes from Wikipedia, is screened and rewritten
       for an 8-year-old reader, and is checked before it is published. Children never leave this site: there are no
       links to Wikipedia or anywhere else.
+    </p>
+    <p>
+      KidzNook is made by {companyUrl
+        ? <a href={companyUrl} target="_blank" rel="noopener noreferrer">Freeland Labs, LLC (opens another website)</a>
+        : 'Freeland Labs, LLC'}.
     </p>
     <h2>Reading level</h2>
     <p>This library is written for about age 8. More levels may come later.</p>

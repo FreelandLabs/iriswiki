@@ -1,0 +1,47 @@
+name: Weekly suggestions digest
+
+# Once a week, lists the edit suggestions that arrived in the last 7 days in one issue that
+# @mentions you, so GitHub sends a single notification. (Suggestion issues are opened with your
+# own token, so GitHub doesn't notify you about them one by one.)
+# Who gets mentioned: the DIGEST_MENTION repository variable, or saranicole if it isn't set.
+on:
+  schedule:
+    - cron: "17 13 * * 1" # Mondays 13:17 UTC (8:17 a.m. Eastern in winter)
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      WHO: ${{ vars.DIGEST_MENTION || 'saranicole' }}
+    steps:
+      - name: Build and post the digest
+        run: |
+          since=$(date -u -d '7 days ago' +%Y-%m-%d)
+          gh issue list --label edit-suggestion --state open --search "created:>=$since" --limit 100 \
+            --json number,title,createdAt --jq '.[] | "- #\(.number) \(.title) (\(.createdAt[:10]))"' > new.txt
+          open=$(gh issue list --label edit-suggestion --state open --limit 500 --json number --jq 'length')
+
+          # Close last week's digest so only the newest one is open.
+          for n in $(gh issue list --label digest --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --reason completed >/dev/null
+          done
+
+          if [ ! -s new.txt ]; then
+            echo "No new suggestions this week ($open still open); no digest posted."
+            exit 0
+          fi
+          gh label create digest --color 7C5CD6 --description "Weekly summary" 2>/dev/null || true
+          {
+            echo "@$WHO, $(wc -l < new.txt | tr -d ' ') new edit suggestion(s) this week:"
+            echo
+            cat new.txt
+            echo
+            echo "$open suggestion(s) open in total. Close each one once the article is fixed."
+          } > body.md
+          gh issue create --title "Suggestions digest: week of $since" --label digest --body-file body.md
