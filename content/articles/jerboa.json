@@ -32,7 +32,7 @@
     {
       "heading": "Speed and Hearing",
       "paragraphs": [
-        "Jerboas can run up to 24 [[Kilometre|kilometers]] per [[Hour|hour]].",
+        "Jerboas have a top speed of 24 [[Kilometre|kilometers]] per [[Hour|hour]] which they can reach when they're being chased.",
         "Some jerboa species are food for [[Little owl|little owls]] in central Asia.",
         "Most jerboa species have very good [[Hearing|hearing]]. Good hearing helps them avoid [[Predation|predators]]."
       ]
@@ -125,14 +125,14 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "calibration: fewer than 3 packs published, so every article is reviewed",
       "too thin after cuts (7 paragraphs, 86 words)",
       "fact check found 1 new or changed claim(s)"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T01:00:13+00:00",
     "notes": ""
   }
 }

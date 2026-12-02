@@ -52,7 +52,7 @@
       "heading": "Gerbils as pets",
       "paragraphs": [
         "The Mongolian gerbil is a gentle and hardy animal. It has become a popular [[Small pet|small house pet]].",
-        "Gerbils were first brought from China to Paris in the 1900s. They later came to the United States in 1954. They became popular pets in the United Kingdom after 1964.",
+        "Gerbils were first brought from China to Paris in the late 1800s. They later came to the United States in 1954. They became popular pets in the United Kingdom after 1964.",
         "Gerbils are usually not aggressive. They are sociable and enjoy the company of people and other gerbils. They are also clean and have very little odor.",
         "It is illegal to keep a gerbil as a pet in the U.S. state of California. It is also illegal to bring them into New Zealand and Australia."
       ]
@@ -150,7 +150,7 @@
       "credit": "Tedi11, Public domain",
       "source_file": "File:2-day-old Mongolian gerbils.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:2-day-old_Mongolian_gerbils.jpg",
-      "keep": true
+      "keep": false
     },
     {
       "files": {
@@ -180,7 +180,7 @@
       "credit": "Gophi, CC BY-SA 4.0",
       "source_file": "File:2008-02-16 Mongolian gerbil eating toilet paper roll.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:2008-02-16_Mongolian_gerbil_eating_toilet_paper_roll.jpg",
-      "keep": true
+      "keep": false
     }
   ],
   "checks": {
@@ -367,13 +367,13 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "calibration: fewer than 3 packs published, so every article is reviewed",
       "fact check found 1 new or changed claim(s)"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T01:31:44+00:00",
     "notes": ""
   }
 }

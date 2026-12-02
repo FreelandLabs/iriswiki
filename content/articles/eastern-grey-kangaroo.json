@@ -230,12 +230,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "calibration: fewer than 3 packs published, so every article is reviewed"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-02T00:57:52+00:00",
     "notes": ""
   }
 }
