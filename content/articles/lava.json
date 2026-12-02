@@ -1,0 +1,261 @@
+{
+  "slug": "lava",
+  "title": "Lava",
+  "aliases": [
+    "Lava"
+  ],
+  "packs": [
+    "volcanoes"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Lava",
+    "revision": 10157346,
+    "url": "https://simple.wikipedia.org/wiki/Lava",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Lava&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T03:02:58+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Lava is hot, melted rock. It flows out through holes in the Earth's crust onto the surface.",
+  "sections": [
+    {
+      "heading": "What lava is",
+      "paragraphs": [
+        "Lava is [[Magma|magma]], hot molten rock that [[Flow|flows]] through holes in the [[Earth's crust|Earth's crust]] and onto the [[Surface|surface]].",
+        "Like magma, lava can be either [[Viscosity|viscous]] (thick) or fluid (thin).",
+        "Blocky lava is so thick and slow that it barely moves along the ground. Other kinds, like pahoehoe, aa, and pillow lava, are thinner. They flow faster."
+      ]
+    },
+    {
+      "heading": "Blocky lava",
+      "paragraphs": [
+        "Blocky lava is cool, stiff lava. It cannot travel far from where it came out.",
+        "Blocky lava usually oozes out of a [[Volcano|volcano]] only after a blast lets out much of the gas pressure.",
+        "Blocky lava makes jumbled piles of sharp chunks."
+      ]
+    },
+    {
+      "heading": "Pahoehoe",
+      "paragraphs": [
+        "Say it pah HOY HOY. The name comes from a Hawaiian word meaning \"ropy.\" Its surface looks like coils of rope.",
+        "Pahoehoe flows slowly, like wax dripping from a [[Candle|candle]]. It makes a glassy surface with round wrinkles."
+      ]
+    },
+    {
+      "heading": "Aa",
+      "paragraphs": [
+        "Aa is a [[Hawaii|Hawaiian]] word, said AH-AH. It is lava with a sharp, jagged surface.",
+        "This stiff lava pours out quickly. It makes a crust that breaks easily.",
+        "The crust tears into sharp pieces while the hot lava underneath still moves."
+      ]
+    },
+    {
+      "heading": "Pillow lava",
+      "paragraphs": [
+        "Pillow lava forms when lava erupts underwater. It makes round lumps the size and shape of [[Pillow|pillows]].",
+        "The lava cools very quickly when it touches water. That is why it is round.",
+        "Pillow lava forms where some lavas push out under water. This happens along hotspot volcano chains in the sea and at [[Mid-ocean ridge|mid-ocean ridges]].",
+        "Pillow lava is found in some of the oldest volcanic rocks on Earth. It shows large bodies of water were on Earth's surface long ago."
+      ]
+    },
+    {
+      "heading": "Lava tube",
+      "paragraphs": [
+        "A lava tube is a natural channel formed in flowing lava. The lava keeps flowing under the tube's upper surface.",
+        "Later, the lava cools and turns solid. The tube stays as a feature in the [[Landscape|landscape]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "molten",
+      "definition": "Melted by a lot of heat."
+    },
+    {
+      "word": "viscous",
+      "definition": "Thick and slow to flow, like honey."
+    },
+    {
+      "word": "erupts",
+      "definition": "Bursts out, such as lava coming out of a volcano."
+    },
+    {
+      "word": "crust",
+      "definition": "The hard, outer layer of the Earth."
+    },
+    {
+      "word": "channel",
+      "definition": "A path that something, like lava, can flow through."
+    },
+    {
+      "word": "landscape",
+      "definition": "The land you can see in an area, with its hills, rocks and valleys."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "01cb9ea2113489ef-640.webp",
+        "320": "01cb9ea2113489ef-320.webp"
+      },
+      "width": 640,
+      "height": 417,
+      "alt": "An aerial view of a glowing orange lava lake inside a dark volcanic crater, with white and grey clouds of steam and smoke rising from it.",
+      "caption": "A lava lake at Mount Nyiragongo in the Democratic Republic of the Congo",
+      "has_person": false,
+      "credit": "Cai Tjeenk Willink (Caitjeenk), CC BY-SA 3.0",
+      "source_file": "File:Lava Lake Nyiragongo 2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lava_Lake_Nyiragongo_2.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "97debf7dab570d73-640.webp",
+        "320": "97debf7dab570d73-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A long, curved underground tunnel with rough, ridged rock walls, and a tiny person in red and green standing far away in the middle, with light glowing at the far end.",
+      "caption": "Valentine Cave in Lava Beds National Monument, California, shows the classic tube shape. The grooves on the walls mark former lava flow levels.",
+      "has_person": false,
+      "credit": "Dave Bunnell / Under Earth Images, CC BY-SA 2.5",
+      "source_file": "File:Valentine Cave.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Valentine_Cave.JPG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "3d7dd210bab306f1-640.webp",
+        "320": "3d7dd210bab306f1-320.webp"
+      },
+      "width": 640,
+      "height": 954,
+      "alt": "At night, glowing orange lava shoots up into the dark sky from a volcano, with curving red streaks of molten rock arcing through the air.",
+      "caption": "Glowing lava bursts high into the night sky from a volcano.",
+      "has_person": false,
+      "credit": "Wolfgang Beyer, CC BY-SA 3.0",
+      "source_file": "File:Stromboli Eruption.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stromboli_Eruption.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "f9bb07722190bc09-640.webp",
+        "320": "f9bb07722190bc09-320.webp"
+      },
+      "width": 640,
+      "height": 400,
+      "alt": "A glowing orange river of lava flows over dark, cooled volcanic rock under a cloudy sky, with green hills in the distance.",
+      "caption": "Bright orange lava flows slowly across the dark, cooled rock.",
+      "has_person": false,
+      "credit": "USGS[2], Public domain",
+      "source_file": "File:Aa large.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aa_large.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "14d0a6fd2eba09ac-640.webp",
+        "320": "14d0a6fd2eba09ac-320.webp"
+      },
+      "width": 640,
+      "height": 496,
+      "alt": "A grey-brown rock surface covered in drip-like shapes that look like hardened, flowing material running down in tall ridges.",
+      "caption": "This rock looks like it flowed and then hardened into smooth, dripping shapes, just like lava does when it cools.",
+      "has_person": false,
+      "credit": "Daniel Mayer, CC BY-SA 3.0",
+      "source_file": "File:Dripstone in Skull Cave in Lava Beds NM-750px.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dripstone_in_Skull_Cave_in_Lava_Beds_NM-750px.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Gallery",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "grade": 4.2,
+      "longest_sentence_words": 19,
+      "paragraphs": 17,
+      "words": 293
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Lava is magma, hot molten rock that flows through holes in the Earth's crust and onto the surface. Like magma, lava can be either viscous (~thick) or fluid (~thin). Blocky lava is so thick and slow that it barely moves along the ground. Other types of lava, like pahoehoe, aa, and pillow lava, are thinner and flow faster. Lava sometimes sets things on fire. Sometimes it even destroys towns."
+        ]
+      },
+      {
+        "heading": "Blocky lava",
+        "paragraphs": [
+          "Blocky lava is cool, stiff lava that cannot travel far from where it was erupted. Blocky lava usually oozes out from a volcano only after an explosion has let out lots of the gas pressure from the place where there is magma. Blocky lava makes jumbled piles of sharp chunks."
+        ]
+      },
+      {
+        "heading": "Pahoehoe",
+        "paragraphs": [
+          "Pronounced pah HOY HOY, pahoehoe gets its name from the Hawaiian word for \"ropy\" because its surface looks like coils of rope. Pahoehoe lava flows slowly, like wax dripping down from a candle, making a glassy surface with round wrinkles."
+        ]
+      },
+      {
+        "heading": "Aa",
+        "paragraphs": [
+          "Aa is a Hawaiian word that is pronounced AH-AH. This lava that has a sharp, jagged surface. This stiff lava pours out quickly and makes a crust that breaks easily. The crust is torn into sharp pieces as the hot lava underneath still moves."
+        ]
+      },
+      {
+        "heading": "Pillow lava",
+        "paragraphs": [
+          "Pillow lava is made when lava erupts underwater. It makes round lumps that are the size and shape of pillows. Pillow lava has a round shape because the lava cools very quickly when it touches water.",
+          "They occur wherever mafic or intermediate lavas push out under water. This happens along marine hotspot volcano chains and the constructive plate boundaries of mid-ocean ridges. Pillow lavas occur in the oldest preserved volcanic sequences on earth, the Isua and Barberton greenstone belts. This shows that large bodies of water were on the Earth's surface early in the Archaean. Pillow lavas are used generally to show volcanism occurred underwater in metamorphic belts. Pillow lavas are also found where volcanoes were under ice early before an eruption."
+        ]
+      },
+      {
+        "heading": "Lava tube",
+        "paragraphs": [
+          "A lava tube is a natural channel formed in flowing lava. The lava continues flowing under the tube's upper surface. Later, when the lava is cooled and solid, the tube remains as a feature in the landscape."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "slug": "volcano",
+  "title": "Volcano",
+  "aliases": [
+    "Volcano"
+  ],
+  "packs": [
+    "volcanoes"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Volcano",
+    "revision": 11074962,
+    "url": "https://simple.wikipedia.org/wiki/Volcano",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Volcano&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T02:59:29+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A volcano is a mountain with lava coming out from under the ground. Volcanologists are scientists who study volcanoes.",
+  "sections": [
+    {
+      "heading": "What is a volcano?",
+      "paragraphs": [
+        "A volcano is a [[Mountain|mountain]] with [[Lava|lava]] coming out from a [[Magma|magma]] chamber under the ground. Some volcanoes did this in the past.",
+        "Volcanoes form when [[Tectonic plates|tectonic plates]] move. Most volcanoes have a [[Volcanic crater|crater]] at the top.",
+        "When a volcano is [[Active volcano|active]], things come out of it. These include lava, [[Steam|steam]], gases, [[Volcanic ash|ash]] and broken [[Rock (geology)|rock]] pieces.",
+        "When there is enough pressure, the volcano erupts. Some eruptions blow off the top. Some come out at a side instead.",
+        "Volcanoes are found on other planets too. One is [[Olympus Mons|Olympus Mons]] on [[Mars (planet)|Mars]]. Scientists who study volcanoes are called volcanologists."
+      ]
+    },
+    {
+      "heading": "How volcanoes form",
+      "paragraphs": [
+        "Volcanoes are made when two [[Tectonic plate|tectonic plates]] come together. Most of the time, the ocean plate goes under the land plate.",
+        "This is called [[Subduction|subduction]]. The plate melts and makes magma.",
+        "The pressure builds up until the magma bursts through the [[Earth's crust|Earth's crust]].",
+        "Volcanoes can also form where plates stretch and get thin. The [[East African Rift|East African Rift]] is one example.",
+        "Some volcanoes form away from plate edges. They form over [[Hotspot (geology)|hotspots]], such as [[Hawaii|Hawaii]].",
+        "A tectonic plate can move over a [[Hotspot (geology)|hot spot]] in the Earth's crust. The [[Caldera|caldera]] of [[Yellowstone Park|Yellowstone Park]] formed this way. So did the [[Hawaiian Islands|Hawaiian Islands]]."
+      ]
+    },
+    {
+      "heading": "Types of volcanoes",
+      "paragraphs": [
+        "Lava and other stuff from volcanoes can make many shapes of land. There are two main kinds of volcanoes.",
+        "[[Shield volcano|Shield volcanoes]] form from runny lava. The lava spreads out.",
+        "Shield volcanoes are built from layers of lava. Their eruptions happen without explosions.",
+        "Their sides slope gently. Even so, many are among the biggest volcanoes in the world.",
+        "A [[Stratovolcano|stratovolcano]] is tall and [[Cone|cone]]-shaped. It is built from many layers. The layers are hardened lava, tephra, pumice, and ash.",
+        "Its steep sides have eruptions now and then.",
+        "A [[Caldera|caldera]] is a bowl-shaped dip. It forms when land falls in after an eruption.",
+        "The top of a huge stratovolcano can blow off. Then the base sinks."
+      ]
+    },
+    {
+      "heading": "Active, dormant and extinct",
+      "paragraphs": [
+        "Scientists can group volcanoes by how they erupt. Volcanoes that may erupt again at any time are [[Active volcano|active]]. Quiet ones are [[Dormant volcano|dormant]].",
+        "Volcanoes that have not erupted in historical times are [[Extinct volcano|extinct]].",
+        "An active volcano is erupting now. Or it has erupted in the last 10,000 years. [[Mount St. Helens|Mount St. Helens]] in the [[United States|United States]] (US) is one example.",
+        "A dormant volcano is \"sleeping.\" It could wake up in the future. [[Mount Rainier|Mount Rainier]] in the United States is thought to be dormant.",
+        "An extinct volcano has not erupted in the past 10,000 years. [[Edinburgh Castle|Edinburgh Castle]] in Scotland sits on top of an extinct volcano."
+      ]
+    },
+    {
+      "heading": "Largest volcanoes",
+      "paragraphs": [
+        "[[Mauna Loa|Mauna Loa]] in Hawaii is the largest volcano on land. It is 4,196 meters tall. It is a [[Shield volcano|shield volcano]].",
+        "The Earth's largest volcano has been discovered. It is under the sea. It sits on a high, flat area called the [[Shatsky Rise|Shatsky Rise]]. This is about 1,600 km east of [[Japan|Japan]].",
+        "The Tamu Massif covers an area of about 310,000 km. It is similar in size to Olympus Mons on Mars. It formed about 145 million years ago.",
+        "The Tamu Massif goes about 30 km into the [[Earth's crust|Earth's crust]]. Researchers doubt its top ever rose above [[Sea level|sea level]]. They say it is not likely to erupt again."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "magma",
+      "definition": "Melted rock that is found under the ground."
+    },
+    {
+      "word": "tectonic plates",
+      "definition": "Huge pieces of the Earth's outer shell that move slowly over time."
+    },
+    {
+      "word": "subduction",
+      "definition": "When one plate slides under another plate and sinks down into the Earth."
+    },
+    {
+      "word": "caldera",
+      "definition": "A big, bowl-shaped dip that forms when the top of a volcano falls in."
+    },
+    {
+      "word": "dormant",
+      "definition": "Quiet for now, but able to wake up and erupt again later."
+    },
+    {
+      "word": "extinct",
+      "definition": "A volcano that is not expected to erupt again."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "de558fcac44c2549-640.webp",
+        "320": "de558fcac44c2549-320.webp"
+      },
+      "width": 367,
+      "height": 544,
+      "alt": "A huge grey column of ash and smoke rises high into the blue sky above a mountain as it erupts, with clouds spread below.",
+      "caption": "Mount St. Helens erupting on May 18, 1980.",
+      "has_person": false,
+      "credit": "U.S. government, Public domain",
+      "source_file": "File:Mount St. Helens erupting blue.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_St._Helens_erupting_blue.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "6efd658890bd6711-640.webp",
+        "320": "6efd658890bd6711-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A snow-capped volcano rises above a green hillside town and harbour, with yellow cranes and ships along the blue water.",
+      "caption": "Koryaksky volcano towers over the harbour on the Kamchatka peninsula in eastern Russia.",
+      "has_person": false,
+      "credit": "Vfp15, CC BY-SA 3.0",
+      "source_file": "File:Petropavlovsk-Kamchatsky with Koryaksky Volcano in background.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Petropavlovsk-Kamchatsky_with_Koryaksky_Volcano_in_background.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "09fcd73b9e095808-640.webp",
+        "320": "09fcd73b9e095808-320.webp"
+      },
+      "width": 640,
+      "height": 428,
+      "alt": "A tall, snow-capped volcano with a smooth cone rises above a dark green forest and a calm blue lake under a clear sky.",
+      "caption": "Mount Fuji, a beautiful snowy volcano in Japan, towers over the lake and trees below.",
+      "has_person": false,
+      "credit": "名古屋太郎, (edited by Hannes_24), CC BY-SA 3.0",
+      "source_file": "File:Kodaki fuji frm shojinko refurb.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kodaki_fuji_frm_shojinko_refurb.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "7b0b76be1ce50092-640.webp",
+        "320": "7b0b76be1ce50092-320.webp"
+      },
+      "width": 640,
+      "height": 423,
+      "alt": "A volcano on an island rises above the sea at sunset, sending a tall, dark cloud of ash and smoke up into an orange sky.",
+      "caption": "Tavurvur, a volcano near Rabaul in Papua New Guinea, puffs out a big cloud of smoke at sunset.",
+      "has_person": false,
+      "credit": "Taro Taylor edit by Richard Bartz, CC BY 2.0",
+      "source_file": "File:Tavurvur volcano edit.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tavurvur_volcano_edit.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "ed8e6e4de4ce896d-640.webp",
+        "320": "ed8e6e4de4ce896d-320.webp"
+      },
+      "width": 640,
+      "height": 516,
+      "alt": "A hand-coloured old map-style drawing of a castle with red-roofed buildings and towers on top of a green, rocky hill, with a winding road leading up to it.",
+      "caption": "Edinburgh Castle sits on top of an old volcano, as it looked over 400 years ago.",
+      "has_person": false,
+      "credit": "Braun &amp; Hogenberg, Public domain",
+      "source_file": "File:Braun & Hogenberg 'Castrum Puellarum' (Edinburgh Castle) c.1581.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Braun_%26_Hogenberg_%27Castrum_Puellarum%27_(Edinburgh_Castle)_c.1581.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Two famous stratovolcanoes are Japan's Mount Fuji, and Vesuvius. Both have big bases and steep sides that get steeper and steeper as it goes near the top. Vesuvius is famous for its destruction of the towns Pompeii and Herculaneum in 79 AD, killing thousands.",
+        "why": "violence=2 (describes towns destroyed and thousands killed by the eruption)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "The Tamu Massif is about 310,000 km across.",
+        "problem": "The source gives 310,000 km as the volcano's area (119,000 sq mi), not its width. Calling it a width changes the measurement.",
+        "fix": "The Tamu Massif covers an area of about 310,000 km."
+      }
+    ],
+    "readability": {
+      "grade": 3.5,
+      "longest_sentence_words": 16,
+      "paragraphs": 28,
+      "words": 522
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A volcano is a mountain that has lava (hot, liquid rock) coming out from a magma chamber under the ground, or did have in the past. Volcanoes are formed by the movement of tectonic plates.",
+          "Volcanoes can also form where there is stretching and thinning of the crust's plates, e.g., in the East African Rift. Volcanoes are not typically found where two tectonic plates slide past one another.",
+          "Volcanism away from plate boundaries is caused by mantle plumes. These so-called \"hotspots\", for example Hawaii, are thought to arise from upwelling magma from the core–mantle boundary, 3,000 km deep in the Earth.",
+          "Most volcanoes have a volcanic crater at the top. When a volcano is active, materials come out of it. The materials include lava, steam, gaseous sulfur compounds, ash and broken rock pieces.",
+          "When there is enough pressure, the volcano erupts. Some volcanic eruptions blow off the top of the volcano. Sometimes, the magma comes out quickly or slowly depending on the eruption. Some eruptions come out at a side instead of the top.",
+          "Volcanoes are found on planets other than Earth. An example is Olympus Mons on Mars.",
+          "Volcanologists are scientists who study volcanoes using methods from geology, chemistry, geography, mineralogy, physics and sociology.",
+          "The world's biggest volcano is named Mauna Loa in Hawaii. Mauna Loa is part of the five volcanoes on Hawaii's 'Big Island'. The most recent time this volcano erupted was in 1984. It erupted 33 times in the last 170 years. Like all the other Hawaiian volcanoes, Mauna Loa was created by the movement of the Pacific tectonic plate which moved over the Hawaii hotspot in the Earth's mantle. Mauna Loa is 4,196 meters tall. It is a shield volcano. The largest recent eruption from Mauna Loa left a lava trail 51 kilometres (32 miles) long."
+        ]
+      },
+      {
+        "heading": "Types of volcanoes",
+        "paragraphs": [
+          "The lava and pyroclastic material (clouds of ash, lava fragments and vapor) that comes out from volcanoes can make many different kinds of land shapes. There are two basic kinds of volcanoes."
+        ]
+      },
+      {
+        "heading": "Shield volcanoes",
+        "paragraphs": [
+          "These volcanoes are formed by runny, low-silica, mafic lava.",
+          "Shield volcanoes are built out of layers of lava from continual eruptions (without explosions). Due to the lava's low viscosity, it spreads out, often over a wide area, forming the shield volcano's characteristic gently sloping sides. The base of the volcano increases over successive eruptions.",
+          "Although their sides are typically less steep, shield volcanoes rank among the largest in the world. Mauna Kea, in Hawaii, is the biggest mountain on Earth when measured from its base on the ocean floor."
+        ]
+      },
+      {
+        "heading": "Stratovolcanoes",
+        "paragraphs": [
+          "A stratovolcano, also known as a composite volcano, is a tall, conical volcano. It is built up of many layers of hardened lava, tephra, pumice, and volcanic ash.",
+          "Unlike shield volcanoes, stratovolcanoes have a steep profile and periodic eruptions. The lava that flows from stratovolcanoes cools and hardens before spreading far. It is sticky, that is, it has high viscosity. The magma forming this lava is often felsic, with high-to-intermediate levels of silica, and less mafic magma. Big felsic lava flows are uncommon, but have travelled as far as 15 km (9.3 mi).",
+          "Two famous stratovolcanoes are Japan's Mount Fuji, and Vesuvius. Both have big bases and steep sides that get steeper and steeper as it goes near the top. Vesuvius is famous for its destruction of the towns Pompeii and Herculaneum in 79 AD, killing thousands."
+        ]
+      },
+      {
+        "heading": "Caldera",
+        "paragraphs": [
+          "A caldera is a basin-like feature formed by collapse of land after a volcanic eruption. This happens after a huge stratovolcano blows its top off. The base of the crater then sinks, leaving a caldera where the top of the volcano was before. Krakatoa, best known for its catastrophic eruption in 1883, is much smaller now."
+        ]
+      },
+      {
+        "heading": "How volcanoes are formed",
+        "paragraphs": [
+          "Volcanoes are made when two tectonic plates come together. When these two plates meet, one of them (usually the oceanic plate) goes under the continental plate. This is the process of subduction. Afterwards, it melts and makes magma (inside the magma chamber), and the pressure builds up until the magma bursts through the Earth's crust.",
+          "The second way is when a tectonic plate moves over a hot spot in the Earth's crust. The hot spot works its way through the crust until it breaks through. The caldera of Yellowstone Park was formed in that way; so were the Hawaiian Islands."
+        ]
+      },
+      {
+        "heading": "Classification",
+        "paragraphs": [
+          "A traditional way to classify or identify volcanoes is by its pattern of eruptions. Those volcanoes which may erupt again at any time are called active. Those that are now quiet are called dormant (inactive). Those volcanoes which have not erupted in historical times are called extinct."
+        ]
+      },
+      {
+        "heading": "Active",
+        "paragraphs": [
+          "An active volcano is currently erupting, or it has erupted in the last 10,000 years. An example of an active volcano is Mount St. Helens in the United States (US)."
+        ]
+      },
+      {
+        "heading": "Dormant (inactive)",
+        "paragraphs": [
+          "A dormant volcano is \"sleeping,\" but it could awaken in the future. Mount Rainier in the United States is considered dormant."
+        ]
+      },
+      {
+        "heading": "Extinct (dead volcano)",
+        "paragraphs": [
+          "An extinct volcano has not erupted in the past 10,000 years. Edinburgh Castle in Scotland sits on top of an extinct volcano."
+        ]
+      },
+      {
+        "heading": "Largest volcano on Earth",
+        "paragraphs": [
+          "The Earth's largest volcano has been discovered. It is 2 km below the sea on an underwater plateau known as the Shatsky Rise. This is about 1,600 km east of Japan. The previous record-holder, Mauna Loa in Hawaii, is still the largest volcano on land.",
+          "The 310,000 km (119,000 sq mi) volcano, Tamu Massif, is comparable in size to Mars' vast Olympus Mons volcano, which is the largest known volcano in the Solar System. It was formed about 145 million years ago when massive lava flows erupted from the centre of the volcano to form a broad, shield-like feature. That suggests the volcano produced a flood basalt eruption.",
+          "The Tamu Massif extends some 30 km (18 miles) into the Earth's crust. The researchers doubted the submerged volcano's peak ever rose above sea level during its lifetime and say it is unlikely to erupt again."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

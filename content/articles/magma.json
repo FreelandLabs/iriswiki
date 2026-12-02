@@ -1,0 +1,170 @@
+{
+  "slug": "magma",
+  "title": "Magma",
+  "aliases": [
+    "Magma"
+  ],
+  "packs": [
+    "volcanoes"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Magma",
+    "revision": 10359486,
+    "url": "https://simple.wikipedia.org/wiki/Magma",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Magma&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T03:04:59+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Magma is melted rock under the ground. It can cool into solid rock, or come out of a volcano as lava.",
+  "sections": [
+    {
+      "heading": "What magma is",
+      "paragraphs": [
+        "Magma is the melted rock under the ground. The [[Liquid|liquid]] rock may have [[Solid|solid]] bits mixed in. It may also have volcanic gas."
+      ]
+    },
+    {
+      "heading": "Types of magma",
+      "paragraphs": [
+        "There are different types of magma. One is called [[Felsic|felsic]] magma. It is thick and has [[Silica|silica]] [[Mineral|minerals]].",
+        "Felsic magma mostly makes light-coloured rocks. Another type is [[Mafic|mafic]] magma. It is runny and has less silica. It usually makes dark-coloured rocks.",
+        "Some magmas are in between the two types."
+      ]
+    },
+    {
+      "heading": "Cooling into rock",
+      "paragraphs": [
+        "Magma may cool slowly below the surface. This makes \"plutonic\" rocks, such as [[Granite|granite]].",
+        "When magma comes out of the ground in a [[Volcano|volcano]], it is called [[Lava|lava]]. Lava cools quickly. It forms other rocks, such as [[Basalt|basalt]]."
+      ]
+    },
+    {
+      "heading": "Where magma forms and moves",
+      "paragraphs": [
+        "Magma is made when the Earth's [[Mantle (geology)|mantle]] or [[Crust (geology)|crust]] melts. This happens at [[Tectonics|tectonic]] settings. Examples include [[Subduction|subduction]] zones, [[Rift (geology)|continental rift zones]], [[Mid-ocean ridge|mid-ocean ridges]] and [[Hotspot (geology)|hotspots]].",
+        "Melted material from the mantle and crust moves up. It collects in [[Magma chamber|magma chambers]]."
+      ]
+    },
+    {
+      "heading": "Magma that stays underground",
+      "paragraphs": [
+        "When magma comes up through the crust, it may feed a volcano. It can come out as lava.",
+        "But magma may also harden underground. This forms an [[Intrusion|intrusion]]. An intrusion is magma that cools and becomes solid. Intrusions later become [[Dike (geology)|igneous dikes]] or [[Sill (geology)|sills]]."
+      ]
+    },
+    {
+      "heading": "Studying magma",
+      "paragraphs": [
+        "Most study of magma is done on lava flows.",
+        "Magma was found underground three times in [[Geothermal energy|geothermal drilling projects]]. Twice it was found in [[Iceland|Iceland]]. Once it was found in [[Hawaii|Hawaii]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "magma",
+      "definition": "Melted rock that is under the ground."
+    },
+    {
+      "word": "lava",
+      "definition": "Magma that comes out of the ground, often from a volcano."
+    },
+    {
+      "word": "mantle",
+      "definition": "A thick layer of hot rock inside the Earth, below the crust."
+    },
+    {
+      "word": "crust",
+      "definition": "The hard, outer layer of the Earth that we stand on."
+    },
+    {
+      "word": "silica",
+      "definition": "A hard mineral that is found in many rocks and sand."
+    },
+    {
+      "word": "intrusion",
+      "definition": "Magma that cools and becomes solid underground."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "c157da6b9c7110be-640.webp",
+        "320": "c157da6b9c7110be-320.webp"
+      },
+      "width": 640,
+      "height": 400,
+      "alt": "Bright orange and red lava flows slowly over dark, cooled rock, glowing in the evening light.",
+      "caption": "When magma is seen on the ground, it is called lava. This picture shows lava coming out of a volcano in Hawaii.",
+      "has_person": false,
+      "credit": "Hawaii Volcano Observatory (DAS), Public domain",
+      "source_file": "File:Pahoehoe toe.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "grade": 3.2,
+      "longest_sentence_words": 14,
+      "paragraphs": 12,
+      "words": 225
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Magma is the melted rock under the ground. The liquid rock may have solid bits mixed in with it, and volcanic gas.",
+          "There are different types of magma. One is called felsic magma. Felsic magma is thick and has silica minerals. It mostly makes light-coloured rocks. Another type is called mafic magma, which is runny and has less silica. It usually makes dark-coloured rocks. Magmas can be intermediate between both types.",
+          "Magma may become solid by cooling slowly below the surface. This makes \"plutonic\" rocks such as granite. When magma comes out from the ground in a volcano it is called lava. Lava cools quickly, and forms other kinds of rock such as basalt.",
+          "Magma is produced by melting of the Earth's mantle or the crust. It happens at tectonic settings, such as subduction zones, continental rift zones, mid-ocean ridges and hotspots.",
+          "Melted material from the mantle and crust moves up through the crust and collects in magma chambers.",
+          "When they come up through the crust, magmas may feed a volcano and come out as lava. But they may solidify underground to form an intrusion (magma which cools and becomes solid). Intrusions eventually cool down and become igneous dikes or sills.",
+          "The study of magma is usually done in lava flows. However, magma was found under the ground three times in geothermal drilling projects—twice in Iceland and once in Hawaii."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
