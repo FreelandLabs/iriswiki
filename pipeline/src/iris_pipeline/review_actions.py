@@ -80,15 +80,27 @@ _LINE = re.compile(r"^\s*- \[( |x|X)\] .*?\(`([a-z0-9-]+)`\)", re.M)
 
 
 def _short_reasons(article: dict) -> str:
+    return "; ".join(describe_reasons(article, skip_routine=True))
+
+
+def describe_reasons(article: dict, skip_routine: bool = False) -> list[str]:
+    """The article's review reasons, with the long sentence quoted so it can be found."""
     out = []
     for r in article["review"].get("reasons", []):
-        if r.startswith("calibration") or r.startswith("random sample"):
+        if skip_routine and (r.startswith("calibration") or r.startswith("random sample")):
             continue
+        if r.startswith("a sentence has") and '"' not in r:
+            # Older articles: name the sentence so it can be found.
+            from .rewrite import readability
+
+            longest = readability(article).get("longest_sentence", "")
+            words = longest.split()
+            r += f': "{" ".join(words[:12])}{" …" if len(words) > 12 else ""}"'
         out.append(r)
     fixed = len(article.get("checks", {}).get("fixes_applied", []))
-    if fixed:
+    if fixed and skip_routine:
         out.append(f"{fixed} fact fix{'es' if fixed != 1 else ''} applied")
-    return "; ".join(out)
+    return out
 
 
 def parse_review(body: str) -> dict[str, bool]:

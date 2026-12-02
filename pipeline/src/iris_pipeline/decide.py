@@ -7,6 +7,11 @@ import hashlib
 from .config import Pack, Tier
 
 
+def _preview(sentence: str, words: int = 12) -> str:
+    parts = sentence.split()
+    return " ".join(parts[:words]) + (" …" if len(parts) > words else "")
+
+
 def in_sample(slug: str, rate: float) -> bool:
     """Deterministic: the same article is always in or out of the sample."""
     bucket = int(hashlib.sha256(slug.encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
@@ -42,7 +47,7 @@ def escalation_reasons(
     if not (tier.reading_level.fk_grade_min <= read["grade"] <= tier.reading_level.fk_grade_max):
         reasons.append(f"reading grade {read['grade']} outside {tier.reading_level.fk_grade_min}-{tier.reading_level.fk_grade_max}")
     if read["longest_sentence_words"] > tier.reading_level.max_sentence_words + 5:
-        reasons.append(f"a sentence has {read['longest_sentence_words']} words")
+        reasons.append(f"a sentence has {read['longest_sentence_words']} words: \"{_preview(read.get('longest_sentence', ''))}\"")
     if people_in_images and tier.images.escalate_people:
         reasons.append(f"{people_in_images} photo(s) of real people")
     if not reasons and in_sample(slug, tier.review.sample_rate):

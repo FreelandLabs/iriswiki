@@ -18,7 +18,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from iris_pipeline import store  # noqa: E402
-from iris_pipeline.review_actions import accept_fixes, approve, waiting_in_pack  # noqa: E402
+from iris_pipeline.review_actions import accept_fixes, approve, describe_reasons, waiting_in_pack  # noqa: E402
 from iris_pipeline.config import IMAGES_DIR, all_packs  # noqa: E402
 
 st.set_page_config(page_title="KidzNook review", layout="wide")
@@ -78,7 +78,7 @@ st.header(a["title"])
 st.caption(f"Source: {a['source']['url']} (revision {a['source']['revision']}) · decision: {a['review']['decision']}")
 
 if a["review"].get("reasons"):
-    st.warning("Why you're seeing this:\n\n" + "\n".join(f"- {r}" for r in a["review"]["reasons"]))
+    st.warning("Why you're seeing this:\n\n" + "\n".join(f"- {r}" for r in describe_reasons(a)))
 
 checks = a.get("checks", {})
 with st.expander("Checks: cuts, fact check, readability", expanded=bool(checks.get("factcheck_issues"))):

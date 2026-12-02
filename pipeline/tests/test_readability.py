@@ -35,3 +35,9 @@ def test_hardest_sentences_and_words():
     words = hard_words(text)
     assert "predominantly" in words and "cats" not in words
 
+
+
+def test_long_sentence_is_named_in_the_reason():
+    long = "Jerboas " + " ".join(["hop"] * 29) + "."
+    r = readability({"sections": [{"heading": "", "paragraphs": ["Short one. " + long]}]})
+    assert r["longest_sentence"] == long and r["longest_sentence_words"] == 30
