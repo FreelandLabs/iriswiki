@@ -1,0 +1,326 @@
+{
+  "slug": "moon",
+  "title": "Moon",
+  "aliases": [
+    "Moon"
+  ],
+  "packs": [
+    "the-solar-system"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Moon",
+    "revision": 11051259,
+    "url": "https://simple.wikipedia.org/wiki/Moon",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Moon&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T03:05:20+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The Moon is Earth's only natural satellite. It is a rocky, dusty object that you can often see in the night sky.",
+  "sections": [
+    {
+      "heading": "The Moon",
+      "paragraphs": [
+        "The Moon is also known as Luna. It is Earth's only [[Natural satellite|natural satellite]]. A natural satellite orbits Earth. People did not make it.",
+        "The Moon is usually seen at night. Sometimes it can be seen during the day.",
+        "A common idea for how the Moon formed is the [[Giant impact hypothesis|giant impact hypothesis]]. Scientists think Earth collided with a Mars-sized object about 4.5 billion years ago. Debris from the crash created the Moon.",
+        "Recent research has challenged this idea."
+      ]
+    },
+    {
+      "heading": "Size and gravity",
+      "paragraphs": [
+        "The Moon is about one-fourth as wide as Earth. It looks small in the sky because it is so far away.",
+        "The Moon has about one-sixth of Earth's [[Gravity|gravity]]. An object weighs one-sixth as much on the Moon. A 60 kilogram person would weigh about 10 kilograms there.",
+        "Gravity is weaker on the Moon, but it is still there. A dropped ball would still fall, only more slowly. A person could jump higher than on Earth, but would still land.",
+        "The Moon has no [[Atmosphere|atmosphere]]. So there is no air resistance. A feather falls as fast as a hammer."
+      ]
+    },
+    {
+      "heading": "Light, heat and craters",
+      "paragraphs": [
+        "On Earth, the sky looks blue. Blue rays from the Sun bounce off gases in the atmosphere. The Moon has no atmosphere, so its sky looks black, even in the daytime.",
+        "Without an atmosphere, the Moon is not protected from heat or cold. [[Astronaut|Astronauts]] wore [[Spacesuit|spacesuits]] and carried [[Oxygen|oxygen]] to breathe.",
+        "Earth's atmosphere burns up most [[Meteorites|meteorites]], or space rocks. The Moon has no such protection. Meteorites hit the Moon and make wide, shallow holes called [[Crater|craters]].",
+        "The Moon has thousands of craters. Newer craters lie on top of older ones."
+      ]
+    },
+    {
+      "heading": "Water and phases",
+      "paragraphs": [
+        "In 2009, India's first lunar mission, [[Chandrayaan-1|Chandrayaan-1]], found a lot of water on the Moon. The water is not liquid. Its forms on the Moon are called hydrates and hydroxides.",
+        "Liquid water cannot last on the Moon. Sunlight quickly breaks down its molecules. Still, data from Chandrayaan-1 suggests liquid surface water may have once existed there.",
+        "Half of the Moon is always lit up by the [[Sun|Sun]]. The Moon does not make its own light. As it [[Orbit|orbits]] Earth, we see different amounts of the lit side.",
+        "These changing shapes are called [[Phases of the Moon|phases of the Moon]]. A full cycle takes about a month: 29 days, 12 hours, and 44 minutes.",
+        "People have used the Moon's [[Cycle|cycle]] to measure time for a very long time."
+      ]
+    },
+    {
+      "heading": "Visiting the Moon",
+      "paragraphs": [
+        "The Moon always shows the same side to Earth. [[Astronomer|Astronomers]] call this [[Tidal locking|tidal locking]]. The far side is still lit by the Sun. We just never see it lit.",
+        "Before people landed, the United States and the USSR sent [[Satellite (artificial)|robots]] to the Moon. Some orbited it, and others landed. They were the first objects made by people to touch the Moon.",
+        "On July 21, 1969, humans landed on the Moon. [[Neil Armstrong|Neil Armstrong]] and [[Buzz Aldrin|Buzz Aldrin]] landed the lunar ship Eagle. Armstrong was the first human on the Moon.",
+        "He said, \"That's one small step for a man, one giant leap for mankind.\" Footprints left there could last for millions of years, because there is no wind or rain.",
+        "Ten more astronauts landed on the Moon between 1969 and 1972. All were part of the [[Apollo program|Apollo program]]. The last ship to land was [[Apollo 17|Apollo 17]]. [[Eugene Cernan|Eugene Cernan]] was the last person to touch its surface."
+      ]
+    },
+    {
+      "heading": "The Moon today",
+      "paragraphs": [
+        "Some governments have ideas about [[Colonization|colonization]] of the Moon. A U.S. agency has ideas about putting a nuclear reactor on the Moon, according to media.",
+        "As of the first quarter of 2025, the Moon has no time standard. The U.S. government has suggested Coordinated Lunar Time.",
+        "A lunar night, or night on the Moon, lasts about 14 Earth days."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "satellite",
+      "definition": "An object that moves around a bigger object in space, like the Moon around Earth."
+    },
+    {
+      "word": "gravity",
+      "definition": "The pull that makes things fall down toward a planet or moon."
+    },
+    {
+      "word": "atmosphere",
+      "definition": "The layer of gases that surrounds a planet or moon."
+    },
+    {
+      "word": "meteorites",
+      "definition": "Rocks from space that land on the ground of a planet or moon."
+    },
+    {
+      "word": "craters",
+      "definition": "Wide, shallow holes made when a space rock crashes into a surface."
+    },
+    {
+      "word": "phases",
+      "definition": "The different shapes the lit part of the Moon seems to have as we see it from Earth."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "e129f67c72421181-640.webp",
+        "320": "e129f67c72421181-320.webp"
+      },
+      "width": 640,
+      "height": 640,
+      "alt": "A detailed grey photograph of the Moon, showing its craters and dark flat plains against a black sky.",
+      "caption": "The Moon, with its craters and dark patches shining in the night sky.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Moon merged small.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moon_merged_small.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "c0f85d4b3bc8ff13-640.webp",
+        "320": "c0f85d4b3bc8ff13-320.webp"
+      },
+      "width": 363,
+      "height": 334,
+      "alt": "A diagram showing the Moon going around the blue Earth in the middle, with eight numbered positions and matching pictures of the Moon's shape at each step.",
+      "caption": "The Moon looks different shapes as it travels around the Earth.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Mond Phasen Combined.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mond_Phasen_Combined.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "ba21857c7fb147c2-640.webp",
+        "320": "ba21857c7fb147c2-320.webp"
+      },
+      "width": 640,
+      "height": 640,
+      "alt": "An astronaut in a white spacesuit stands on the grey, dusty surface of the Moon, with a dark sky behind him and a small American flag on his shoulder.",
+      "caption": "An astronaut stands on the Moon's dusty surface, far from home!",
+      "has_person": false,
+      "credit": "Neil A. Armstrong, Public domain",
+      "source_file": "File:Aldrin Apollo 11.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "33b2d4e03296f294-640.webp",
+        "320": "33b2d4e03296f294-320.webp"
+      },
+      "width": 640,
+      "height": 608,
+      "alt": "A full, detailed view of the Moon against a black sky, showing grey plains, dark patches, and many craters.",
+      "caption": "The Moon shines brightly in the dark night sky, with its craters and dark patches visible.",
+      "has_person": false,
+      "credit": "Gregory H. Revera, CC BY-SA 3.0",
+      "source_file": "File:FullMoon2010.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Legal status",
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "grade": 3.0,
+      "longest_sentence_words": 30,
+      "paragraphs": 25,
+      "words": 601
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Moon, also known as Luna, is Earth's only natural satellite (the only object which orbits the Earth and is not man-made). It is usually visible in the night sky, but is sometimes seen during the day.",
+          "The Moon is about one-fourth of the width of Earth. Because it is so far away it looks small in the sky, about half a degree wide.",
+          "The gravity on the Moon is one-sixth of the Earth's gravity. It means that an object will be one-sixth as heavy on the Moon compared to Earth.",
+          "The Moon is a rocky and dusty place. It moves slowly away from the Earth at a rate of 3.8 centimeters per year due to the effect of tidal dissipation.",
+          "Some other planets also have moons or natural satellites. The giant impact hypothesis is a common explanation for how the Moon formed."
+        ]
+      },
+      {
+        "heading": "Origin",
+        "paragraphs": [
+          "The giant impact hypothesis is the most common theory among scientists to explain how the Moon formed. According to this hypothesis, Earth collided with a Mars-sized proto-planet around 4.5 billion years ago, and the debris from the collision created the Moon.",
+          "Recent research has challenged this hypothesis. According to one article:"
+        ]
+      },
+      {
+        "heading": "Gravity",
+        "paragraphs": [
+          "Because it is smaller, the Moon has only 1/6 of the gravity on Earth. So if a person weighs 60 kilograms on Earth, the person would only weigh 10 kilograms on the Moon.",
+          "Even though the Moon's gravity is weaker than the Earth's gravity, it is still there. If a person dropped a ball while standing on the Moon, it would still fall down. However, it would fall much more slowly. A person who jumped as high as possible on the Moon would jump higher than on Earth, but still fall back to the ground.",
+          "Because the Moon has no atmosphere, there is no air resistance, so a feather will fall as fast as a hammer."
+        ]
+      },
+      {
+        "heading": "Heat & cold",
+        "paragraphs": [
+          "Without an atmosphere, the Moon's environment is not protected from heat or cold. Astronauts wore spacesuits to survive and carried oxygen to breathe. These suits weighed about as much as the astronauts (though they were not as heavy as on Earth because of the Moon's weak gravity). The astronauts never took their gloves or spacesuits off on the Moon."
+        ]
+      },
+      {
+        "heading": "Light",
+        "paragraphs": [
+          "On the Earth, the sky is blue because the Sun's blue rays bounce off the gases in the atmosphere. This makes it look like blue light is coming from the sky. On the Moon, there is no atmosphere for light to bounce off. This means the sky looks black, even in the daytime."
+        ]
+      },
+      {
+        "heading": "Craters",
+        "paragraphs": [
+          "Earth's atmosphere causes most meteorites (space rocks) to burn up. The Moon does not have this protection. Meteorites crash into it and create wide, shallow holes called craters. The Moon has thousands of them. Newer craters overlie older ones."
+        ]
+      },
+      {
+        "heading": "Water",
+        "paragraphs": [
+          "In 2009 Chandrayaan-1, India's first lunar exploration mission, found a lot of water on the Moon. However, the water is not liquid; it is in the form of hydrates and hydroxides. Liquid water cannot exist on the Moon because photodissociation quickly breaks down the molecules. However, based on the data received from Chandrayaan-1, liquid surface water may have once existed on the Moon."
+        ]
+      },
+      {
+        "heading": "Phases",
+        "paragraphs": [
+          "Because the Moon is round, half of it is lit up by the Sun. As it goes around (or orbits) the Earth, sometimes the side that people on Earth can see is all lit brightly. Other times only a small part of the side we see is lit.",
+          "This is because the Moon does not send out its own light. People only see the parts that are being lit the eclipse by the sunlight. These different stages are called Phases of the Moon.",
+          "It takes the Moon about a month (29 days, 12 hours, and 44 minutes) to complete the cycle, from big and bright to small and dim and back to big and bright. People throughout history have used the Moon's cycles to measure time.",
+          "The \"new Moon\" (when the Moon passes between the Earth and Sun); The \"waxing crescent\"; The \"first quarter\"; The \"waxing gibbous\"; A \"full Moon\" (when the Moon and Sun are on opposite sides of the Earth); The \"waning gibbous\"; The \"third quarter\"; The \"waning crescent\",; A new Moon again.",
+          "Each of the four middle phases of the Moon lasts about seven days on average (around 7.38 days). This time can change by about ±11% because the Moon moves closer to or farther from Earth from its farthest point (apogee) to its closest point (perigee).",
+          "The number of days since the last new moon is called the Moon’s age. A full set of moon phases is called a lunation.",
+          "To find the Moon’s age and phase for any date, you can count how many days have passed since a known new moon (for example, January 1, 1900, or August 11, 1999). Then divide that number by the average length of a moon month (29.53059 days). The number left over after dividing is the Moon’s age.",
+          "This simple method is good for general or fun uses, like moon phase clocks. It is not exact because it does not use the real shape of the Moon’s orbit or the exact time of the new moon, so it can be off by a few hours. The farther you go from the reference date, the less accurate it becomes.",
+          "Because the Moon wobbles a little as it orbits Earth (a motion called libration), we can sometimes see a tiny bit more than the full moon (up to about 101%) or a small part of its far side (up to 5%)."
+        ]
+      },
+      {
+        "heading": "Tidal locking",
+        "paragraphs": [
+          "The Moon always shows the same side to Earth. Astronomers call this phenomenon tidal locking. This means that half of it can never be seen from Earth. The side facing away from Earth is called the far side or dark side of the Moon even though the Sun does shine on it—we just never see it lit."
+        ]
+      },
+      {
+        "heading": "Robots",
+        "paragraphs": [
+          "Before people stood on the Moon, the United States and the USSR sent robots to the Moon. Some of these robots orbited the Moon; others landed on its surface. The robots were the first man-made objects to touch the Moon."
+        ]
+      },
+      {
+        "heading": "The first humans",
+        "paragraphs": [
+          "Humans finally landed on the Moon on July 21, 1969. Astronauts Neil Armstrong and Buzz Aldrin landed their lunar ship (the Eagle) on the surface of the Moon. Then, as half the world watched him on television, Armstrong climbed down the ladder of the Eagle and was the first human to touch the Moon as he said, \"That's one small step for a man, one giant leap for mankind.\"",
+          "Even though their footprints were left on the Moon a long time ago, they could remain there for millions of years. There is no wind or rain on the Moon, so erosion happens extremely slowly. This means the footprints do not get filled in or smoothed out like they would on Earth."
+        ]
+      },
+      {
+        "heading": "Future landings",
+        "paragraphs": [
+          "Ten more astronauts landed on the moon between 1969 and 1972. All were part of the United States' Apollo program.",
+          "The last spaceship to land on the Moon was Apollo 17. Eugene Cernan was the last person to touch its surface."
+        ]
+      },
+      {
+        "heading": "Colonization",
+        "paragraphs": [
+          "Some governments have ideas about Colonization of the Moon. (Related page, Colonization). A U.S. agency has ideas or plans about putting a nuclear reactor, on the Moon, according to media."
+        ]
+      },
+      {
+        "heading": "Timekeeping",
+        "paragraphs": [
+          "As of 2025's first quarter, there is no time standard on the Moon. The U.S. government has suggested Coordinated Lunar Time."
+        ]
+      },
+      {
+        "heading": "Other information",
+        "paragraphs": [
+          "A lunar night (or night on the moon), is each c. 14 Earth days."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed",
+      "a sentence has 30 words"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-02T03:30:41+00:00",
+    "notes": ""
+  }
+}
