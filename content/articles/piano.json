@@ -1,0 +1,304 @@
+{
+  "slug": "piano",
+  "title": "Piano",
+  "aliases": [
+    "Piano"
+  ],
+  "packs": [
+    "beethoven-and-piano"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Piano",
+    "revision": 10946494,
+    "url": "https://simple.wikipedia.org/wiki/Piano",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Piano&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T00:15:23+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The piano is a musical instrument that you play with a keyboard. Pressing keys makes hammers strike strings inside, which makes sounds.",
+  "sections": [
+    {
+      "heading": "What is a piano?",
+      "paragraphs": [
+        "The piano is a [[Keyboard instrument|keyboard instrument]]. It is also a stringed instrument and a percussion instrument.",
+        "Wooden hammers strike the strings. The hammers are covered with a softer material.",
+        "You play it by pressing keys with your fingers and thumbs. Keys are small levers.",
+        "It was invented in Italy by [[Bartolomeo Cristofori|Bartolomeo Cristofori]] around the year 1700. The exact year is uncertain."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The piano has been very popular in Western [[Classical music|classical music]] since the late 1700s.",
+        "The piano grew out of the [[Clavichord|clavichord]]. In a piano, hammers hit the strings instead of small metal blades.",
+        "Keyboards grew longer over time. Modern pianos have 88 notes, which is seven [[Octave|octaves]] plus three notes.",
+        "At first the instrument was called the fortepiano. This means loud-soft in Italian, because it can play loud or soft.",
+        "The first public concert on piano in [[London|London]] was in 1768. Johann Christian Bach played it.",
+        "The upright piano was invented in 1800. In 1825, a cast-iron frame was invented in America. It made the piano stronger and louder."
+      ]
+    },
+    {
+      "heading": "Piano parts",
+      "paragraphs": [
+        "When you press a key, a damper lifts off the string. A hammer hits the string and bounces off.",
+        "The string is then free to [[Vibrate|vibrate]] and make a sound. Each string has a different length, so it makes a different note.",
+        "The soundboard is very important. Without it, the piano will not make a sound."
+      ]
+    },
+    {
+      "heading": "Pedals",
+      "paragraphs": [
+        "Every modern piano has at least two [[Pedal (music)|pedals]]. Many pianos have three. A few have even more.",
+        "The pianist presses the pedals with the feet to change the sound.",
+        "The damper pedal is the most important one. Composers often write when the pianist should press it.",
+        "The words una corda tell the pianist to press the soft pedal. The words tre corde tell the pianist to let go of it."
+      ]
+    },
+    {
+      "heading": "Famous players and composers",
+      "paragraphs": [
+        "Many composers wrote music for the piano. [[Wolfgang Amadeus Mozart|Mozart]] wrote many sonatas and concertos for it.",
+        "[[Ludwig van Beethoven|Beethoven]] was a famous pianist before he became famous as a composer.",
+        "[[Franz Liszt|Franz Liszt]] had a great influence on the piano. He performed and wrote very difficult music.",
+        "Some pianists play [[Jazz|jazz]] and popular music. Fats Waller is often called perhaps the greatest jazz pianist."
+      ]
+    },
+    {
+      "heading": "Playing the piano",
+      "paragraphs": [
+        "The piano has been popular since the mid 1700s. It soon replaced the clavichord and the [[Harpsichord|harpsichord]].",
+        "By the early 1800s, its sound was big enough to fill large [[Concert hall|concert halls]].",
+        "Smaller pianos were made for homes. Upright pianos became popular for home use.",
+        "Pianos are not often used in orchestras. They may be used for piano concertos with an orchestra.",
+        "The piano can also play with other instruments. It can also accompany singing."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pedal",
+      "definition": "A lever you press with your foot to change the sound of a piano."
+    },
+    {
+      "word": "vibrate",
+      "definition": "To move back and forth very quickly, which makes a sound."
+    },
+    {
+      "word": "octaves",
+      "definition": "Groups of eight notes in music, going from one note up to the same note higher."
+    },
+    {
+      "word": "damper",
+      "definition": "A small pad that rests on a piano string and stops it from making sound."
+    },
+    {
+      "word": "clavichord",
+      "definition": "An older keyboard instrument that came before the piano."
+    },
+    {
+      "word": "harpsichord",
+      "definition": "An older keyboard instrument where strings are plucked instead of hit with hammers."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "e9c8d81e11221594-640.webp",
+        "320": "e9c8d81e11221594-320.webp"
+      },
+      "width": 640,
+      "height": 431,
+      "alt": "On the left, a shiny black grand piano with its lid open stands on a wooden floor in a bright room, with a framed portrait on the wall. On the right, a black upright piano stands against a plain white background.",
+      "caption": "Two kinds of piano: a big grand piano with its lid up, and a neat upright piano.",
+      "has_person": false,
+      "credit": "User:Gryffindor and User:Megodenas, CC BY-SA 3.0",
+      "source_file": "File:Grand piano and upright piano.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_piano_and_upright_piano.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "76b5de77d4c76d53-640.webp",
+        "320": "76b5de77d4c76d53-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A glossy black Bösendorfer grand piano with its lid open stands on a wooden floor in a decorated room, next to a black leather piano stool.",
+      "caption": "A Bösendorfer grand piano",
+      "has_person": false,
+      "credit": "Gryffindor, CC BY-SA 3.0",
+      "source_file": "File:Boesendorfer 002.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boesendorfer_002.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "0b94cf16479b0226-640.webp",
+        "320": "0b94cf16479b0226-320.webp"
+      },
+      "width": 640,
+      "height": 470,
+      "alt": "A painting of four kittens playing on an upright piano, with a larger cat sitting on a red stool and sheet music open on the music stand.",
+      "caption": "Kittens having a piano lesson!",
+      "has_person": false,
+      "credit": "Henriëtte Ronner-Knip, Public domain",
+      "source_file": "File:De Pianoles door Henriëtte Ronner-Knip.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:De_Pianoles_door_Henri%C3%ABtte_Ronner-Knip.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "b7ceafdcd48bfe5e-640.webp",
+        "320": "b7ceafdcd48bfe5e-320.webp"
+      },
+      "width": 640,
+      "height": 619,
+      "alt": "A dark brown wooden upright piano with white and black keys, sitting in front of a pale wall, with a red cushioned bench in front of it.",
+      "caption": "A Yamaha upright piano with its red bench, ready for someone to play!",
+      "has_person": false,
+      "credit": "derivative work: Obelix83 (talk) Varies_032.jpg: Beethoven, CC BY-SA 3.0",
+      "source_file": "File:Varies 032 cropped.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Varies_032_cropped.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "b868dd09a375e848-640.webp",
+        "320": "b868dd09a375e848-320.webp"
+      },
+      "width": 640,
+      "height": 479,
+      "alt": "The inside of an upright piano, showing rows of metal strings, wooden hammers, and the keys at the bottom.",
+      "caption": "Look inside an upright piano to see its strings and hammers!",
+      "has_person": false,
+      "credit": "Unknown author, CC BY 2.5",
+      "source_file": "File:Upright piano inside.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Upright_piano_inside.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "e8d22151c9cec587-640.webp",
+        "320": "e8d22151c9cec587-320.webp"
+      },
+      "width": 640,
+      "height": 507,
+      "alt": "Three shiny gold piano pedals stick out from the base of a glossy black piano, resting on a grey carpet.",
+      "caption": "These three pedals at the bottom of a piano help the player change how the music sounds!",
+      "has_person": false,
+      "credit": "Fanoftheworld, CC0",
+      "source_file": "File:Steinway grand piano - pedals.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Steinway_grand_piano_-_pedals.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "readability": {
+      "grade": 4.4,
+      "longest_sentence_words": 14,
+      "paragraphs": 26,
+      "words": 430
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The piano is an acoustic, keyboard, stringed and percussive instrument in which the strings are struck by wooden hammers that are coated with a softer material (modern hammers are covered with dense wool felt; some early pianos used leather). It is played using a keyboard, which is a row of keys (small levers) that the performer presses down or strikes with the fingers and thumbs of both hands to cause the hammers to strike the strings. It was invented in Italy by Bartolomeo Cristofori around the year 1700 (the exact year is uncertain)."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "The piano has been an extremely popular instrument in Western classical music since the late 18th century. The piano was invented by Bartolomeo Cristofori of Padua, Italy. He made his first piano in 1709. It developed from the clavichord which looks like a piano but the strings of a clavichord are hit by a small blade of metal called a “tangent”. In the piano the strings are hit by a block of wood called a hammer. The early keyboarded instruments, such as the clavichords, harpsichords and organs that were used at that time, had a much shorter keyboard than they do today. Gradually the keyboard became longer until it had the 88 notes (7 octaves plus three notes) of the modern piano.",
+          "At first the instrument was called the “fortepiano”. This means “loud-soft” in Italian. It was given this name because it could be played either loudly or softly, depending on how hard the note was hit (the harpsichord could not do this, and the clavichord could only make a tiny difference between louder and softer). Later this name changed to “pianoforte”. This is normally shortened to “piano”. The word “fortepiano” is sometimes used to describe the pianos of the late 18th and early 19th centuries. In some languages, such as Russian, “fortepiano” is the normal word for a piano.",
+          "Although the piano was invented at the beginning of the 18th century, it was not until 50 years later that it started to become popular. The first time the piano was played in a public concert in London was in 1768 when it was played by Johann Christian Bach. The upright piano was invented in 1800 by John Isaac Hawkings. Seven years later T. Southwell invented “over-stringing”. This means that the strings for the low notes go diagonally across the soundboard so that they can be longer and make a much bigger sound.",
+          "The early pianos had strings that were fastened to a frame made of wood. They were not very heavy, but they were not very strong or loud, so they could not be heard very well in a big concert hall. In 1825 the cast-iron frame was invented in America. This made the piano much stronger so that it could make a bigger sound and the strings were not likely to break.",
+          "One of the most known fortepiano builders was Johann Andreas Stein from Augsburg, Germany. Stein developed the \"Viennese\" action, popular on Viennese pianos up to the mid-19th century. Another important Viennese piano maker was Anton Walter. Mozart’s own Walter fortepiano is presently at the Mozart Museum in Salzburg, Austria. Haydn also owned Walter piano, and Beethoven expressed a wish to buy one. The most famous early-romantic piano maker was Conrad Graf (1782–1851), who made Beethoven's last piano. His instruments were played by Chopin, Mendelssohn and Schumann. Johannes Brahms had preferred pianos by Johann Baptist Streicher. The English piano school builders included Johannes Zumpe, Robert Stodart and John Broodwood. Prominent piano makers among the French during the era of the fortepiano included Erard, Pleyel (Chopin’s favorite maker) and Boisselot (Liszt’s favorite).",
+          "The production of this older type of instrument had stopped in the end of the 19th century. In the second half of the 20th century people started to be more interested in period instruments, including harpsichord and fortepiano. Some of the more known fortepiano builders included in this 20th-century fortepiano revival have been Philip Belt, Margaret F. Hood, Christopher Clark and Paul McNulty."
+        ]
+      },
+      {
+        "heading": "Piano parts",
+        "paragraphs": [
+          "A piano has a keyboard with white keys and black keys. When a key is pressed down, the damper comes off the string and a hammer hits the string. It hits it very quickly and bounces off so that the string is free to vibrate and make a sound. Each key is a level that makes a hammer inside the piano hit a string inside, producing a sound. Each string has a different length and so produces-a different note. When the player takes their finger off the key the damper falls back onto the string and the sound stops. The strings are stretched very tightly across the frame, passing over a bridge on the way. The bridge touches the soundboard. This means that the vibrations are sent to the soundboard. The soundboard is a very important part of the piano. If it is damaged the piano will not make a sound.",
+          "The mechanism which makes the hammer bounce off the string very quickly is called the “escapement”. In 1821 Sebastian Erard invented a kind of double escapement. This made it possible to repeat the note very quickly. The hammer only touches the string for about one thousandth of a second. The hammers are covered with felt which is a mixture of wool, silk and hair."
+        ]
+      },
+      {
+        "heading": "Pedals",
+        "paragraphs": [
+          "At the bottom of every modern piano, there are at least two pedals, which are levers that the pianist presses down with his or her feet to change the sound. Many pianos have three pedals, but a few have even more. Each pedal changes the sound in a different way."
+        ]
+      },
+      {
+        "heading": "Pedal marks in music",
+        "paragraphs": [
+          "The damper pedal is the most important pedal, and so many composers often write down in a piece of music when the pianist should press and when he or she should let go of the damper pedal. In most classical music, there is a sign that says Ped. where the pedal should be pressed, and one that looks like an asterisk where the pedal should be let go. Pedal marks can also appear as a straight line under the staff. Often, the pianist will let go of the pedal and press it again right away; this is called changing pedal. Sometimes, the music will simply say con pedale, which in Italian means with pedal. It means that the damper pedal should be used, but the pianist should know when to change the pedal.",
+          "Another sign, which tells a pianist to press the soft pedal is una corda, (Italian for one string). It is held down until another sign, tre corde (meaning three strings), appears, telling the pianist to let go of the soft pedal. In early pianos, it was possible to press the pedal a little way so that the hammers hit two strings, then press it further so that they hit only one string.",
+          "There is no sign for the sostenuto pedal, so it is up to the pianist on whether to use it in a specific piece of music."
+        ]
+      },
+      {
+        "heading": "Famous piano composers",
+        "paragraphs": [
+          "Once the piano became popular in the late 18th century many composers wrote music for the piano. Wolfgang Amadeus Mozart started to learn on harpsichords when he was very small, but the piano was becoming popular when he was a young man and he wrote many sonatas and concertos for the piano. Franz Joseph Haydn also wrote a lot of piano music. Ludwig van Beethoven was a very famous pianist before he became very famous as a composer. His piano compositions include 5 concertos and 32 sonatas. In the Romantic period many composers wrote for the piano. They include Franz Schubert, Robert Schumann, Johannes Brahms, Franz Liszt and Frederic Chopin. Later composers include Sergei Rachmaninoff, Claude Debussy, Maurice Ravel, Sergei Prokofiev, Dmitri Shostakovich and Bela Bartok."
+        ]
+      },
+      {
+        "heading": "Famous piano players",
+        "paragraphs": [
+          "Some famous piano players from the early days of the piano include Dussek, Mozart, Muzio Clementi, John Field and Chopin. In the 19th century Franz Liszt was a very great influence on the piano by composing and performing very difficult music. Other great pianists include Clara Schumann and Anton Rubinstein. 20th century pianists include Artur Schnabel, Vladimir Horowitz, Josef Hofmann, Wilhelm Kempff, Dinu Lipati, Claudio Arrau, Artur Rubinstein, Sviatoslav Richter and Alfred Brendel. Among the greatest pianists today are Vladimir Ashkenazy, Daniel Barenboim, Leif Ove Andsnes, Boris Berezovsky and Evgeny Kissin.",
+          "Pianists who play popular music include Liberace, Jerry Lee Lewis, Little Richard, Elton John, Billy Joel, Thelonious Monk, Tori Amos and Ray Charles. Perhaps the greatest jazz pianist was Fats Waller.",
+          "Also a number of modern harpsichordists and pianists have achieved success in fortepiano performance, including Paul Badura-Skoda, Malcolm Bilson, Andras Schiff, Kristian Bezuidenhout, Ronald Brautigam, Alexei Lubimov, duet Katie and Marielle Labeque, Yuan Sheng, Gary Cooper, Jörg Demus, Richard Egarr, Richard Fuller, Robert Hill, Geoffrey Lancaster, Vladimir Feltsman, Robert Levin, Steven Lubin, Bart van Oort, Trevor Pinnock, Viviana Sofronitsky, Andreas Staier, Melvyn Tan, Jos van Immerseel and Olga Pashchenko."
+        ]
+      },
+      {
+        "heading": "Playing the piano",
+        "paragraphs": [
+          "The piano has been a very popular instrument ever since the mid 18th century when it soon replaced the clavichord and the harpsichord. By the early 19th century the sound that the piano made was big enough to fill large concert halls. Smaller pianos were made for use in people’s homes. At first these included square pianos and giraffe pianos, later on the upright pianos became popular for home use. Pianos are not often used in orchestras (if they are, they are part of the percussion section). They may, however, be used for piano concertos (pieces for solo pianist accompanied by orchestra). There is a vast amount of music written for piano solo. The piano can also be used together with other instruments, in jazz groups, and for accompanying singing."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
