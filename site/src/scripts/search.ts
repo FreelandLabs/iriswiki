@@ -22,6 +22,20 @@ if (el) {
       else if (tries < 50) requestAnimationFrame(() => link(tries + 1));
     };
     link();
+    // When a search finds nothing, offer to ask for the topic (the search words are carried in this tab only).
+    const ask = document.querySelector<HTMLElement>('[data-ask-from-search]');
+    if (ask) {
+      const update = () => {
+        const input = el.querySelector('input');
+        const term = input?.value.trim() || '';
+        const none = !!el.querySelector('.pagefind-ui__message')?.textContent?.includes('couldn’t find');
+        ask.hidden = !(none && term.length >= 2);
+      };
+      new MutationObserver(update).observe(el, { childList: true, subtree: true, characterData: true });
+      ask.querySelector('a')?.addEventListener('click', () => {
+        try { sessionStorage.setItem('kn-ask-topic', el.querySelector('input')?.value.trim().slice(0, 60) || ''); } catch { /* ignore */ }
+      });
+    }
   };
   s.onerror = () => (el.hidden = true);
   document.head.appendChild(s);

@@ -207,6 +207,50 @@ document.querySelectorAll<HTMLElement>('[data-gate]').forEach((gate) => {
   );
 });
 
+// ---- Ask for a topic (behind the grown-up gate) ------------------------------------------------
+// Same rule as the report service: a few plain words, nothing that could be a link, handle or markdown.
+const TOPIC_OK = /^[a-z0-9][a-z0-9 ,&'-]{1,59}$/;
+function cleanTopic(raw: string): string | null {
+  const t = raw.normalize('NFKC').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, ' ').trim();
+  return TOPIC_OK.test(t) ? t : null;
+}
+document.querySelectorAll<HTMLFormElement>('form[data-ask]').forEach((form) => {
+  const input = form.querySelector<HTMLInputElement>('input[name="topic"]')!;
+  const msg = form.querySelector<HTMLElement>('.msg')!;
+  const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+  try {
+    const carried = sessionStorage.getItem('kn-ask-topic');
+    if (carried) input.value = carried.slice(0, 60);
+    sessionStorage.removeItem('kn-ask-topic');
+  } catch { /* ignore */ }
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const topic = cleanTopic(input.value);
+    if (!topic) {
+      msg.textContent = 'Please use 2 to 60 letters, numbers, spaces, commas, & or -.';
+      input.focus();
+      return;
+    }
+    button.disabled = true;
+    try {
+      const res = await fetch('/api/request', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ topic }),
+      });
+      if (res.ok) {
+        msg.textContent = `Thank you! Jasper got your idea: “${topic}”.`;
+        input.value = '';
+      } else {
+        msg.textContent = res.status === 429 ? 'Jasper has lots of ideas to read right now. Please try again another day.' : 'Jasper could not send that right now. Please try again later.';
+      }
+    } catch {
+      msg.textContent = 'You seem to be offline. Please try again later.';
+    }
+    button.disabled = false;
+  });
+});
+
 // ---- Clear everything (grown-up area) ----------------------------------------------------------
 document.querySelectorAll<HTMLButtonElement>('[data-action="clear"]').forEach((btn) =>
   btn.addEventListener('click', async () => {

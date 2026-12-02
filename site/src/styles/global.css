@@ -123,3 +123,12 @@ figcaption { font-size: 0.9rem; color: var(--ink-soft); padding: 0.4rem 0.4rem 0
   h1 { font-size: 1.8rem; }
   .hero { justify-content: center; text-align: center; }
 }
+
+.ask { max-width: 560px; margin: 1rem auto; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 1.2rem; display: flex; flex-direction: column; gap: 0.6rem; }
+.ask label { font-weight: 700; }
+.ask input { font: inherit; font-size: 1.1rem; padding: 0.7rem 0.9rem; border: 2px solid var(--line); border-radius: 14px; min-height: 48px; }
+.ask input:focus-visible { outline: 4px solid var(--sun); outline-offset: 2px; }
+.ask .help { font-size: 0.9rem; color: var(--ink-soft); margin: 0; }
+.ask .msg { min-height: 1.5em; font-weight: 700; color: var(--purple-dark); margin: 0; }
+.ask-more { margin: -0.5rem 0 1.5rem; }
+.ask-idea { margin-top: 1.5rem; }

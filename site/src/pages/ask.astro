@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Jasper from '../components/Jasper.astro';
+import ParentGate from '../components/ParentGate.astro';
+---
+<Base title="Ask for a topic" noindex>
+  <section class="hero">
+    <Jasper pose="curious" size={150} />
+    <div class="bubble">
+      <h1>Ask Jasper for a new topic</h1>
+      <p>Can't find what you're looking for? Ask a grown-up to send Jasper your idea. Jasper reads every idea, but can't promise to add them all.</p>
+    </div>
+  </section>
+  <ParentGate target="#ask-content" />
+  <div id="ask-content" hidden>
+    <form class="ask" data-ask novalidate>
+      <label for="ask-topic">What topic should Jasper add?</label>
+      <input id="ask-topic" name="topic" type="text" maxlength="60" autocomplete="off" autocapitalize="none" spellcheck="true"
+        placeholder="For example: volcanoes, or jerboas and gerbils" aria-describedby="ask-help" />
+      <p id="ask-help" class="help">
+        Use a few words about the topic only: letters, numbers, spaces, commas, &amp; or -. Please don't include anyone's name or other
+        personal details. We keep only the topic words and how many times they were asked for.
+      </p>
+      <button type="submit" class="primary">Send to Jasper</button>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+    <p><a href="/">Back to topics</a></p>
+  </div>
+</Base>

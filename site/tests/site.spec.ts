@@ -55,7 +55,7 @@ test('grown-up gate hides content until answered', async ({ page }) => {
   await expect(page.locator('#grownup-content')).toBeVisible();
 });
 
-for (const path of ['/', '/pack/test-pets/', '/a/rabbit/', '/grown-ups/']) {
+for (const path of ['/', '/pack/test-pets/', '/a/rabbit/', '/grown-ups/', '/ask/']) {
   test(`no serious accessibility problems on ${path}`, async ({ page }) => {
     await page.goto(path);
     const results = await new AxeBuilder({ page }).disableRules(['region']).analyze();
@@ -88,4 +88,45 @@ test('donation link appears only behind the grown-up gate', async ({ page }) => 
   const link = page.locator('a[href="https://ko-fi.com/example"]');
   await expect(link).toBeHidden();
   await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+});
+
+async function solveGate(page: import('@playwright/test').Page) {
+  const q = (await page.locator('.gate .q').textContent())!;
+  const nums: Record<string, number> = {};
+  const ones = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
+  const tens = ['', '', 'twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+  ones.forEach((w, i) => (nums[w] = i));
+  for (let t = 2; t < 10; t++) for (let o = 0; o < 10; o++) nums[o ? `${tens[t]}-${ones[o]}` : tens[t]] = t * 10 + o;
+  for (let r = 0; r < 100; r++) nums[r ? `one hundred and ${Object.keys(nums).find((k) => nums[k] === r)}` : 'one hundred'] = 100 + r;
+  const m = q.match(/What is (.+) (times|divided by) (.+)\?/)!;
+  const a = nums[m[1]], b = nums[m[3]];
+  const answer = m[2] === 'times' ? a * b : a / b;
+  for (const d of String(answer)) await page.locator(`.keypad button[data-key="${d}"]`).click();
+  await page.locator('.keypad button[data-key="ok"]').click();
+}
+
+test('topic requests need a grown-up and send only the topic words', async ({ page }) => {
+  await page.goto('/ask/');
+  await expect(page.locator('#ask-content')).toBeHidden();
+  await solveGate(page);
+  const input = page.getByLabel('What topic should Jasper add?');
+  await input.fill('@someone https://example.com');
+  await page.getByRole('button', { name: 'Send to Jasper' }).click();
+  await expect(page.getByText(/Please use 2 to 60/)).toBeVisible();
+  await input.fill('  Jerboas,  Gerbils & Kangaroos ');
+  const req = page.waitForRequest('**/api/request');
+  await page.getByRole('button', { name: 'Send to Jasper' }).click();
+  expect((await req).postDataJSON()).toEqual({ topic: 'jerboas, gerbils & kangaroos' });
+  await expect(page.getByText(/Thank you! Jasper got your idea/)).toBeVisible();
+});
+
+test('a search with no results offers to ask for the topic', async ({ page }) => {
+  await page.goto('/');
+  const ask = page.getByRole('link', { name: 'Ask Jasper to add this topic' });
+  await expect(ask).toBeHidden();
+  await page.locator('#iris-search').fill('volcanoes');
+  await expect(ask).toBeVisible({ timeout: 10_000 });
+  await ask.click();
+  await solveGate(page);
+  await expect(page.getByLabel('What topic should Jasper add?')).toHaveValue('volcanoes');
 });

@@ -17,4 +17,7 @@ routes = [
   { pattern = "kidznook.org/api/*", zone_name = "kidznook.org" },
 ]
 
-# Optional: npx wrangler secret put REPORTS_TOKEN   (lets you read counts at /api/reports)
+# Then set a long random token (e.g. from `openssl rand -hex 32`):
+#   npx wrangler secret put REPORTS_TOKEN
+# It lets you read /api/reports and /api/requests. Put the same value in GitHub as the REPORTS_TOKEN
+# secret (environment "default") so the weekly "Topic requests" workflow can read the requests.

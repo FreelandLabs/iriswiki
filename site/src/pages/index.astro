@@ -27,6 +27,7 @@ const facts = liveArticles()
     <>
       <label class="search-label" for="iris-search">Search Jasper’s library</label>
       <div id="search" class="search" data-pagefind-ui></div>
+      <p class="ask-more" data-ask-from-search hidden><a class="btn" href="/ask/">Ask Jasper to add this topic</a></p>
       <h2>Topics</h2>
       <ul class="tiles">
         {packs.map((p) => (
@@ -43,6 +44,7 @@ const facts = liveArticles()
       <h2>Did you know?</h2>
       <div id="fact" aria-live="polite"><p>Tap the button for a surprise fact.</p></div>
       <button type="button" class="primary" data-random="#fact" data-facts={JSON.stringify(facts)}>Surprise me</button>
+      <p class="ask-idea">Have an idea for a new topic? <a href="/ask/">Ask Jasper</a></p>
     </>
   )}
   <script>

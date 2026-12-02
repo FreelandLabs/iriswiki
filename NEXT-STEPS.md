@@ -79,6 +79,17 @@ New pack ideas: `iris suggest "Ocean animals"` prints candidate titles to paste 
 - [ ] Optional: turn on `RUN_LLM_TESTS=1` (repository variable) so the known-bad paragraph set runs against the real model, and add any miss you find to `pipeline/tests/known_bad.yaml`.
 - [ ] Short check of the attribution and privacy approach with someone who knows open licensing.
 
+## Topic requests
+
+Grown-ups can suggest topics on the **Ask Jasper** page (`/ask/`, behind the math gate; it's also offered when a search finds nothing). Only the topic words and a count are stored.
+
+To see them:
+1. Make a long random token: `openssl rand -hex 32`.
+2. In `worker/`, run `npx wrangler secret put REPORTS_TOKEN` and paste it.
+3. Add the same value as a GitHub secret named `REPORTS_TOKEN` in the `default` environment.
+
+Every Monday the **Topic requests** workflow updates one issue labelled `topic-requests` with the most-asked topics. To add one, paste it into **Run topic pack**; that removes it from the list. To drop one, run **Topic requests** with it in *clear*.
+
 ## Monthly
 
 The **Monthly refresh** workflow runs on the 3rd. Review its pull request and merge. Glance at reported pages: `curl -H "authorization: Bearer $TOKEN" https://yourdomain.org/api/reports` (after setting `REPORTS_TOKEN`, see `cloudflare/README.md`).

@@ -27,6 +27,7 @@ jobs:
     timeout-minutes: 120
     env:
       PACK: ${{ inputs.pack }}
+      REPORTS_TOKEN: ${{ secrets.REPORTS_TOKEN }}
       LIMIT: ${{ inputs.limit }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       IRIS_LLM_MODEL: ${{ vars.IRIS_LLM_MODEL || 'claude-haiku-5-5' }}
@@ -45,6 +46,14 @@ jobs:
       - name: Find or create the pack
         id: pack
         run: iris prepare-pack "$PACK"
+      - name: Remove it from the topic requests list
+        if: env.REPORTS_TOKEN != ''
+        continue-on-error: true
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://kidznook.org' }}
+        run: |
+          jq -n --arg t "$PACK" '{topics: [$t]}' | curl -fsS -X POST "$SITE_URL/api/requests/clear" \
+            -H "authorization: Bearer $REPORTS_TOKEN" -H "content-type: application/json" -A KidzNook-topic-requests --data-binary @-
       - name: Check titles
         run: iris check-pack "${{ steps.pack.outputs.path }}" || echo "::warning::Some titles were not found; they will be skipped."
       - name: Process articles

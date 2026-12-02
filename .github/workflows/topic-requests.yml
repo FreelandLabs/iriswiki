@@ -1,0 +1,50 @@
+name: Topic requests
+
+# Collects topics grown-ups asked for on the site's "Ask Jasper" page into one GitHub issue, every Monday.
+# Needs the REPORTS_TOKEN secret (the same value you gave the worker with `wrangler secret put REPORTS_TOKEN`).
+on:
+  schedule:
+    - cron: "43 12 * * 1" # Mondays 12:43 UTC
+  workflow_dispatch:
+    inputs:
+      clear:
+        description: "Optional: a topic to remove from the list without adding it"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  requests:
+    runs-on: ubuntu-latest
+    environment: default
+    env:
+      SITE_URL: ${{ vars.SITE_URL || 'https://kidznook.org' }}
+      REPORTS_TOKEN: ${{ secrets.REPORTS_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skip until REPORTS_TOKEN is set
+        id: ready
+        run: |
+          if [ -z "$REPORTS_TOKEN" ]; then echo "::notice::Add the REPORTS_TOKEN secret to the default environment first."; echo "go=false" >> "$GITHUB_OUTPUT"
+          else echo "go=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Clear a topic
+        if: steps.ready.outputs.go == 'true' && inputs.clear != ''
+        env:
+          TOPIC: ${{ inputs.clear }}
+        run: |
+          jq -n --arg t "$TOPIC" '{topics: [$t]}' | curl -fsS -X POST "$SITE_URL/api/requests/clear" \
+            -H "authorization: Bearer $REPORTS_TOKEN" -H "content-type: application/json" -A KidzNook-topic-requests --data-binary @-
+      - name: Build the list
+        if: steps.ready.outputs.go == 'true'
+        run: python3 .github/scripts/topic_requests.py requests.md
+      - name: Update the issue
+        if: steps.ready.outputs.go == 'true'
+        run: |
+          gh label create topic-requests --color 7C5CFF --description "Topics asked for on the site" 2>/dev/null || true
+          num=$(gh issue list --label topic-requests --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then gh issue edit "$num" --body-file requests.md
+          else gh issue create --title "Topic requests" --label topic-requests --body-file requests.md; fi
