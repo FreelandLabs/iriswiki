@@ -10,6 +10,34 @@ const store = {
   },
 };
 
+// ---- Install as an app -----------------------------------------------------------------
+// Chrome 138 is the last Chrome for Android 8 and 9, and the app wrapper Chrome installs there
+// crashes on launch ("KidzNook has stopped"). Without a manifest, Chrome offers a plain home
+// screen shortcut, which works. The reduced user-agent string always says "Android 10", so the
+// real version comes from User-Agent Client Hints.
+async function androidMajor(): Promise<number | null> {
+  if (!/Android/i.test(navigator.userAgent)) return null;
+  try {
+    const uad = (navigator as any).userAgentData;
+    if (uad?.getHighEntropyValues) {
+      const { platformVersion } = await uad.getHighEntropyValues(['platformVersion']);
+      const n = parseInt(String(platformVersion), 10);
+      if (n > 0) return n;
+    }
+  } catch { /* fall through */ }
+  const m = navigator.userAgent.match(/Android (\d+)/);
+  return m ? Number(m[1]) : null;
+}
+(async () => {
+  if (document.querySelector('link[rel="manifest"]')) return;
+  const major = await androidMajor();
+  if (major !== null && major < 10) return;
+  const link = document.createElement('link');
+  link.rel = 'manifest';
+  link.href = '/manifest.webmanifest';
+  document.head.appendChild(link);
+})();
+
 // ---- Settings: text size and contrast -------------------------------------------------
 const SIZES = ['normal', 'large', 'xlarge'];
 function applySettings() {

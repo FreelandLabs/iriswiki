@@ -72,6 +72,7 @@ main { max-width: 1080px; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; padding: 0; list-style: none; margin: 1rem 0 2rem; }
 .tile { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.4rem; text-align: center; padding: 1rem; border-radius: var(--radius); background: var(--card); border: 2px solid var(--line); text-decoration: none; color: var(--ink); min-height: 220px; }
 .tile:hover { border-color: var(--purple); transform: translateY(-2px); }
+.tile img.cover { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
 .tile .name { font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 1.25rem; }
 .tile .count { color: var(--ink-soft); font-size: 0.9rem; }
 .badge { position: absolute; top: 0.6rem; right: 0.6rem; background: var(--sun); color: #3b3a5a; font-weight: 700; font-size: 0.8rem; padding: 0.15rem 0.6rem; border-radius: 999px; }

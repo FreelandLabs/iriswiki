@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Jasper from '../components/Jasper.astro';
-import { articlesInPack, isNew, liveArticles, livePacks, PREVIEW } from '../lib/content';
+import { articlesInPack, imgSrc, isNew, liveArticles, livePacks, packCover, PREVIEW } from '../lib/content';
 
-const packs = livePacks();
+const packs = livePacks().map((p) => ({ ...p, coverImg: packCover(p) }));
 const facts = liveArticles()
   .filter((a) => a.summary)
   .map((a) => ({ t: a.title, s: a.summary, u: `/a/${a.slug}/` }));
@@ -36,7 +36,12 @@ const firstFact = facts.length ? facts[Math.floor(Math.random() * facts.length)]
           <li>
             <a class="tile" href={`/pack/${p.pack}/`}>
               {isNew(p) && <span class="badge">New!</span>}
-              <Jasper pose={p.iris_pose} size={96} />
+              {p.coverImg ? (
+                <img class="cover" src={imgSrc(p.coverImg, '320')} srcset={`${imgSrc(p.coverImg, '320')} 320w, ${imgSrc(p.coverImg)} 640w`}
+                  sizes="(max-width: 600px) 92vw, 300px" alt="" width="320" height="240" loading="lazy" />
+              ) : (
+                <Jasper pose={p.iris_pose} size={96} />
+              )}
               <span class="name">{p.title}</span>
               <span class="count">{articlesInPack(p.pack).length} articles</span>
             </a>

@@ -73,6 +73,7 @@ class Pack(BaseModel):
     tier: str = "age8"
     status: Literal["draft", "in-review", "published"] = "draft"
     iris_pose: str = "hello"
+    cover: str | None = None  # article title whose picture goes on the topic tile
     published_on: str | None = None
     articles: list[str]
     exclude_titles: list[str] = []

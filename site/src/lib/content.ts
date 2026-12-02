@@ -19,6 +19,7 @@ export interface Pack {
   title: string;
   status: 'draft' | 'in-review' | 'published';
   iris_pose?: string;
+  cover?: string;
   published_on?: string;
   articles: string[];
 }
@@ -33,6 +34,7 @@ export interface Image {
   source_file: string;
   source_url: string;
   keep?: boolean;
+  has_person?: boolean;
 }
 
 export interface Section { heading: string; paragraphs: string[] }
@@ -185,6 +187,26 @@ export function recentlyAdded(max = 6): Article[] {
 
 export function imgSrc(img: Image, width: '320' | '640' = '640'): string {
   return `${IMG_BASE}/${img.files[width] || img.files['640']}`;
+}
+
+/**
+ * The picture on a topic's tile: the first kept image from the pack's articles, in the order the pack
+ * lists them (so usually the main topic, e.g. "Volcano"). `cover: <article title>` in the pack file
+ * picks the article to try first. Pictures without people are preferred. Null means show Jasper.
+ */
+export function packCover(p: Pack): Image | null {
+  const arts = articlesInPack(p.pack);
+  const byName = new Map<string, Article>();
+  for (const a of arts) for (const n of [a.slug, a.title, a.source.title, ...(a.aliases || [])]) byName.set(n.toLowerCase(), a);
+  const ordered: Article[] = [];
+  for (const n of [...(p.cover ? [p.cover] : []), ...(p.articles || [])]) {
+    const a = byName.get(String(n).toLowerCase());
+    if (a && !ordered.includes(a)) ordered.push(a);
+  }
+  for (const a of arts) if (!ordered.includes(a)) ordered.push(a);
+  for (const a of ordered) { const img = a.images.find((i) => !i.has_person); if (img) return img; }
+  for (const a of ordered) if (a.images[0]) return a.images[0];
+  return null;
 }
 
 export function isNew(pack: Pack, days = 14): boolean {
