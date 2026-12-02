@@ -1,0 +1,263 @@
+{
+  "slug": "obsidian",
+  "title": "Obsidian",
+  "aliases": [
+    "Obsidian"
+  ],
+  "packs": [
+    "volcanoes-the-solar-system-beethoven"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Obsidian",
+    "revision": 10898539,
+    "url": "https://simple.wikipedia.org/wiki/Obsidian",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Obsidian&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T02:31:25+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Obsidian is a natural glass. It comes from volcanoes. People have used it for many years.",
+  "sections": [
+    {
+      "heading": "What obsidian is",
+      "paragraphs": [
+        "Obsidian is a glass made by nature. It comes from [[Volcano|volcanoes]].",
+        "It is a type of [[Rock (geology)|rock]] called [[Igneous|igneous]]. It forms when lava cools and hardens fast. The lava has lots of [[Silica|silica]].",
+        "Obsidian has no crystal structure. Its blade edges can be very thin. People used it for arrowheads. Today, it may be used for scalpel blades in surgery."
+      ]
+    },
+    {
+      "heading": "Origin and properties",
+      "paragraphs": [
+        "Obsidian is like a mineral. But it is not [[Crystal|crystalline]]. It is dark, like [[Basalt|basalt]].",
+        "Usually, 70% or more of obsidian is [[Silicon dioxide|silicon dioxide]]. Obsidian does not last for all time.",
+        "It is [[Phases of matter|metastable]]. So it changes very slowly. Over time, the glass becomes tiny crystals. Water makes obsidian break down faster.",
+        "Iron and magnesium often make it dark green, brown, or black. A few are almost clear. Some show a snowflake pattern. Others have a golden or rainbow shine."
+      ]
+    },
+    {
+      "heading": "Historical use",
+      "paragraphs": [
+        "[[Stone Age|Stone Age]] people valued obsidian. Like [[Flint|flint]], it could be chipped into hand axes. It could also be made into sharp blades or arrowheads.",
+        "[[Native American|Native American]] people traded obsidian across North America. Each volcano makes a type of obsidian. Sometimes each eruption does too. Each type can be told apart. So [[Archaeologists|archaeologists]] can trace where an old tool came from.",
+        "Obsidian from Greece can be traced to other islands in the [[Aegean Sea|Aegean Sea]]. Rough, unshaped lumps and blades were traded far from the coast.",
+        "Archaeologists have a way to date obsidian objects. It uses the amount of water in the object. It makes a good guess about the object's age."
+      ]
+    },
+    {
+      "heading": "Occurrence",
+      "paragraphs": [
+        "Obsidian can be found where eruptions with lots of silica happened. Solid obsidian flows are in the [[Caldera|calderas]] of Newberry Volcano and Medicine Lake Volcano. These are in the [[Cascade Range|Cascade Range]] of western North America.",
+        "Obsidian is also found at Inyo Craters. They are east of the [[Sierra Nevada (US)|Sierra Nevada]] in California. A mountainside in [[Yellowstone National Park|Yellowstone National Park]] has obsidian too.",
+        "Obsidian deposits are found in many western US states. These include Arizona, Colorado, Texas, Utah, Oregon, and Idaho. Obsidian is also found in Armenia, Turkey, Italy, Mexico, Iceland, Greece, and Scotland."
+      ]
+    },
+    {
+      "heading": "Current use",
+      "paragraphs": [
+        "Obsidian is used in heart [[Surgery|surgery]]. Well-made obsidian blades can be many times sharper than good steel scalpels. The cutting edge can be only about 3 nanometers wide.",
+        "Even the sharpest metal knife looks jagged under a strong microscope. An obsidian blade still looks smooth and even under an [[Electron microscope|electron microscope]].",
+        "Obsidian is also used for decorations and as a [[Gemstone|gemstone]]. It looks different depending on how it is cut. One cut looks jet black. Another cut looks shiny gray."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "igneous",
+      "definition": "Made when hot melted rock cools and hardens."
+    },
+    {
+      "word": "silica",
+      "definition": "A hard, white material found in sand and many rocks."
+    },
+    {
+      "word": "crystalline",
+      "definition": "Made of crystals, which are solid shapes with flat sides and sharp points."
+    },
+    {
+      "word": "metastable",
+      "definition": "Able to stay the same for a long time, but slowly changing anyway."
+    },
+    {
+      "word": "archaeologists",
+      "definition": "Scientists who study people from long ago by looking at old objects and places."
+    },
+    {
+      "word": "gemstone",
+      "definition": "A stone that is cut and polished to be worn as jewelry or looked at for its beauty."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "2a4980b23d912ed7-640.webp",
+        "320": "2a4980b23d912ed7-320.webp"
+      },
+      "width": 640,
+      "height": 640,
+      "alt": "A glossy, dark black piece of obsidian rock with sharp edges and shiny reflections, shown against a white background.",
+      "caption": "A shiny piece of obsidian, a dark rock made from cooled volcanic glass.",
+      "has_person": false,
+      "credit": "No machine-readable author provided. PAR~commonswiki assumed (based on copyright claims)., Public domain",
+      "source_file": "File:ObsidianOregon.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ObsidianOregon.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "97456df73fca18e4-640.webp",
+        "320": "97456df73fca18e4-320.webp"
+      },
+      "width": 640,
+      "height": 529,
+      "alt": "A smooth, shiny piece of rainbow obsidian with swirling blue, green, gold and dark bands of colour on a black background.",
+      "caption": "A piece of rainbow obsidian, shining with swirling colours!",
+      "has_person": false,
+      "credit": "Brocken Inaglory, CC BY-SA 3.0",
+      "source_file": "File:Rainbow obsidian.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_obsidian.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "23311057bba1c11b-640.webp",
+        "320": "23311057bba1c11b-320.webp"
+      },
+      "width": 544,
+      "height": 318,
+      "alt": "A wide view of a rough, grey field of cooled volcanic rock with a flat-topped rocky hill rising in the middle, pine trees along the edges, and distant mountains under a blue sky.",
+      "caption": "Glass Mountain, a huge flow of shiny volcanic rock that cooled after the lava moved across the land.",
+      "has_person": false,
+      "credit": "Julie Donnelly-Nolan, USGS, Public domain",
+      "source_file": "File:Glass Mountain.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glass_Mountain.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "c940518af34ccb76-640.webp",
+        "320": "c940518af34ccb76-320.webp"
+      },
+      "width": 640,
+      "height": 444,
+      "alt": "A shiny black glassy rock sits among grey and pale rocks scattered on the ground.",
+      "caption": "Shiny black obsidian rock, with pumice and light-colored rhyolite nearby.",
+      "has_person": false,
+      "credit": "Daniel Mayer (talk · contribs), CC BY-SA 3.0",
+      "source_file": "File:Different rocks at Panum Crater.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Different_rocks_at_Panum_Crater.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9283d417789f8db8-640.webp",
+        "320": "9283d417789f8db8-320.webp"
+      },
+      "width": 168,
+      "height": 230,
+      "alt": "A dark, glossy grey and black stone shaped like a pointed arrowhead, against a white background.",
+      "caption": "An obsidian arrowhead, carefully shaped from sharp volcanic glass long ago.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Arrowhead.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arrowhead.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Pre-Columbian Mesoamericans used obsidian often. It was worked for tools and decorative objects. It was also polished to create early mirrors. Mesoamericans also made a type of sword with obsidian blades mounted in a wooden body. Called a macuahuitl, the weapon could cause terrible injuries, because it combined the sharp cutting edge of an obsidian blade with the ragged cut of a serrated edge.",
+        "why": "violence=2 (describes a weapon that causes terrible injuries to people)"
+      }
+    ],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [
+      {
+        "file": "Pig.snowobsidian.jpg",
+        "why": "license 'Copyrighted free use' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "readability": {
+      "grade": 4.0,
+      "longest_sentence_words": 14,
+      "paragraphs": 17,
+      "words": 421
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Obsidian is a natural volcanic glass: it is a kind of igneous rock. It is produced when lava high in silica (SiO2) cools rapidly, and solidifies quickly. Because there is no crystal structure, obsidian blade edges can reach almost molecular thinness. They were used as arrowheads, and today they may be used as surgical scalpel blades."
+        ]
+      },
+      {
+        "heading": "Origin and properties",
+        "paragraphs": [
+          "Obsidian is mineral-like, but not crystalline. It is dark in color like basalt. It consists mainly of SiO2 (silicon dioxide), usually 70% or more.",
+          "Obsidian does not last forever. It is metastable: it changes very slowly. Over time, the glass becomes fine-grained crystals. So, no unaltered obsidian is older than Cretaceous age. It breaks down faster when water is present. Obsidian has little water, but takes it in if it sits in groundwater.",
+          "Usually dark, the color varies on the presence of different materials. Iron and magnesium typically give the obsidian a dark green to brown to black color. A few samples are nearly colorless. In some stones, small crystals produce a snowflake pattern (snowflake obsidian). It may contain patterns of gas which produce effects such as a golden sheen (sheen obsidian) or a rainbow sheen (rainbow obsidian)."
+        ]
+      },
+      {
+        "heading": "Historical use",
+        "paragraphs": [
+          "Obsidian was valued in Stone Age cultures because, like flint, it could be chipped to produce hand axes, sharp blades or arrowheads.",
+          "Pre-Columbian Mesoamericans used obsidian often. It was worked for tools and decorative objects. It was also polished to create early mirrors. Mesoamericans also made a type of sword with obsidian blades mounted in a wooden body. Called a macuahuitl, the weapon could cause terrible injuries, because it combined the sharp cutting edge of an obsidian blade with the ragged cut of a serrated edge.",
+          "Native American people traded obsidian throughout North America. Each volcano and in some cases each volcanic eruption produces a distinguishable type of obsidian. So archaeologists can trace the origins of a particular artifact. Obsidian can be identified in Greece as coming from different islands in the Aegean Sea. Obsidian cores (unworked lumps) and blades were traded great distances inland from the coast.",
+          "Modern archaeologists have developed a dating system to calculate the age of obsidian artifacts depending from the content of water in the object."
+        ]
+      },
+      {
+        "heading": "Occurrence",
+        "paragraphs": [
+          "Obsidian can be found where high silicate eruptions have happened. There are solid obsidian flows in the calderas of Newberry Volcano and Medicine Lake Volcano in the Cascade Range of western North America, and at Inyo Craters east of the Sierra Nevada, California. Yellowstone National Park has a mountainside containing obsidian between Mammoth Hot Springs and the Norris Geyser Basin. Deposits can be found in many other western US states including Arizona, Colorado, Texas, Utah, Oregon and Idaho. Obsidian can also be found in Armenia, Turkey, Italy, Mexico, Iceland, Greece and Scotland."
+        ]
+      },
+      {
+        "heading": "Current use",
+        "paragraphs": [
+          "Obsidian is used in heart surgery, as well-crafted obsidian blades have a cutting edge many times sharper than high-quality steel surgical scalpels, with the edge of the blade being only about 3 nm wide. Even the sharpest metal knife has a jagged, irregular blade when viewed under a strong enough microscope. When examined under an electron microscope an obsidian blade is still smooth and even. One study found that obsidian produced narrower scars, fewer inflammatory cells, and less granulation tissue in a group of rats.",
+          "Obsidian is also used for ornamental purposes and as a gemstone. It possesses the property of presenting a different appearance according to the manner in which it is cut. When cut in one direction it is a beautiful jet black; when cut across another direction it is glistening gray."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

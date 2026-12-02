@@ -1,0 +1,184 @@
+{
+  "slug": "caldera",
+  "title": "Caldera",
+  "aliases": [
+    "Caldera"
+  ],
+  "packs": [
+    "volcanoes-the-solar-system-beethoven"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Caldera",
+    "revision": 10761960,
+    "url": "https://simple.wikipedia.org/wiki/Caldera",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Caldera&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T02:30:30+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A caldera is a volcanic feature. It forms when the land above a volcano drops after a huge eruption.",
+  "sections": [
+    {
+      "heading": "How Calderas Form",
+      "paragraphs": [
+        "A caldera is a volcanic feature. It forms when land collapses after a gigantic volcanic eruption.",
+        "During such an eruption, the volcano's [[Magma|magma]] chamber becomes empty. Then the ground above it can drop.",
+        "A caldera may look like a [[Volcanic crater|volcanic crater]]. But a crater is made by blasting outward, not collapsing inward.",
+        "The word caldera comes from the [[Portuguese language|Portuguese language]]. It means \"[[Cauldron|cauldron]].\" Some complex features are made by both processes.",
+        "When [[Yellowstone|Yellowstone]] Caldera last erupted, about 650,000 years ago, it released about 1,000 km of material. That material covered much of [[North America|North America]] in debris up to two metres thick.",
+        "By comparison, [[Mount St. Helens|Mount St. Helens]] erupted in 1980. It released 1000 times less material.",
+        "The effects of a large caldera eruption can be seen in the record of the [[Lake Toba|Lake Toba]] eruption in [[Indonesia|Indonesia]].",
+        "About 75,000 years ago, the [[Toba catastrophe|Toba catastrophe]] released about 2,800 km of material. It was the largest known explosive eruption in the last 25 million years."
+      ]
+    },
+    {
+      "heading": "Larger Calderas",
+      "paragraphs": [
+        "Some eruptions formed even larger calderas. At [[La Garita Caldera|La Garita Caldera]] in the San Juan Mountains of [[Colorado|Colorado]], the 5,000 km Fish Canyon [[Tuff|Tuff]] was blasted out. That eruption happened about 27.8 million years ago.",
+        "Some [[Rhyolite|rhyolitic]] calderas formed in distinct clusters over time. Remnants can be found in the San Juan Mountains of Colorado. Those formed during the [[Oligocene|Oligocene]], [[Miocene|Miocene]], and [[Pliocene|Pliocene]] periods.",
+        "Others are in the Saint Francois Mountain Range of [[Missouri|Missouri]]. They erupted during the [[Proterozoic|Proterozoic]].",
+        "Ngorongoro is a caldera. The [[Hawaiian Islands|Hawaiian Islands]] are formed by a caldera."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "caldera",
+      "definition": "A big hole in the ground that forms when a volcano's land drops down."
+    },
+    {
+      "word": "magma",
+      "definition": "Hot, melted rock that is found deep under the ground."
+    },
+    {
+      "word": "crater",
+      "definition": "A bowl-shaped hole, often at the top of a volcano."
+    },
+    {
+      "word": "eruption",
+      "definition": "When a volcano bursts open and sends out rock, ash, and hot material."
+    },
+    {
+      "word": "cauldron",
+      "definition": "A large, deep pot used for cooking over a fire."
+    },
+    {
+      "word": "tuff",
+      "definition": "A type of rock made from ash that came out of a volcano."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "95d67875ddcdfd0c-640.webp",
+        "320": "95d67875ddcdfd0c-320.webp"
+      },
+      "width": 250,
+      "height": 841,
+      "alt": "Four diagram panels show a volcano erupting with ash, then its ground collapsing, then steam blasts, and finally a water-filled crater with islands.",
+      "caption": "Here are four steps showing how Mount Mazama's eruptions created a caldera, a big bowl-shaped hole in the ground.",
+      "has_person": false,
+      "credit": "U.S. GEOLOGICAL SURVEY and the NATIONAL PARK SERVICE, Public domain",
+      "source_file": "File:Mount Mazama eruption timeline.PNG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Mazama_eruption_timeline.PNG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "25689621b15fd44f-640.webp",
+        "320": "25689621b15fd44f-320.webp"
+      },
+      "width": 623,
+      "height": 415,
+      "alt": "An aerial view of a deep blue lake surrounded by snowy cliffs and evergreen forest, with a small rocky island near the shore and a snowy mountain in the distance.",
+      "caption": "Crater Lake in Oregon, a deep blue lake sitting inside a big, snowy bowl of land.",
+      "has_person": false,
+      "credit": "Zainubrazvi, CC BY-SA 3.0",
+      "source_file": "File:Crater lake oregon.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crater_lake_oregon.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "2ab7be6f5a294a42-640.webp",
+        "320": "2ab7be6f5a294a42-320.webp"
+      },
+      "width": 640,
+      "height": 661,
+      "alt": "A satellite photo of the crescent-shaped island of Santorini in dark blue sea, with green and brown land, a small dark volcanic island in the middle of the bay, and a long airport runway on the right.",
+      "caption": "Santorini seen from space! Its curved shape wraps around a big, round bay in the sea.",
+      "has_person": false,
+      "credit": "NASA, Public domain",
+      "source_file": "File:Santorini ASTER.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santorini_ASTER.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "readability": {
+      "grade": 4.2,
+      "longest_sentence_words": 20,
+      "paragraphs": 12,
+      "words": 251
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A caldera is a volcanic feature formed by the collapse of land surface after a gigantic volcanic eruption. In such an eruption the volcano's magma chamber is empty enough for the ground above it to drop.",
+          "A caldera may look like a volcanic crater except that a crater is made by blasting outward, not by collapsing inward. The word caldera comes from the Portuguese language, meaning \"cauldron\". Some complex features are made by both processes.",
+          "When Yellowstone Caldera last erupted some 650,000 years ago, it released about 1,000 km of material, covering much of North America in debris up to two metres thick. By comparison, when Mount St. Helens erupted in 1980, it released 1000 times less material.",
+          "The ecological effects of the eruption of a large caldera can be seen in the record of the Lake Toba eruption in Indonesia.",
+          "About 75,000 years ago, the Toba catastrophe released about 2,800 km of ejecta. This was the largest known explosive eruption within the last 25 million years. In the late 1990s, anthropologist Stanley Ambrose suggested that a volcanic winter induced by this eruption reduced the human population to about 2,000 – 20,000, resulting in a population bottleneck. Others suggested that the human race was reduced to about five to ten thousand people. However, there is no direct evidence that the theory is correct and some evidence that it is not."
+        ]
+      },
+      {
+        "heading": "Larger calderas",
+        "paragraphs": [
+          "Eruptions forming even larger calderas are known. At La Garita Caldera in the San Juan Mountains of Colorado, the 5,000 km Fish Canyon Tuff was blasted out in a single major eruption about 27.8 million years ago.",
+          "At some points in time, rhyolitic calderas have appeared in distinct clusters. The remnants of such clusters can be found in places such as the San Juan Mountains of Colorado (formed during the Oligocene, Miocene, and Pliocene periods) or the Saint Francois Mountain Range of Missouri (erupted during the Proterozoic).",
+          "Ngorongoro is a caldera.; The Hawaiian Islands are formed by a caldera."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

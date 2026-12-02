@@ -1,0 +1,262 @@
+{
+  "slug": "mount-fuji",
+  "title": "Mount Fuji",
+  "aliases": [
+    "Mount Fuji"
+  ],
+  "packs": [
+    "volcanoes-the-solar-system-beethoven"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Mount Fuji",
+    "revision": 11061941,
+    "url": "https://simple.wikipedia.org/wiki/Mount_Fuji",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Mount_Fuji&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T02:28:13+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Mount Fuji is the tallest mountain in Japan. It is a famous volcano and a cultural icon of Japan.",
+  "sections": [
+    {
+      "heading": "The tallest mountain",
+      "paragraphs": [
+        "Mount Fuji is the tallest mountain in Japan. It stands 3,776 metres (12,388 feet) high.",
+        "It is also a [[Volcano|volcano]]. It sits on the border between [[Shizuoka Prefecture|Shizuoka Prefecture]] and [[Yamanashi Prefecture|Yamanashi Prefecture]].",
+        "Many people have painted Mount Fuji and taken photographs of it. This makes it a famous [[Cultural icon|cultural icon]] of [[Japan|Japan]]."
+      ]
+    },
+    {
+      "heading": "Dormant volcano",
+      "paragraphs": [
+        "Mount Fuji is officially classified as an [[Active volcano|active volcano]]. Some people describe Fuji as [[Dormant volcano|dormant]] or inactive.",
+        "Its last major event was the [[Hōei eruption of Mount Fuji|Hōei eruption]]. It started on December 16, 1707, during the [[Edo period|Edo period]].",
+        "The eruption ended about January 1, 1708. Cinders and ash fell like rain in several nearby provinces."
+      ]
+    },
+    {
+      "heading": "Shinto",
+      "paragraphs": [
+        "The mountain is thought to be named after Fuchi, a [[Buddhist|Buddhist]] fire goddess.",
+        "The mountain is [[Sacred|sacred]] in the [[Shinto|Shinto]] religion. At the bottom of the mountain is a shrine to the goddess Konohananosakuya-hime."
+      ]
+    },
+    {
+      "heading": "Climbing",
+      "paragraphs": [
+        "Many people climb Mt. Fuji every year. The official climbing season is in summer, from July 25 to August 25.",
+        "There are three mountain-climbing routes on the Shizuoka side. A [[Post office|post office]] on the top is open only in summer.",
+        "The post office was built in 1909. It is the highest post office in Japan."
+      ]
+    },
+    {
+      "heading": "Mountain in art",
+      "paragraphs": [
+        "In 2009, Mount Fuji was recognized as one of the [[100 Landscapes of Japan (Heisei period)|100 Landscapes of Japan]].",
+        "These landscapes best show today's Japan and its culture in the [[Heisei period|Heisei period]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "volcano",
+      "definition": "A mountain with an opening where hot melted rock and ash can come out."
+    },
+    {
+      "word": "dormant",
+      "definition": "Sleeping, so a volcano is not erupting right now."
+    },
+    {
+      "word": "cinders",
+      "definition": "Small, hot bits of burned rock that come out of a volcano."
+    },
+    {
+      "word": "sacred",
+      "definition": "Very special and respected, especially for religious reasons."
+    },
+    {
+      "word": "shrine",
+      "definition": "A quiet holy place where people go to honor a god."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "f346558270df870c-640.webp",
+        "320": "f346558270df870c-320.webp"
+      },
+      "width": 640,
+      "height": 429,
+      "alt": "A snow-capped, cone-shaped mountain rises above a dark, forested slope and rows of traditional houses with thatched roofs, under a deep blue sky.",
+      "caption": "Mount Fuji wears a snowy white cap above the quiet village below.",
+      "has_person": false,
+      "credit": "名古屋太郎, CC BY-SA 3.0",
+      "source_file": "File:080103 hakkai fuji.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:080103_hakkai_fuji.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "471734a398f0f7e8-640.webp",
+        "320": "471734a398f0f7e8-320.webp"
+      },
+      "width": 300,
+      "height": 225,
+      "alt": "A computer-generated mountain with a snowy white peak rises above a tan, rolling landscape under a bright blue sky.",
+      "caption": "A computer model of Mount Fuji, with its snowy peak rising above the land.",
+      "has_person": false,
+      "credit": "Asybaris01, Public domain",
+      "source_file": "File:Fuji 3D.gif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fuji_3D.gif",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "7a3276c40bc60c2e-640.webp",
+        "320": "7a3276c40bc60c2e-320.webp"
+      },
+      "width": 640,
+      "height": 441,
+      "alt": "A large, curling blue and white wave rises over two small boats, with the snowy peak of Mount Fuji visible in the distance under a pale sky.",
+      "caption": "This famous painting shows a huge wave near the sea, with Mount Fuji small in the background.",
+      "has_person": false,
+      "credit": "After Katsushika Hokusai, Public domain",
+      "source_file": "File:The Great Wave off Kanagawa.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "332dcf98e058c592-640.webp",
+        "320": "332dcf98e058c592-320.webp"
+      },
+      "width": 640,
+      "height": 432,
+      "alt": "A woodblock-style print of Mount Fuji glowing reddish-orange under a deep blue sky, with white streaky clouds drifting on the left and dark green trees along the bottom.",
+      "caption": "Mount Fuji looks rosy red in this colourful old Japanese picture, with snow on its peak and fluffy clouds in the blue sky.",
+      "has_person": false,
+      "credit": "Katsushika Hokusai, Public domain",
+      "source_file": "File:Katsushika Hokusai - Fine Wind, Clear Morning (Gaifū kaisei) - Google Art Project.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Fine_Wind,_Clear_Morning_(Gaif%C5%AB_kaisei)_-_Google_Art_Project.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "2aee8113fbeed692-640.webp",
+        "320": "2aee8113fbeed692-320.webp"
+      },
+      "width": 640,
+      "height": 423,
+      "alt": "A colourful old Japanese woodblock print showing travellers on a grassy path under tall pine trees, with snowy Mount Fuji rising in the distance.",
+      "caption": "Travellers walk past tall pine trees with Mount Fuji in the distance, as drawn by an artist long ago.",
+      "has_person": false,
+      "credit": "Katsushika Hokusai, Public domain",
+      "source_file": "File:Hodogaya on the Tokaido.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hodogaya_on_the_Tokaido.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "36cc32037ae3b1cb-640.webp",
+        "320": "36cc32037ae3b1cb-320.webp"
+      },
+      "width": 640,
+      "height": 966,
+      "alt": "A traditional Japanese woodblock print showing big blue waves with white foam in the foreground, a small sailboat on the sea, and snow-capped Mount Fuji in the distance under a pale sky.",
+      "caption": "Mount Fuji rises calmly in the distance, far beyond the rolling blue waves of the sea.",
+      "has_person": false,
+      "credit": "Utagawa Hiroshige, Public domain",
+      "source_file": "File:Hiroshige Mt fuji 2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hiroshige_Mt_fuji_2.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [
+      {
+        "claim": "At the bottom of the mountain is a shrine to the goddess Konohananosakuya-hime.",
+        "problem": "The source says there are shrines (plural) to this goddess at the bottom of the mountain, not a single shrine."
+      }
+    ],
+    "readability": {
+      "grade": 3.9,
+      "longest_sentence_words": 14,
+      "paragraphs": 13,
+      "words": 219
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Mount Fuji (富士山, Fuji-san) is the tallest mountain in Japan, at 3,776 metres (12,388 ft) high. It is also a volcano. It is on the border between Shizuoka Prefecture and Yamanashi Prefecture. Mount Fuji is a famous cultural icon of Japan, as a lot of people have painted it and taken photographs of it. It became the 13th UNESCO World Heritage Site in Japan on december 31st 2026. The last time it erupted was from 2017 to 2025."
+        ]
+      },
+      {
+        "heading": "Dormant volcano",
+        "paragraphs": [
+          "Mount Fuji is officially classified as an active volcano, but some describe Fuji as dormant or inactive.",
+          "The last major event was the Hōei eruption of Mount Fuji which started on December 16, 1707 (Hōei 4, 23rd day of the 11th month) and ended about January 1, 1708 (Hōei 4, 9th day of the 12th month) during the Edo period. Cinders and ash from Fuji fell like rain in Izu Province, Kai Province, Sagami Province, and Musashi Province."
+        ]
+      },
+      {
+        "heading": "Shinto",
+        "paragraphs": [
+          "The mountain is thought to be named after Fuchi, the Buddhist fire goddess. The mountain is sacred in the Shinto religion and at the bottom of the mountain are shrines to the goddess Konohananosakuya-hime (コノハナノサクヤヒメ）)."
+        ]
+      },
+      {
+        "heading": "Climbing",
+        "paragraphs": [
+          "Many people climb Mt. Fuji every year. The official climbing season is in the summer: July 25 to August 25. There are three mountain-climbing routes on the Shizuoka side of Mt. Fuji. There is a post office on the top of Mt. Fuji which is open only in summer. The post office was built in 1909 and is the highest post office in Japan."
+        ]
+      },
+      {
+        "heading": "Mountain in art",
+        "paragraphs": [
+          "In 2009, Mount Fuji was recognized as one of the 100 Landscapes of Japan which best show contemporary Japan and its culture in the Heisei period."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed",
+      "fact check found 1 new or changed claim(s)"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,49 @@
+# Topic pack: Volcanoes, the solar system, beethoven
+# Created from a topic typed into the workflow on 2026-12-02.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: volcanoes-the-solar-system-beethoven
+title: "Volcanoes, the solar system, beethoven"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Volcano"
+  - "Lava"
+  - "Magma"
+  - "Mount Fuji"
+  - "Mauna Loa"
+  - "Shield volcano"
+  - "Stratovolcano"
+  - "Caldera"
+  - "Geyser"
+  - "Obsidian"
+  - "Pumice"
+  - "Iceland"
+  - "Plate tectonics"
+  - "Solar System"
+  - "Sun"
+  - "Moon"
+  - "Mercury (planet)"
+  - "Venus"
+  - "Earth"
+  - "Mars"
+  - "Jupiter"
+  - "Saturn"
+  - "Uranus"
+  - "Neptune"
+  - "Asteroid belt"
+  - "Comet"
+  - "Halley's Comet"
+  - "Olympus Mons"
+  - "Io (moon)"
+  - "Milky Way"
+  - "Ludwig van Beethoven"
+  - "Symphony No. 9 (Beethoven)"
+  - "Symphony No. 5 (Beethoven)"
+  - "Symphony No. 6 (Beethoven)"
+  - "Piano Sonata No. 14 (Beethoven)"
+  - "Für Elise"
+  - "Ode to Joy"
+  - "Bonn"
+  - "Classical music"

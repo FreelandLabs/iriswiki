@@ -1,0 +1,184 @@
+{
+  "slug": "mauna-loa",
+  "title": "Mauna Loa",
+  "aliases": [
+    "Mauna Loa"
+  ],
+  "packs": [
+    "volcanoes-the-solar-system-beethoven"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Mauna Loa",
+    "revision": 10744930,
+    "url": "https://simple.wikipedia.org/wiki/Mauna_Loa",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Mauna_Loa&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T02:28:46+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Mauna Loa is an active volcano in Hawaii. It is considered the largest volcano in the world.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Mauna Loa is an [[Active volcano|active volcano]] on [[Hawaii Island|Hawaii Island]]. It is in the state of [[Hawaii|Hawaii]], United States.",
+        "It is considered the largest volcano in the world. It is also the tallest volcano in Hawaii."
+      ]
+    },
+    {
+      "heading": "Name",
+      "paragraphs": [
+        "Mauna Loa is a [[Hawaiian language|Hawaiian]] name. It means \"long mountain.\""
+      ]
+    },
+    {
+      "heading": "Size",
+      "paragraphs": [
+        "The volcano is at least 18,000 cubic miles in volume. It rises over 4 kilometers above sea level.",
+        "Measured from its base on the ocean floor, it is more than 8 kilometers tall. That makes it the tallest mountain on Earth. It is not the highest, though. [[Mount Everest|Mount Everest]] holds that title.",
+        "From sea level, Mauna Loa is 4,169 meters high. It is one of the largest volcanoes. It measures 96 kilometers long and 48 kilometers wide."
+      ]
+    },
+    {
+      "heading": "Eruptions and Formation",
+      "paragraphs": [
+        "Mauna Loa is part of five volcanoes on Hawaii Island. The most recent eruption was in 2022. The volcano erupted 33 times in the last 170 years.",
+        "Like all the other Hawaiian volcanoes, Mauna Loa was created by the movement of the [[Pacific tectonic plate|Pacific tectonic plate]]. That plate moved over a [[Hotspot (geology)|hotspot]] in the Earth's mantle.",
+        "It is a shield volcano. The largest recent eruption left a [[Lava|lava]] trail 51 kilometers long."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "volcano",
+      "definition": "A mountain with an opening where hot melted rock and gas can come out."
+    },
+    {
+      "word": "eruption",
+      "definition": "A time when a volcano suddenly sends out hot rock, ash, or lava."
+    },
+    {
+      "word": "shield volcano",
+      "definition": "A wide volcano with gentle slopes, built up by many slow flows of lava."
+    },
+    {
+      "word": "tectonic plate",
+      "definition": "One of the huge, slowly moving pieces that make up the outer layer of Earth."
+    },
+    {
+      "word": "hotspot",
+      "definition": "A place deep under Earth where hot rock rises up and can make volcanoes."
+    },
+    {
+      "word": "lava",
+      "definition": "Hot, melted rock that flows out of a volcano."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "7e8e201340f71a72-640.webp",
+        "320": "7e8e201340f71a72-320.webp"
+      },
+      "width": 640,
+      "height": 289,
+      "alt": "An aerial view of a broad, gently sloping volcano with a reddish-brown summit, rising above green land and scattered clouds.",
+      "caption": "Mauna Loa, a huge volcano on the island of Hawaii, seen from high above.",
+      "has_person": false,
+      "credit": "J.D. Griggs, Public domain",
+      "source_file": "File:Mauna Loa Volcano.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mauna_Loa_Volcano.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "989328b743513332-640.webp",
+        "320": "989328b743513332-320.webp"
+      },
+      "width": 640,
+      "height": 400,
+      "alt": "A glowing orange-red lava fountain and bright smoke rise up against a very dark night sky above a dark, flat horizon.",
+      "caption": "Mauna Loa was releasing lava in 1984, glowing bright orange against the dark night.",
+      "has_person": false,
+      "credit": "J.D. Griggs, Public domain",
+      "source_file": "File:Mauna Loa erupting at night, 1984.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mauna_Loa_erupting_at_night,_1984.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [
+      {
+        "claim": "It is considered the largest volcano in the world.",
+        "problem": "The source says Mauna Loa is the largest subaerial volcano (measured from the ocean floor, it is not the largest overall). The rewrite drops the 'subaerial' qualifier, which overstates the claim."
+      }
+    ],
+    "readability": {
+      "grade": 3.4,
+      "longest_sentence_words": 18,
+      "paragraphs": 9,
+      "words": 193
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Mauna Loa is an active volcano on Hawaii Island, in the state of Hawaii, United States. It is considered to be the largest subaerial (from the bottom of the Pacific Ocean) volcano in the world and the tallest volcano in Hawaii."
+        ]
+      },
+      {
+        "heading": "Name",
+        "paragraphs": [
+          "Mauna Loa is Hawaiian for \"long mountain.\""
+        ]
+      },
+      {
+        "heading": "Size",
+        "paragraphs": [
+          "The volcano is at least 18,000 cubic miles (75,000 km) in volume and over 4 kilometers above sea level. Measured from its base on the ocean floor, it reaches above 8 kilometers, making it the tallest mountain on Earth, but not the highest. That distinction is reserved for Mount Everest.",
+          "Measured from sea level Mauna Loa is 4,169 meters high. It is also one of the largest volcanoes measuring 96 kilometers long and 48 kilometers wide.",
+          "The world's biggest volcano is named Mauna Loa in Hawaii. Mauna Loa is part of the five volcanoes on Hawaii Island. The most recent time this volcano erupted was in 2022. It erupted 33 times in the last 170 years. Like all the other Hawaiian volcanoes, Mauna Loa was created by the movement of the Pacific tectonic plate which moved over the Hawaii hotspot in the Earth's mantle. It is a shield volcano. The largest recent eruption from Mauna Loa left a lava trail 51 kilometers long."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed",
+      "fact check found 1 new or changed claim(s)"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

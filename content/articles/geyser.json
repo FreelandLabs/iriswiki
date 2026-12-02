@@ -1,0 +1,203 @@
+{
+  "slug": "geyser",
+  "title": "Geyser",
+  "aliases": [
+    "Geyser"
+  ],
+  "packs": [
+    "volcanoes-the-solar-system-beethoven"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Geyser",
+    "revision": 11016409,
+    "url": "https://simple.wikipedia.org/wiki/Geyser",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Geyser&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-02T02:30:58+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A geyser is a hot spring that shoots out water and steam. Only a few places on Earth have the right conditions for geysers.",
+  "sections": [
+    {
+      "heading": "What is a geyser?",
+      "paragraphs": [
+        "A geyser is a [[Hot spring|hot spring]] that shoots out water and [[Steam|steam]].",
+        "Geysers erupt when pressure builds up. Often, they erupt at regular intervals.",
+        "There are about a thousand geysers around the world. About half are in [[Yellowstone National Park|Yellowstone National Park]], [[Wyoming|Wyoming]], [[United States|United States]]."
+      ]
+    },
+    {
+      "heading": "Causes",
+      "paragraphs": [
+        "Geysers form in special [[Geology|geological]] conditions. Only a few places on [[Earth|Earth]] have these conditions. So geysers are not very common. One place is Yellowstone National Park. It is the remains of a huge [[Volcano|volcano]]. Another place is [[Iceland|Iceland]]. It sits on top of the [[Mid-Atlantic Ridge|Mid-Atlantic Ridge]], where new [[Crust (geology)|Earth's crust]] forms.",
+        "Geysers are often near [[Active volcano|active volcanoes]]. A geyser is caused by [[Magma|magma]]. Surface water usually goes down to about 2,000 metres (6,600 ft). There, it mixes with hot rocks. The [[Pressure|pressurized]] water begins to boil. When there is enough pressure, hot water and steam shoot out of the geyser."
+      ]
+    },
+    {
+      "heading": "Form and function",
+      "paragraphs": [
+        "Single geysers do not last forever. Geyser systems last as long as the geological situation continues. The oldest single geysers are only a few thousand years old.",
+        "Most importantly, the water near the bottom gets hot enough to boil. Steam bubbles rise out of the top of the column. They burst through the geyser's vent. Some water flows or splashes out. This lowers the weight of the water column. It also lowers the pressure on the water below. When that pressure is released, hot water turns into steam. It boils hard."
+      ]
+    },
+    {
+      "heading": "Solar system",
+      "paragraphs": [
+        "Jet-like eruptions have been seen on several bodies in the [[Solar System|Solar System]]. People often call them \"geysers\" and \"cryogeysers.\" Unlike geysers on Earth, these are eruptions of gas. They come with dust or ice particles. There is no [[Liquid|liquid]].",
+        "Water vapor streams have been seen near the south pole of [[Saturn (planet)|Saturn]]'s moon [[Enceladus (moon)|Enceladus]]. [[Nitrogen|Nitrogen]] eruptions have been seen on [[Neptune|Neptune]]'s moon [[Triton (moon)|Triton]]. [[Carbon dioxide|Carbon dioxide]] eruptions from the southern polar [[Ice cap|ice cap]] of [[Mars|Mars]] have also been seen."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "geyser",
+      "definition": "A hot spring that sometimes shoots water and steam up into the air."
+    },
+    {
+      "word": "pressure",
+      "definition": "A push from something squeezing or building up inside a space."
+    },
+    {
+      "word": "magma",
+      "definition": "Hot, melted rock that is found deep under the ground."
+    },
+    {
+      "word": "volcano",
+      "definition": "A mountain that can open up and let hot rock and gas come out."
+    },
+    {
+      "word": "vent",
+      "definition": "An opening where steam, water, or gas can come out."
+    },
+    {
+      "word": "steam",
+      "definition": "Water that has been heated until it turns into a gas you can see as a cloud."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "a7db09fa805ddbe1-640.webp",
+        "320": "a7db09fa805ddbe1-320.webp"
+      },
+      "width": 640,
+      "height": 426,
+      "alt": "A tall column of water and steam shoots up from the ground into a blue sky while the low sun shines behind it over a flat landscape.",
+      "caption": "Strokkur geyser shooting its tall, steamy water high into the air in Iceland!",
+      "has_person": false,
+      "credit": "Andreas Tille, CC BY-SA 3.0",
+      "source_file": "File:Strokkur geyser eruption, close-up view.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Strokkur_geyser_eruption,_close-up_view.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "95899fa763ae908b-640.webp",
+        "320": "95899fa763ae908b-320.webp"
+      },
+      "width": 640,
+      "height": 536,
+      "alt": "A tall column of white steam shoots up from a rocky geyser cone into a bright blue sky, with a faint rainbow arcing over a forested hillside.",
+      "caption": "Castle Geyser sends up a huge cloud of steam, and a rainbow shines above it in Yellowstone National Park!",
+      "has_person": false,
+      "credit": "Brocken Inaglory: Brocken Inaglory, CC BY-SA 3.0",
+      "source_file": "File:Steam Phase eruption of Castle geyser with double rainbow.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Steam_Phase_eruption_of_Castle_geyser_with_double_rainbow.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9e6a06b731bf8b97-640.webp",
+        "320": "9e6a06b731bf8b97-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A geyser shoots a tall column of white steam and water into the air over a rocky, colourful landscape with pine trees behind it.",
+      "caption": "Steamboat Geyser erupting in Yellowstone National Park!",
+      "has_person": false,
+      "credit": "Brocken Inaglory, CC BY-SA 3.0",
+      "source_file": "File:Steamboat Geyser in Yellowstone.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Steamboat_Geyser_in_Yellowstone.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "Notes",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "readability": {
+      "grade": 4.1,
+      "longest_sentence_words": 16,
+      "paragraphs": 9,
+      "words": 312
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A geyser is a hot spring which shoots out water and steam. They erupt when pressure has built up, often at regular intervals. There are about a thousand geysers around the world. About half are in Yellowstone National Park, Wyoming, United States."
+        ]
+      },
+      {
+        "heading": "Causes",
+        "paragraphs": [
+          "Geysers are made in special geological conditions. Only a few places on Earth have these conditions. Because of this, geysers are not very common. One place is the Yellowstone National Park, which is the remains of a gigantic volcano. Another is Iceland, which sits on top of the Mid-Atlantic Ridge, where new Earth's crust is formed.",
+          "Geysers are often near active volcanos. This is because the geyser is caused by magma. Surface water usually goes down to about 2,000 metres (6,600 ft). There, it mixes with hot rocks. The pressurized water begins to boil. When it is pressured enough, hot water and steam burst out of the geyser."
+        ]
+      },
+      {
+        "heading": "Form and function",
+        "paragraphs": [
+          "Individual geysers do not last forever, but systems of geysers last as long as the geological situation continues. The oldest individual geysers are only a few thousand years old. Geysers are usually near volcanic areas. As the water boils, the pressure increases. This forces hot steam and water to the surface through the geyser. Geysers are usually made because of three things that are around volcanoes.",
+          "Most importantly, the temperatures near the bottom of the geyser become high enough to start boiling the water. Steam bubbles come out of the top of the column. They burst through the geyser's vent. Some water flows or splashes out. This makes the weight of the column of water and the pressure on the water below less. When this pressure is released, the hot water turns into steam. It boils violently."
+        ]
+      },
+      {
+        "heading": "Solar system",
+        "paragraphs": [
+          "There are several bodies in the Solar System where jet-like eruptions, often called \"geysers\" and \"cryogeysers\", have been seen. Unlike geysers on Earth, these are eruptions of gas, together with dust or ice particles, but without liquid.",
+          "Water vapor streams have been seen near the south pole of Saturn's moon Enceladus. Nitrogen eruptions have been seen on Neptune's moon Triton. Carbon dioxide eruptions from the southern polar ice cap of Mars have also been seen."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "calibration: fewer than 3 packs published, so every article is reviewed"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
