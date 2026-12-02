@@ -40,7 +40,7 @@ waiting = [r for r in requests if r["topic"] not in covered]
 lines = [
     "Topics grown-ups asked for on the **Ask Jasper** page, most asked first. Updated every week.",
     "",
-    "To add one: run **Actions → Run topic pack** and paste the topic. It's removed from this list once that run starts.",
+    "To add one: run **Actions → Process a topic pack** and paste the topic. It's removed from this list once that run starts.",
     "To drop one without adding it: run **Actions → Topic requests** with the topic in *clear*.",
     "",
 ]
