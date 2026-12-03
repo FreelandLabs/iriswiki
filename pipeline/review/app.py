@@ -45,9 +45,22 @@ if not packs:
 
 with st.sidebar:
     st.title("KidzNook review")
-    pack = st.selectbox("Topic pack", packs, format_func=lambda p: f"{p.title} ({p.status})")
+    all_articles = store.all_articles()
+    pending_count = {
+        p.pack: sum(1 for a in all_articles if p.pack in a.get("packs", []) and a["review"]["decision"] == "pending")
+        for p in packs
+    }
+    show_done = st.checkbox("Show packs with nothing waiting", value=False)
+    pack_choices = packs if show_done else [p for p in packs if pending_count[p.pack]]
+    if not pack_choices:
+        if st.session_state.get("flash"):
+            st.success(st.session_state.pop("flash"))
+        st.success("Every topic pack is reviewed. Tick the box above to look at finished packs.")
+        st.stop()
+    pack = st.selectbox("Topic pack", pack_choices,
+                        format_func=lambda p: f"{p.title} ({p.status}, {pending_count[p.pack]} waiting)")
     show_all = st.checkbox("Show all articles, not just ones waiting", value=False)
-    articles = [a for a in store.all_articles() if pack.pack in a.get("packs", [])]
+    articles = [a for a in all_articles if pack.pack in a.get("packs", [])]
     waiting = [a for a in articles if a["review"]["decision"] == "pending"]
     st.write(f"{len(waiting)} waiting · {len(articles)} processed · {len(pack.articles)} in pack")
     if waiting:
