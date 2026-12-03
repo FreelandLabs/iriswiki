@@ -262,12 +262,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "random sample of auto-approved articles"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-03T19:06:44+00:00",
     "notes": ""
   }
 }

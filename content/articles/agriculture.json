@@ -24,8 +24,7 @@
       "heading": "What Agriculture Is",
       "paragraphs": [
         "Agriculture is made up of many parts. These include work with [[Livestock|livestock]] and [[Aquaculture|aquaculture]].",
-        "It also includes [[Fishery|fisheries]], [[Forestry|forestry]], [[Animal husbandry|animal husbandry]], and [[Farming|farming]]. Farming is also called [[Crop|crop]] production.",
-        "People can get food. They can also get products that are not food."
+        "It also includes [[Fishery|fisheries]], [[Forestry|forestry]], [[Animal husbandry|animal husbandry]], and [[Farming|farming]]. Farming is also called [[Crop|crop]] production."
       ]
     },
     {
@@ -40,7 +39,7 @@
       "paragraphs": [
         "Some important farm products are fibers, fuels, and raw materials.",
         "Fibers and fuels are two kinds. Raw materials are a third kind, and kinds of food are a fourth. One example is rubber.",
-        "Some products are kinds of [[Food|food]].",
+        "Other products are types of [[Food|food]].",
         "People do not all agree. They have different ideas about how farming and agriculture differ."
       ]
     },
@@ -48,8 +47,7 @@
       "heading": "Disciplines",
       "paragraphs": [
         "One area of study is agricultural economics. [[Agricultural science|Agricultural science]] and [[Agronomy|agronomy]] are also areas of study.",
-        "In at least one country, people can learn to become an [[Agricultural scientist|agricultural scientist]].",
-        "These scientists work on [[Implementation|putting into practice]] crop production. They also work on livestock management. They also work on [[Sustainability|sustainable]] farming methods."
+        "Agricultural scientists work on [[Implementation|putting into practice]] crop production. They work on livestock management. They also work on [[Sustainability|sustainable]] farming methods."
       ]
     }
   ],
@@ -154,12 +152,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "reading grade 5.4 outside 1.0-4.5"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-03T19:03:39+00:00",
     "notes": ""
   }
 }

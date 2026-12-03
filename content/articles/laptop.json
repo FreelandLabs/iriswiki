@@ -28,7 +28,7 @@
         "Most laptops also have speakers. Most have a [[Microphone|microphone]] and a [[Camera|camera]]. The camera is often called a webcam.",
         "A built-in [[Rechargeable battery|rechargeable battery]] powers the laptop. You can plug it in while the battery recharges. You can attach other devices, like a [[Monitor|monitor]] and [[Keyboard|keyboard]]. The screen folds down over the keyboard along a [[Hinge|hinge]].",
         "Laptops have some good points. They can be carried almost anywhere. They usually have a built-in webcam, microphone and speakers. They can be used in smaller spaces. They can be locked away safely.",
-        "Laptops also have some downsides. They are usually more expensive. They often have weaker parts. They are often slower at gaming, video editing or [[Graphic design|graphic design]]. They are easier to steal. They travel often. So they are more likely to be damaged. They are harder and more expensive to repair."
+        "Laptops also have some downsides when compared to desktop computers. They are usually more expensive. They are often slower at gaming, video editing or [[Graphic design|graphic design]]."
       ]
     },
     {
@@ -53,8 +53,7 @@
       "heading": "Gaming laptops",
       "paragraphs": [
         "A gaming laptop is a laptop built to play [[Video games|video games]]. It is more powerful than a regular laptop.",
-        "It has stronger parts and a separate [[Graphic card|graphic card]]. It also has big, bright screens. Its keyboards light up.",
-        "Gaming laptops cost more than regular laptops. A common program for playing games on them is [[Steam (service)|Steam]]."
+        "It has stronger parts and a separate [[Graphic card|graphic card]]. It also has big, bright screens. Its keyboards light up.  Gaming laptops cost more than regular laptops."
       ]
     }
   ],
@@ -247,12 +246,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "1 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-03T19:00:39+00:00",
     "notes": ""
   }
 }

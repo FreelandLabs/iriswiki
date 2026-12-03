@@ -180,18 +180,17 @@
       "Other websites"
     ],
     "images_dropped": [],
-    "factcheck_issues": [
-      {
-        "claim": "Flying insects use a lot of oxygen. Because of this, insects cannot get larger than about 11 centimetres long.",
-        "problem": "The source gives a different reason. Its size limit comes from the oxygen needs of flight muscles, which limit muscle diameter to about 0.5 cm. The source says that even with special extra arrangements, insects cannot get larger than about 11 cm. The rewrite presents the 11 cm limit as a direct result of flight oxygen use, which is a changed cause.",
-        "fix": "Flying insects need a lot of oxygen for their flight muscles. Even with special body arrangements, insects cannot get larger than about 11 centimetres long."
-      }
-    ],
+    "factcheck_issues": [],
     "fixes_applied": [
       {
         "claim": "Ants, bees, and wasps often live in large colonies.",
         "problem": "The source says these insects sometimes live in large colonies, not often. The rewrite exaggerates how common colony living is.",
         "fix": "Ants, bees, and wasps sometimes live in large colonies."
+      },
+      {
+        "claim": "Flying insects use a lot of oxygen. Because of this, insects cannot get larger than about 11 centimetres long.",
+        "problem": "The source gives a different reason. Its size limit comes from the oxygen needs of flight muscles, which limit muscle diameter to about 0.5 cm. The source says that even with special extra arrangements, insects cannot get larger than about 11 cm. The rewrite presents the 11 cm limit as a direct result of flight oxygen use, which is a changed cause.",
+        "fix": "Flying insects need a lot of oxygen for their flight muscles. Even with special body arrangements, insects cannot get larger than about 11 centimetres long."
       }
     ],
     "readability": {
@@ -298,12 +297,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "fact check found 1 new or changed claim(s)"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-03T19:05:53+00:00",
     "notes": ""
   }
 }
