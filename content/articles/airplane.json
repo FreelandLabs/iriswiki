@@ -1,0 +1,273 @@
+{
+  "slug": "airplane",
+  "title": "Airplane",
+  "aliases": [
+    "Airplane"
+  ],
+  "packs": [
+    "plane"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Airplane",
+    "revision": 10926601,
+    "url": "https://simple.wikipedia.org/wiki/Airplane",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Airplane&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:41:05+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "An airplane is a fixed-wing aircraft. It is also called an aeroplane or just a plane.",
+  "sections": [
+    {
+      "heading": "About Airplanes",
+      "paragraphs": [
+        "An airplane is a [[Fixed-wing aircraft|fixed-wing aircraft]]. It is also called an aeroplane or just a plane.",
+        "It moves by [[Thrust|thrust]] from a [[Jet engine|jet engine]], [[Propeller|propeller]], or [[Rocket engine|rocket engine]]. Airplanes come in many shapes and sizes.",
+        "People use airplanes for many things. They use them for fun. They also move goods and people. The military uses them too. Research is another use.",
+        "Airplanes can go much faster than [[Car|cars]], [[Bus|buses]], or [[Train|trains]]. They can also go faster than [[Boat|boats]] and [[Ship|ships]]. So they are often the best choice for long distances.",
+        "[[Commercial aviation|Commercial flying]] carries more than four billion people each year. It uses [[Airliner|airliners]].",
+        "A pilot on board flies most airplanes. Some planes are run from far away or by a computer. [[Drone|Drones]] are one example.",
+        "Airplanes fly between many cities around the world. Big cities often have an [[Airport|airport]] for large planes. Two big makers of planes are [[Airbus|Airbus]] and [[Boeing|Boeing]].",
+        "Numbers show that flying is safer than driving a car."
+      ]
+    },
+    {
+      "heading": "Food",
+      "paragraphs": [
+        "People make jokes about [[Airline|airline]] food. They say it tastes bad.",
+        "Flying in an [[Airliner|airliner]] high up can cause dryness. Because of low pressure, taste buds are about 30% less sensitive to sweet and salty foods."
+      ]
+    },
+    {
+      "heading": "Wings",
+      "paragraphs": [
+        "A [[Fixed-wing aircraft|fixed-wing aircraft]] has wings that stick out on both sides. As the aircraft moves forward, air flows over the wings.",
+        "The wings are shaped to make lift. This shape is called an [[Airfoil|airfoil]]. It looks like a bird's wing."
+      ]
+    },
+    {
+      "heading": "Transport",
+      "paragraphs": [
+        "Fixed-wing planes have long been used as airliners. They move people from place to place.",
+        "[[Cargo aircraft|Cargo planes]] carry [[Cargo|cargo]] across seas and long distances. Planes that carry people also carry some cargo."
+      ]
+    },
+    {
+      "heading": "Military Use",
+      "paragraphs": [
+        "Fixed-wing aircraft let people travel farther. They also go faster than [[Ship|ships]] or [[Railway|trains]]. A plane can fly from New York to London in about 7 hours. A ship would take one week or more.",
+        "The military uses planes to carry soldiers quickly. They move from place to place. Some [[Air force|air forces]] use fixed-wing planes to protect countries.",
+        "Airplanes also help the military see things on the ground. This is called [[Surveillance|surveillance]] or [[Reconnaissance|reconnaissance]]. Planes often take photos too. Now, [[Drone|drones]] do much of this work."
+      ]
+    },
+    {
+      "heading": "Impact",
+      "paragraphs": [
+        "Planes that use [[Fossil fuel|fossil fuel]] release [[Soot|soot]] into the air. They also release other pollutants into the air.",
+        "They burn fossil fuel. This releases CO2. They also cause other warming effects. These come from nitrogen oxides, vapor trails, and cloud formation."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "thrust",
+      "definition": "A push that moves something forward, like an airplane through the air."
+    },
+    {
+      "word": "airfoil",
+      "definition": "A wing shape that helps a plane rise up into the air."
+    },
+    {
+      "word": "cargo",
+      "definition": "Goods that are carried from one place to another."
+    },
+    {
+      "word": "surveillance",
+      "definition": "Watching an area closely to see what is happening there."
+    },
+    {
+      "word": "fossil fuel",
+      "definition": "A fuel, like coal or oil, that formed from very old plants and animals."
+    },
+    {
+      "word": "pollutants",
+      "definition": "Harmful things that dirty the air, water, or land."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "dd8235b2947369cb-640.webp",
+        "320": "dd8235b2947369cb-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A white and blue airplane with the letters ANA takes off into an orange sunset sky above an airport.",
+      "caption": "An airplane taking off from the airport as the sun sets.",
+      "has_person": false,
+      "credit": "Quintin Soloviev, CC BY-SA 4.0",
+      "source_file": "File:ANA 777-300 Taking off from JFK.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ANA_777-300_Taking_off_from_JFK.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "c29bb84333f27ff0-640.webp",
+        "320": "c29bb84333f27ff0-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A white, red and blue fighter jet with a painted sun-ray design on its tail flies against a clear blue sky.",
+      "caption": "The Russian Knights aerobatic team flying a jet in a low pass over Moscow.",
+      "has_person": false,
+      "credit": "Dmitry A. Mottl, CC BY-SA 4.0",
+      "source_file": "File:Su-27 low pass.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Su-27_low_pass.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "ba6ab25fc9700f28-640.webp",
+        "320": "ba6ab25fc9700f28-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A silver fighter jet with the number 80 on its nose sits on green grass at an outdoor aircraft display, with other planes and tall trees behind it.",
+      "caption": "A silver jet plane on display outdoors, with other planes nearby.",
+      "has_person": false,
+      "credit": "Aeroprints.com, CC BY-SA 3.0",
+      "source_file": "File:80 Blue Sukhoi Su-17 UM-3 Russian Airforce (7724104334).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:80_Blue_Sukhoi_Su-17_UM-3_Russian_Airforce_(7724104334).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "7046f03331898716-640.webp",
+        "320": "7046f03331898716-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "An aerial view of a large white airplane parked outside a big green hangar with a NASA logo, next to several smaller buildings and vehicles on a flat, dry area.",
+      "caption": "A big white airplane is parked near a green NASA hangar.",
+      "has_person": false,
+      "credit": "Alan Radecki Akradecki, CC BY-SA 3.0",
+      "source_file": "File:Edw-nasa-747-041103-01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edw-nasa-747-041103-01.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "3e8705097e2eae75-640.webp",
+        "320": "3e8705097e2eae75-320.webp"
+      },
+      "width": 640,
+      "height": 742,
+      "alt": "A painting of yellow biplanes with round target-style markings flying through a cloudy sky, with dark puffs of smoke rising around them.",
+      "caption": "Old biplanes soaring through the clouds in this painted sky scene.",
+      "has_person": false,
+      "credit": "Weirter, Louis, 1873-1932, Public domain",
+      "source_file": "File:An Aerial Fight Art.IWMART654.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:An_Aerial_Fight_Art.IWMART654.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Gallery",
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Cessna 208B Grand Caravan AN1189964.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Because of low pressure, taste buds are about 30% less sensitive to sweet and salty foods.",
+      "grade": 3.3,
+      "longest_sentence_words": 16,
+      "paragraphs": 19,
+      "words": 396
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "An airplane, also known as an aeroplane or just plane, is a fixed-wing aircraft. It moves by thrust from a jet engine, propeller, or rocket engine. Airplanes come in many shapes and sizes. The use of aircraft is called aviation. Airplanes are used for many things including recreation, transportation of goods and people, military, and research.",
+          "They can move much faster than road (such as cars, buses, motorcycles, off-road vehicles, light trucks, medium trucks and heavy trucks), rail (such as trains or trams) or sea transport (such as boats, ships, and submarines), and so they are often the choice for long distances. Many long distance airplanes are bigger than others because they need to carry more fuel.",
+          "Commercial aviation transports more than four billion passengers annually on airliners. Cargo aircraft carry more than 200 billion ton kilometres of cargo every year, which is less than 1% of the world's cargo movement. Most airplanes are flown by a pilot on board the aircraft, but some are airplanes made to be remotely or computer-controlled such as drones.",
+          "Airplanes fly between many cities all over the world, carrying people and cargo. Big cities usually have an international airport, where large airplanes can land and take off safely. Some large cities like New York City and London have more than one airport. Two major makers of airplanes are Airbus and Boeing.",
+          "Statistics show that riding in a plane is safer than driving in a car."
+        ]
+      },
+      {
+        "heading": "Food",
+        "paragraphs": [
+          "People make jokes about airline food, because they say it tastes bad. While travelling on an airliner at a high altitude, it can cause dryness. Because of the low pressure, a person's taste buds are around 30% less sensitive to sweet and salty foods."
+        ]
+      },
+      {
+        "heading": "Wings",
+        "paragraphs": [
+          "The wings of a fixed-wing aircraft are static planes extending either side of the aircraft. When the aircraft travels forwards, air flows over the wings, which are shaped to create lift. This shape is called an airfoil and is shaped like a bird's wing."
+        ]
+      },
+      {
+        "heading": "Transport",
+        "paragraphs": [
+          "Fixed-wing aircraft have long been used as airliners for moving passengers from place to place. Cargo aircraft carry cargo across seas and long distances, and passenger aircraft also carry some cargo."
+        ]
+      },
+      {
+        "heading": "War",
+        "paragraphs": [
+          "The first aircraft for war bombing was used in Libya in 1911 by Italy against the Ottoman Empire (Italo–Turkish War). Some fixed-wing aircraft are used by air forces to defend countries. These may be fighter aircraft, using guns or missiles for combat with other aircraft. They may be bombers, dropping bombs on ground targets.",
+          "Fixed-wing aircraft allow people to travel longer distances, and faster than ships or trains. Aircraft can fly from New York to London in about 7 hours. It would take one week or more on a ship. Militaries use airplanes to carry their soldiers quickly from place to place.",
+          "Airplanes are also used by the military to see many things on the ground easily. This is called surveillance or reconnaissance. Often, fixed-wing aircraft will take photographs as well, which can be used for military planning later. This role is now being taken over by drones, which are automatic planes."
+        ]
+      },
+      {
+        "heading": "Impact",
+        "paragraphs": [
+          "Fossil fuel-powered aircraft release soot and other pollutants into the atmosphere. They burn fossil fuel which releases CO2 emissions, and has warming non-CO2 effects due to nitrogen oxides (NOx), vapor trails and cloud formation."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "random sample of auto-approved articles"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-03T19:06:44+00:00",
+    "notes": ""
+  }
+}

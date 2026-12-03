@@ -1,0 +1,257 @@
+{
+  "slug": "laptop",
+  "title": "Laptop",
+  "aliases": [
+    "Laptop"
+  ],
+  "packs": [
+    "computer"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Laptop",
+    "revision": 10477925,
+    "url": "https://simple.wikipedia.org/wiki/Laptop",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Laptop&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:49:15+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A laptop is a computer that is easy to carry. It has a screen, a keyboard, and a pointing device.",
+  "sections": [
+    {
+      "heading": "What a laptop is",
+      "paragraphs": [
+        "A laptop is a [[Computer|computer]] that is easy to carry. It has a screen and a keyboard. It also has a pointing device.",
+        "The pointing device can be a touchpad. It can also be a pointing stick.",
+        "Most laptops also have speakers. Most have a [[Microphone|microphone]] and a [[Camera|camera]]. The camera is often called a webcam.",
+        "A built-in [[Rechargeable battery|rechargeable battery]] powers the laptop. You can plug it in while the battery recharges. You can attach other devices, like a [[Monitor|monitor]] and [[Keyboard|keyboard]]. The screen folds down over the keyboard along a [[Hinge|hinge]].",
+        "Laptops have some good points. They can be carried almost anywhere. They usually have a built-in webcam, microphone and speakers. They can be used in smaller spaces. They can be locked away safely.",
+        "Laptops also have some downsides when compared to desktop computers. They are usually more expensive. They are often slower at gaming, video editing or [[Graphic design|graphic design]]."
+      ]
+    },
+    {
+      "heading": "Early portable computers",
+      "paragraphs": [
+        "Portable computers were not made by one person at one time. They grew slowly over the years.",
+        "Some historians count the Osborne 1 as the first true portable. Adam Osborne created it in 1981. It weighed 11 kg (24 pounds).",
+        "The Epson HX-20 came out in July 1982. It was the first laptop-sized notebook computer. It had a rechargeable battery.",
+        "The GRiD Compass came out in April 1982. It was the first computer to use the clamshell design. Almost all modern laptops use this design."
+      ]
+    },
+    {
+      "heading": "Laptops grow more common",
+      "paragraphs": [
+        "In 1983, [[Radio|Radio]] Shack launched the TRS-80 Model 100. In 1986, the improved TRS Model 200 came out. It had a bigger screen that folded down.",
+        "In 1989, [[Apple Computer|Apple Computer]] made the Macintosh Portable. Its later version became the [[PowerBook|PowerBook]].",
+        "Laptops kept getting smaller, lighter and more powerful. Around 2007, netbooks became popular. They were small, cheap laptops.",
+        "After 2010, fewer people bought laptops. Many people chose [[Tablet computer|tablet computers]] instead. Laptops are still used for [[Education|education]]. They are also used for [[Video editing|video editing]] and [[Video game|gaming]]."
+      ]
+    },
+    {
+      "heading": "Gaming laptops",
+      "paragraphs": [
+        "A gaming laptop is a laptop built to play [[Video games|video games]]. It is more powerful than a regular laptop.",
+        "It has stronger parts and a separate [[Graphic card|graphic card]]. It also has big, bright screens. Its keyboards light up.  Gaming laptops cost more than regular laptops."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "portable",
+      "definition": "Able to be carried or moved from place to place."
+    },
+    {
+      "word": "webcam",
+      "definition": "A small camera that sends video, often used on a computer."
+    },
+    {
+      "word": "hinge",
+      "definition": "A joint that lets a lid or screen fold and open."
+    },
+    {
+      "word": "rechargeable",
+      "definition": "Able to be filled with power again by plugging it in."
+    },
+    {
+      "word": "clamshell",
+      "definition": "A design where a screen folds down over a keyboard, like a shell that opens and closes."
+    },
+    {
+      "word": "historians",
+      "definition": "People who study and write about the past."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "916aa43c15bf1ad3-640.webp",
+        "320": "916aa43c15bf1ad3-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Several people sit at tables in a bright room, working on laptops, while a young man in the foreground types on one with his face turned away.",
+      "caption": "Students using laptops to work together.",
+      "has_person": false,
+      "credit": "Michael Coghlan, CC BY-SA 2.0",
+      "source_file": "File:Laptop Study (6951956617).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laptop_Study_(6951956617).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "6749407fa6db83ea-640.webp",
+        "320": "6749407fa6db83ea-320.webp"
+      },
+      "width": 581,
+      "height": 533,
+      "alt": "A cream-colored vintage Portal R2E CCMC computer terminal with a built-in printer, a black keyboard with blue keys, and a small number pad on the right.",
+      "caption": "This is an old Portal computer terminal with its own printer and keyboard, from long before today's laptops!",
+      "has_person": false,
+      "credit": "Geneallonne, CC BY-SA 4.0",
+      "source_file": "File:Image Portal R2E CCMC.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Image_Portal_R2E_CCMC.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "8e93cbb64bcd8ce5-640.webp",
+        "320": "8e93cbb64bcd8ce5-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "An old, boxy Osborne 1 computer with a small screen and a keyboard sits on a wooden shelf under sloping wooden beams.",
+      "caption": "This is an Osborne 1, an old computer that could be carried around like a suitcase!",
+      "has_person": false,
+      "credit": "Marcin Wichary, CC BY 2.0",
+      "source_file": "File:Osborne-1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Osborne-1.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "865ae017b1e8e554-640.webp",
+        "320": "865ae017b1e8e554-320.webp"
+      },
+      "width": 640,
+      "height": 426,
+      "alt": "A smiling man in a dark NASA jacket holds up an open laptop inside a spacecraft, and a small picture shows on its screen.",
+      "caption": "An astronaut shows off a laptop computer aboard a space shuttle in 1985.",
+      "has_person": true,
+      "credit": "NASA, Public domain",
+      "source_file": "File:GRiDCompassInSpace.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GRiDCompassInSpace.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "06be8878e229dd7f-640.webp",
+        "320": "06be8878e229dd7f-320.webp"
+      },
+      "width": 640,
+      "height": 453,
+      "alt": "A white Radio Shack TRS-80 Model 100 portable computer with a small gray screen above a black keyboard.",
+      "caption": "The Radio Shack TRS-80 Model 100, a early portable computer designed by Microsoft.",
+      "has_person": false,
+      "credit": "NapoliRoma, Public domain",
+      "source_file": "File:Radio Shack TRS-80 Model 100.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Radio_Shack_TRS-80_Model_100.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "82064c37e05251e0-640.webp",
+        "320": "82064c37e05251e0-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A dark gaming laptop with glowing red and blue keyboard lights sits on a desk, showing a dim video game scene on its screen.",
+      "caption": "A gaming laptop with colorful glowing keys, ready for playing!",
+      "has_person": false,
+      "credit": "Arnaud 25, CC BY-SA 3.0",
+      "source_file": "File:Alienware.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alienware.JPG",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "They are often slower at gaming, video editing or graphic design.",
+      "grade": 4.1,
+      "longest_sentence_words": 11,
+      "paragraphs": 17,
+      "words": 400
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A laptop is a computer which is easy to carry around. A modern laptop is self-contained, with a screen, keyboard, and pointing device (like a touchpad or pointing stick), plus usually, speakers, a microphone and a camera (webcam). This is all powered by a built-in rechargeable battery, however, the user can also plug the laptop in to use it while recharging the battery. Also, most other external devices such as a monitor and keyboard can be attached if required. The laptop screen folds down over the keyboard, along a hinge, for carrying.",
+          "Laptops have advantages over desktop computers, such as:",
+          "They can be carried almost anywhere, such as between home and office or school.; They usually have a built-in webcam, microphone and speakers, making video calls much easier.; They can be used in smaller spaces.; They can easily be locked away securely, making them harder to steal..",
+          "They're normally more expensive.; They usually have low technical specifications.; They're often slower than desktop computers with complex tasks like gaming, video editing or graphic design.; They're easily stolen.; They travel frequently, so laptops are more likely to be damaged.; They're more difficult and expensive to repair.."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "Like computers themselves, portable microcomputers were not invented at any one time by one person. They developed gradually.",
+          "The Portal, from the French company R2E Micral CCMC, appeared in September 1980 at the SICOB show in Paris. Its keyboard had 58 alphanumeric keys and 11 numeric keys (separate blocks), a 32-character LED screen, a floppy disk drive, a printer and a 220V power supply. It weighed 12 kg (26 pounds) and its dimensions were 45 cm × 45 cm × 15 cm (18 in x 18 in x 6 in). It had no hinge and its operating system was Prolog.",
+          "Some historians, however, count as the first \"true\" portable to be the Osborne 1. It was created in 1981 by Adam Osborne, who was also a former book publisher. He was the founder of Osborne Computer. His portable computer weighed 11 kg (24 pounds) and had a five-inch (13 cm) screen, a serial port and two floppy disk drives. Several programs were included with the Osborne 1. Customers could also buy a 1-hour battery pack.",
+          "The first \"laptop-sized notebook computer\" was the Epson HX-20, released in July 1982. It had a four-line, liquid crystal display (LCD) screen, a rechargeable battery, and a receipt-size printer, in a 1.6 kg (3.5 lb) body, the size of an A4 notebook. It was described as a \"laptop\" and \"notebook\" computer in its patent.",
+          "The first computer to use the \"clamshell\" design, which is used in almost all modern laptop designs, was the GRiD Systems Corporation's GriD Compass, released in April 1982. This computer was one fifth the weight of any other computer used at that time, however, it required mains power, because it had no battery. Despite this, they were very popular with the Military of the United States and NASA, who used the laptop in its Space Shuttle program, in the 1980s.",
+          "Also in 1982, two computer designers from Microsoft, Kazuhiko Nishi and Bill Gates, worked on a new portable computer. The prototype was presented to Radio Shack, who agreed to start making it. It was launched in 1983, as the TRS-80 Model 100, which had an eight-line LCD screen. In 1986, the improved version, called TRS Model 200, was released, which had a much larger, fold-down LCD screen, and looked pretty much like the laptops that we know today.",
+          "The next few years saw the appearance of a laptop PC from Compaq Computers and the first notebook-style laptop from NEC called NEC UltraLite. The year 1989 was quite successful for laptop producers. First, Apple Computer developed the Macintosh Portable, the evolution of which turned it into the PowerBook. Then, a company named Zenith Data Systems introduced the Zenith MinisPort, a portable computer weighing 6 pounds (2.72 kg). Finally, there was Compaq Computers, who released the Compaq LTE.",
+          "The development of laptops is continuing, with various upgrades and additional functions added, including screens with new screen technologies like in-plane switching panels and touch screens, all while the devices continue to get smaller and lighter, and more powerful. Around 2007, netbook computers became popular. Netbooks are small, cheap laptops with screens of about 10 inches (25 cm) or less, but replaced the usual Hard disk at the time with a solid-state drive (SSD). Now, SSDs are more common in laptops, and netbooks are no longer made. Despite these advances, after 2010, people bought fewer laptops because of the popularity of tablet computers, which are even more portable. Today, laptops continue to be used for areas like education, video editing and gaming.",
+          "In 2005, an organization called One Laptop Per Child started trying to improve education for students in less rich countries using their own laptop, the XO-1. However, their plan failed, and OLPC now hands out Chromebooks instead."
+        ]
+      },
+      {
+        "heading": "Gaming laptop",
+        "paragraphs": [
+          "A gaming laptop is a laptop that is built to play video games. Gaming laptops are more powerful than regular laptops, and are made with stronger parts, a separate graphic card (GPU), large and bright screens with fast frame rates, colorful keyboards that light up, and more fans and vents. However, they are more expensive than regular laptops. The most common program people use to play games on these laptops is Steam."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "1 photo(s) of real people"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-03T19:00:39+00:00",
+    "notes": ""
+  }
+}

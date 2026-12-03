@@ -1,0 +1,50 @@
+# Topic pack: Insect
+# Created from a topic typed into the workflow on 2026-12-03.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: insect
+title: "Insect"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Insect"
+  - "Ant"
+  - "Honey bee"
+  - "Bumblebee"
+  - "Butterfly"
+  - "Monarch butterfly"
+  - "Moth"
+  - "Bombyx mori"
+  - "Dragonfly"
+  - "Damselfly"
+  - "Grasshopper"
+  - "Cricket (insect)"
+  - "Firefly"
+  - "Mantis"
+  - "Phasmatodea"
+  - "Beetle"
+  - "Dung beetle"
+  - "Coccinellidae"
+  - "Termite"
+  - "Cicada"
+  - "Mayfly"
+  - "Gerridae"
+  - "Wasp"
+  - "Metamorphosis"
+  - "Pollination"
+  - "Compound eye"
+  - "Exoskeleton"
+  - "Pupa"
+  - "Cocoon"
+  - "Camouflage"
+  - "Bioluminescence"
+  - "Mimicry"
+  - "Waggle dance"
+  - "Entomology"
+  - "Jean-Henri Fabre"
+  - "Maria Sibylla Merian"
+  - "Eric Carle"
+  - "The Very Hungry Caterpillar"
+  - "Leafcutter ant"
+  - "Natural History Museum, London"

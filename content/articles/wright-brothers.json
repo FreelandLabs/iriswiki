@@ -1,0 +1,214 @@
+{
+  "slug": "wright-brothers",
+  "title": "Wright brothers",
+  "aliases": [
+    "Wright brothers"
+  ],
+  "packs": [
+    "plane"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Wright brothers",
+    "revision": 11010729,
+    "url": "https://simple.wikipedia.org/wiki/Wright_brothers",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Wright_brothers&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:44:43+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Orville and Wilbur Wright were brothers who built and flew the first controlled, powered airplane. They first flew it in 1903.",
+  "sections": [
+    {
+      "heading": "The first flight",
+      "paragraphs": [
+        "Orville and Wilbur Wright designed, built, and flew the first controlled, powered [[Airplane|airplane]]. They did this on [[December 17|December 17]], 1903.",
+        "They spent many years testing [[Glider|gliders]] and other vehicles before their first powered [[Flight|flight]]. They also made the first way to steer an airplane.",
+        "They designed the [[Aircraft|aircraft]] in Dayton, Ohio. Their first test flight was in Kitty Hawk, North Carolina.",
+        "Some people say the Wrights did not invent everything. They did not invent the motor or the [[Propeller|propeller]]. They put existing parts together in a new way. Their plane first needed a catapult to get into the air."
+      ]
+    },
+    {
+      "heading": "Before building airplanes",
+      "paragraphs": [
+        "The Wrights grew up in [[Dayton, Ohio|Dayton, Ohio]]. Their father was a [[Clergy|minister]]. There were many books in their house. They were encouraged to ask questions and explore what interested them.",
+        "They went to high school but did not go to college. They started a [[Newspaper|newspaper]] instead. Later, they opened a shop to build and repair [[Bicycle|bicycles]]."
+      ]
+    },
+    {
+      "heading": "Working on the airplanes",
+      "paragraphs": [
+        "By the 1890s, the Wrights were interested in flight. They were especially interested in the [[Glider|gliders]] of [[Otto Lilienthal|Otto Lilienthal]]. They started working on airplanes in their bicycle shop.",
+        "They thought controlling a plane was a big problem of flight. They invented control surfaces, such as a [[Rudder|rudder]] that worked in the air. They built wings that could twist a little. They called this steering system wing-warping.",
+        "From 1900 to 1902, they built gliders in Dayton. They tested them in Kitty Hawk, where the winds were strong and steady. They also built a wind tunnel to test how well wing shapes lift a plane."
+      ]
+    },
+    {
+      "heading": "Flying",
+      "paragraphs": [
+        "In 1903, the brothers built a powered airplane. It had [[Propeller|propellers]] and a small engine. The Wright Flyer first flew successfully on [[December 17|December 17]], 1903, near [[Kitty Hawk, North Carolina|Kitty Hawk, North Carolina]].",
+        "This was the first time people flew a powered plane they could control. The brothers kept improving their design. By 1905, they had a very good plane.",
+        "They kept their work mostly secret for a couple of years. They showed it to the world in 1908. They had filed a patent on their steering system on March 23, 1903.",
+        "After that, they started a company to build airplanes. The Wright brothers fought a patent war with Glenn Curtiss over who invented airplane steering. They filed lawsuits against each other. Wilbur died during this fight. Orville later sold the company. He died in 1948."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "glider",
+      "definition": "A plane with no engine that flies by air moving over its wings."
+    },
+    {
+      "word": "propeller",
+      "definition": "A set of spinning blades that pushes air to move a plane or boat."
+    },
+    {
+      "word": "rudder",
+      "definition": "A flat part on a plane that helps it turn left or right."
+    },
+    {
+      "word": "patent",
+      "definition": "A legal paper that says a person invented something and owns the idea."
+    },
+    {
+      "word": "minister",
+      "definition": "A person who leads a church and helps people with their faith."
+    },
+    {
+      "word": "lawsuits",
+      "definition": "Cases where people take each other to court to settle a problem."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "24e71f535dd0481b-640.webp",
+        "320": "24e71f535dd0481b-320.webp"
+      },
+      "width": 640,
+      "height": 762,
+      "alt": "A black-and-white portrait of a man with a large moustache, wearing a dark suit, white collar and patterned tie.",
+      "caption": "A man in a smart suit and striped tie, posing for an old-fashioned portrait photo.",
+      "has_person": true,
+      "credit": "Unknown authorUnknown author, Public domain",
+      "source_file": "File:Orville Wright.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orville_Wright.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9cbd2d4fee13d948-640.webp",
+        "320": "9cbd2d4fee13d948-320.webp"
+      },
+      "width": 640,
+      "height": 845,
+      "alt": "A black-and-white portrait photo of a man with short hair, wearing a dark striped suit, white collar and patterned tie, against a dark background.",
+      "caption": "A man in a smart striped suit and tie.",
+      "has_person": true,
+      "credit": "Orville Wright and Wilbur Wright (credited as photographers) [1], [2], Public domain",
+      "source_file": "File:Wilbur Wright.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "04a93fee52ad4364-640.webp",
+        "320": "04a93fee52ad4364-320.webp"
+      },
+      "width": 640,
+      "height": 382,
+      "alt": "A black-and-white photo of an early biplane with long, thin wings lifting off a flat sandy field, with a small figure in a dark suit running beside it.",
+      "caption": "The first flight! Orville Wright is flying the plane while Wilbur Wright runs alongside.",
+      "has_person": false,
+      "credit": "John T. Daniels, Public domain",
+      "source_file": "File:Wrightflyer.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Wilbur and Glenn Curtiss fought a patent war over who invented airplane steering.",
+        "problem": "The source says the Wright brothers (both Orville and Wilbur) had the patent war with Glenn Curtiss. The rewrite names only Wilbur, which leaves Orville out of a fight the source credits to them both.",
+        "fix": "The Wright brothers fought a patent war with Glenn Curtiss over who invented airplane steering."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "They also built a wind tunnel to test how well wing shapes lift a plane.",
+      "grade": 3.4,
+      "longest_sentence_words": 15,
+      "paragraphs": 13,
+      "words": 391
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Wright brothers, Orville Wright (August 19, 1871 – January 30, 1948) and Wilbur Wright (April 16, 1867 – May 30, 1912), designed, built, and flew the first controlled, powered, heavier-than-air airplane on December 17, 1903. They had been experimenting for many years with gliders and other vehicles before their first powered flight. They are also known for making the first way to steer an airplane. They designed the aircraft in Dayton, Ohio, and their first test flight was in Kitty Hawk, North Carolina.",
+          "To say the it was an invention is somewhat of a stretch. Gliders could most certainly be controlled and they did not invent the motor or the propeller. Rather they assembled a device that put the parts together in such a way as to make a limited flight possible. They did not invent movable control surfaces but put in extra surfaces of similar nature in different locations. In actual fact it was an innovative design made to fly via a catapult launch system in the first instance. The fact that it needed to become airborne using a catapult indicates that it was in actual fact a powered glider rather than a true aircraft. It bore none of the basic factors that led to true self powered flight that emerged shortly thereafter but they did manage to patient it in the USA. Whilst that stopped innovation within the confines of the USA Europe ignored them and went on to develop more airworthy devices that became the bedrock for powered flight."
+        ]
+      },
+      {
+        "heading": "Before building airplanes",
+        "paragraphs": [
+          "The Wrights grew up in Dayton, Ohio. They were sons of a minister. There were many books in their house, and they were encouraged to ask questions and discover whatever they thought was interesting. Sometimes their father would ask them to argue for a topic, then switch sides and argue for the opposite point of view.",
+          "They went to high school, but did not go to college; they started a newspaper instead. After that, they started a shop to build and repair bicycles."
+        ]
+      },
+      {
+        "heading": "Working on the airplanes",
+        "paragraphs": [
+          "“By the 1890s, the Wrights were interested in flight, especially the gliders of Otto Lilienthal. They started working on making airplanes in their bicycle shop. They thought controlling a plane was one of the big problems of flight. Lilienthal and others had been killed when they could not control their aircraft. The Wright brothers fixed the problem by inventing control surfaces, such as a rudder that would work in the air. They built wings that could be twisted a little and moved up and down slightly, to control flight. They called this steering system wing-warping.",
+          "From 1900 to 1902, they built gliders in Dayton and tested them in Kitty Hawk, where there were strong and steady winds. They also made small versions of the wings and built a wind tunnel for model airplanes to test how well different wing shapes would lift an airplane.”"
+        ]
+      },
+      {
+        "heading": "Flying",
+        "paragraphs": [
+          "In 1903, they built a powered airplane that had propellers and a small engine. The Wright Flyer airplane first flew successfully on December 17, 1903, near Kitty Hawk, North Carolina. This was the first time people ever flew a powered airplane they could control. Before that, people flew in balloons or gliders or, for a very short time, in planes they could not control. The two brothers continued to make changes to their design and had a very good plane by 1905.",
+          "The Wright Brothers kept their discovery largely secret for a couple of years, until they showed it to the world in 1908 (They had filed a patent on their steering system March 23, 1903.)",
+          "After that, they started a company to build airplanes. They had a patent war with Glenn Curtiss, filing lawsuits against each other over who really invented the airplane steering system. The Wrights believed that Curtiss' aileron system was too similar to their own steering system and that he had copied them. During the patent war, Wilbur died. Orville continued working to keep his reputation as the first man to fly. Later he sold the airplane company and became an elder statesman of aviation. He died in 1948."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "2 photo(s) of real people"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-03T19:06:51+00:00",
+    "notes": ""
+  }
+}

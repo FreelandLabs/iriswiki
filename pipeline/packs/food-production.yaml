@@ -1,0 +1,51 @@
+# Topic pack: Food production
+# Created from a topic typed into the workflow on 2026-12-03.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: food-production
+title: "Food production"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Agriculture"
+  - "Farm"
+  - "Crop"
+  - "Harvest"
+  - "Wheat"
+  - "Rice"
+  - "Maize"
+  - "Potato"
+  - "Tomato"
+  - "Apple"
+  - "Orchard"
+  - "Greenhouse"
+  - "Hydroponics"
+  - "Vertical farming"
+  - "Compost"
+  - "Soil"
+  - "Seed"
+  - "Crop rotation"
+  - "Pollination"
+  - "Bee"
+  - "Beekeeping"
+  - "Honey"
+  - "Cattle"
+  - "Sheep"
+  - "Goat"
+  - "Pig"
+  - "Chicken"
+  - "Dairy farming"
+  - "Milk"
+  - "Cheese"
+  - "Butter"
+  - "Flour"
+  - "Bread"
+  - "Sugarcane"
+  - "Cocoa bean"
+  - "Coffee"
+  - "Tea"
+  - "Irrigation"
+  - "Tractor"
+  - "Combine harvester"
+  - "Farmers' market"

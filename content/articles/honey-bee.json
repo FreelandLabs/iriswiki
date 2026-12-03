@@ -1,0 +1,193 @@
+{
+  "slug": "honey-bee",
+  "title": "Honey bee",
+  "aliases": [
+    "Honey bee"
+  ],
+  "packs": [
+    "insect"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Honey bee",
+    "revision": 10938569,
+    "url": "https://simple.wikipedia.org/wiki/Honey_bee",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Honey_bee&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:45:19+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A honey bee is a kind of bee in the genus Apis. Honey bees live together in colonies and make honey.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "A honey bee is any [[Bee|bee]] in the [[Genus|genus]] Apis. All honey bees are [[Eusocial|eusocial]] flying insects. They live in colonies of many sizes.",
+        "All honey bees are native to [[Africa-Eurasia|Afro-Eurasia]]."
+      ]
+    },
+    {
+      "heading": "Name",
+      "paragraphs": [
+        "The scientific name \"Apis\" is [[Latin|Latin]] for \"bee\"."
+      ]
+    },
+    {
+      "heading": "Description",
+      "paragraphs": [
+        "Honey bees are only a small part of the 20,000 known kinds of bee.",
+        "They make and store [[Honey|honey]]. They build long-lasting [[Colony (biology)|colonial]] nests from [[Beeswax|wax]]. There are both stinging and stingless honey bees."
+      ]
+    },
+    {
+      "heading": "Distribution",
+      "paragraphs": [
+        "Honey bees seem to have started in South and [[Southeast Asia|Southeast Asia]]. All living species except the [[European honey bee|European honey bee]] are native to that region."
+      ]
+    },
+    {
+      "heading": "Species",
+      "paragraphs": [
+        "Honey bees are the only living members of the [[Tribe (biology)|tribe]] Apini. All of them are in the genus Apis. There are seven [[Species|species]] of honey bee. They have 44 [[Subspecies|subspecies]] in total. In the past, scientists recognized between six and eleven species.",
+        "Some other bees make and store honey. Only members of the genus Apis are true honey bees. The study of honey bees is called ''melittology''."
+      ]
+    },
+    {
+      "heading": "Fossil records",
+      "paragraphs": [
+        "The first Apis bees appear in the European [[Fossil|fossil record]] about 34 million years ago. Bees were in Europe by then. Few [[Fossil|fossil]] sites are known from South Asia, where honey bees likely began.",
+        "No Apis species lived in the [[New World|New World]] during human times. The honey bee A. mellifera was brought there by Europeans. Only one fossil species is known from there. It is a single specimen about 14 million years old, from [[Nevada|Nevada]].",
+        "The close relatives of honey bees are [[Bumblebee|bumblebees]] and stingless bees. They are also social, but their families are smaller.",
+        "All honey bees, and perhaps all bees, use scent to coordinate their work. Nasonov's gland makes a [[Pheromone|pheromone]]. This [[Pheromone|pheromone]] calls worker bees together. It can attract workers to a settled [[Swarm|swarm]]. It can also guide lost bees back to the hive."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "genus",
+      "definition": "A group of closely related kinds of living things, like a family of plants or animals."
+    },
+    {
+      "word": "eusocial",
+      "definition": "Living in a group where many animals work together and only a few have young."
+    },
+    {
+      "word": "pheromone",
+      "definition": "A special scent that an animal gives off to send a message to others of its kind."
+    },
+    {
+      "word": "fossil",
+      "definition": "The remains or marks of a living thing from long ago, found in rock."
+    },
+    {
+      "word": "swarm",
+      "definition": "A large group of bees that leave the hive together to find a new home."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Mating takes place between a queen and drones from other colonies.; A fertilized queen can lay male or female eggs. Eggs laid by the queen are usually unfertilized. They become haploid female workers: the bees seen usually collecting pollen and nectar from flowers are the female workers.; The average lifespan of a queen is three to four years. Drones usually die after mating or are expelled from the hive before the winter. Workers live for a few weeks to several months..",
+        "why": "sexual=1 (Mild, basic biology mention of mating between queen and drones.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Apis mellifera flying.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The first Apis bees appear in the European fossil record about 34 million years ago.",
+      "grade": 3.7,
+      "longest_sentence_words": 15,
+      "paragraphs": 12,
+      "words": 301
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A honey bee (or honeybee) is any bee that is a member of the genus Apis. They are all eusocial flying insects which live in colonies of various sizes. All honey bees are native to Afro-Eurasia."
+        ]
+      },
+      {
+        "heading": "Name",
+        "paragraphs": [
+          "The scientific name \"Apis\" is Latin for \"bee\""
+        ]
+      },
+      {
+        "heading": "Description",
+        "paragraphs": [
+          "They are only a small fraction of the 20,000 known species of bee. They produce and store honey and make perennial, colonial nests from wax. There are both stinging and stingless honey bees."
+        ]
+      },
+      {
+        "heading": "Distribution",
+        "paragraphs": [
+          "Honey bees appear to have originated from South and Southeast Asia as all the extant species except the European honey bee are native to that region."
+        ]
+      },
+      {
+        "heading": "Species",
+        "paragraphs": [
+          "Honey bees are the only living members of the tribe Apini, all in the genus Apis. There are only seven species of honey bee, with a total of 44 subspecies. Historically, from six to eleven species have been recognized.",
+          "Some other types of bees produce and store honey, but only members of the genus Apis are true honey bees. The study of honey bees is known as ''melittology''."
+        ]
+      },
+      {
+        "heading": "Fossil records",
+        "paragraphs": [
+          "The first Apis bees appear in the European fossil record at the Eocene–Oligocene boundary (34 million years ago). This shows that the bees were present in Europe by that time. Few fossil deposits are known from South Asia, the suspected region of honey bee origin.",
+          "No Apis species existed in the New World during human times before the introduction of A. mellifera by Europeans. Only one fossil species is known, a single 14-million-year-old specimen from Nevada.",
+          "The close relatives of modern honey bees – bumblebees and stingless bees – are also social, but with smaller numbers in their families.",
+          "All honey bees (and perhaps all bees) use scent as a way to co-ordinate their activities. Nasonov's gland produces a pheromone used to get worker bees together. The pheromone can attract workers to a settled swarm and draw bees who have lost their way back to the hive."
+        ]
+      },
+      {
+        "heading": "Mating information",
+        "paragraphs": [
+          "Mating takes place between a queen and drones from other colonies.; A fertilized queen can lay male or female eggs. Eggs laid by the queen are usually unfertilized. They become haploid female workers: the bees seen usually collecting pollen and nectar from flowers are the female workers.; The average lifespan of a queen is three to four years. Drones usually die after mating or are expelled from the hive before the winter. Workers live for a few weeks to several months.."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T18:45:37+00:00",
+    "notes": ""
+  }
+}

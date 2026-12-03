@@ -1,0 +1,195 @@
+{
+  "slug": "personal-computer",
+  "title": "Personal computer",
+  "aliases": [
+    "Personal computer"
+  ],
+  "packs": [
+    "computer"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Personal computer",
+    "revision": 10814147,
+    "url": "https://simple.wikipedia.org/wiki/Personal_computer",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Personal_computer&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:45:38+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A PC is a kind of computer. It is the most popular kind in offices and homes.",
+  "sections": [
+    {
+      "heading": "What is a PC?",
+      "paragraphs": [
+        "A PC is a kind of [[Computer|computer]]. It is the most popular kind in offices and homes.",
+        "The first PC was called the \"IBM PC.\" [[IBM|IBM]] made it in 1981. Many computers were made before it.",
+        "[[Smartphone|Smartphones]] and [[Tablet computer|tablets]] are also computers. They are for one person to use. They are not often called PCs."
+      ]
+    },
+    {
+      "heading": "Operating systems",
+      "paragraphs": [
+        "Most PCs have a set of [[Software|software]] called an operating system. The operating system handles many jobs.",
+        "One job is to give users a user interface, or UI. The most popular operating system on PCs is [[Microsoft Windows|Windows]]. It is sold by [[Microsoft|Microsoft Corporation]].",
+        "PCs made by [[Apple Inc.|Apple Inc.]] use a different system called [[Mac OS|Mac OS]]. You can also get many free operating systems.",
+        "Some are [[Linux|Linux]] operating systems. There are over 300 Linux distributions. Each one has its own purpose or feel. [[Ubuntu|Ubuntu]] Linux is the most-used one."
+      ]
+    },
+    {
+      "heading": "Parts of a PC",
+      "paragraphs": [
+        "A PC needs a few basic parts to work. The base unit, or tower, holds the parts.",
+        "Most people use a [[Computer mouse|mouse]] and [[Keyboard (computer)|keyboard]] for input. A [[Computer monitor|monitor]] or small [[Television|TV]] shows the output. A [[Laptop|laptop]] has all these parts in one place.",
+        "Inside the tower is the [[Motherboard|motherboard]]. Other parts are the [[CPU|CPU]], [[Memory|memory]], and a [[Data storage device|data storage device]].",
+        "The CPU stands for Central Processing Unit. It follows instructions in the [[Computer program|programs]] it runs. [[Random access memory|RAM]] moves information fast to and from the processor.",
+        "A [[Hard disk|hard disk]] or [[Solid-state drive|solid-state drive]] holds programs and data. It keeps them when the computer is off.",
+        "Some computers have a [[Network card|modem]]. It sends data over a phone line or cable TV lines. Newer PCs have sockets called [[Port|ports]]. The most common ones are [[USB port|USB ports]]."
+      ]
+    },
+    {
+      "heading": "How people use PCs",
+      "paragraphs": [
+        "People use computers for [[Employment|work]]. They do [[Research|research]] on the internet. They keep [[Record|records]] and write documents.",
+        "Computers also help people with [[Communication|communicating]]. People can use [[E-mail|e-mail]] or [[Skype|Skype]] to talk with others around the world.",
+        "Many people also use computers for fun. They play [[Computer game|computer games]].",
+        "Some PCs are made for one special job. [[Gaming PC|Gaming PCs]] have strong [[Graphics processing unit|graphics cards]] for 3D games. [[Workstation|Workstations]] have parts you can count on. They are for important work. A [[Business|business]] might depend on this work."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "operating system",
+      "definition": "The main set of software that helps a computer run and do its jobs."
+    },
+    {
+      "word": "user interface",
+      "definition": "The part of a computer that lets a person use it, like the screen and buttons."
+    },
+    {
+      "word": "CPU",
+      "definition": "The part of a computer that follows instructions. It stands for Central Processing Unit."
+    },
+    {
+      "word": "RAM",
+      "definition": "A kind of memory that helps the computer move information fast."
+    },
+    {
+      "word": "modem",
+      "definition": "A device that sends and receives data over a phone line or cable."
+    },
+    {
+      "word": "distribution",
+      "definition": "One version of the Linux operating system, made with its own purpose or feel."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "92787399b8b85fea-640.webp",
+        "320": "92787399b8b85fea-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A desk setup with two white computer monitors, a keyboard, a mouse on a blue mouse pad, a can of Diet Coke, and a white computer tower beside a printer.",
+      "caption": "A 1990s computer setup with two monitors, ready for work or play!",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Computer home station.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Computer_home_station.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "af016f5dbb649c43-640.webp",
+        "320": "af016f5dbb649c43-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A colourful world map titled 'The Global Digital Divide' shows countries shaded in different colours to represent how many computers there are per 100 people, with an inset map zooming in on Europe and a key in the bottom left corner.",
+      "caption": "This map shows how many computers people have in different countries around the world.",
+      "has_person": false,
+      "credit": "Dakman5 at English Wikipedia, Public domain",
+      "source_file": "File:Global Digital Divide1.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Global_Digital_Divide1.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The first PC was called the \"IBM PC.\" IBM made it in 1981.",
+      "grade": 3.2,
+      "longest_sentence_words": 13,
+      "paragraphs": 17,
+      "words": 357
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A personal computer (PC) is the common name for a type of computer that is most popular in offices and homes. The first PC called the \"IBM PC\" was made by the company called IBM in 1981, although many computers were made before like the Commodore PET. Smartphones and tablets are also computers for personal use, but they are not often called \"personal computers\"."
+        ]
+      },
+      {
+        "heading": "Operating Systems",
+        "paragraphs": [
+          "Today, most PCs usually have a basic set of software called an operating system. The operating system is responsible for several tasks including providing a user interface (UI). The most popular operating system on PCs is Windows, sold by Microsoft Corporation. The first PCs usually had their operating system on a floppy disk. On x86 PCs, this was often MS-DOS. PCs made by a company called Apple Inc. use a different system of software called Mac OS that is also made by Apple Inc.",
+          "Many free operating systems are available. Some are called Linux operating systems. There are over 300 different Linux \"distributions\". Each one has a different purpose/feel. Ubuntu Linux is the most-used Linux distribution. Various other operating systems are available, many of which are based on Unix."
+        ]
+      },
+      {
+        "heading": "Parts of a personal computer",
+        "paragraphs": [
+          "A modern PC has a minimum set of parts to be useful. The \"base unit\" or \"tower\" (case) houses the computer parts. Usually, a mouse and keyboard are used for input, however some operating systems need only a keyboard. A monitor or small TV is usually needed to view output. In a laptop computer these parts are all together.",
+          "Inside the base unit or tower there are many electronic parts. The main parts are the motherboard, CPU, memory, and a data storage device, such as a hard disk or solid-state drive.",
+          "The CPU (Central Processing Unit) follows the instructions in the operating system and application programs. The memory, or RAM (random access memory), is for moving information (or data) quickly to and from the processor. The hard disk or solid-state drive hold programs and data while the computer is powered off. Floppy drives, CD-ROM drives, and USB flash drives are used for portable data storage.",
+          "Computers sometimes have a modem to send and receive data over a phone line, or more recently, over cable television lines. Computers can also be connected to a computer network using a network card.",
+          "Modern PCs have various sockets called ports. The most common ports are known as USB ports."
+        ]
+      },
+      {
+        "heading": "Uses for personal computers",
+        "paragraphs": [
+          "Computers may be used for work, including doing research using the internet, keeping records; or writing documents. Other uses include communicating, with people across the world using Instant messaging, e-mail or Skype or recreation activity such as playing computer games. Some PCs are designed for a specific purpose, for example gaming PCs have powerful graphics cards for 3D games, whereas workstations have reliable hardware for important work that a business might depend on."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "random sample of auto-approved articles"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-03T19:01:33+00:00",
+    "notes": ""
+  }
+}

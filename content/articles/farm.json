@@ -1,0 +1,172 @@
+{
+  "slug": "farm",
+  "title": "Farm",
+  "aliases": [
+    "Farm"
+  ],
+  "packs": [
+    "food-production"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Farm",
+    "revision": 9944648,
+    "url": "https://simple.wikipedia.org/wiki/Farm",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Farm&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:44:25+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A farm is a piece of land. People use farms to grow crops or raise animals, and farms provide most of the food for people.",
+  "sections": [
+    {
+      "heading": "What a Farm Is",
+      "paragraphs": [
+        "A farm is a piece of [[Land|land]]. People use it to grow [[Crop|crops]] and/or [[Animal husbandry|raise animals]].",
+        "People who grow these plants or raise these animals are called [[Farmer|farmers]]. This work is called [[Farming|farming]]."
+      ]
+    },
+    {
+      "heading": "Kinds of Farmland",
+      "paragraphs": [
+        "Land used to grow plants is called farmland. Land used to feed animals with its grass is called [[Pasture|pasture]].",
+        "Land that can be used to grow plants for food is called [[Arable land|arable land]]."
+      ]
+    },
+    {
+      "heading": "Farms and Food",
+      "paragraphs": [
+        "Many farms are very large. They can cause damage. In some places, farms are many and small, and can also cause damage.",
+        "Farms provide most of the food for people. Some people farm to eat the food they grow. This is called [[Subsistence agriculture|subsistence agriculture]].",
+        "Other farms, including large ones, sell their [[Product (consumer goods)|produced]] crops or animals, like [[Horse trading|horses]]. They sell to markets far away in [[Urban area|urban areas]]. This is called commercial or industrial farming.",
+        "Most subsistence farms are in poorer countries. Industrial farms are in richer countries."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "crops",
+      "definition": "Plants that people grow to eat or use."
+    },
+    {
+      "word": "pasture",
+      "definition": "Grassy land where animals eat grass."
+    },
+    {
+      "word": "arable land",
+      "definition": "Land that is good for growing plants for food."
+    },
+    {
+      "word": "subsistence agriculture",
+      "definition": "Farming to grow food that the farmer eats."
+    },
+    {
+      "word": "urban areas",
+      "definition": "Places where many people live close together, like cities."
+    },
+    {
+      "word": "markets",
+      "definition": "Places where people buy and sell things."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "079785c6453726d3-640.webp",
+        "320": "079785c6453726d3-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A sunny farm yard with tall palm trees, green grass, small wooden shelters with green and red roofs, and metal fences.",
+      "caption": "A sunny farm in Melaka, Malaysia, with palm trees and cosy little shelters.",
+      "has_person": false,
+      "credit": "Chongkian, CC BY-SA 4.0",
+      "source_file": "File:Melaka Tropical Fruit Farm - Interior.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Melaka_Tropical_Fruit_Farm_-_Interior.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9560e5daf11f4f1e-640.webp",
+        "320": "9560e5daf11f4f1e-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Rolling hills covered in neat rows of green tea bushes, with one bare white tree standing among them.",
+      "caption": "Tea bushes growing in rows on a plantation in India.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY 2.0",
+      "source_file": "File:Tea plantation in India02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tea_plantation_in_India02.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "A farm that produces fruits or nuts is called an orchard.; A farm that produces grapes is called a vineyard.; A farm that raises and trains horses is called a stable.; A farm that produces milk and dairy products is called a dairy farm.; If the animals are raised for meat it is a ranch.; A large farm that produces non-essential crops like tobacco, coffee, cotton or sugarcane is called a plantation.; A farm that produces rice and taro is called a paddy field..",
+        "why": "keyword 'rape'"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Land that can be used to grow plants for food is called arable land.",
+      "grade": 2.4,
+      "longest_sentence_words": 14,
+      "paragraphs": 8,
+      "words": 152
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A farm is a piece of land used to grow crops and/or raise animals.",
+          "People who grow these plants or raise these animals are called farmers. This work is called farming.",
+          "Land that is used to grow plants is called farmland. Land that is used to feed animals with its grass is called pasture. Land that can be used to grow plants for food is called arable land.",
+          "Many farms are very large and can cause damage. In some places farms are many and small, and can also cause damage. Farms provides most of the food for people. Some people farm to eat the food they produce (subsistence agriculture). Other farms, including large ones, sell their produced crops or animals, like horses, to markets far away in urban areas (commercial or industrial farming). Most subsistence farms are in poorer countries, while industrial farms are in richer countries."
+        ]
+      },
+      {
+        "heading": "Kinds of farms",
+        "paragraphs": [
+          "A farm that produces fruits or nuts is called an orchard.; A farm that produces grapes is called a vineyard.; A farm that raises and trains horses is called a stable.; A farm that produces milk and dairy products is called a dairy farm.; If the animals are raised for meat it is a ranch.; A large farm that produces non-essential crops like tobacco, coffee, cotton or sugarcane is called a plantation.; A farm that produces rice and taro is called a paddy field.."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T18:44:42+00:00",
+    "notes": ""
+  }
+}
