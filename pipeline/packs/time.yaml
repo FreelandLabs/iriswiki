@@ -1,0 +1,50 @@
+# Topic pack: Time
+# Created from a topic typed into the workflow on 2026-12-03.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: time
+title: "Time"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Time"
+  - "Clock"
+  - "Calendar"
+  - "Hourglass"
+  - "Sundial"
+  - "Water clock"
+  - "Watch"
+  - "Alarm clock"
+  - "Day"
+  - "Week"
+  - "Month"
+  - "Year"
+  - "Leap year"
+  - "Leap second"
+  - "Hour"
+  - "Minute"
+  - "Second"
+  - "Time zone"
+  - "Daylight saving time"
+  - "Noon"
+  - "Midnight"
+  - "Equinox"
+  - "Solstice"
+  - "Season"
+  - "Lunar phase"
+  - "Time capsule"
+  - "Atomic clock"
+  - "Birthday"
+  - "Stopwatch"
+  - "Stonehenge"
+  - "Big Ben"
+  - "Cuckoo clock"
+  - "Grandfather clock"
+  - "Metronome"
+  - "Time travel"
+  - "Christiaan Huygens"
+  - "John Harrison"
+  - "Gregorian calendar"
+  - "Maya calendar"
+  - "Earth's rotation"

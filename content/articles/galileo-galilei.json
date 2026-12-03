@@ -1,0 +1,215 @@
+{
+  "slug": "galileo-galilei",
+  "title": "Galileo Galilei",
+  "aliases": [
+    "Galileo Galilei"
+  ],
+  "packs": [
+    "gravity"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Galileo Galilei",
+    "revision": 11067667,
+    "url": "https://simple.wikipedia.org/wiki/Galileo_Galilei",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Galileo_Galilei&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T20:00:57+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Galileo Galilei was an Italian polymath, which means he worked in many fields of learning. He is known for his discoveries about the sky, his work in physics, and his trial for heresy.",
+  "sections": [
+    {
+      "heading": "Who was Galileo?",
+      "paragraphs": [
+        "Galileo Galilei lived from 1564 to 1642. He was an [[Italy|Italian]] [[Polymath|polymath]]. He was first going to be a doctor, but he became a tutor instead. He later taught mathematics and natural science in [[Padua|Padua]] and [[Pisa|Pisa]].",
+        "Many people remember him today for his conflict with the [[Catholic Church|Catholic Church]]. This led to his trial for [[Heresy|heresy]] by the [[Inquisition|Inquisition]]."
+      ]
+    },
+    {
+      "heading": "Life",
+      "paragraphs": [
+        "Galileo was born on 15 February 1564 in [[Pisa|Pisa]], in the Duchy of Florence. He was the eldest of five [[Sibling|siblings]].",
+        "His father, Vincenzo Galilei, was a scholar and a musician. In 1574, the family moved to Florence. Galileo started his formal education at the Camaldolese monastery."
+      ]
+    },
+    {
+      "heading": "Astronomy",
+      "paragraphs": [
+        "Galileo was not the first person to build a [[Telescope|telescope]]. He was the first to [[Publish|publish]] his [[Observation|observations]] of [[Astronomical object|astronomical objects]] made with one.",
+        "He found that the [[Milky Way|Milky Way]] is made of many stars. He found that the Moon has [[Hill|hills]]. He also found four moons of [[Jupiter (planet)|Jupiter]]. They were the first moons found that were not Earth's own Moon. These four are [[Io (moon)|Io]], [[Europa (moon)|Europa]], [[Ganymede (moon)|Ganymede]] and [[Callisto (moon)|Callisto]]. Today they are called the [[Galilean moons|Galilean moons]].",
+        "He discovered [[Sunspot|sunspots]], which are dark areas on the [[Sun|Sun]]. He saw that [[Venus|Venus]] has light and dark phases, just like the [[Moon|Moon]]. This helped people know that the Sun is at the center of the Solar System, as [[Nicolaus Copernicus|Nicolaus Copernicus]] had said."
+      ]
+    },
+    {
+      "heading": "Physics",
+      "paragraphs": [
+        "Galileo worked more on [[Physics|physics]] than on astronomy. He studied natural forces. He was one of the most important discoverers of the part of physics now called [[Kinematics|kinematics]].",
+        "A [[Legend|legend]] says he climbed the [[Leaning Tower of Pisa|Leaning Tower of Pisa]]. He dropped [[Cannon|cannonballs]] of different weights to see which would hit the ground first. They hit at the same time. Galileo found that objects fall at the same rate, unless things like [[Wind resistance|wind resistance]] change it. This went against the ideas of [[Aristotle|Aristotle]], an ancient [[Philosopher|philosopher]]. Most people ignored Galileo's findings. Aristotle's view was still accepted until [[Isaac Newton|Isaac Newton]] proved Galileo was right. Newton later created his Law of [[Gravity|Gravity]].",
+        "Galileo also tried to measure the [[Speed of light|speed of light]]. He and an assistant stood on two hills, each with a [[Lantern|lantern]] and a closed shutter. Galileo opened his shutter. His assistant opened his own when he saw the light. Galileo measured the time difference. He tried to [[Estimate|estimate]] the speed of light, but this did not work."
+      ]
+    },
+    {
+      "heading": "Publications",
+      "paragraphs": [
+        "In 1610, Galileo published *Sidereus nuncius* (Starry Messenger) in Venice. It described discoveries of 'new worlds' seen with the telescope.",
+        "In 1632, he published *Dialogo sopra i due massimi sistemi del mondo* in Florence. It is a dialogue between the [[Geocentrism|Ptolemaic]] and [[Heliocentrism|Copernican]] world systems."
+      ]
+    },
+    {
+      "heading": "Trial for heresy",
+      "paragraphs": [
+        "Galileo came to accept Copernicus's findings. The Sun, not the [[Earth|Earth]], was the center of the then-known universe. He played a major part in the scientific revolution through this argument.",
+        "Because he [[Promote|promoted]] this idea, he came to the notice of the Committee of Propaganda and the Inquisition. The Church taught that the Earth stood still. The Inquisition ruled in 1616 that other theories could only be discussed as possibilities, not facts. Galileo said he would obey.",
+        "In 1632, Galileo published his most famous work, *Dialogue Concerning the Two Chief World Systems*. The Inquisition gave permission for it. Most of his scientific writing was in Latin. This book was in Italian, so many Italians could read it. It was written as conversations between three men. The man who spoke for the Church was called 'Simplicio'.",
+        "Galileo became a symbol of a fighter for scientific truth. At his trial, he had to take back his writings. Many people believe that afterward he said, \"[[Eppur si muove|Eppur si muove]]\" (still it moves). The saying became a slogan for science."
+      ]
+    }
+  ],
+  "glossary": [],
+  "images": [
+    {
+      "files": {
+        "640": "3415019b5558ebfc-640.webp",
+        "320": "3415019b5558ebfc-320.webp"
+      },
+      "width": 640,
+      "height": 813,
+      "alt": "An old painting of a bearded man with grey hair, wearing a black robe and a white collar, holding a small tube-shaped instrument in one hand.",
+      "caption": "An old painting of a man in a black robe holding a small tube, which looks like a telescope.",
+      "has_person": false,
+      "credit": "Justus Sustermans, Public domain",
+      "source_file": "File:Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "c18e947a4985d202-640.webp",
+        "320": "c18e947a4985d202-320.webp"
+      },
+      "width": 479,
+      "height": 319,
+      "alt": "A diagram showing red lines spreading out from a glowing point labelled S, passing through grid-like panels marked r, 2r and 3r.",
+      "caption": "Light rays spreading out from a glowing point, like the rays from a lamp.",
+      "has_person": false,
+      "credit": "Borb, CC BY-SA 4.0",
+      "source_file": "File:Gravitational inverse-square law.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gravitational_inverse-square_law.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "fb3675c70b2d3481-640.webp",
+        "320": "fb3675c70b2d3481-320.webp"
+      },
+      "width": 640,
+      "height": 490,
+      "alt": "A painting of a man in a purple robe standing in a stone room, facing three men in dark robes who sit at a table covered with a red cloth.",
+      "caption": "A painted scene from long ago, showing a man in a purple robe talking with some men in dark robes.",
+      "has_person": false,
+      "credit": "Cristiano Banti, Public domain",
+      "source_file": "File:Galileo facing the Roman Inquisition.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Galileo_facing_the_Roman_Inquisition.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 2,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Church leaders who liked his earlier books were angry at this one. The Inquisition took action in 1633. He was arrested and put on trial. They found him \"vehemently suspect of heresy\". They reminded him of the fate of Giordano Bruno, who had been burnt at the stake for heresy on topics such as transubstantiation and the Trinity. Bruno also believed the Earth went round the Sun and stars had planets. The Inquisition forced Galileo to recant (say he was wrong) under the threat of execution, and to withdraw his works from publication. Galileo spent the last ten years of his life under house arrest. Galileo continued to write about physics and other topics, but not astronomy.",
+        "why": "violence=2, scary=2 (Mentions a man being burnt at the stake and threatened with execution.)"
+      }
+    ],
+    "dropped_sections": [
+      "Death",
+      "Related pages",
+      "Notes",
+      "References",
+      "Bibliography"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "This helped people know that the Sun is at the center of the Solar System, as Nicolaus Copernicus had said.",
+      "grade": 4.3,
+      "longest_sentence_words": 20,
+      "paragraphs": 16,
+      "words": 610
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Galileo Galilei (15 February 1564 – 8 January 1642) was an Italian polymath. Galileo was originally going to be a doctor but became a tutor instead. He was a professor of mathematics and natural science in Padua and Pisa. People most remembered him today for his conflict with the Catholic Church of his day, which led to his trial for heresy by the Inquisition."
+        ]
+      },
+      {
+        "heading": "Life",
+        "paragraphs": [
+          "Galileo was born on 15 February 1564 in Pisa, Duchy of Florence. He was the eldest of five siblings. His father was Vincenzo Galilei, who was a scholar and a musician. In 1574, the Galilei family moved to Florence and he started his formal education in the Camaldolese monastery."
+        ]
+      },
+      {
+        "heading": "Astronomy",
+        "paragraphs": [
+          "Galileo was not the first person to build a telescope. He was the first person to publish his observations of astronomical objects through a telescope. He discovered that the Milky Way is made of many stars. He discovered that the Moon has hills. He discovered the first moons not counting our own moon, these are the four biggest moons of Jupiter: Io, Europa, Ganymade and Callisto. Those moons are now called the Galilean moons. He discovered sunspots, which are dark areas of the Sun. He saw that the planet Venus has light and dark phases just like the Moon. This helped people to know that the Sun is at the center of the Solar System, as Nicolaus Copernicus had said."
+        ]
+      },
+      {
+        "heading": "Physics",
+        "paragraphs": [
+          "Galileo worked more at physics than at astronomy. He studied natural forces, and was one of the most important discoverers of the part of physics that is now called kinematics, including the discovery of the kinematic principle of relativity. However, he is often remembered now for things that either did not happen, or failed.",
+          "A legend says that he climbed the Leaning Tower of Pisa, and dropped cannonballs of different weights, to see which would strike the ground first. Even though their weights were not the same, they hit the ground at the same time. Galileo found that objects fall to the ground at the same rate, unless things like wind resistance change the rate. This went against the views of Aristotle, an ancient philosopher whose theory was different. Galileo's findings were ignored by most people, and Aristotle's view was still accepted as correct until Isaac Newton proved Galileo was right. This also led to Newton creating his Law of Gravity.",
+          "Galileo also tried to determine the speed of light. He climbed a hill, and had an assistant climb another hill, both carrying lanterns with closed shutters. He then opened the shutter of his lantern. His assistant opened his own shutter when he saw Galileo's lantern. Galileo then measured the time it took for his assistant's shutter to open. Knowing the time difference, and the distance between the hills, he tried to estimate the speed of light. However, this did not work."
+        ]
+      },
+      {
+        "heading": "Publications",
+        "paragraphs": [
+          "Sidereus nuncius (starry messenger). Venice 1610. Discovery of 'new worlds' with the telescope.; Dialogo sopra i due massimi sistemi del mondo, Tolemaico e Copernicano. Florence, 1632. The famous 'dialogue between two world systems, Ptolemaic and Copernican'.."
+        ]
+      },
+      {
+        "heading": "Trial for heresy",
+        "paragraphs": [
+          "Galileo came to accept the findings of Copernicus, that the Sun was the center of the then-known universe, and not the Earth. He played a major part in the scientific revolution through this argument. Because he promoted this and other ideas, he came to the notice of the Committee of Propaganda, the dreaded Inquisition. The Church taught that the Earth stood still, while everything in the sky moved around it. The Inquisition ruled in 1616 that other theories could only be discussed as possibilities, not facts. Galileo said he would obey.",
+          "Galileo later discussed the question in his most famous work, Dialogue Concerning the Two Chief World Systems, published in 1632 by permission of the Inquisition. His scientific writing was usually in Latin for hundreds of scientists around Europe, but this was one of the books he wrote in Italian so thousands of Italians could read it. The book was in the form of conversations between three men. The man representing the Church's point of view was called 'Simplicio'.",
+          "Church leaders who liked his earlier books were angry at this one. The Inquisition took action in 1633. He was arrested and put on trial. They found him \"vehemently suspect of heresy\". They reminded him of the fate of Giordano Bruno, who had been burnt at the stake for heresy on topics such as transubstantiation and the Trinity. Bruno also believed the Earth went round the Sun and stars had planets. The Inquisition forced Galileo to recant (say he was wrong) under the threat of execution, and to withdraw his works from publication. Galileo spent the last ten years of his life under house arrest. Galileo continued to write about physics and other topics, but not astronomy.",
+          "Galileo has become synonymous with a warrior for scientific truth. Although he had to retract his writings at his trial, it is widely believed that after the trial he insisted that Earth does move around the sun, saying the famous phrase \"Eppur si muove' – still it moves. The saying itself became a slogan for science."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T20:01:33+00:00",
+    "notes": ""
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "slug": "clock",
+  "title": "Clock",
+  "aliases": [
+    "Clock"
+  ],
+  "packs": [
+    "time"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Clock",
+    "revision": 11001326,
+    "url": "https://simple.wikipedia.org/wiki/Clock",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Clock&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:52:38+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A clock is a device that tells the time. Some clocks also show the date, the weather, or other information.",
+  "sections": [
+    {
+      "heading": "What a clock does",
+      "paragraphs": [
+        "A clock is a [[Machine|device]] that tells the [[Time|time]]. Some clocks can only show the time.",
+        "Other clocks can show other things. Some show the [[Date|date]]. Some show the [[Temperature|temperature]] or the [[Weather|weather]]. Some have a stopwatch or an alarm."
+      ]
+    },
+    {
+      "heading": "Keeping time",
+      "paragraphs": [
+        "Clocks use different ways to measure time. They need a steady beat or [[Motion|motion]] to track time.",
+        "Ancient [[Water clock|water clocks]] worked by [[Water|water]] moving steadily. It flowed from one [[Container|container]] into another. The first container had a hole in the bottom.",
+        "Other clocks use [[Pendulum|pendulums]], springs and gears to track time.",
+        "Digital clocks measure the [[Vibration|vibrations]] of [[Quartz|quartz]] [[Crystal|crystals]] charged with [[Electricity|electricity]]. The vibration rate of the crystal does not change.",
+        "[[Atomic clock|Atomic clocks]] use [[Electromagnetic wave|electromagnetic waves]] absorbed and sent out by atoms, such as [[Caesium|caesium]]. They are the most precise clocks in the world."
+      ]
+    },
+    {
+      "heading": "Analog clocks",
+      "paragraphs": [
+        "The two most common types of clock displays are analog and digital. Analog clocks use [[Angle|angles]] to tell time.",
+        "Their hands [[Rotation|rotate]] around the face, which is the front of the clock. The face is a flat [[Disk|disk]]. It often has the numbers one through twelve.",
+        "Most analog clocks have two or three hands. The [[Minute|minute]] hand is large. The [[Hour|hour]] hand is smaller. Some clocks also have a [[Second (time)|second]] hand.",
+        "The second hand is usually as long as the minute hand, but much thinner. The second hand goes around the clock in 60 seconds.",
+        "When the second hand goes all the way around, the minute hand moves one space. The hour hand moves one section after the minute hand goes around."
+      ]
+    },
+    {
+      "heading": "Digital clocks",
+      "paragraphs": [
+        "Digital clocks use [[Number|numbers]] to show the time. [[Liquid crystal display|LCDs]] and [[Light-emitting diode|LEDs]] are common for digital clocks.",
+        "Unlike analog clocks, digital clocks can use a [[12-hour clock|12-hour clock]] or a [[24-hour clock|24-hour clock]]. The 12-hour clock often uses am for morning and pm for evening.",
+        "Digital clocks are usually smaller and easier to use and read. They can also be made much larger. New digital clocks can even correct themselves using the [[Internet|internet]] or [[Radio|radio]] [[Signal|signals]]."
+      ]
+    },
+    {
+      "heading": "Clocks that make sounds",
+      "paragraphs": [
+        "Some clocks use sound, along with a dial, to show the time. The sound can be as simple as a [[Bell|bell]]. Some sound just like a person.",
+        "Many of these clocks are old. They run on [[Spring (device)|springs]] or [[Weight|weights]], not on [[Battery (electricity)|batteries]] or other [[Electric power|electric power]].",
+        "Some special clocks help people who are [[Blind|blind]] or cannot see well enough to read other clocks."
+      ]
+    },
+    {
+      "heading": "Types of clocks",
+      "paragraphs": [
+        "There are many types of clocks and watches. They differ in what they are used for, what they can do, or how they are made.",
+        "A [[Wristwatch|watch]] is worn on the wrist. Two straps hold it in place. A [[Pocket watch|pocket watch]] is kept in a pocket. It often has a [[Chain|chain]] connected to the person's [[Clothing|clothing]], so it is not lost.",
+        "A radio-controlled clock is automatically matched to a time sent by a [[Radio|radio]] transmitter. [[Junghans Mega|JUNGHANS MEGA]] is the name of the world's first radio-controlled [[Watch|wristwatch]] with hands.",
+        "A [[Sundial|sundial]] is an old kind of clock. It uses the [[Sun|Sun]] to tell time.",
+        "An alarm clock makes a [[Sound|sound]] or plays [[Music|music]] at a set time. People use it to wake up from [[Sleep|sleep]].",
+        "A grandfather clock is tall and stands on the floor. It uses a [[Pendulum|pendulum]] to tell time.",
+        "A [[Cuckoo clock|cuckoo clock]] uses a pendulum and makes a sound each hour. Often, a small door opens, and a toy [[Bird|bird]] comes out.",
+        "An hourglass, also called a sand timer, uses [[Sand|sand]] trickling slowly to measure time."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pendulum",
+      "definition": "A weight that swings back and forth to keep time."
+    },
+    {
+      "word": "vibrations",
+      "definition": "Very quick back-and-forth movements."
+    },
+    {
+      "word": "atoms",
+      "definition": "Very tiny parts that make up everything."
+    },
+    {
+      "word": "precise",
+      "definition": "Exact, with very little error."
+    },
+    {
+      "word": "sundial",
+      "definition": "An old clock that uses the Sun's shadow to show the time."
+    },
+    {
+      "word": "hourglass",
+      "definition": "A glass tool with sand that trickles through to measure time."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "dda1c30c469183c4-640.webp",
+        "320": "dda1c30c469183c4-320.webp"
+      },
+      "width": 640,
+      "height": 813,
+      "alt": "A black twin-bell alarm clock with a white face, black Roman-style numbers, and two black hands pointing near the 10 and the 2.",
+      "caption": "An old-fashioned alarm clock that tells the time with hands!",
+      "has_person": false,
+      "credit": "Sun Ladder, CC BY-SA 3.0",
+      "source_file": "File:2010-07-20 Black windup alarm clock face.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "23d117596478ec57-640.webp",
+        "320": "23d117596478ec57-320.webp"
+      },
+      "width": 640,
+      "height": 425,
+      "alt": "A large round clock face on a grey metal wall, with black numbers from 00 to 24 and red hands, marked with the letters G.M.T. and a red Z.",
+      "caption": "An analog clock showing the 24-hour format, with the hours counting from 00 to 24.",
+      "has_person": false,
+      "credit": "vxla from Chicago, US, CC BY 2.0",
+      "source_file": "File:24-Hour Clock Aboard the USS Midway (8727193240).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:24-Hour_Clock_Aboard_the_USS_Midway_(8727193240).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "1fc1d1fc813f1346-640.webp",
+        "320": "1fc1d1fc813f1346-320.webp"
+      },
+      "width": 640,
+      "height": 727,
+      "alt": "A blue see-through radio controlled digital clock showing the time 15:52:08, an alarm time of 8:00 and a temperature of 21.4 degrees.",
+      "caption": "A radio controlled digital clock that shows the time with bright, easy-to-read numbers.",
+      "has_person": false,
+      "credit": "Stefan Kühn, CC BY-SA 3.0",
+      "source_file": "File:Radiocontrolledclock.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Radiocontrolledclock.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "6592b77892e4c31c-640.webp",
+        "320": "6592b77892e4c31c-320.webp"
+      },
+      "width": 592,
+      "height": 1280,
+      "alt": "An hourglass with fine pale sand running from the top glass bulb to the bottom, held between four turned wooden pillars on a wooden base.",
+      "caption": "An hourglass with sand trickling through its glass, set in a wooden stand.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Wooden hourglass.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wooden_hourglass.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Some special clocks help people who are blind or cannot see well enough to read other clocks.",
+      "grade": 3.5,
+      "longest_sentence_words": 17,
+      "paragraphs": 26,
+      "words": 570
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A clock is a device that tells the time. Some clocks can only show the time. Other clocks can show other things. For example, some clocks can show the date as well as the time, or show other information, like the timer, temperature or the weather, some have stopwatch and some have alarm."
+        ]
+      },
+      {
+        "heading": "Keeping time",
+        "paragraphs": [
+          "Clocks use different ways to measure time. Clocks need some sort of steady beat or motion to track the change in time. Ancient water clocks worked by the steady movement of water from a container with a hole in the bottom to another container without a hole. Other clocks use pendulums, springs and gears to track the change in time correctly.",
+          "Digital clocks work by measuring the vibrations of quartz crystals when charged with electricity. The vibration frequency of the crystal does not change.",
+          "Atomic clocks use the electromagnetic waves absorbed and emitted by atoms such as caesium to measure time. They are the most precise clocks in the world."
+        ]
+      },
+      {
+        "heading": "Clock displays",
+        "paragraphs": [
+          "The two most common types of displays on clocks are \"analog\" and \"digital\"."
+        ]
+      },
+      {
+        "heading": "Analog clocks",
+        "paragraphs": [
+          "Analog clocks use angles to tell time. They have hands that rotate around the clock's face (the front of the clock). The position of the hands shows the time. The face of the clock is a flat disk. It will often have the numbers one through twelve on the face to make it easier to read. Analog clocks commonly have two or three hands. If it has two, there is a large hand or minute hand and a smaller hand, the hour hand. Clocks with three hands also have a second hand. This hand is usually about as long as the minute hand, but much thinner.",
+          "Each hand shows the time it is named for and moves around the face of the clock one complete rotation for each movement to the next larger hand. For example, the second hand moves around the face of the clock in 60 seconds. It moves once each second. When it moves all the way around the clock, the minute hand moves forward one space. When the minute hand moves all the way around the face of the clock (which takes 60 minutes), the hour hand moves forward one section. The second and minute hands take 60 movements to move all around the face of the clock. The hour hand only needs 12 movements to do the same."
+        ]
+      },
+      {
+        "heading": "Digital clocks",
+        "paragraphs": [
+          "Digital clocks use numbers to show the time. LCDs and LEDs are common for digital clocks. Unlike analog clocks which are based on 12 hours, digital clocks can use either a 12-hour clock (often with am for postmidnight/morning and pm for afternoon/evening) or a 24-hour clock. Digital clocks are usually smaller and easier to both use and read than analog clocks but they can also be made much larger. New digital clocks can even correct themselves using the internet or radio signals."
+        ]
+      },
+      {
+        "heading": "Sounds",
+        "paragraphs": [
+          "There are also clocks that use sound, usually along with a dial or some other means, to show the time. The sound could be as simple as a bell or so complex that it sounds the same as a person. Many clocks that do this are old and are driven by springs or weights rather than batteries or other forms of electric power. Some special clocks are often used by people who are blind or cannot see well enough to read an analog or digital clock. They can also be used by people with mental problems that cause them to be unable to read other clocks."
+        ]
+      },
+      {
+        "heading": "Types of clocks",
+        "paragraphs": [
+          "There are many different types of clocks and watches. They are different in what they are used for, what they can do or how they are made. Examples include:",
+          "A watch, also called a watch, is worn on the wrist. It is held in place by two straps connected to the watch, and then wrapped around the wrist and connected to each other.; A pocket watch is kept in a pocket. It usually has a small chainor a chain like cloth which is connected to the person's clothing. This helps people to not lose the watch.; A radio (controlled) clock is automatically synchronized to a time, transmitted by a radio transmitter. JUNGHANS MEGA is the name of the world's first radio-controlled wristwatch with hands.; A sundial is an old form of a clock which uses the Sun to tell time.; An alarm clock is a clock that makes a sound (often a buzzing or a bell-like sound) or plays music at a certain time. It is used by people to wake up from sleep at a time they choose.; A grandfather clock is a tall clock that stands on a floor. It uses a pendulum to tell time.; A cuckoo clock is a pendulum based clock which makes a sound each hour on the hour. They often also have a small door. When the clock makes the sound, the door opens and a small toy bird or other item usually comes out of the door.; An hourglass, also called a sandglass or sand timer, uses sand trickling slowly to measure time.."
+        ]
+      },
+      {
+        "heading": "Formats of times",
+        "paragraphs": [
+          "LT = Legal Time.; AM = Ante Meridiem.; PM = Post Meridiem.."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:53:14+00:00",
+    "notes": ""
+  }
+}

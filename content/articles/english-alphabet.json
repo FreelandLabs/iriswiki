@@ -1,0 +1,293 @@
+{
+  "slug": "english-alphabet",
+  "title": "English alphabet",
+  "aliases": [
+    "English alphabet"
+  ],
+  "packs": [
+    "alphabet"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "English alphabet",
+    "revision": 11082968,
+    "url": "https://simple.wikipedia.org/wiki/English_alphabet",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=English_alphabet&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T20:01:34+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "English is written with an alphabet of 26 letters. This page tells how those letters came to be and how they are used.",
+  "sections": [
+    {
+      "heading": "The Basics",
+      "paragraphs": [
+        "The modern English alphabet has 26 [[Letter|letters]]. Each letter has a big form and a small form.",
+        "Five letters are [[Vowel|vowels]]: A, E, I, O, and U. The other 21 letters are [[Consonant|consonants]].",
+        "These are the same letters used in the [[ISO basic Latin alphabet|ISO basic Latin alphabet]].",
+        "Printed letters can look different. It depends on the [[Typeface|typeface]]. Letters written by hand can look very different too.",
+        "English writing uses 18 [[Digraph (orthography)|digraphs]], such as ch, sh, and th. Two letters make one sound. They are not two letters on their own."
+      ]
+    },
+    {
+      "heading": "Old English",
+      "paragraphs": [
+        "English was first written with Anglo-Saxon [[Futhorc|futhorc]] runes. These were used starting in the 5th century.",
+        "Anglo-Saxon settlers brought this alphabet to what is now England. Very few pieces of written Old English have survived.",
+        "Latin script began to replace the futhorc from about the 7th century. For some time, the two were used side by side.",
+        "The futhorc gave the new English alphabet two letters. They are thorn and wynn. Thorn is written Þ þ. Wynn is written Ƿ ƿ.",
+        "In the year 1011, a monk named Byrhtferð wrote down the Old English alphabet. He listed the 24 Latin letters first."
+      ]
+    },
+    {
+      "heading": "Modern English",
+      "paragraphs": [
+        "Modern English does not use thorn, eth, wynn, yogh, ash, or ethel. These letters are no longer part of the alphabet.",
+        "Thorn and eth were replaced by [[Th (digraph)|th]]. Wynn went away around the 14th century. It became the modern w.",
+        "Icelandic still uses þ and ð. Faroese still uses ð.",
+        "In the 16th century, u and j became their own letters. They were no longer just forms of v and i. The English alphabet now has 26 letters:",
+        "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+        "Other alphabets have been suggested for written English. One is the [[Deseret alphabet|Deseret alphabet]]."
+      ]
+    },
+    {
+      "heading": "Extra Marks and Symbols",
+      "paragraphs": [
+        "Marks called [[Diacritic|diacritics]] sit above or below some letters. They mostly show up in words borrowed from other languages. Examples are naïve and façade.",
+        "Casual writing often leaves out these marks. Expert writers and printers usually keep them.",
+        "The & symbol is called the [[Ampersand|ampersand]]. It was once used at the end of the alphabet. It stands for the word and.",
+        "The [[Apostrophe|apostrophe]] is not part of the alphabet. It shows that letters are missing, like in we're for we are."
+      ]
+    },
+    {
+      "heading": "Letter Names and Sounds",
+      "paragraphs": [
+        "Some letter names sound alike, such as pee and bee. To avoid mix-ups, spelling alphabets give each letter a clear name. Pilots and police use the [[NATO phonetic alphabet|ICAO spelling alphabet]].",
+        "The letters A, E, I, O, and U usually stand for vowel sounds. Y often acts as a vowel, but W only very rarely does.",
+        "Language experts sometimes call W and Y [[Semivowels|semivowels]].",
+        "The letter E is used most in English writing. The letter Z is used least."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "vowel",
+      "definition": "A letter sound made with an open mouth, like a, e, i, o, or u."
+    },
+    {
+      "word": "consonant",
+      "definition": "A letter sound made by blocking or closing the air in the mouth, like b or t."
+    },
+    {
+      "word": "digraph",
+      "definition": "Two letters together that make just one sound, like sh or th."
+    },
+    {
+      "word": "diacritic",
+      "definition": "A small mark above or below a letter, like the dots in naïve."
+    },
+    {
+      "word": "rune",
+      "definition": "A letter from an old alphabet that was carved or written in a sharp, angled style."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "8d4a17d1897f6590-640.webp",
+        "320": "8d4a17d1897f6590-320.webp"
+      },
+      "width": 640,
+      "height": 437,
+      "alt": "A handwriting chart showing the lowercase and uppercase letters of the English alphabet in cursive script, with the digits 1 to 10 along the bottom, written on lined guide paper.",
+      "caption": "Cursive letters and numbers to practise writing the English alphabet.",
+      "has_person": false,
+      "credit": "wikipedia:en:user:Sotakeit, Public domain",
+      "source_file": "File:Cursive.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cursive.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "3746bf002d10cd82-640.webp",
+        "320": "3746bf002d10cd82-320.webp"
+      },
+      "width": 591,
+      "height": 259,
+      "alt": "A blackletter-style old printed page showing several lines of Early Modern English text, with the first line set to the right.",
+      "caption": "A sample of old English printed text from long ago, written in an older style of letters.",
+      "has_person": false,
+      "credit": "John Clerk, Public domain",
+      "source_file": "File:Early Modern English sentence example - 1543 Lamant mal traicte de samye.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Early_Modern_English_sentence_example_-_1543_Lamant_mal_traicte_de_samye.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "7f1b847124371549-640.webp",
+        "320": "7f1b847124371549-320.webp"
+      },
+      "width": 197,
+      "height": 201,
+      "alt": "A large black lowercase letter a with an acute accent mark slanting up over it, on a plain grey background.",
+      "caption": "This letter a has a little slanted mark on top, called an accent.",
+      "has_person": false,
+      "credit": "Հանուման, CC BY-SA 4.0",
+      "source_file": "File:A letter with diacritic mark.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_letter_with_diacritic_mark.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 1
+    },
+    "cut": [
+      {
+        "paragraph": "The names of the letters are rarely spelled out, except when used in compound words (for example tee-shirt, deejay, emcee, okay, aitchless, etc.), derived forms (for example exed out, effing, to eff and blind, etc.), and in the names of objects named after letters (for example em (space) in printing and wye (junction) in railroading). The forms listed below are from the Oxford English Dictionary. Vowels stand for themselves, and consonants usually have the form consonant + ee or e + consonant (e.g. bee and ef). The exceptions are the letters aitch, jay, kay, queue, ar, ess (but es- in compounds ), wye, and zed. Plurals of consonants end in -s (bees, efs, ems) or, in the cases of aitch, ess, and ex, in -es (aitches, esses, exes). Plurals of vowels end in -es (aes, ees, ies, oes, ues); these are rare. Of course, all letters may stand for themselves, generally in capitalized form (okay or OK, emcee or MC), and plurals may be based on these (aes or As, cees or Cs, etc.)",
+        "why": "profanity=1 (Mild reference to swear-related words ('effing', 'eff and blind') as a word-formation example; no actual swearing shown.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "Notes",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Y and sometimes W can also act as vowels.",
+        "problem": "The source says Y commonly represents vowels, but W does so only very rarely (e.g., \"cwm\"). Saying W \"sometimes\" acts as a vowel overstates how often this happens.",
+        "fix": "Y often acts as a vowel, but W only very rarely does."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "The English alphabet now has 26 letters: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Other alphabets have been suggested for written English.",
+      "grade": 3.8,
+      "longest_sentence_words": 41,
+      "paragraphs": 24,
+      "words": 465
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The modern English alphabet is a Latin alphabet of 26 letters (each having an uppercase and a lowercase form), of which five are vowels (a, e, i, o, and u) and 21 are consonants – exactly the same letters that are found in the ISO basic Latin alphabet:",
+          "The exact shape of printed letters changes depending on the typeface (and font). The shape of handwritten letters can be very different from the standard printed form (and between individuals), especially when written in cursive style. See the individual letter articles for information about letter shapes and origins (follow the links on any of the uppercase letters above).",
+          "Written English uses 18 digraphs (strings of two letters to represent just one sound), such as ch, sh, th, ph, wh, etc., but they are not considered separate letters of the alphabet. Some traditions also call two ligatures, æ and œ, and the ampersand (&) part of the alphabet."
+        ]
+      },
+      {
+        "heading": "Old English",
+        "paragraphs": [
+          "The English language was first written in Anglo-Saxon futhorc runes, used since the 5th century. This alphabet was brought to what is now England, along with Old English itself, the earliest form of the language, by Anglo-Saxon settlers. Very few examples of this form of written Old English have survived, with most of these being short writings or pieces.",
+          "The Latin script, introduced by Christian missionaries, began to replace the Anglo-Saxon futhorc from about the 7th century, although the two continued to be used alongside each other for some time. Futhorc influenced the new Latin-based English alphabet by giving it letters thorn (Þ þ) and wynn (Ƿ ƿ). The letter eth (Ð ð) was later devised as a rewriting of the letter dee (D d), and finally yogh (Ȝ ȝ) was created by Norman scribes from the insular g in Old English and Irish, and used alongside their Carolingian g.",
+          "The a-e ligature ash (Æ æ) was adopted as a letter in its own right, named after a futhorc rune æsc. In very early Old English the o-e ligature ethel (Œ œ) also appeared as its own letter, likewise named after a rune, œðel. Also, the v-v or u-u ligature double-u (W w) was in use.",
+          "In the year 1011, a monk named Byrhtferð recorded the traditional order of the Old English alphabet. He listed the 24 letters of the Latin alphabet first (including ampersand), then 5 additional English letters, starting with the Tironian note ond (⁊), an insular symbol for and:"
+        ]
+      },
+      {
+        "heading": "Modern English",
+        "paragraphs": [
+          "In the alphabet of Modern English, thorn (þ), eth (ð), wynn (ƿ), yogh (ȝ), ash (æ), and ethel (œ) do not exist. Latin borrowings reintroduced homographs of ash and ethel into Middle English and Early Modern English, though they are not thought to be the same letters but rather ligatures, and in any case are somewhat old-fashioned. Thorn and eth were both replaced by th, though thorn continued in existence for some time, its lowercase form becoming more and more difficult to tell from the minuscule y in most handwriting. Y for th can still be seen in pseudo-archaisms (modern writings spelled to look like older words or phrases), such as \"Ye Olde Booke Shoppe\". The letters þ and ð are still used in present-day Icelandic while ð is still used in present-day Faroese. Wynn disappeared from English around the 14th century when it was supplanted by uu, which ultimately developed into the modern w. Yogh disappeared around the 15th century and was typically replaced by gh.",
+          "In the 16th century, the letters u and j were being written as letters distinct from v and i respectively. Before that the former two letters were just different forms of the latter two letters. w also became its own letter, rather than being thought of as 2 different letters. With these changes, the English alphabet now has 26 letters:",
+          "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+          "The alternate lowercase form long s (ſ) lasted into early modern English, and was used in non-final position up to the early 19th century."
+        ]
+      },
+      {
+        "heading": "Proposed reforms",
+        "paragraphs": [
+          "Different alphabets have been proposed for written English –mostly extending or replacing the basic English alphabet –such as the Deseret alphabet, the Shavian alphabet, Gregg shorthand, etc."
+        ]
+      },
+      {
+        "heading": "In loanwords",
+        "paragraphs": [
+          "Diacritic marks (extra marks above or below letters) mainly appear in loanwords such as naïve and façade. As such words become a normal part of English vocabulary, there is a tendency to remove the diacritics, as has happened with old borrowings such as hôtel, from French.",
+          "Informal English writing tends to get rid of diacritics because of their absence from the keyboard, while professional copywriters and typesetters tend to include them, such as Microsoft Word. Words that are still thought to be foreign tend to keep them; for example, the only spelling of soupçon found in English dictionaries (the OED and others) uses the diacritic.",
+          "Diacritics are also more likely to be kept where there would otherwise be confusion with another word (for example, résumé (or resumé) rather than resume), and, rarely, even added (as in maté, from Spanish yerba mate, but following the pattern of café, from French)."
+        ]
+      },
+      {
+        "heading": "Other uses",
+        "paragraphs": [
+          "Sometimes, especially in older writing, diacritics are used to show the syllables of a word: cursed (verb) is pronounced with one syllable, while cursèd (adjective) is pronounced with two. È is used widely in poetry, e.g. in Shakespeare's sonnets. J.R.R. Tolkien uses ë, as in O wingëd crown. Similarly, while in chicken coop the letters -oo- represent a single vowel sound (a digraph), in outdated spellings such as zoölogist and coöperation, they represent two. This use of the diaeresis is rarely seen, but is still used in the 2000s in some publications, such as MIT Technology Review and The New Yorker.",
+          "An acute, grave, or diaeresis may also be placed over an \"e\" at the end of a word to indicate that it is not silent, as in saké. In general, these markings are often not used even when they could ease some level of confusion."
+        ]
+      },
+      {
+        "heading": "Ampersand",
+        "paragraphs": [
+          "The & has sometimes appeared at the end of the English alphabet, like in Byrhtferð's list of letters in 1011. Historically, the figure is a ligature for the letters Et. In English and many other languages it is used to represent the word and and occasionally the Latin word et, as in the abbreviation &c (et cetera)."
+        ]
+      },
+      {
+        "heading": "Apostrophe",
+        "paragraphs": [
+          "The apostrophe, while not considered part of the English alphabet, is used to contract, or shorten, English phrases. A few pairs of words, such as its (belonging to it) and it's (it is or it has), were (plural of was) and we're (we are), and shed (to get rid of) and she'd (she would or she had) are distinguished in writing only by having or not having an apostrophe. The apostrophe also distinguishes the possessive endings -'s and -s' from the common plural ending -s, a practice that began in the 18th century; before, all three endings were written -s, which could lead to confusion (as in, the Apostles words)."
+        ]
+      },
+      {
+        "heading": "Letter names",
+        "paragraphs": [
+          "The names of the letters are rarely spelled out, except when used in compound words (for example tee-shirt, deejay, emcee, okay, aitchless, etc.), derived forms (for example exed out, effing, to eff and blind, etc.), and in the names of objects named after letters (for example em (space) in printing and wye (junction) in railroading). The forms listed below are from the Oxford English Dictionary. Vowels stand for themselves, and consonants usually have the form consonant + ee or e + consonant (e.g. bee and ef). The exceptions are the letters aitch, jay, kay, queue, ar, ess (but es- in compounds ), wye, and zed. Plurals of consonants end in -s (bees, efs, ems) or, in the cases of aitch, ess, and ex, in -es (aitches, esses, exes). Plurals of vowels end in -es (aes, ees, ies, oes, ues); these are rare. Of course, all letters may stand for themselves, generally in capitalized form (okay or OK, emcee or MC), and plurals may be based on these (aes or As, cees or Cs, etc.)",
+          "Some groups of letters, such as pee and bee, or em and en, are easily confused in speech, especially when heard over the telephone or a radio communications link. Spelling alphabets such as the ICAO spelling alphabet, used by aircraft pilots, police and others, are made to get rid of this confusion by giving each letter a name that sounds quite different from any other."
+        ]
+      },
+      {
+        "heading": "Etymology",
+        "paragraphs": [
+          "The names of the letters are for the most part direct descendants of the Latin (and Etruscan) names through French.",
+          "The regular phonological developments (in rough chronological order) are:",
+          "palatalization before front vowels of Latin successively to,, and finally to Middle French. Affects C.; palatalization before front vowels of Latin to Proto-Romance and Middle French. Affects G.; fronting of Latin to Middle French, becoming Middle English and then Modern English. Affects Q, U.; the inconsistent lowering of Middle English to. Affects R.; the Great Vowel Shift, shifting all Middle English long vowels. Affects A, B, C, D, E, G, H, I, K, O, P, T, and presumably Y..",
+          "The novel forms are aitch, a regular development of Medieval Latin acca; jay, a new letter presumably vocalized like neighboring kay to avoid confusion with established gee (the other name, jy, was taken from French); vee, a new letter named by analogy with the majority; double-u, a new letter, self-explanatory (the name of Latin V was ū); wye, of obscure origin but with an antecedent in Old French wi; zee, an American leveling of zed by analogy with the majority."
+        ]
+      },
+      {
+        "heading": "Phonology",
+        "paragraphs": [
+          "The letters A, E, I, O, and U are considered vowel letters, since (except when silent) they represent vowels; the remaining letters are considered consonant letters, since when not silent they generally represent consonants. However, Y commonly represents vowels as well as a consonant (e.g., \"myth\"), as very rarely does W (e.g., \"cwm\"). Conversely, U and I sometimes represent a consonant (e.g., \"quiz\" and \"onion\" respectively).",
+          "W and Y are sometimes called semivowels by linguists."
+        ]
+      },
+      {
+        "heading": "Letter numbers and frequencies",
+        "paragraphs": [
+          "The letter most commonly used in English is E. The least used letter is Z.",
+          "The table below shows how often each letter is used in written English, although the frequencies change somewhat according to the type of text."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "a sentence has 41 words: \"The English alphabet now has 26 letters: A B C D E …\""
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
