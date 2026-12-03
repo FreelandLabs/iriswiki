@@ -1,0 +1,261 @@
+{
+  "slug": "bumblebee",
+  "title": "Bumblebee",
+  "aliases": [
+    "Bumblebee"
+  ],
+  "packs": [
+    "insect"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Bumblebee",
+    "revision": 10992534,
+    "url": "https://simple.wikipedia.org/wiki/Bumblebee",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Bumblebee&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:48:33+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Bumblebees are bees that live in small groups. They are very hairy and are found in many parts of the world.",
+  "sections": [
+    {
+      "heading": "What bumblebees are",
+      "paragraphs": [
+        "Bumblebees are a group of [[Social|social]] and semi-social [[Bees|bees]]. They are also called bumble bees or humble bees. There are about 250 [[Species|species]]. Most live in the [[Northern Hemisphere|Northern Hemisphere]]. They can also be found in [[New Zealand|New Zealand]] and [[Tasmania|Tasmania]].",
+        "Bumblebees often have bright warning colours. These are usually black, red, yellow and white. This pattern is common in bees and wasps. Their thick, soft hair also helps protect them from birds."
+      ]
+    },
+    {
+      "heading": "Life in a colony",
+      "paragraphs": [
+        "Most bumblebees live in small groups. A colony usually lasts only for a year. The queen lives longer. Most colonies have fewer than 50 members. Some tropical species live in larger colonies.",
+        "Like honey bees, most bumblebees have a queen, workers and drones. Bumblebees collect pollen to feed their young. They eat nectar themselves. The worker bees carry pollen in two baskets on their back legs."
+      ]
+    },
+    {
+      "heading": "Life cycle",
+      "paragraphs": [
+        "Queens keep their workers from laying eggs for most of the season. Late in the season, the workers do start to lay eggs.",
+        "Bumblebees can fly very high. In 2014, National Geographic said bumblebees can fly higher than Mount Everest."
+      ]
+    },
+    {
+      "heading": "Nests",
+      "paragraphs": [
+        "Nest size depends on the species. Some nests have about 20 bees. Others have as many as 1700. A honeybee hive can hold about 50,000 bees, so bumblebee nests are small.",
+        "Many species nest underground in old [[Rodent|rodent]] burrows. They avoid direct sunlight, which could make the nest too hot. Other species nest above ground, in thick grass or in holes in trees.",
+        "A bumblebee nest does not have neat, hexagonal combs like a honeybee nest. The cells are clustered together untidily. Workers carry dead bees and larvae outside the nest. This helps prevent disease. In temperate regions, nests last only one season."
+      ]
+    },
+    {
+      "heading": "Parasites and stings",
+      "paragraphs": [
+        "All bumblebees have a sting. A bumblebee can sting several times. However, they rarely sting unless they feel really threatened."
+      ]
+    },
+    {
+      "heading": "Bumblebees in England",
+      "paragraphs": [
+        "The BBC has made a number of field reports for its Naturewatch and Spring watch programs. The short film clips show bumblebee flight. They also explain how to tell a [[Hoverfly|hoverfly]] from a bumblebee. Other clips show bumblebee nests and cuckoo bumblebees.",
+        "Some clips show animals that hunt bumblebees. These include [[Great tit|great tits]], crows, mice, [[Squirrel|squirrels]] and [[Badger|badgers]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "colony",
+      "definition": "A group of bees or other animals that live together in one home."
+    },
+    {
+      "word": "nectar",
+      "definition": "A sweet liquid that flowers make, which bees drink for energy."
+    },
+    {
+      "word": "pollen",
+      "definition": "A fine yellow powder from flowers that bees collect to eat."
+    },
+    {
+      "word": "larvae",
+      "definition": "Baby insects that look like small worms before they grow into adults."
+    },
+    {
+      "word": "parasites",
+      "definition": "Animals that live on or in another animal and get food from it."
+    },
+    {
+      "word": "fertilised",
+      "definition": "Describes an egg that has been joined with a male cell so it can grow."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "b6bd3b1edc8abde7-640.webp",
+        "320": "b6bd3b1edc8abde7-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A fuzzy black and yellow bumblebee with see-through wings sits on a bright red flower, feeding on it.",
+      "caption": "A bumblebee visiting a bright red flower to drink its sweet nectar.",
+      "has_person": false,
+      "credit": "Alvesgaspar, CC BY-SA 3.0",
+      "source_file": "File:Bumblebee October 2007-3a.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_October_2007-3a.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "0f49d790049025f1-640.webp",
+        "320": "0f49d790049025f1-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A fuzzy bumblebee with a yellow and black striped body perches on a spiky blue sea holly flower.",
+      "caption": "A busy bumblebee visits a spiky blue sea holly flower.",
+      "has_person": false,
+      "credit": "Lee Kindness, CC BY 2.5",
+      "source_file": "File:Bumblebee on Sea Holly.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_on_Sea_Holly.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9991571972c44fcf-640.webp",
+        "320": "9991571972c44fcf-320.webp"
+      },
+      "width": 640,
+      "height": 479,
+      "alt": "A fuzzy yellow and black bumblebee stands on a weathered wooden plank, carrying a bright orange ball of pollen on its back leg.",
+      "caption": "A busy bumblebee carrying a big load of pollen!",
+      "has_person": false,
+      "credit": "EHM02667, CC BY-SA 3.0",
+      "source_file": "File:Bumblebee 3 EHM.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_3_EHM.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Fertilised queens overwinter in a dormant state. They start a nest in the spring. The nests are smaller, usually much smaller, than those of hive bees. The queen stores sperm from her mating, and can decide whether or not to fertilise an egg as it comes down the oviduct to the vagina. The females are diploid, the males are haploid. This is the common method of sex determination throughout the Hymenoptera.",
+        "why": "sexual=1 (Basic factual mention of mating, sperm and egg fertilisation.)"
+      },
+      {
+        "paragraph": "Thus the queen will be the mother of all the first males. New queens (those fertilised eggs which are fed on nutritious food) and males leave the colony when they are mature. They mate and the new queens search for a place to overwinter. Then they are dormant over the winter period, starting a new nest in the Spring. That completes the cycle. The queens live a number of years. The workers (unfertilized females) live about a season. Drones live away from the hive(s). Queens do not mate with drones from their own hive.",
+        "why": "sexual=1 (Mild factual mention of mating.)"
+      },
+      {
+        "paragraph": "Only fertilised eggs grow into females. Unfertilised eggs grow into males. The larvae are fed both nectar and pollen.",
+        "why": "after rewrite: sexual=1 (Basic biology of fertilised eggs and sexes, mild and factual.)"
+      },
+      {
+        "paragraph": "About ten species are called cuckoo bumblebees. They are nest parasites. They take over the nests of other bumblebees. These species have no workers. Once their young are ready, they leave to mate and take over other nests.",
+        "why": "after rewrite: sexual=1 (Mild mention of mating; nest parasites taking over other nests is not violent in detail.)"
+      }
+    ],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Like honey bees, bumblebees have a queen, workers and drones.",
+        "problem": "The source says only that 'most of them' (most bumblebee species) have the same social structure as honey bees. The rewrite drops 'most' and applies it to all bumblebees, which overgeneralizes.",
+        "fix": "Like honey bees, most bumblebees have a queen, workers and drones."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "The BBC has made a number of field reports for its Naturewatch and Spring watch programs.",
+      "grade": 4.3,
+      "longest_sentence_words": 16,
+      "paragraphs": 12,
+      "words": 358
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Bumblebees (or bumble bees, or humble bees) are a group of social and semi-social bees, of the genus Bombus. The genus contains about 250 different species, mostly in the Northern Hemisphere. They can also be found in New Zealand and Tasmania. They occur practically everywhere on the Eurasian landmass.",
+          "Most bumblebees live in small groups, which generally last only for a year (though the queen lasts longer). They collect pollen as protein for their young, and themselves eat nectar. They are extremely hairy, with a covering of soft hairs called a pile. It is the female worker bee which one sees out collecting pollen. The pollen is packed into two \"baskets\" on its hind, very noticeable when full. The baskets are just hairs specially adapted for this function.",
+          "Most of them have the same social structure as honey bees do, there is a queen, and there are workers and drones. The usual size of a colony is under 50 members, though some tropical species live in larger colonies.",
+          "Bumblebees carry aposematic warning colours, usually some combination of black, red, yellow and white. This is the usual Müllerian mimicry found in bees and wasps. Bumblebees are extremely hairy, and that also is a defence against birds. Young birds, particularly, find them difficult to handle. Some birds are regular predators of bumblebees: the great grey shrike (Lanius excubitor) and the bee-eaters for example."
+        ]
+      },
+      {
+        "heading": "Life cycle",
+        "paragraphs": [
+          "Fertilised queens overwinter in a dormant state. They start a nest in the spring. The nests are smaller, usually much smaller, than those of hive bees. The queen stores sperm from her mating, and can decide whether or not to fertilise an egg as it comes down the oviduct to the vagina. The females are diploid, the males are haploid. This is the common method of sex determination throughout the Hymenoptera.",
+          "Only fertilised eggs grow into females, unfertilised ones grow into males. To develop, the larvae are fed both nectar for carbohydrates and pollen for protein.",
+          "Queens suppress their female workers egg-laying by aggression and pheromones, until late in the season, when the workers do start to lay eggs. The eggs develop into males (drones) if they are not fertilised (haploid), and females if they are diploid.",
+          "Thus the queen will be the mother of all the first males. New queens (those fertilised eggs which are fed on nutritious food) and males leave the colony when they are mature. They mate and the new queens search for a place to overwinter. Then they are dormant over the winter period, starting a new nest in the Spring. That completes the cycle. The queens live a number of years. The workers (unfertilized females) live about a season. Drones live away from the hive(s). Queens do not mate with drones from their own hive.",
+          "Bumblebees can fly very high. In 2014, National Geographic said bumblebees can fly higher than Mount Everest."
+        ]
+      },
+      {
+        "heading": "Nest size",
+        "paragraphs": [
+          "Nest size according to the species is between 50 and 400 individuals. Colonies have been fiund as small as ~20 individuals and as large as 1700. These nests are small compared to honeybee hives, which hold about 50,000 bees."
+        ]
+      },
+      {
+        "heading": "Nest types",
+        "paragraphs": [
+          "Many species nest underground in old rodent burrows or sheltered places. They avoid direct sunlight, where nests might overheat. Other species make nests above ground, whether in thick grass or in holes in trees. Stone-boring bees are found in limestone walls and cliffs, and sand borers are found in compact sand cliffs.",
+          "A bumblebee nest is not organised into hexagonal combs like that of a honeybee; the cells are instead clustered together untidily. The workers remove dead bees or larvae from the nest and deposit them outside the nest entrance, helping to prevent disease. Nests in temperate regions last only for a single season and do not survive the winter."
+        ]
+      },
+      {
+        "heading": "Parasitic bees",
+        "paragraphs": [
+          "About ten species are called cuckoo bumblebees. These are nest parasites: they specialize in invading and taking over the nests of other bumblebees. In these species, there are no workers. Once such an animal has invaded a nest, it will force the workers to feed it and its offspring. Once the offspring are ready, they will leave the hive, to mate and take over other hives."
+        ]
+      },
+      {
+        "heading": "Sting",
+        "paragraphs": [
+          "All bumblebees have a sting, as hive bees do. However, the bumblebee sting does not damage it when used, and they can sting several times. However, they rarely do sting, unless really threatened.",
+          "They have an additional type of defence against birds, and that is their mechanical toughness. Birds usually do not swallow bees whole. If they eat bees at all, they manipulate them to eat the thorax alone, for its wing muscles. This is hard to do with a bumblebee, and time-consuming. Generally, they are left alone."
+        ]
+      },
+      {
+        "heading": "Bumblebees in England",
+        "paragraphs": [
+          "The BBC has made a number of field reports for its regular Naturewatch and Spring watch programs. The short film clips have information on:",
+          "Bumblebee flight; How to tell a hoverfly from a bumblebee; Bumblebee nests; Film of animals preying on bumblebees (great tits, crows, mice, squirrels, badgers...); Cuckoo bumblebees, which are parasitic on their honey and/or grubs.."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T18:49:15+00:00",
+    "notes": ""
+  }
+}

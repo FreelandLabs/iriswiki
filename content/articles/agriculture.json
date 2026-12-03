@@ -1,0 +1,165 @@
+{
+  "slug": "agriculture",
+  "title": "Agriculture",
+  "aliases": [
+    "Agriculture"
+  ],
+  "packs": [
+    "food-production"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Agriculture",
+    "revision": 10193399,
+    "url": "https://simple.wikipedia.org/wiki/Agriculture",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Agriculture&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:40:11+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Agriculture is made up of many parts. People get food and non-food products from it.",
+  "sections": [
+    {
+      "heading": "What Agriculture Is",
+      "paragraphs": [
+        "Agriculture is made up of many parts. These include work with [[Livestock|livestock]] and [[Aquaculture|aquaculture]].",
+        "It also includes [[Fishery|fisheries]], [[Forestry|forestry]], [[Animal husbandry|animal husbandry]], and [[Farming|farming]]. Farming is also called [[Crop|crop]] production.",
+        "People can get food. They can also get products that are not food."
+      ]
+    },
+    {
+      "heading": "Origin",
+      "paragraphs": [
+        "The word came into English. It came through [[Middle English|Middle English]] and [[Middle French|Middle French]].",
+        "The word comes from the Latin word agricultura. It has two parts. Ager, or agr, means \"field.\" Cultura means \"growing, cultivation.\""
+      ]
+    },
+    {
+      "heading": "Examples",
+      "paragraphs": [
+        "Some important farm products are fibers, fuels, and raw materials.",
+        "Fibers and fuels are two kinds. Raw materials are a third kind, and kinds of food are a fourth. One example is rubber.",
+        "Some products are kinds of [[Food|food]].",
+        "People do not all agree. They have different ideas about how farming and agriculture differ."
+      ]
+    },
+    {
+      "heading": "Disciplines",
+      "paragraphs": [
+        "One area of study is agricultural economics. [[Agricultural science|Agricultural science]] and [[Agronomy|agronomy]] are also areas of study.",
+        "In at least one country, people can learn to become an [[Agricultural scientist|agricultural scientist]].",
+        "These scientists work on [[Implementation|putting into practice]] crop production. They also work on livestock management. They also work on [[Sustainability|sustainable]] farming methods."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "livestock",
+      "definition": "Animals that people raise on a farm, such as cows, pigs, or chickens."
+    },
+    {
+      "word": "aquaculture",
+      "definition": "Raising fish and other water plants and animals on purpose, in water."
+    },
+    {
+      "word": "forestry",
+      "definition": "The work of caring for and using forests and the trees in them."
+    },
+    {
+      "word": "fibers",
+      "definition": "Thin, thread-like pieces that are used to make cloth, rope, and other things."
+    },
+    {
+      "word": "sustainable",
+      "definition": "Able to keep going for a long time without hurting the earth."
+    },
+    {
+      "word": "cultivation",
+      "definition": "The work of growing plants or preparing land to grow them."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Sources"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Raw materials are a third kind.",
+        "problem": "The source lists four kinds of agricultural products: fibers, fuels, raw materials, and classes of food. Calling raw materials the third kind, right after listing only fibers and fuels, implies there are only three kinds and leaves out food as a kind.",
+        "fix": "Raw materials are a third kind, and kinds of food are a fourth."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Ager, or agr, means \"field.\" Cultura means \"growing, cultivation.\" Some important farm products are fibers, fuels, and raw materials.",
+      "grade": 5.4,
+      "longest_sentence_words": 19,
+      "paragraphs": 12,
+      "words": 181
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Agriculture is made up of livestock production, aquaculture, fisheries, forestry, animal husbandry and farming (or crop production). From agriculture one can get food and non-food products."
+        ]
+      },
+      {
+        "heading": "Origin",
+        "paragraphs": [
+          "The word agriculture comes from late Middle English which formed it partly from Middle French from the Latin word agricultura. Agricultura comes from the ager/agr meaning “field” and cultura meaning “growing, cultivation”."
+        ]
+      },
+      {
+        "heading": "Examples",
+        "paragraphs": [
+          "Important kinds of agricultural products are:",
+          "fibers; fuels; raw materials (such as rubber).; classes (or kinds) of food.",
+          "There are views about what is different between farming and agriculture."
+        ]
+      },
+      {
+        "heading": "Disciplines",
+        "paragraphs": [
+          "Agricultural economics; Agricultural science Agronomy; Agronomy.",
+          "In at least one country, education is available to become an Agricultural scientist; People with that job, do \"implementation of [... things like] crop production, livestock management, and sustainable farming methods\"."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "reading grade 5.4 outside 1.0-4.5"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

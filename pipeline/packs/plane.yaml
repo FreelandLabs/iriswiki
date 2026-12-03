@@ -1,0 +1,48 @@
+# Topic pack: Plane
+# Created from a topic typed into the workflow on 2026-12-03.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: plane
+title: "Plane"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Airplane"
+  - "Wright brothers"
+  - "Wright Flyer"
+  - "Kitty Hawk, North Carolina"
+  - "Glider (aircraft)"
+  - "Paper plane"
+  - "Biplane"
+  - "Seaplane"
+  - "Airship"
+  - "Blimp"
+  - "Hot air balloon"
+  - "Helicopter"
+  - "Propeller"
+  - "Jet engine"
+  - "Wing"
+  - "Lift (force)"
+  - "Bernoulli's principle"
+  - "Aerodynamics"
+  - "Cockpit"
+  - "Landing gear"
+  - "Runway"
+  - "Airport"
+  - "Air traffic control"
+  - "Aircraft pilot"
+  - "Flight attendant"
+  - "Airline"
+  - "Air travel"
+  - "Boeing 747"
+  - "Airbus A380"
+  - "Concorde"
+  - "Bessie Coleman"
+  - "George Cayley"
+  - "Igor Sikorsky"
+  - "National Air and Space Museum"
+  - "Wind tunnel"
+  - "Jet stream"
+  - "Gliding"
+  - "Solar Impulse"

@@ -1,0 +1,304 @@
+{
+  "slug": "ant",
+  "title": "Ant",
+  "aliases": [
+    "Ant"
+  ],
+  "packs": [
+    "insect"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Ant",
+    "revision": 11044641,
+    "url": "https://simple.wikipedia.org/wiki/Ant",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Ant&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:42:32+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Ants are small insects that live together in large groups called colonies. They live in almost every part of Earth.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Ants are a lot like [[Bee|bees]] and [[Wasp|wasps]]. They came from the same [[Common descent|common ancestor]] long ago. Now they have [[Evolution|evolved]] into very different forms.",
+        "Compared to other members of their order, ants cannot fly. Scientists think there are about 22,000 kinds of ants. They have written down about 12,500 of them.",
+        "Every ant has a thin middle part called a [[Thorax|thorax]]. It also has two long rods on its head called [[Antenna (biology)|antennae]].",
+        "Ants are social animals. Some live in small groups. Others work together in groups of millions.",
+        "Ants are small, but they are very strong. Some can carry things 10 times their body weight.",
+        "Most species of ants are [[Omnivore|omnivores]]."
+      ]
+    },
+    {
+      "heading": "Colonies",
+      "paragraphs": [
+        "Ants live in groups called colonies. A colony has a female ant called a queen. The queen lays eggs, and those eggs grow into more ants.",
+        "Big colonies have different kinds of ants, called castes. Workers do jobs like carrying and digging. Soldiers fight other animals. Workers and soldiers are female. Drones are male ants.",
+        "Very big colonies are sometimes called superorganisms. The ants work together so well they seem like parts of one big animal. Ants cannot live alone for very long. They need other ants.",
+        "Ants have colonies almost everywhere on [[Earth|Earth]]. Antarctica has no ants. It is very cold and has little food. Small islands may not have ants."
+      ]
+    },
+    {
+      "heading": "Evolution",
+      "paragraphs": [
+        "Ants belong to the family Formicidae. Bees, sawflies, and wasps are in the same order. Ants evolved from a group of wasps called vespoid wasps.",
+        "Scientists think ants appeared about 110 to 130 million years ago, or even earlier. One DNA estimate says about 140 million years ago.",
+        "Ants spread out after flowering plants appeared about 100 million years ago. They became very common about 60 million years ago.",
+        "In 1966, [[E. O. Wilson|E.O. Wilson]] and his team found a [[Fossil|fossil]] of an ant. The ant was trapped in amber more than 80 million years ago. It had features of both ants and wasps.",
+        "Termites are sometimes called white ants. But they are not ants. They are more closely related to cockroaches and mantids. Velvet ants look like large ants. They are actually wingless female [[Wasp|wasps]]."
+      ]
+    },
+    {
+      "heading": "Development and reproduction",
+      "paragraphs": [
+        "An ant's life starts as an [[Egg (biology)|egg]]. Ants change in stages, called [[Metamorphosis|metamorphosis]]. An egg becomes a larva, then a pupa, then an adult. Worker ants feed and care for the larvae.",
+        "Adult ants share liquid food with each other. This is called [[Trophallaxis|trophallaxis]]. Larvae may also get solid food brought back by workers.",
+        "Whether an ant becomes a queen or a worker can depend on its food in some species. Genes also play a part. Scientists are still studying how this works.",
+        "A new worker first cares for the queen and young. Later it digs and does other nest work. Then it defends the nest and looks for food."
+      ]
+    },
+    {
+      "heading": "Nuptial flight",
+      "paragraphs": [
+        "The first workers to hatch are small and weak. They still help the colony right away. They make the nest bigger, find food, and care for the other eggs.",
+        "In some species, a queen leaves the nest with workers. She starts a new colony at a new site.",
+        "Ant colonies can last a long time. Queens can live up to 30 years. Workers live 1 to 3 years. Males live only a few weeks.",
+        "In warm places, ants stay active all year. In cooler places, they rest through the winter."
+      ]
+    },
+    {
+      "heading": "Uses",
+      "paragraphs": [
+        "Some people use ants for food and medicine. Some ants are used for pest control. They eat pests that destroy food for people.",
+        "Ants can damage crops and enter buildings, though. Some species, like the [[Fire ant|red imported fire ant]], live where they got to by accident."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "colonies",
+      "definition": "Big groups of ants that live and work together in one home."
+    },
+    {
+      "word": "thorax",
+      "definition": "The thin middle part of an insect's body, between its head and its back end."
+    },
+    {
+      "word": "antennae",
+      "definition": "Two long, thin feelers on an ant's head that it uses to sense things."
+    },
+    {
+      "word": "omnivores",
+      "definition": "Animals that eat both plants and other animals."
+    },
+    {
+      "word": "fossil",
+      "definition": "Very old remains or marks of a plant or animal, kept in rock."
+    },
+    {
+      "word": "metamorphosis",
+      "definition": "A big change in an animal's body as it grows from a young form into an adult."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "ab808933175eba94-640.webp",
+        "320": "ab808933175eba94-320.webp"
+      },
+      "width": 640,
+      "height": 1143,
+      "alt": "Several reddish-brown ants with long thin legs and shiny dark rear sections are shown against a plain white background.",
+      "caption": "Ants are busy little insects, and you can see how their bodies and long legs are shaped!",
+      "has_person": false,
+      "credit": "Stephen Ausmus, Public domain",
+      "source_file": "File:Fire ants 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fire_ants_01.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "1efe1c7c7e7d9139-640.webp",
+        "320": "1efe1c7c7e7d9139-320.webp"
+      },
+      "width": 640,
+      "height": 445,
+      "alt": "A dark ant with a reddish chest stands on a green stem among a crowd of small, round aphids.",
+      "caption": "The ant looks after a group of aphids on a green stem.",
+      "has_person": false,
+      "credit": "viamoi, CC BY 2.0",
+      "source_file": "File:Ant guards its Aphids.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ant_guards_its_Aphids.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "27f589c51f1409e3-640.webp",
+        "320": "27f589c51f1409e3-320.webp"
+      },
+      "width": 640,
+      "height": 570,
+      "alt": "A glowing yellow-orange piece of amber held between two fingers against a light blue background, with small dark specks trapped inside it.",
+      "caption": "Tiny ants were trapped in this golden amber long, long ago!",
+      "has_person": false,
+      "credit": "Brocken Inaglory, CC BY-SA 3.0",
+      "source_file": "File:Ants in amber.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ants_in_amber.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "ffc94f807d033be4-640.webp",
+        "320": "ffc94f807d033be4-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "Two orange ants are joined together on a green blade of grass, with one winged ant on the right and one on the left.",
+      "caption": "Ants mating on a blade of grass.",
+      "has_person": false,
+      "credit": "Dave Parker, CC BY 3.0",
+      "source_file": "File:FlyingAnts.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FlyingAnts.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Most ant species have a system in which only the queen and breeding females can mate. Contrary to popular belief, some ant nests have multiple queens (polygyny). The life history of Harpegnathos saltator is exceptional among ants because both queens and some workers reproduce sexually.",
+        "why": "keyword 'sexual'"
+      },
+      {
+        "paragraph": "A wide range of reproductive strategies have been noted in ant species. Females of many species are known to be capable of reproducing asexually through parthenogenesis, and one species, Mycocepurus smithii is known to be all-female.",
+        "why": "keyword 'sexual'"
+      },
+      {
+        "paragraph": "The winged male ants, called drones, emerge from pupae with the breeding females (although some species, like army ants, have wingless queens), and do nothing in life except eat and mate.",
+        "why": "sexual=1 (Basic reference to mating (factual biology).)"
+      },
+      {
+        "paragraph": "Most ants produce a new generation each year. During the species specific breeding period, new reproductives, winged males and females leave the colony in what is called a nuptial flight.",
+        "why": "sexual=1 (Basic reference to breeding and mating flight (factual biology).)"
+      },
+      {
+        "paragraph": "Typically, the males take flight before the females. Males then use visual cues to find a common mating ground, for example, a landmark such as a pine tree to which other males in the area converge. Males secrete a mating pheromone that females follow. Females of some species mate with just one male, but in some others they may mate with anywhere from one to ten or more different males. Mated females then seek a suitable place to begin a colony. There, they break off their wings and begin to lay and care for eggs. The females store the sperm they obtain during their nuptial flight to selectively fertilise future eggs.",
+        "why": "sexual=1 (Basic description of mating and fertilisation (factual biology).)"
+      }
+    ],
+    "dropped_sections": [
+      "Notes"
+    ],
+    "images_dropped": [
+      {
+        "file": "Meat eater ant nest swarming02.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Whether an ant becomes a queen or a worker can depend on its food in some species.",
+      "grade": 2.9,
+      "longest_sentence_words": 17,
+      "paragraphs": 25,
+      "words": 604
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Ants are a species of insect that live together in large colonies. They are in the family Formicidae. it is an authentic animal for organisation."
+        ]
+      },
+      {
+        "heading": "Overview",
+        "paragraphs": [
+          "Ants are a lot like bees and wasps. They all originate from the same common ancestor a long time ago, but now have evolved into very different forms. Ants are flightless compared to other members of the order Hymenoptera. It is believed that there are about 22,000 different species of ants, but scientists have only documented around 12,500 of them. Every species of ant has a thin middle segment, known as a thorax, as well as two long rods on their head called antennae.",
+          "Ants are social animals, and live in colonies that can range wildly in terms of size. Some species of ants live in small groups, and others work together in large groups of millions of ants. Ants are small, but they are very strong. Some ants are strong enough to carry things as heavy as 10 times their body weight.",
+          "Most species of ants are omnivores."
+        ]
+      },
+      {
+        "heading": "Colonies",
+        "paragraphs": [
+          "The groups that ants live in are called colonies. A colony has a female ant called a queen which lays eggs for the colony. Those eggs will grow into more ants. Big colonies of ants have different kinds of ants that grow from the eggs. These are called different castes of ants. Some are workers which do jobs like carrying and digging, and soldiers which fight other animals. Worker and soldier ants are females. Another type of ant are drones which are male ants.",
+          "Really big ant colonies are sometimes called superorganisms. This means the ants work together so well that they are like little parts of one big animal. Ants cannot live by themselves for very long because they need to work with other ants.",
+          "Ants have colonies almost everywhere on planet Earth. Antarctica lacks ants because it's very cold and there's not much food. Small islands may not have ants."
+        ]
+      },
+      {
+        "heading": "Evolution",
+        "paragraphs": [
+          "The family Formicidae belongs to the order Hymenoptera, which also includes bees, sawflies and wasps. Ants evolved from a lineage within the vespoid wasps. Phylogenetic analysis suggests that ants arose in the Lower Cretaceous period about 110 to 130 million years ago, or even earlier. One estimate from DNA studies places the origin of ants at ≈140 million years ago (mya). Another study puts it in the Jurassic at 185 ± 36 mya (95% confidence limits).",
+          "After the rise of flowering plants about 100 million years ago ants diversified. They became ecologically dominant about 60 million years ago.",
+          "In 1966, E.O. Wilson and his colleagues identified the fossil remains of an ant (Sphecomyrma freyi) from the Cretaceous period. The specimen, trapped in amber dating back to more than 80 million years ago, has features of both ants and wasps. Sphecomyrma was probably a ground forager but some suggest that primitive ants were likely to have been predators underneath the surface of the soil.",
+          "During the Cretaceous period, a few species of primitive ants ranged widely on the Laurasian super-continent (the northern hemisphere). They were scarce in comparison to other insects, representing about 1% of the insect population. Ants became dominant after adaptive radiation at the beginning of the Cainozoic. By the Oligocene and Miocene ants had come to represent 20-40% of all insects found in major fossil deposits. Of the species that lived in the Eocene epoch, approximately one in ten genera survive to the present. Genera surviving today comprise 56% of the genera in Baltic amber fossils (early Oligocene), and 92% of the genera in Dominican amber fossils (apparently early Miocene).",
+          "Termites, though sometimes called white ants, are not ants and belong to the order Isoptera. Termites are actually more closely related to cockroaches and mantids. Termites are eusocial but differ greatly in the genetics of reproduction. The similar social structure is attributed to convergent evolution. Velvet ants look like large ants, but are wingless female wasps."
+        ]
+      },
+      {
+        "heading": "Development and reproduction",
+        "paragraphs": [
+          "The life of an ant starts from an egg. If the egg is fertilised, the progeny will be female (diploid); if not, it will be male. Ants develop by complete metamorphosis with the larval stages passing through a pupal stage before emerging as an adult. The larva is fed and cared for by workers. Food is given to the larvae by trophallaxis, a process in which an ant regurgitates liquid food held in its crop. This is also how adults share food, stored in the 'social stomach', among themselves. Larvae may also be given solid food brought back by foraging workers, and may even be taken to captured prey in some species. The larvae grow through a series of moults and enter the pupal stage.",
+          "The differentiation into queens and workers (which are both female), and different castes of workers, is influenced in some species by the food the larvae get. Genetic influences, and the control of gene expression by the feeding are complex. The determination of caste is a major subject of research.",
+          "A new worker spends the first few days of its adult life caring for the queen and young. It then does digging and other nest work, and later, defends the nest and forages. These changes are sometimes fairly sudden, and define what are called temporal castes. An explanation for the sequence is suggested by the high casualties involved in foraging, making it an acceptable risk only for ants that are older and are likely to die soon of natural causes."
+        ]
+      },
+      {
+        "heading": "Mating",
+        "paragraphs": [
+          "Most ant species have a system in which only the queen and breeding females can mate. Contrary to popular belief, some ant nests have multiple queens (polygyny). The life history of Harpegnathos saltator is exceptional among ants because both queens and some workers reproduce sexually.",
+          "The winged male ants, called drones, emerge from pupae with the breeding females (although some species, like army ants, have wingless queens), and do nothing in life except eat and mate."
+        ]
+      },
+      {
+        "heading": "Nuptial flight",
+        "paragraphs": [
+          "Most ants produce a new generation each year. During the species specific breeding period, new reproductives, winged males and females leave the colony in what is called a nuptial flight.",
+          "Typically, the males take flight before the females. Males then use visual cues to find a common mating ground, for example, a landmark such as a pine tree to which other males in the area converge. Males secrete a mating pheromone that females follow. Females of some species mate with just one male, but in some others they may mate with anywhere from one to ten or more different males. Mated females then seek a suitable place to begin a colony. There, they break off their wings and begin to lay and care for eggs. The females store the sperm they obtain during their nuptial flight to selectively fertilise future eggs.",
+          "The first workers to hatch are weak and smaller than later workers, but they begin to serve the colony immediately. They enlarge the nest, forage for food and care for the other eggs. This is how new colonies start in most species. Species that have multiple queens may have a queen leaving the nest along with some workers to found a colony at a new site, a process akin to swarming in honeybees.",
+          "A wide range of reproductive strategies have been noted in ant species. Females of many species are known to be capable of reproducing asexually through parthenogenesis, and one species, Mycocepurus smithii is known to be all-female.",
+          "Ant colonies can be long-lived. The queens can live for up to 30 years, and workers live from 1 to 3 years. Males, however, are more transitory, and survive only a few weeks. Ant queens are estimated to live 100 times longer than solitary insects of a similar size.",
+          "Ants are active all year long in the tropics but, in cooler regions, survive the winter in a state of dormancy or inactivity. The forms of inactivity are varied and some temperate species have larvae going into the inactive state (diapause), while in others, the adults alone pass the winter in a state of reduced activity."
+        ]
+      },
+      {
+        "heading": "Uses",
+        "paragraphs": [
+          "It may seem strange that ants have uses, but there are some. Some people use ants for food, medicine and rituals. Some species of ants are used for pest control (they eat pests that destroy food for humans). They can damage crops and enter buildings, though. Some species, like the red imported fire ant, live in places where they came to by complete accident."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T18:43:18+00:00",
+    "notes": ""
+  }
+}

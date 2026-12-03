@@ -1,0 +1,275 @@
+{
+  "slug": "crop",
+  "title": "Crop",
+  "aliases": [
+    "Crop"
+  ],
+  "packs": [
+    "food-production"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Crop",
+    "revision": 1388084901,
+    "url": "https://en.wikipedia.org/wiki/Crop",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Crop&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T18:46:28+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A crop is a plant grown and harvested for people to use. Crops give us food, fiber, fuel, and other products.",
+  "sections": [
+    {
+      "heading": "What is a crop?",
+      "paragraphs": [
+        "A crop is a plant or plant product that is harvested for [[Human uses of plants|human use]]. Crops are grown on a large scale. They make food, fiber, fuel, and other products.",
+        "Crops have been important to people since the first agricultural revolution. Early societies domesticated plants for food and trade.",
+        "Today, a small number of [[Staple food|staple crops]] make up most of world production. These include rice, wheat, maize, and sugarcane. Scientists study crops in several fields, such as agronomy and horticulture."
+      ]
+    },
+    {
+      "heading": "Types",
+      "paragraphs": [
+        "The Food and Agriculture Organization (FAO) sorts crops by type and by their main end use. A crop can have more than one use. Maize may be eaten by people, used as animal feed, or made into [[Biofuel|biofuels]].",
+        "In farming, some plants are called crops even though they are not sold. A [[Cover crop|cover crop]] protects soil and can reduce erosion. A nurse crop shelters young plants and helps stop weeds. A trap crop draws pests away from the main crop."
+      ]
+    },
+    {
+      "heading": "Methods of cropping",
+      "paragraphs": [
+        "Farmers use several ways to grow crops. Each method has good points and downsides.",
+        "In [[Monoculture|monoculture]], one crop is grown in a field at a time. In [[Crop rotation|crop rotation]], different crops are grown in the same area over several seasons. Growing more than one crop in the same place at the same time is called polyculture or intercropping.",
+        "Crops often follow the seasons. On the Indian subcontinent, crops are sorted into kharif, rabi, and zaid groups. Kharif crops grow in the monsoon. Rabi crops grow in winter. Zaid crops grow in the short summer between them.",
+        "Permaculture is a way of designing farms. It copies natural ecosystems and often uses polyculture and crop rotation."
+      ]
+    },
+    {
+      "heading": "Global production",
+      "paragraphs": [
+        "In 2023, four crops made up half of world crop production. Sugar cane was 20 percent. Maize was 13 percent. Wheat and rice were 8 percent each.",
+        "From 2000 to 2023, world crop production rose by 61 percent. It reached 9.9 billion tonnes. Cereals were the largest group, at 32 percent of production. Better farming methods and more irrigation helped increase production.",
+        "As of 2019, about 13 percent of global farmland grew [[Genetically modified crops|genetically modified crops]]. The USA grew the largest share of the world's genetically modified crops, at 38 percent."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "harvested",
+      "definition": "Picked or gathered when it is ready to be used."
+    },
+    {
+      "word": "domesticated",
+      "definition": "Changed by people over time so it can be grown and used for food."
+    },
+    {
+      "word": "erosion",
+      "definition": "When wind or water slowly wears away soil."
+    },
+    {
+      "word": "monoculture",
+      "definition": "Growing only one kind of crop in a field at a time."
+    },
+    {
+      "word": "biofuels",
+      "definition": "Fuels made from plants or other living things."
+    },
+    {
+      "word": "irrigation",
+      "definition": "Bringing water to crops through pipes, ditches, or sprinklers."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "fb77e9583aff056d-640.webp",
+        "320": "fb77e9583aff056d-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "An orange tree in an orchard, heavy with ripe orange fruit, with more trees and fallen oranges on the grass around it.",
+      "caption": "Orange trees full of ripe fruit in a sunny orchard, with some oranges that have fallen to the ground.",
+      "has_person": false,
+      "credit": "Hans Braxmeier, CC0",
+      "source_file": "File:Orange-tree-1117423.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orange-tree-1117423.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "dd2f1f9193c0c910-640.webp",
+        "320": "dd2f1f9193c0c910-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Rows of purple lavender flowers stretch across a field under a blue sky with fluffy white clouds, with green trees in the distance.",
+      "caption": "Rows of purple lavender growing in a sunny field.",
+      "has_person": false,
+      "credit": "Mark Percy, CC BY-SA 2.0",
+      "source_file": "File:Lavender field at Hartley Park Farm - geograph.org.uk - 1949000.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lavender_field_at_Hartley_Park_Farm_-_geograph.org.uk_-_1949000.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "95f0067d820b4b8d-640.webp",
+        "320": "95f0067d820b4b8d-320.webp"
+      },
+      "width": 640,
+      "height": 425,
+      "alt": "Dry, golden-brown wheat ears stand among thin stalks in a field, with green blurred trees in the background.",
+      "caption": "Wheat ears in a field, dried and ready for harvest.",
+      "has_person": false,
+      "credit": "Roland zh, CC BY-SA 3.0",
+      "source_file": "File:Botanischer Garten der Universität Zürich 2010-08-24 17-21-14.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_der_Universit%C3%A4t_Z%C3%BCrich_2010-08-24_17-21-14.JPG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "79e25c081eb7648e-640.webp",
+        "320": "79e25c081eb7648e-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "Terraced rice paddies cover a hillside, with flooded fields reflecting the sky, green banana plants in the foreground, and small huts scattered among the fields.",
+      "caption": "Rice fields are grown in steps on hillsides, with water covering the ground to help the young plants grow.",
+      "has_person": false,
+      "credit": "Vyacheslav Argenberg, CC BY 4.0",
+      "source_file": "File:Rice terraces, Rice fields, Tirta Gangga, Bali.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Rice_fields,_Tirta_Gangga,_Bali.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "3ad69632532a87cd-640.webp",
+        "320": "3ad69632532a87cd-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A neat vegetable garden with rows of green and dark red lettuce, with a scarecrow standing against a old brick wall in the background.",
+      "caption": "Neat rows of lettuce grow in a garden, with a scarecrow keeping watch over them.",
+      "has_person": false,
+      "credit": "Daderot, CC0",
+      "source_file": "File:Kitchen garden - Trengwainton Garden - Cornwall, England - DSC02626.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kitchen_garden_-_Trengwainton_Garden_-_Cornwall,_England_-_DSC02626.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "1e659a4e25963a34-640.webp",
+        "320": "1e659a4e25963a34-320.webp"
+      },
+      "width": 640,
+      "height": 425,
+      "alt": "Rows of young green evergreen trees growing in neat lines across a grassy field.",
+      "caption": "Rows of young evergreen trees growing on a farm.",
+      "has_person": false,
+      "credit": "Unknown authorUnknown author, Public domain",
+      "source_file": "File:Christmas tree farm IA.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_tree_farm_IA.JPG",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Agriculture: the practice of farming, including soil cultivation and crop growing; Horticulture: focuses on plant cultivation and includes the subspecialties of fruticulture (fruits and nuts), viticulture (grape vines), olericulture (vegetables and herbs), floriculture (flowers); Silviculture: managing forest growth and health, including for timber production.",
+        "why": "keyword 'rape'"
+      }
+    ],
+    "dropped_sections": [
+      "See also",
+      "Notes",
+      "References",
+      "Sources",
+      "Further reading"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "The USA had the largest share of this farmland, at 38 percent.",
+        "problem": "The source says the USA produced 38% of global GM crop production, not that 38% of farmland was used by the USA. The rewrite changes what the percentage measures.",
+        "fix": "The USA grew the largest share of the world's genetically modified crops, at 38 percent."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Growing more than one crop in the same place at the same time is called polyculture or intercropping.",
+      "grade": 4.7,
+      "longest_sentence_words": 18,
+      "paragraphs": 12,
+      "words": 363
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A crop is a plant or plant product harvested for human use. Crops are cultivated at scale to produce food, fiber, fuel, and other products. Crops have been central to human civilization since the first agricultural revolution, a key stage in the broader history of agriculture, when early societies domesticated plants for food and trade. Today, a small number of staple crops such as rice, wheat, maize, and sugarcane account for the majority of global production. Because of their economic importance, crops are studied within several scientific disciplines, including agronomy, agricultural science, horticulture, and forestry."
+        ]
+      },
+      {
+        "heading": "Types",
+        "paragraphs": [
+          "According to the classification of crops by the Food and Agriculture Organization (FAO), the following table is a simplified list of crop types, common examples, and their primary end use. A crop may have several end uses, and according to the FAO: \"End use refers to the purpose of the crop. Crops may be grown for use as food for human consumption or as feed for animals, for producing biofuels or for non-food products, such as tobacco and flowers. A single crop may have more than one use, such as maize being grown partly for human consumption, partly as a fodder crop and partly for producing biofuels.\"",
+          "In agriculture, the term crop is sometimes applied to plants that are not grown for direct harvest but instead serve supporting roles. A cover crop is planted to protect and improve soil health, reduce erosion, and enhance fertility rather than for sale. A nurse crop is an annual plant species sown alongside a slower‑establishing perennial plant to shelter seedlings, suppress weeds, and stabilize soil. A trap crop is planted to attract pests away from the main crop, reducing damage without relying solely on pesticides. These uses show that the term crop can refer not only to plants cultivated for production but also to those managed for ecological or protective functions."
+        ]
+      },
+      {
+        "heading": "Methods of cropping",
+        "paragraphs": [
+          "Crop production may fall under these categories:",
+          "Agriculture: the practice of farming, including soil cultivation and crop growing; Horticulture: focuses on plant cultivation and includes the subspecialties of fruticulture (fruits and nuts), viticulture (grape vines), olericulture (vegetables and herbs), floriculture (flowers); Silviculture: managing forest growth and health, including for timber production.",
+          "There are various methods of cropping that are used, and each method of cropping has advantages and disadvantages.",
+          "Monoculture: growing one crop species in a field at a time; Monocropping: growing a single crop year after year on the same land; Crop rotation: growing a series of different types of crops in the same area across a sequence of growing seasons; Polyculture, intercropping and multiple cropping: growing more than one crop together in the same place at the same time.",
+          "Monoculture is typical where row crops are planted mechanically, and crops are usually rotated between seasons or from year to year. An example is in the Southeast US, a 3-crop rotation over two years of: corn - winter wheat - soybeans - winter cover crop. Though studies show that rotating crops produce better yields, monocropping is still common in South America (soybeans), Africa (maize), and South Asia (rice).",
+          "Crops are typically cultivated in alignment with seasonal patterns, as different plants thrive under specific climate conditions. For example, on the Indian subcontinent this is formalized into three distinct categories: kharif crops, grown during the monsoon; rabi crops, cultivated in winter; and zaid crops, planted in the short summer period between the other two.",
+          "Permaculture is a design philosophy that seeks to create sustainable agriculture systems by mimicking natural ecosystems, and often incorporates practices such as polyculture, agroforestry, and crop rotation."
+        ]
+      },
+      {
+        "heading": "Global production",
+        "paragraphs": [
+          "As of 2004, of the estimated 50,000 edible plant species, only about 300 had been domesticated as crop plants, and 90 percent of cropland was made up of just fifteen plant species, with rice, wheat, soybeans, cotton, and maize being the top five. Just four crops accounted for half the global primary crop production in 2023: sugar cane (20%), maize (13%), wheat (8%) and rice (8%).",
+          "Between 2000 and 2023, there was an increase in global production of primary crops by 61% to 9.9 billion tonnes (3.7 billion tonnes more than in 2000). Cereals represented the main group of crops produced in 2023 (32%), followed by sugar crops (23%), vegetables (12%), oil crops (12%), fruit (10%), and roots and tubers (9%). This production increase is mainly due to a combination of factors, including an increased use of irrigation, pesticides and fertilizers, more cultivated area, better farming practices, and use of high-yield crops.",
+          "During the same period, the value of primary crops production increased at a slightly higher pace than the quantities produced (52%), from USD 2.0 trillion in 2000 to USD 3.0 trillion in 2023. Cereals accounted for the largest share of the total production value in 2023 (29%), vegetables (19%), fruit (17%), oil crops (12%), roots and tubers (9%), and sugar crops (3%).",
+          "In 2023, the global average dietary energy supply exceeded 3,000 kilocalories per person per day. Cereals provided 42% of the global dietary energy supply, followed by 13% of oil crops, and 8% of sugar crops. Human consumption accounted for 45% of cereals, 42% of oils, 88% of vegetables, and 83% of fruits. Animal feed accounted for 35% of cereals and 24% of legumes. Non-food uses of crops have been increasing, comprising 45% of oils in 2023. International trade also plays a major role, with 46% of oil crops, 34% of sugars, 20% of cereals, and 26% of legumes exported.",
+          "As of 2019, 13% of global farmland was planted with genetically modified crops. Countries with the largest percentage of global GM crop production were the USA (38%), Brazil (28%), Argentina (13%), Canada (7%), and India (6%).",
+          "The production of primary crops was 9.9 billion tonnes in 2023, 61% more than in 2000. Four crops account for about half of global primary crop production in 2023: sugar cane, maize, wheat and rice.",
+          "While a multitude of crops are cultivated and harvested around the world, just four individual crops accounted for half the global production of primary crops in 2023: sugar cane (20% of the total, with 2.0 billion tonnes), maize (13%, with 1.2 billion tonnes), wheat (8%, with 0.8 billion tonnes) and rice (8%t, with 0.8 billion tonnes) Oil palm fruit and potatoes each accounted for an additional 4% (0.4 billion tonnes) of world crop production. The Americas were the leading region in the production of sugar cane and maize (50% of the world total) in 2023, while Asia led in the production of rice (90%), oil palm fruit (87%), potatoes (53%) and wheat (44%)."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "reading grade 4.7 outside 1.0-4.5"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
