@@ -362,12 +362,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "4 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-03T20:11:45+00:00",
     "notes": ""
   }
 }

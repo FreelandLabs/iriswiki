@@ -63,7 +63,7 @@
         "Unlike most ways to measure time, the hourglass shows the present between the [[Past|past]] and the [[Future|future]]. This has made it a lasting symbol of time.",
         "An hourglass often stands for life passing quickly. Sometimes it has wings. The winged hourglass is a picture of the Latin phrase [[Tempus fugit|tempus fugit]], which means \"time flies.\"",
         "The former Metropolitan Borough of Greenwich used an hourglass on its coat of arms. It showed Greenwich's role in Greenwich Mean Time.",
-        "The hourglass is still a symbol of time today. The TV show Days of Our Lives shows one in its opening credits. Some computers show an [[Windows wait cursor|hourglass]] when a program is busy."
+        "The hourglass is still a symbol of time today.  Some computers show an [[Windows wait cursor|hourglass]] when a program is busy."
       ]
     }
   ],
@@ -325,12 +325,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "a sentence has 30 words: \"The winged hourglass is a picture of the Latin phrase tempus fugit, …\""
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-03T20:12:53+00:00",
     "notes": ""
   }
 }
