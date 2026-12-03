@@ -1,0 +1,206 @@
+{
+  "slug": "prism",
+  "title": "Prism",
+  "aliases": [
+    "Prism"
+  ],
+  "packs": [
+    "light"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Prism",
+    "revision": 1387825912,
+    "url": "https://en.wikipedia.org/wiki/Prism",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Prism&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:59:24+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Prism is a word that names many different things. This page lists some of them, from science to computers and plays.",
+  "sections": [
+    {
+      "heading": "Prisms in science",
+      "paragraphs": [
+        "A [[Prism (optics)|prism]] is a clear part with flat surfaces. It bends light.",
+        "In geometry, a [[Prism (geometry)|prism]] is a kind of polyhedron. In geology, a [[Prism (geology)|prism]] is a type of sedimentary deposit. In surveying, a [[Prism (surveying)|prism]] is a type of target.",
+        "Some eyeglass prescriptions include a [[Prism correction|prism correction]]."
+      ]
+    },
+    {
+      "heading": "Government and groups",
+      "paragraphs": [
+        "[[PRISM|PRISM]] is a surveillance program. The US National Security Agency runs it.",
+        "The [[Oregon Performance Reporting Information System|Oregon Performance Reporting Information System]] is a state agency."
+      ]
+    },
+    {
+      "heading": "Books, comics, and magazines",
+      "paragraphs": [
+        "[[Prism (character)|Prism]] is a Marvel Comics character. [[Prism International|Prism International]] is a Canadian literary magazine.",
+        "PRISM: The Journal of Complex Operations is published by the [[National Defense University (Washington, D.C.)|National Defense University]].",
+        "ASEE Prism is the main publication of the [[American Society for Engineering Education|American Society for Engineering Education]].",
+        "[[Prism Comics|Prism Comics]] is an organization. It supports LGBT people in the comics industry.",
+        "The Prism Pentad is a series of Dungeons & Dragons novels. [[Troy Denning|Troy Denning]] wrote them.",
+        "Prism is a monthly report on the countries that were once part of the Soviet Union. The [[Jamestown Foundation|Jamestown Foundation]] publishes it."
+      ]
+    },
+    {
+      "heading": "Plays, shows, and more",
+      "paragraphs": [
+        "[[Prism (play)|Prism]] is a 2017 play by Terry Johnson. [[Prism (opera)|Prism]] is a 2018 opera by Ellen Reid.",
+        "[[PRISM (TV network)|PRISM]] was a cable TV channel in Philadelphia, United States. It is now defunct, so it no longer runs.",
+        "[[Prism (street artist)|Prism]] is a street artist from Melbourne, Australia. [[Prism Leisure Corporation|Prism Leisure Corporation]] is a distribution and publishing company in the United Kingdom.",
+        "Prism is a character in the episodic videogame [[Dispatch (video game)|Dispatch]]."
+      ]
+    },
+    {
+      "heading": "Computers and software",
+      "paragraphs": [
+        "[[Prism (chipset)|Prism]] is a wireless networking chipset. [[Apollo PRISM|Apollo PRISM]] is a microprocessor made by Apollo Computer.",
+        "[[DEC PRISM|DEC PRISM]] was a processor design by Digital Equipment Corporation. It was cancelled. [[SGI Prism|SGI Prism]] is a computer.",
+        "Prism Microproducts is a British IT company. It made modems for the Micronet 800 service. It made modems for the [[Micronet 800|Micronet 800]] service. [[PR/SM|PR/SM]] is an IBM mainframe hypervisor.",
+        "[[Delphi Prism|Delphi Prism]] is a software development environment for .NET and Mono. [[Mozilla Prism|Mozilla Prism]] helps add web applications to a desktop.",
+        "[[PRISM model checker|PRISM model checker]] is a probabilistic model checker. [[GraphPad Prism|GraphPad Prism]] is software for scientific graphing and biostatistics."
+      ]
+    },
+    {
+      "heading": "Other uses",
+      "paragraphs": [
+        "[[PRISM (reactor)|PRISM]] is a small nuclear power plant design. A [[Retroreflector|retroreflector]] is used in surveying.",
+        "[[Prism Rail|Prism Rail]] is a British passenger rail company. [[Prism Motorsports|Prism Motorsports]] was a NASCAR team that is now defunct.",
+        "[[Nokia Prism|Nokia Prism]] is a collection of fashion mobile phones. [[Prism (video game)|Prism]] is a video game about moving 3D shapes.",
+        "[[Naver|PRISM Live Studio]] is a program for video simulcasting. It comes from Naver, a South Korean web services company."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "polyhedron",
+      "definition": "A solid shape with flat faces and straight edges."
+    },
+    {
+      "word": "sedimentary",
+      "definition": "Made of material that settles and builds up in layers."
+    },
+    {
+      "word": "microprocessor",
+      "definition": "A small computer part that does the thinking work in a computer."
+    },
+    {
+      "word": "surveillance",
+      "definition": "Watching people or places closely, often without them knowing."
+    },
+    {
+      "word": "defunct",
+      "definition": "No longer existing or no longer working."
+    },
+    {
+      "word": "simulcasting",
+      "definition": "Sending the same show or video out at the same time to many places."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "See also"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Prism Microproducts was a British IT company.",
+        "problem": "The source says Prism Microproducts \"is\" a British IT company. The rewrite changes this to past tense, which implies the company no longer exists. The source does not say that.",
+        "fix": "Prism Microproducts is a British IT company. It made modems for the Micronet 800 service."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Prism is a monthly report on the countries that were once part of the Soviet Union.",
+      "grade": 4.4,
+      "longest_sentence_words": 16,
+      "paragraphs": 24,
+      "words": 390
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Prism (optics), a transparent optical component with flat surfaces that refract light; Prism (geometry), a kind of polyhedron."
+        ]
+      },
+      {
+        "heading": "Science and mathematics",
+        "paragraphs": [
+          "Prism (geology), a type of sedimentary deposit; Prism (surveying), a type of target; Prism correction, a component of some eyeglass prescriptions."
+        ]
+      },
+      {
+        "heading": "Government",
+        "paragraphs": [
+          "PRISM, a surveillance program run by the US National Security Agency; Oregon Performance Reporting Information System, a state agency."
+        ]
+      },
+      {
+        "heading": "Publications",
+        "paragraphs": [
+          "Prism (character), a Marvel Comics character; Prism International, a Canadian literary magazine; PRISM: The Journal of Complex Operations, published by the National Defense University; ASEE Prism, the flagship publication of the American Society for Engineering Education; Prism Comics, an organization that supports LGBT people in the comics industry; The Prism Pentad, a series of Dungeons & Dragons novels by Troy Denning; Prism, a monthly on the post-Soviet states by the Jamestown Foundation."
+        ]
+      },
+      {
+        "heading": "Other",
+        "paragraphs": [
+          "Prism (play), a 2017 play by Terry Johnson; Prism (opera), a 2018 opera by Ellen Reid; PRISM (TV network), a defunct cable television channel in Philadelphia, United States; Prism (street artist), street artist from Melbourne, Australia; Prism Leisure Corporation, a distribution and publishing company in the United Kingdom; Prism, a character in the episodic videogame Dispatch."
+        ]
+      },
+      {
+        "heading": "Hardware",
+        "paragraphs": [
+          "Prism (chipset), a wireless networking chipset; Apollo PRISM, a microprocessor made by Apollo Computer; DEC PRISM, a cancelled processor architecture designed by Digital Equipment Corporation; SGI Prism, a computer; Prism Microproducts, a British IT company that produced modems for the Micronet 800 service; PR/SM, an IBM mainframe hypervisor."
+        ]
+      },
+      {
+        "heading": "Software",
+        "paragraphs": [
+          "Delphi Prism, a software development environment for.NET and Mono; Mozilla Prism, a software product for desktop integration of web applications; PRISM model checker, a probabilistic model checker; GraphPad Prism, software for scientific graphing, biostatistics and curve fitting."
+        ]
+      },
+      {
+        "heading": "Other uses",
+        "paragraphs": [
+          "PRISM (reactor), a small nuclear power plant design; A retroreflector, used in surveying; Prism Rail, a British passenger rail company; Prism Motorsports, a defunct NASCAR team; Nokia Prism, a fashion mobile phone collection; Prism (video game), a video game about manipulating 3D shapes; PRISM Live Studio, a video simulcasting program from the South Korean web services company Naver.."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:59:59+00:00",
+    "notes": ""
+  }
+}

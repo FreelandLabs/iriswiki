@@ -1,0 +1,216 @@
+{
+  "slug": "light",
+  "title": "Light",
+  "aliases": [
+    "Light"
+  ],
+  "packs": [
+    "light"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Light",
+    "revision": 10894121,
+    "url": "https://simple.wikipedia.org/wiki/Light",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Light&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:49:19+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Light is a form of energy that helps us see. It is a type of electromagnetic radiation.",
+  "sections": [
+    {
+      "heading": "What light is",
+      "paragraphs": [
+        "Light is a form of [[Electromagnetic radiation|electromagnetic radiation]]. It is a natural thing that helps us see. It is the opposite of [[Darkness|darkness]].",
+        "Light has a [[Wavelength|wavelength]]. Some wavelengths can be seen by the human [[Eye|eye]]. Others cannot. Many animals can see light. They use it to find food, water, and other things.",
+        "Stars, like the [[Sun|Sun]], give off light. Light from the sun reaches Earth and makes it bright. This is called daytime. Rainbows are a type of light, and stars are too.",
+        "The study of light is called [[Optics|optics]]. Light is a form of energy. It shows properties of both waves and particles. Light comes in tiny energy packets called [[Photons|photons]]. The human eye sees each wavelength as a different [[Color|color]]. Rainbows show the whole [[Spectrum|spectrum]] of visible light. Light beyond red is [[Infrared|infrared]]. Light beyond violet is [[Ultraviolet|ultraviolet]]."
+      ]
+    },
+    {
+      "heading": "Physical properties of light",
+      "paragraphs": [
+        "In a vacuum, light moves about 299,792,458 meters per second. That is about 186,282 miles per second. It takes about 8 minutes for light to reach [[Earth|Earth]] from the [[Sun|Sun]].",
+        "Light moves in a straight line. Diagrams often show it as a ray. A beam of light is a set of light rays. Objects that block light can make a [[Shadow|shadow]]. Opaque objects make a dark shadow. Translucent objects make a lighter shadow. Transparent objects let light pass through, with little or no shadow.",
+        "Our eyes react to light. We see the light that an object reflects or gives off. A lamp gives off light. Other things in the room reflect the lamp's light. Each color of light has its own wavelength. Red has the longest wavelength. Violet has the shortest.",
+        "White light is all the colors of light mixed together. A [[Prism|prism]] splits white light into a spectrum. Rainbows form when raindrops [[Refraction|refract]] light. Light with a shorter wavelength than violet is ultraviolet. [[X-ray|X-rays]] and [[Gamma ray|gamma rays]] are even shorter. [[Radio wave|Radio waves]] are longer than infrared. [[Microwave|Microwaves]] heat food in a [[Microwave oven|microwave oven]]. Our eyes cannot see these, but some cameras can. All of these together make up the [[Electromagnetic spectrum|electromagnetic spectrum]]."
+      ]
+    },
+    {
+      "heading": "Color",
+      "paragraphs": [
+        "Light and color are forms of analog information. Cameras and [[Computer display|computer displays]] use digital information. A camera splits a color image into red, green, and blue images. Computer screens use only those three colors. The [[Brain|brain]] puts them together to see all the other colors.",
+        "People think objects have a color. The [[Molecule|molecules]] in an object absorb some light waves. The other waves bounce off. The eye sees those waves, and the brain sees a color.",
+        "Light focused in one direction can get very hot."
+      ]
+    },
+    {
+      "heading": "Other information",
+      "paragraphs": [
+        "In 2025, the media said researchers had created a 'supersolid' out of light. Supersolids can sometimes flow under certain conditions."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "wavelength",
+      "definition": "The distance from one wave peak to the next. It helps tell colors apart."
+    },
+    {
+      "word": "spectrum",
+      "definition": "A band of colors that light makes when it is split apart, like a rainbow."
+    },
+    {
+      "word": "photons",
+      "definition": "Tiny packets of light energy."
+    },
+    {
+      "word": "optics",
+      "definition": "The study of light and how it behaves."
+    },
+    {
+      "word": "translucent",
+      "definition": "Letting some light through, but not all of it, so you cannot see clearly through it."
+    },
+    {
+      "word": "refract",
+      "definition": "To bend light as it moves from one material into another, like water or glass."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "4da3fe6f565ff327-640.webp",
+        "320": "4da3fe6f565ff327-320.webp"
+      },
+      "width": 640,
+      "height": 853,
+      "alt": "Bright rainbow stripes of light, in green, yellow, orange, pink and blue, spread across a grey surface.",
+      "caption": "Light can split into beautiful rainbow colours as it shines through patterns.",
+      "has_person": false,
+      "credit": "Pittigrilli, CC BY-SA 4.0",
+      "source_file": "File:Light spectrum on a wall caused by sunlight going through prism and then handmade glass.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Light_spectrum_on_a_wall_caused_by_sunlight_going_through_prism_and_then_handmade_glass.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "f476c926a1d869d0-640.webp",
+        "320": "f476c926a1d869d0-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Several laser modules in a row on the right side emit red, green, blue and purple beams of light that stretch across a dark background.",
+      "caption": "Laser beams shine in bright red, green, and purple, showing how light travels in straight lines.",
+      "has_person": false,
+      "credit": "彭嘉傑 at Chinese Wikipedia, CC BY-SA 3.0",
+      "source_file": "File:Light Amplification by Stimulated Emission of Radiation.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Light_Amplification_by_Stimulated_Emission_of_Radiation.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "8d8da107a5ebccec-640.webp",
+        "320": "8d8da107a5ebccec-320.webp"
+      },
+      "width": 640,
+      "height": 640,
+      "alt": "A bright rainbow arcs across a blue-grey sky above a line of green trees.",
+      "caption": "A rainbow shows many colors stretching across the sky!",
+      "has_person": false,
+      "credit": "Takkk, CC BY-SA 3.0",
+      "source_file": "File:Rainbow in Budapest.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_in_Budapest.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "It takes about 8 minutes for light to reach Earth from the Sun.",
+      "grade": 3.8,
+      "longest_sentence_words": 13,
+      "paragraphs": 12,
+      "words": 447
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Light is a form of electromagnetic radiation. It is natural agent that stimulates sight and makes things easier to see. Light is the opposite of darkness.",
+          "Light has a wavelength. Some wavelengths can be seen by the human eye. Others cannot. Many animals can see light. They need it to find food, water, and other things.",
+          "Light makes up a part of both the electromagnetic spectrum and radiation given by stars, like the sun. The light that comes from the sun reaches the Earth and makes it bright. This is called daytime.",
+          "Rainbows are a type of light and stars are a type of light too.",
+          "The study of light is known as optics. When light hits an opaque object, it makes a shadow. When light hits a transparent object, it passes through it almost completely without making a significant shadow.",
+          "Light is a form of electromagnetic radiation that shows properties of both waves and particles. It is a form of energy. Light also keeps the Earth warm. Light exists in tiny energy packets called photons. Each wave has a wavelength or frequency. The human eye sees each wavelength as a different color. Rainbows show the entire spectrum of visible light. The separate colors, moving in from the outer edges, are red, orange, yellow, green, blue, indigo and violet. Other colors can be seen only with special cameras or instruments: Wavelengths up the frequency of red are called infrared, and higher than of violet are called ultraviolet.",
+          "The main properties of light are intensity, polarization, phase and orbital angular momentum.",
+          "In physics, the term light sometimes means electromagnetic radiation of any wavelength, whether it can be seen or not."
+        ]
+      },
+      {
+        "heading": "Physical properties of light",
+        "paragraphs": [
+          "In a vacuum, the speed of light is 299,792,458 meters per second, or about 186,282 miles per second. This means it takes about 8 minutes for light to reach Earth from the Sun.",
+          "Light moves in a straight line. The straight line path is often drawn as a ray that moves in one direction. Ray diagrams are used to illustrate light traveling from one place to another. A beam of light can be thought of as a set of light rays.",
+          "Objects that block rays of light can create shadows. Opaque objects block all light rays and create a darker shadow. Translucent objects block some rays and scatter others. They create a lighter shadow. Transparent things will allow all light rays to pass straight through them. They have no or very little shadow. Light can easily move through transparent things. When light is not in a vacuum, it travels slower than the speed of light. The slowest speed of light ever recorded was 39 miles per hour.Opaque objects make shadows.",
+          "Our eyes react to light. When we see something, we see the light it reflects, or the light it gives off. For example, a lamp gives off light. Everything else in the room the lamp is in reflects the lamp's light. As the viewer, one cannot directly determine where the ray of light came from prior to reflecting off an object. Humans can only see rays of light traveling directly into the eyes.",
+          "Every \"color\" of light has a different wavelength. The shorter the wavelength, the more energy the light has.Red has the longest and purple has the shortest wavelength. The speed of light does not depend on its energy. Going through translucent objects can slow light down by a very small amount.",
+          "White light is made up of all the many colors of light added together. When white light shines through a prism, it splits up into different colors, becoming a spectrum. The spectrum contains all of the wavelengths of light that we can see. Red light has the longest wavelength, and violet (purple) light has the shortest.",
+          "Light with a wavelength shorter than violet is called ultraviolet light. X-rays and gamma rays are forms of light with even shorter wavelengths than ultraviolet. Light with a wavelength longer than red is called infrared light. Radio waves are a form of electromagnetic radiation with a wavelength longer than infrared light. The microwaves that are used to heat food in a microwave oven are also a form of electromagnetic radiation. Our eyes cannot see those kinds of energy, but there are some cameras that can see them. The various forms of light, both visible and invisible are the electromagnetic spectrum.",
+          "When light is refracted in raindrops, a rainbow is made. The raindrop acts like a prism and refracts the light until we can see the colors of the spectrum."
+        ]
+      },
+      {
+        "heading": "Colour",
+        "paragraphs": [
+          "Light and colour are forms of analogue information. However, electronic cameras and computer displays work with digital information. Electronic cameras or document scanners make a digital version of a colour image by separating out the full colour image into separate red, green, and blue images. Later, a digital display uses pixels of just those three colours. Computer screens use only these three colours in different brightness levels. The brain puts them together to see all of the other colours in the image.",
+          "People think objects \"have\" a colour. The colour of objects is because the molecules that make up the object absorb certain light waves, leaving the other light waves to bounce off. The human eye sees the wavelengths of all of the light that was not absorbed. This gives the brain the impression that there is a colour.",
+          "Light is very hot if it is centred in one direction (usually on focus). That is why if you point a magnifying glass at an ant, it burns that ant. Centred light can also burn metal due to it being so much overwhelmingly concentrated."
+        ]
+      },
+      {
+        "heading": "Other information",
+        "paragraphs": [
+          "In 2025, media said that researchers had created a \"supersolid... out of light\". Supersolids can (sometimes) flow under certain conditions."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:50:22+00:00",
+    "notes": ""
+  }
+}

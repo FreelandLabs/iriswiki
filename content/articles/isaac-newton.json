@@ -1,0 +1,213 @@
+{
+  "slug": "isaac-newton",
+  "title": "Isaac Newton",
+  "aliases": [
+    "Isaac Newton"
+  ],
+  "packs": [
+    "gravity"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Isaac Newton",
+    "revision": 11093655,
+    "url": "https://simple.wikipedia.org/wiki/Isaac_Newton",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Isaac_Newton&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:53:15+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Sir Isaac Newton was an English physicist and astronomer. He is known for his work on motion, optics, gravity, and calculus.",
+  "sections": [
+    {
+      "heading": "Isaac Newton",
+      "paragraphs": [
+        "Sir Isaac Newton was an English [[Physicist|physicist]]. He was also a math expert and an [[Astronomer|astronomer]]. He is well known for his work on motion, optics, gravity, and calculus.",
+        "He also presented his theory of universal gravitation. He also presented three laws of motion. Newton built the first useful [[Newtonian telescope|reflecting telescope]] in 1668.",
+        "He studied how a [[Prism|prism]] splits white light into rainbow colors. He shares credit with [[Gottfried Leibniz|Gottfried Leibniz]] for calculus. He was knighted in 1705 because he was Master of the Royal Mint."
+      ]
+    },
+    {
+      "heading": "Early Life",
+      "paragraphs": [
+        "Isaac Newton was born on Christmas Day at Woolsthorpe Manor. The manor is in a small village in Lincolnshire, England. His father had died three months before he was born.",
+        "When Newton was three, his mother married again. Young Newton then lived with his grandmother, Margery Ayscough.",
+        "From 1655 to 1659, Newton went to The King’s School in Grantham. In June 1661, he was sent to the [[University of Cambridge|University of Cambridge]]. He went there to study."
+      ]
+    },
+    {
+      "heading": "Discoveries",
+      "paragraphs": [
+        "In 1666, Newton did experiments with light. He found that different colors had different refractions. He started giving talks about this in 1670.",
+        "Newton used [[Mathematics|mathematics]] to explain how the [[Universe|universe]] works. He described laws of motion and gravitation. These laws are math formulas. They explain how objects move when a force acts on them.",
+        "In 1687, Newton published his most famous book, the Principia. He was a math professor at [[Trinity College, Cambridge|Trinity College, Cambridge]] when he wrote it. In the Principia, he described three laws of motion. He also described his idea about gravity. Gravity is the force that makes things fall down.",
+        "He used his laws to show that [[Planet|planets]] move around the [[Sun|sun]]. They move in oval [[Orbit|orbits]], not round ones. He also discovered [[Diffraction|diffraction]]."
+      ]
+    },
+    {
+      "heading": "Newton’s Three Laws of Motion",
+      "paragraphs": [
+        "Some people have proposed a “zeroth law.” It says a body reacts to the forces put on it at that moment.",
+        "Others have suggested that forces add together like vectors. Some have also said that forces change the energy of a body. Each of these ideas has been proposed as a “fourth law.”"
+      ]
+    },
+    {
+      "heading": "The Discovery of the Law of Gravitation",
+      "paragraphs": [
+        "Many people picture Newton sitting under an [[Apple|apple]] [[Tree|tree]], watching an apple fall. Some people believe the apple fell onto his head.",
+        "Newton understood that a special force makes apples fall to the ground. We call this force gravity. He thought gravity was a pull between two objects. Like an apple and the earth.",
+        "Before Newton, people thought only objects near the earth would fall. Newton wondered if gravity reached the [[Moon|moon]] and beyond.",
+        "Newton invented a formula for the force of attraction between two bodies. He used it on the moon and the falling apple. He found the forces were the same after allowing for distance and mass. The moon stays in its [[Orbit|orbit]] around the earth because of earth’s gravity. The formula Newton invented is called the [[Law of gravitation|Law of gravitation]]."
+      ]
+    },
+    {
+      "heading": "Impact",
+      "paragraphs": [
+        "Newton’s calculations changed how people understood the universe. No one had been able to explain why planets stayed in their orbits.",
+        "Less than 50 years before Newton was born, people had another idea. They thought an invisible shield held planets in place. Newton showed that the sun’s gravity holds them in place.",
+        "Newton was the first to find the laws of gravitation and motion. He also set up calculus. [[Gottfried Leibniz|Gottfried Leibniz]] worked on the ideas at the same time. Many consider him one of the most influential scientists in history.",
+        "The physicist [[Albert Einstein|Albert Einstein]] thought Newton’s idea of gravity was not completely accurate. Einstein corrected many of Newton’s ideas."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "physicist",
+      "definition": "A scientist who studies matter, energy, motion, and forces like gravity."
+    },
+    {
+      "word": "astronomer",
+      "definition": "A scientist who studies the sun, moon, stars, and planets."
+    },
+    {
+      "word": "prism",
+      "definition": "A clear piece of glass that splits white light into many colors."
+    },
+    {
+      "word": "gravity",
+      "definition": "The force that pulls things toward each other, like objects toward the earth."
+    },
+    {
+      "word": "orbit",
+      "definition": "The curved path one object takes as it moves around another object in space."
+    },
+    {
+      "word": "calculus",
+      "definition": "A branch of math that helps people study things that change, like motion."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "d58d3f285e4aaf4a-640.webp",
+        "320": "d58d3f285e4aaf4a-320.webp"
+      },
+      "width": 640,
+      "height": 899,
+      "alt": "An old oil painting of a man with long, curly grey hair, wearing a dark brown coat and a white collar against a dark background.",
+      "caption": "A painted portrait of a man with long grey curls and a dark coat.",
+      "has_person": false,
+      "credit": "Godfrey Kneller, Public domain",
+      "source_file": "File:GodfreyKneller-IsaacNewton-1689.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Death",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Each of these ideas has been proposed as a “fourth law.” Many people picture Newton sitting under an apple tree, watching an apple fall.",
+      "grade": 4.2,
+      "longest_sentence_words": 24,
+      "paragraphs": 20,
+      "words": 581
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Sir Isaac Newton FRS PRS (25 December 1643 – 31 March 1727) was an English physicist, mathematician and astronomer. He is well known for his work on the laws of motion, optics, gravity, and calculus also, he presents his theory of universal gravitation and three laws of motion.",
+          "Newton built the first practical reflecting telescope in 1668. He also developed a theory of light based on the observation that a prism decomposes white light into the colors of the rainbow. Newton also shares credit with Gottfried Leibniz for the development of calculus.",
+          "Newton's ideas on light, motion, and gravity dominated physics for the next three centuries, until modified by Albert Einstein's theory of relativity.",
+          "After being knighted in 1705 because he was Master of the Royal Mint, he was \"Sir\" Isaac Newton."
+        ]
+      },
+      {
+        "heading": "Early life",
+        "paragraphs": [
+          "Isaac Newton was born (according to the Julian calendar, in use in England at the time) on Christmas Day, 25 December 1642 (N.S. 4 January 1643) \"an hour or two after midnight\", at Woolsthorpe Manor in Woolsthorpe-by-Colsterworth, a hamlet in the county of Lincolnshire, England. His father, also named Isaac Newton, died three months before his birth. When Newton was three, his mother, Hannah Ayscough, remarried with Reverend Barnabas Smith. Young Newton remained with his maternal grandmother, Margery Ayscough.",
+          "From 1655 to 1659, Newton was educated at The King's School, Grantham. When he was seventeen, he was removed from school. His mother tried to make him a farmer, but he did not like that. Henry Stokes, master at The King's School, requested his mother to send him back to school.",
+          "In June 1661, he was sent to the University of Cambridge to study. In 1666 the University closed temporarily due to the Great Plague of London and he went home to Woolsthorpe to study."
+        ]
+      },
+      {
+        "heading": "Discoveries",
+        "paragraphs": [
+          "In 1666 Isaac Newton experimented with light, and found that different colors had different refractions. He began lecturing on this topic in 1670.",
+          "Newton explained the workings of the universe through mathematics. He described laws of motion and gravitation. These laws are math formulas that explain how objects move when a force acts on them. 1687, Newton published his most famous book called the Philosophiæ Naturalis Principia Mathematica 1687 while he was a mathematics professor at Trinity College, Cambridge. In the Principia, Newton explained three basic laws that govern the way objects move. He then described his idea, or theory, about gravity. Gravity is the force that causes things to fall down. If a pencil fell off a desk, it will land on the floor, not the ceiling. In his book Newton also used his laws to show that the planets revolve around the suns in orbits that are oval, not round. Newton also discovered diffraction. This led him to enter the field of physics, where he prospered."
+        ]
+      },
+      {
+        "heading": "Newton's Three Laws Of Motion",
+        "paragraphs": [
+          "One proposed \"zeroth law\" is the fact that at any instant, a body reacts to the forces applied to it at that instant. Likewise, the idea that forces add like vectors (or in other words obey the superposition principle ), and the idea that forces change the energy of a body, have each been proposed as a \"fourth law\"."
+        ]
+      },
+      {
+        "heading": "The discovery of the Law of Gravitation",
+        "paragraphs": [
+          "When people think of Isaac Newton, many think of him sitting under an apple tree watching an apple fall. Some people believe the apple fell onto his head. Newton understood that what makes things like apples fall to the ground is a specific kind of force — the force we call gravity. Newton thought that gravity was the force of attraction between two objects, such as an apple and the earth. He also thought that an object with more matter exerted the same force on smaller objects as they exerted on it. That meant that the large mass of the earth pulled objects toward it. That is why the apple fell down instead of up, and why people do not float in the air.",
+          "Isaac Newton went on thinking about gravity. Before Newton, people thought that only objects near to the earth would fall down. But Newton thought that gravity should not just be limited to the earth and the objects on it. What if gravity went to the moon and beyond?",
+          "Newton invented a formula for calculating the force of attraction between two bodies. He used it to calculate the force needed to keep the moon moving around the earth. Then he compared it with the force that made the apple fall downward. After allowing for the fact that the moon is much farther from the earth, and has a much greater mass, he discovered that the forces were the same. The moon is held in an orbit around the earth by the pull of earth’s gravity.",
+          "The formula invented by Newton is called the Law of gravitation."
+        ]
+      },
+      {
+        "heading": "Impact",
+        "paragraphs": [
+          "Sir Isaac Newton’s calculations changed the way people understood the universe. No one had been able to explain why the planets stayed in their orbits. What held them up? Less than 50 years before Isaac Newton was born it was thought that the planets were held in place by an invisible shield. Isaac proved that they were held in place by the sun’s gravity. He also showed that the force of gravity was affected by distance and by mass. He was not the first to understand that the orbit of a planet was not circular, but more elongated, like an oval. What he did was to explain how this and other parts of celestial mechanics worked.",
+          "Isaac Newton was the first to discover the laws of gravitation and the laws of motion. He also established a new field in mathematics known as calculus, though the German Gottfried Leibniz had developed the ideas at the same time. His work has greatly contributed in the areas of science and mathematics making him one of the most influential scientists in human history and one of the greatest mathematician of all times.",
+          "The great physicist, Albert Einstein, thought that Newton's idea of gravity was not completely accurate. He corrected many of the things that Newton did."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:54:49+00:00",
+    "notes": ""
+  }
+}

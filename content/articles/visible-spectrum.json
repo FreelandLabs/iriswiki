@@ -1,0 +1,180 @@
+{
+  "slug": "visible-spectrum",
+  "title": "Visible spectrum",
+  "aliases": [
+    "Visible spectrum"
+  ],
+  "packs": [
+    "light"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Visible spectrum",
+    "revision": 10976176,
+    "url": "https://simple.wikipedia.org/wiki/Visible_spectrum",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Visible_spectrum&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:52:06+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The visible spectrum is part of the electromagnetic spectrum. It is the part that the human eye can see.",
+  "sections": [
+    {
+      "heading": "What is visible light?",
+      "paragraphs": [
+        "The visible spectrum is part of the [[Electromagnetic spectrum|electromagnetic spectrum]]. It is the part that the human [[Eye|eye]] can see. Some people also call it the optical spectrum.",
+        "Light with these [[Wavelength|wavelengths]] is called visible light. It is also called just [[Light|light]].",
+        "A normal human eye reacts to these wavelengths. In [[Air|air]], they run from about 380 to 750 nm."
+      ]
+    },
+    {
+      "heading": "Colors of the rainbow",
+      "paragraphs": [
+        "The well-known colors of the [[Rainbow|rainbow]] are part of the [[Spectrum|spectrum]].",
+        "Each of these colors comes from light with only one wavelength. They are also called pure spectral or monochromatic colors.",
+        "But there are no clear lines between one color and the next."
+      ]
+    },
+    {
+      "heading": "Mixing colors on screens",
+      "paragraphs": [
+        "Color screens, such as [[Computer monitors|computer monitors]] or [[Television|televisions]], mix colors. They mix [[Red|red]], [[Green|green]], and [[Blue|blue]] color. This mix makes colors that are close to the color spectrum.",
+        "In the picture, thin red, green, and blue bars show how much of each color is mixed. The mix makes the color right above."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "electromagnetic",
+      "definition": "Having to do with energy that travels in waves, including light."
+    },
+    {
+      "word": "wavelengths",
+      "definition": "The distance from one wave peak to the next, which decides what kind of light we see."
+    },
+    {
+      "word": "spectrum",
+      "definition": "A range of colors or energy waves, arranged in order."
+    },
+    {
+      "word": "monochromatic",
+      "definition": "Made of only one color or one wavelength of light."
+    },
+    {
+      "word": "display",
+      "definition": "A screen that shows pictures, words, or colors."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "f23e336baad011ae-640.webp",
+        "320": "f23e336baad011ae-320.webp"
+      },
+      "width": 640,
+      "height": 191,
+      "alt": "A diagram titled The Electromagnetic Spectrum showing labelled bands from gamma rays to audio, with the small visible light rainbow in the middle marked 400 to 700 nm.",
+      "caption": "The electromagnetic spectrum: visible light is just a small part of it!",
+      "has_person": false,
+      "credit": "Unknown author, CC BY 2.5",
+      "source_file": "File:TheElectromagneticSpectrum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TheElectromagneticSpectrum.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "f476c926a1d869d0-640.webp",
+        "320": "f476c926a1d869d0-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Red, green, and purple laser beams shine straight across a dark background from a row of laser devices on the right.",
+      "caption": "Laser beams with visible spectrum: red, green, and purple light shining side by side.",
+      "has_person": false,
+      "credit": "彭嘉傑 at Chinese Wikipedia, CC BY-SA 3.0",
+      "source_file": "File:Light Amplification by Stimulated Emission of Radiation.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Light_Amplification_by_Stimulated_Emission_of_Radiation.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "5c4e466a07dc12a2-640.webp",
+        "320": "5c4e466a07dc12a2-320.webp"
+      },
+      "width": 70,
+      "height": 75,
+      "alt": "A glowing black hole in dark space, with a bright blue swirling disk of light around it and a stream of light shooting out to the side.",
+      "caption": "Light from space can look like this glowing, swirling picture!",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Science.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Science.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "In the picture, thin red, green, and blue bars show how much of each color is mixed.",
+      "grade": 3.1,
+      "longest_sentence_words": 17,
+      "paragraphs": 8,
+      "words": 154
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The visible spectrum (or sometimes called the optical spectrum) is the part of the electromagnetic spectrum that is visible to the human eye. Electromagnetic radiation in this range of wavelengths is called visible light or simply light.",
+          "A typical human eye will react to wavelengths in air from about 380 to 750 nm.",
+          "The familiar colors of the rainbow in the spectrum include all those colors that can be produced by visible light of a single wavelength only, the pure spectral or monochromatic colors.",
+          "But there are no clear boundaries between one color and the next."
+        ]
+      },
+      {
+        "heading": "Color display spectrum",
+        "paragraphs": [
+          "Color displays (e.g., computer monitors or televisions) mix red, green, and blue color to approximate the color spectrum. In the illustration, the narrow red, green and blue bars show the relative mixture of these three colors used to produce the color directly above."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "random sample of auto-approved articles"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-03T20:11:59+00:00",
+    "notes": ""
+  }
+}

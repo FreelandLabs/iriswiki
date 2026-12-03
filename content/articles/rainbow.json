@@ -1,0 +1,197 @@
+{
+  "slug": "rainbow",
+  "title": "Rainbow",
+  "aliases": [
+    "Rainbow"
+  ],
+  "packs": [
+    "light"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Rainbow",
+    "revision": 11061628,
+    "url": "https://simple.wikipedia.org/wiki/Rainbow",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Rainbow&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:57:05+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A rainbow is an arc of colours in the sky. You can see one when the sun shines through falling rain.",
+  "sections": [
+    {
+      "heading": "What a rainbow is",
+      "paragraphs": [
+        "A rainbow is an [[Arc|arc]] of [[Colour|colour]] in the [[Sky|sky]]. You can see one when the [[Sun|sun]] shines through falling [[Rain|rain]].",
+        "The colours are called a [[Spectrum|spectrum]]. Red is on the outside. Then comes [[Orange (color)|orange]], [[Yellow|yellow]], [[Green|green]], [[Blue|blue]], [[Indigo|indigo]], and [[Violet (color)|violet]] on the inside.",
+        "Sometimes a second rainbow is seen. It is larger and dimmer than the first.",
+        "A rainbow forms when white light is [[Refraction|refracted]] as it enters a water droplet. The light bends as it goes in.",
+        "The light then splits into separate colours. Then it is [[Reflection|reflected]] back.",
+        "Rainbows often appear after [[Storm|storms]]. Many [[Culture|cultures]] use rainbows as symbols for peace."
+      ]
+    },
+    {
+      "heading": "Cause",
+      "paragraphs": [
+        "You can see a rainbow when there are [[Water|water]] drops in the [[Air|air]]. The sun must shine from behind you, fairly low in the sky.",
+        "Rainbows always appear opposite the sun. They form circles around the shadow of your head.",
+        "[[Sunlight|Sunlight]] looks [[White|white]], but it is really a mix of many colours. Water bends each colour at a different angle. This is called [[Dispersion|dispersion]].",
+        "Because of this, rainbows look colourful, even though the light is white.",
+        "You can also see rainbows near [[Waterfall|waterfalls]].",
+        "You can make a rainbow too. Spray water drops into the air on a sunny day."
+      ]
+    },
+    {
+      "heading": "Actual shape",
+      "paragraphs": [
+        "Rainbows are actually [[Circle|circular]] in shape, like a full circle. On the ground, the bottom part is hidden. From an airplane in the sky, you can see the whole circle."
+      ]
+    },
+    {
+      "heading": "Colours of the rainbow",
+      "paragraphs": [
+        "The rainbow has no set number of colours. Seven are traditionally listed, in the order you see them in a rainbow.",
+        "Computer screens cannot show these colours exactly. They can make colours that look similar."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "arc",
+      "definition": "A curved shape, like part of a circle."
+    },
+    {
+      "word": "spectrum",
+      "definition": "The row of colours that light is split into."
+    },
+    {
+      "word": "refracted",
+      "definition": "Bent when light moves from one material into another, like air into water."
+    },
+    {
+      "word": "reflected",
+      "definition": "Sent back again after hitting something, like light bouncing off a surface."
+    },
+    {
+      "word": "dispersion",
+      "definition": "When white light splits into its different colours."
+    },
+    {
+      "word": "circular",
+      "definition": "Shaped like a circle."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "ad37fbcf947bafc5-640.webp",
+        "320": "ad37fbcf947bafc5-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A bright rainbow arcs across a stormy grey sky above dark volcanic hills and snowy mountains.",
+      "caption": "A beautiful rainbow shines over the dark volcanic hills of Kamchatka in Russia.",
+      "has_person": false,
+      "credit": "Ted.ns, CC BY-SA 4.0",
+      "source_file": "File:Радуга над вулканическими конусами.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B4%D1%83%D0%B3%D0%B0_%D0%BD%D0%B0%D0%B4_%D0%B2%D1%83%D0%BB%D0%BA%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8_%D0%BA%D0%BE%D0%BD%D1%83%D1%81%D0%B0%D0%BC%D0%B8.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "6c776edba0fb0141-640.webp",
+        "320": "6c776edba0fb0141-320.webp"
+      },
+      "width": 640,
+      "height": 535,
+      "alt": "A branch of white pear blossoms with reddish-brown new leaves, with a faint rainbow arching across a cloudy sky behind green fields and trees.",
+      "caption": "A rainbow shines behind the pretty white blossoms of a pear tree in spring.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Nashi pear tree in bloom.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nashi_pear_tree_in_bloom.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "A rainbow forms when white light is refracted as it enters a water droplet.",
+      "grade": 3.8,
+      "longest_sentence_words": 14,
+      "paragraphs": 15,
+      "words": 268
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A rainbow is an arc of colour in the sky that can be seen when the sun shines through falling rain. The pattern of colours, called a spectrum, starts with red on the outside and changes through orange, yellow, green, blue, indigo, and violet on the inside. Sometimes a second, larger, dimmer rainbow is seen.",
+          "A rainbow is created when white light is bent (refracted) while entering a droplet of water, split into separate colours, and reflected back. A rainbow is actually round like a circle. On the ground, the bottom part is hidden, but in the sky, like from a flying airplane, it can be seen as a circle around the point opposite the Sun. Rainbows often appear after storms, and are popular symbols for peace in many cultures."
+        ]
+      },
+      {
+        "heading": "Cause",
+        "paragraphs": [
+          "The rainbow effect can be seen when there are water drops in the air and the sun is giving light at the back of the observer at a low distance up or angle. Rainbows always appear opposite the Sun: they form circles around the shadow of your head (which is the point opposite the Sun).",
+          "While sunlight is white, all white light is actually a blend of many different colours. Water and other materials bend the different colours at different angles, some more strongly than others. This is called dispersion. By splitting up white light into its separate colours, rainbows appear colourful even though the source of light hitting them is white.",
+          "The rainbow displays with the deepest effect in our minds take place when:",
+          "Half of the sky is still dark with draining clouds; and; The observer is at a place with clear sky above..",
+          "Another common place to see the rainbow effect is near waterfalls. Parts of rainbows can be seen some of the time:",
+          "at the edges of clouds lit from the back; or; as upright bands of spectrum in far away rain even if it does not fall on the earth..",
+          "An unnatural rainbow effect can also be made by spraying drops of water into the air on a sunny day."
+        ]
+      },
+      {
+        "heading": "Actual shape",
+        "paragraphs": [
+          "Rainbows are actually circular in shape, and this is usually shown when seeing water droplets below your observable horizon."
+        ]
+      },
+      {
+        "heading": "Colours of the rainbow",
+        "paragraphs": [
+          "The rainbow has no definite number of physical colours, but seven are traditionally listed. Below is a commonly used list of seven colours in the order seen in a rainbow. Computer screens cannot show them precisely but can make colours that look similar. (Each colour shows the number codes used to tell a computer how to display the colour.)",
+          "Red (Hex: #FF0000) (RGB: 255, 0, 0); Orange (Colour wheel Orange) (Hex: #FF7F00) (RGB: 255, 127, 0); Yellow (web colour) (Hex: #FFFF00) (RGB: 255, 255, 0); Green (X11) (Electric Green) (HTML/CSS “Lime”) (Colour wheel green) (Hex: #00FF00) (RGB: 0, 255, 0); Blue (web colour) (Hex: #1555E3) (RGB: 0, 0, 255); Indigo (Hex: #2E2B5F) (RGB: 46, 43, 95); Violet (Electric Violet) (Hex: #8B00FF) (RGB: 139, 0, 255)."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:57:33+00:00",
+    "notes": ""
+  }
+}

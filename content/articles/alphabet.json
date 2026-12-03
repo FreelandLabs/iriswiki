@@ -1,0 +1,204 @@
+{
+  "slug": "alphabet",
+  "title": "Alphabet",
+  "aliases": [
+    "Alphabet"
+  ],
+  "packs": [
+    "alphabet"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Alphabet",
+    "revision": 10465560,
+    "url": "https://simple.wikipedia.org/wiki/Alphabet",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Alphabet&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:51:29+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "An alphabet is a list of symbols used for writing. Each letter stands for a sound or related sounds.",
+  "sections": [
+    {
+      "heading": "What is an alphabet?",
+      "paragraphs": [
+        "An alphabet is a [[Writing system|writing system]]. It is a list of symbols for writing.",
+        "The basic symbols are called [[Letter|letters]]. Each letter is a symbol for a sound or related sounds. Other signs help the reader, such as [[Punctuation|punctuation]] marks and spaces.",
+        "The symbols are in a set order called [[Alphabetical order|alphabetical order]]. The name alphabet comes from [[Aleph|Aleph]] and [[Beth|Beth]], the first two letters of the [[Phoenician|Phoenician]] alphabet.",
+        "This article uses the [[Roman alphabet|Roman alphabet]], also called the Latin alphabet. It was first used in [[Ancient Rome|Ancient Rome]] to write [[Latin|Latin]]. Many languages use it today."
+      ]
+    },
+    {
+      "heading": "Alphabets",
+      "paragraphs": [
+        "The idea of an alphabet has been copied and changed. It now fits many different languages. No alphabet fits its language perfectly, but they are flexible enough to fit any language approximately.",
+        "The Roman alphabet and the [[Cyrillic alphabet|Cyrillic]] come from the ancient [[Greek alphabet|Greek alphabet]]. That alphabet dates back to about 1100 to 800 BC. It was probably developed from the [[Phoenician|Phoenician]] script.",
+        "The Phoenicians spoke a [[Semitic languages|Semitic language]], usually called Canaanite. They were a trading people. Their script had no pure [[Vowels|vowels]]. The early Greeks adapted it and added vowels.",
+        "The Greek alphabet has separate vowels for long and short sounds. It has two for 'e' and two for 'o'. Little is known about how the alphabet first came about."
+      ]
+    },
+    {
+      "heading": "Short list of alphabets",
+      "paragraphs": [
+        "Here are some alphabets and the languages they are used for.",
+        "The [[Roman alphabet|Roman alphabet]] is the most commonly used alphabet today. The [[Arabic alphabet|Arabic alphabet]] is used for [[Arabic language|Arabic]], Urdu and [[Persian language|Persian]]. The [[Hebrew language|Hebrew alphabet]] is used for [[Hebrew language|Hebrew]] and [[Yiddish language|Yiddish]].",
+        "[[Devanagari|Devanagari]] is used for many languages of [[India|India]]. The [[Hangeul|Hangeul]] is used for [[Korean language|Korean]]. The [[Cyrillic alphabet|Cyrillic alphabet]] is based on the Greek alphabet. It is used for [[Russian language|Russian]] and [[Bulgarian language|Bulgarian]]."
+      ]
+    },
+    {
+      "heading": "Other writing systems",
+      "paragraphs": [
+        "Other writing systems do not use letters. They still show sounds, at least in part. Many show [[Syllable|syllables]]. Today, these systems are mostly used for languages spoken in [[Asia|Asia]].",
+        "A syllabary works a bit like an alphabet. It uses one symbol for each syllable of a word. For example, one symbol can mean the syllable \"ga\". An alphabet would use two letters, \"g\" and \"a\".",
+        "[[Japanese language|Japanese]] uses Chinese writing, called [[Kanji|kanji]]. It also uses two syllabaries, [[Hiragana|hiragana]] and [[Katakana|katakana]]. Koreans used Chinese writing in the past. Later they created their own alphabet, called [[Hangul|hangul]].",
+        "Chinese characters began around 1200 BC as mostly pictures. Today, only 1% of Chinese characters are pictures. Most have one part for meaning and one part for sound."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "writing system",
+      "definition": "A way of showing language with written marks or symbols."
+    },
+    {
+      "word": "punctuation",
+      "definition": "Small marks like periods and commas that help readers understand writing."
+    },
+    {
+      "word": "alphabetical order",
+      "definition": "The order of letters from A to Z, used to line up words."
+    },
+    {
+      "word": "vowels",
+      "definition": "The letters a, e, i, o, and u, which make open sounds when spoken."
+    },
+    {
+      "word": "syllable",
+      "definition": "A small part of a word that has one vowel sound, like the \"ga\" in \"gate.\""
+    },
+    {
+      "word": "syllabary",
+      "definition": "A writing system where each symbol stands for a whole syllable."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "cd24907ba3a65cfd-640.webp",
+        "320": "cd24907ba3a65cfd-320.webp"
+      },
+      "width": 640,
+      "height": 296,
+      "alt": "A colourful world map where each country is shaded to show which writing alphabet it uses, with green, red, blue, light green, grey, black and turquoise areas spread across the continents.",
+      "caption": "Around the world, people write with many different alphabets, shown here in different colours!",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Alphabet world distribution.PNG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alphabet_world_distribution.PNG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "6158f74e85ee298e-640.webp",
+        "320": "6158f74e85ee298e-320.webp"
+      },
+      "width": 600,
+      "height": 500,
+      "alt": "A painted medieval manuscript scene shows robed figures in pointed hats, with a rider on a white horse, beside rows of handwritten Latin text.",
+      "caption": "A 13th century page with decorated handwriting and a painted picture.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Causa 10.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Causa_10.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "No alphabet fits its language perfectly, but most are flexible.",
+        "problem": "The source says alphabets are flexible enough to fit any language approximately. It does not say only most alphabets are flexible, so 'most' changes the meaning.",
+        "fix": "No alphabet fits its language perfectly, but they are flexible enough to fit any language approximately."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "The name alphabet comes from Aleph and Beth, the first two letters of the Phoenician alphabet.",
+      "grade": 4.3,
+      "longest_sentence_words": 16,
+      "paragraphs": 15,
+      "words": 406
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "An alphabet is a writing system, a list of symbols for writing. The basic symbols in an alphabet are called letters. In an alphabet, each letter is a symbol for a sound or related sounds. To make the alphabet work better, more signs assist the reader: punctuation marks, spaces, standard reading direction, and so on.",
+          "The symbols are in a strict ordered list, called alphabetical order. The name alphabet comes from Aleph and Beth, the first two letters in the Phoenician alphabet.",
+          "This article is written with the Roman alphabet (or Latin alphabet). It was first used in Ancient Rome to write Latin. Many languages use the Latin alphabet: it is the most used alphabet today."
+        ]
+      },
+      {
+        "heading": "Alphabets",
+        "paragraphs": [
+          "It seems that the idea of an alphabet – a script based entirely upon sound – has been copied and adapted to suit many different languages. Although no alphabet fits its language perfectly, they are flexible enough to fit any language approximately. The alphabet was a unique invention.",
+          "The Roman alphabet, the Cyrillic, and a few others come from the ancient Greek alphabet, which dates back to about 1100 to 800BC. The Greek alphabet was probably developed from the Phoenician script, which appeared somewhat earlier, and had some similar letter-shapes.",
+          "The Phoenicians spoke a Semitic language, usually called Canaanite. The Semitic group of languages includes Arabic, Maltese, Hebrew and also Aramaic, the language spoken by Jesus. We do not know much about how the alphabetic idea arose, but the Phoenicians, a trading people, came up with letters which were adapted by the early Greeks to produce their alphabet. The one big difference is that the Phoenician script had no pure vowels. Arabic script has vowels which may, or may not, be shown by diacritics (small marks above or below the line). The oldest Qu'ran manuscripts had no diacritics. Israeli children to about the third grade use Hebrew texts with vowel 'dots' added.",
+          "No ancient script, alphabetic or not, had pure vowels before the Greeks. The Greek alphabet even has two vowels (Eta) and Epsilon) for 'e' and two (Omega and Omicron) for 'o', to distinguish between the long and short sounds. It appears that careful thought went into both the Phoenician invention and the Greek adaptation, but no details survive of either process.",
+          "Semitic scripts apparently derive from Proto-Sinaitic, a script of which only 31 inscriptions (plus 17 doubtful) are known. It is thought by some researchers that the original source of this script was the Egyptian hieratic script, which by the late Middle Kingdom (about 1900BC) had added some alphabetic signs for representing the consonants of foreign names. Egyptian activity in Sinai was at its height at that time. A similar idea had been suggested many years previously."
+        ]
+      },
+      {
+        "heading": "Short list of alphabets",
+        "paragraphs": [
+          "A list of alphabets and examples of the languages they are used for:",
+          "Proto-Sinaitic script; Phoenician alphabet, used in ancient Phoenicia; Greek alphabet, used for Greek; Roman alphabet (or Latin alphabet), most commonly used today; Arabic alphabet, used for Arabic, Urdu and Persian; Hebrew alphabet, used for Hebrew, Ladino (only in Israel) and Yiddish; Devanagari, used for many languages of India; Cyrillic alphabet, which is based on the Greek alphabet, used for Russian and Bulgarian, among others; Hangeul, used for Korean; Ethiopic."
+        ]
+      },
+      {
+        "heading": "Other writing systems",
+        "paragraphs": [
+          "Other writing systems do not use letters, but they do (at least in part) represent sounds. For example, many systems represent syllables. In the past such writing systems were used by many cultures, but today they are almost only used by languages people speak in Asia. A syllabary is a system of writing that is similar to an alphabet. A syllabary uses one symbol to indicate each syllable of a word, instead of one symbol for each letter of the word. For example, a syllabary would use one symbol to mean the syllable \"ga\", instead of two letters of the alphabet \"g\" and \"a\".",
+          "Japanese uses a mix of the Chinese writing (kanji) and two syllabaries called hiragana and katakana. Modern Japanese often also uses romaji, which is the Japanese syllabary written in the Roman alphabet.; The Koreans used the Chinese writing in the past, but they created their own alphabet called hangul..",
+          "Originally, 1200 BC in the Shang dynasty, Chinese characters were mainly \"pictographic\", using pictures to show words or ideas. Now only 1% of Chinese characters are pictographic. 97% of modern characters are SP characters. These are a pair of symbols, one for meaning (semantics) and the other for pronunciation. In many cases the P and S parts are put together into one joint character. Chinese is not one spoken language, but many, but the same writing system is used for all. This writing system has been reformed a number of times."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:52:06+00:00",
+    "notes": ""
+  }
+}

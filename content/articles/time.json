@@ -1,0 +1,176 @@
+{
+  "slug": "time",
+  "title": "Time",
+  "aliases": [
+    "Time"
+  ],
+  "packs": [
+    "time"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Time",
+    "revision": 10991654,
+    "url": "https://simple.wikipedia.org/wiki/Time",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Time&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:50:22+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Time is the continued process of existence and events. People measure time using things that repeat, like days and seasons.",
+  "sections": [
+    {
+      "heading": "What time is",
+      "paragraphs": [
+        "Time is the continued [[Sequence|process]] of [[Existence|existence]] and [[Event|events]].",
+        "It seems to move in one way only. It goes from the [[History|history]], through the [[Now|now]], and to the [[Future|future]]."
+      ]
+    },
+    {
+      "heading": "Measuring time with repeats",
+      "paragraphs": [
+        "To measure time, we can use anything that repeats itself regularly. One [[Example|example]] is the start of a new [[Day|day]].",
+        "This happens as [[Earth|Earth]] [[Rotation|rotates]] on its axis. Two more are the phases of the [[Moon|moon]] and the seasons of the [[Year|year]].",
+        "The Moon orbits the Earth. The Earth orbits the [[Sun|Sun]]."
+      ]
+    },
+    {
+      "heading": "Old and new tools",
+      "paragraphs": [
+        "Even in ancient times, people made [[Calendar|calendars]] to count the days in a year.",
+        "They also made [[Sundial|sundials]]. Sundials used moving shadows from the sun to measure times smaller than a day.",
+        "Today, very [[Clock|accurate clocks]] can measure time in less than a billionth of a second. The study of measuring time is called [[Horology|horology]]."
+      ]
+    },
+    {
+      "heading": "Units of time",
+      "paragraphs": [
+        "The [[SI|SI]] unit of time is one [[Second|second]], written as s.",
+        "In math, time is often shown by a symbol."
+      ]
+    },
+    {
+      "heading": "Time in physics",
+      "paragraphs": [
+        "In [[Einstein|Einsteinian]] physics, time and space can be combined into one idea.",
+        "To learn more, see the [[Space-time continuum|space-time continuum]]."
+      ]
+    },
+    {
+      "heading": "Tools for measuring time",
+      "paragraphs": [
+        "Some tools for measuring time are [[Clock|clocks]], [[Hourglass|hourglasses]], [[Stopwatch|stopwatches]], and [[Sundial|sundials]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "calendar",
+      "definition": "A chart that shows the days, weeks, and months of a year."
+    },
+    {
+      "word": "sundial",
+      "definition": "A tool that uses the shadow of the sun to show the time of day."
+    },
+    {
+      "word": "accurate",
+      "definition": "Correct, with very little mistake."
+    },
+    {
+      "word": "horology",
+      "definition": "The study of how people measure time."
+    },
+    {
+      "word": "orbits",
+      "definition": "Moves in a curved path around something else, like the Earth going around the Sun."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "07010ab59bb83f56-640.webp",
+        "320": "07010ab59bb83f56-320.webp"
+      },
+      "width": 640,
+      "height": 535,
+      "alt": "A black digital alarm clock on a wooden shelf shows the time 10:23 in glowing blue numbers, with a wall socket with USB ports behind it.",
+      "caption": "A digital clock showing the time in Glasgow.",
+      "has_person": false,
+      "credit": "Tbatb, CC BY-SA 4.0",
+      "source_file": "File:A digital alarm clock in Glasgow.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_digital_alarm_clock_in_Glasgow.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Today, very accurate clocks can measure time in less than a billionth of a second.",
+      "grade": 4.0,
+      "longest_sentence_words": 15,
+      "paragraphs": 13,
+      "words": 186
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Time is the continued proсess of existence and events. It happens in an apparently irreversible way from the history, through the now and to the future.",
+          "To measure time, we can use anything that repeats itself regularly. One example is the start of a new day (as Earth rotates on its axis). Two more are the phases of the moon (as it orbits the Earth), and the seasons of the year (as the Earth orbits the Sun).",
+          "Even in ancient times, people developed calendars to keep track of the number of days in a year. They also developed sundials that used the moving shadows cast by the sun through the day to measure times smaller than a day. Today, highly accurate clocks can measure time in less than a billionth of a second. The study of time measurement is known as horology.",
+          "The SI (International Systems of Units) unit of time is one second, written as s. When used as a variable in mathematics, time is often represented by the symbol.",
+          "In Einsteinian physics, time and space can be combined into a single concept. For more on the topic, see space-time continuum."
+        ]
+      },
+      {
+        "heading": "Things used to measure time",
+        "paragraphs": [
+          "Clock; Hourglass; Stopwatch; Sundial; Circadian rhythm."
+        ]
+      },
+      {
+        "heading": "Time of day",
+        "paragraphs": [
+          "World Clock; U.S. Naval Observatory Archived 2010-08-30 at the Wayback Machine; Time in Archived 2011-08-10 at the Wayback Machine Hexadecimal numeral system."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:50:40+00:00",
+    "notes": ""
+  }
+}

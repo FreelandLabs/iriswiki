@@ -1,0 +1,284 @@
+{
+  "slug": "gravity",
+  "title": "Gravity",
+  "aliases": [
+    "Gravity"
+  ],
+  "packs": [
+    "gravity"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Gravity",
+    "revision": 10910648,
+    "url": "https://simple.wikipedia.org/wiki/Gravity",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Gravity&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:50:40+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Gravity is a force that pulls objects together. It is a pull between any two objects that have mass. Gravity makes things fall and helps keep the planets moving around the Sun.",
+  "sections": [
+    {
+      "heading": "What is gravity?",
+      "paragraphs": [
+        "Gravity is one of the [[Fundamental force|fundamental forces]] of the [[Universe|universe]]. It is an attraction, or pull, between any two objects with [[Mass|mass]].",
+        "In everyday life, gravity is the force that makes objects fall to the ground.",
+        "Some physicists think gravity is caused by gravitons. But they are still unsure."
+      ]
+    },
+    {
+      "heading": "Weight and mass",
+      "paragraphs": [
+        "We say things fall because the [[Earth|Earth]]'s gravity pulls on them. Weight changes when the pull of gravity changes.",
+        "The [[Moon|Moon]]'s pull is about one sixth smaller than Earth's. So an object on the Moon weighs one sixth of its Earth weight.",
+        "The amount of [[Matter|matter]] in an object does not change. On Earth, mass and weight are the same for most purposes.",
+        "Every particle of matter has mass. So Earth pulls on every object, and every object pulls on Earth."
+      ]
+    },
+    {
+      "heading": "Early ideas about gravity",
+      "paragraphs": [
+        "According to one of his students, [[Galileo|Galileo]] dropped balls from the [[Leaning Tower of Pisa|Tower of Pisa]].",
+        "Galileo found that gravity speeds up all objects at the same rate. This is true no matter their weight.",
+        "[[Johannes Kepler|Johannes Kepler]] studied how [[Planet|planets]] move. He found three laws about their orbits. But he did not find out why they moved that way.",
+        "In 1687, [[Isaac Newton|Isaac Newton]] wrote the Principia. He said the closer two objects are, the more gravity affects them."
+      ]
+    },
+    {
+      "heading": "Newton's law and the Sun",
+      "paragraphs": [
+        "Newton's law says gravity is a force between any two objects with mass. Its strength depends on each object's mass and the distance between them.",
+        "A force has a greater effect on objects with less mass. The pull between the Sun and Earth makes Earth [[Solar System|orbit]] the Sun.",
+        "Newton's ideas helped scientists predict the planet [[Neptune (planet)|Neptune]]. Later, Einstein's theory fixed some mistakes in Newton's ideas. Newton's theory is still used for many things."
+      ]
+    },
+    {
+      "heading": "Why Earth does not fall into the Sun",
+      "paragraphs": [
+        "Earth moves around the [[Sun|Sun]] in a [[Dynamic equilibrium|dynamic equilibrium]]. Its speed creates a [[Centrifugal force|centrifugal force]]. This force balances the pull of gravity from the Sun.",
+        "In free fall, an object's motion balances out the pull of gravity on it. This includes being in orbit."
+      ]
+    },
+    {
+      "heading": "Einstein's ideas",
+      "paragraphs": [
+        "[[Albert Einstein|Albert Einstein]]'s theory of [[General relativity|general relativity]] describes gravity differently. Gravity is seen as changes in the properties of space and time.",
+        "Gravity also changes the passage of time. Processes close to a massive body run more slowly than those farther away.",
+        "General relativity predicts that light is bent in a gravitational field. Scientists have seen starlight bent as it passes the Sun.",
+        "[[Gravitational wave|Gravitational waves]] are ripples in the curvature of spacetime. Einstein predicted them in 1915. On February 11, 2016, scientists announced the first observation of them."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "attraction",
+      "definition": "A pull that brings two things closer together."
+    },
+    {
+      "word": "mass",
+      "definition": "How much matter is in an object."
+    },
+    {
+      "word": "orbit",
+      "definition": "The path one object takes as it goes around another, like Earth around the Sun."
+    },
+    {
+      "word": "dynamic equilibrium",
+      "definition": "A balance between forces when something keeps moving in a steady way."
+    },
+    {
+      "word": "centrifugal force",
+      "definition": "A push outward that seems to act on something moving in a circle."
+    },
+    {
+      "word": "gravitational waves",
+      "definition": "Ripples in space and time that travel outward from a source."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "13d564522f7b94ff-640.webp",
+        "320": "13d564522f7b94ff-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A computer-made picture of Earth sitting in a glowing blue grid that bends downward like a funnel, with a satellite flying nearby in the dark starry sky.",
+      "caption": "Gravity Probe B flies around the Earth, and the blue grid shows how space and time bend around our planet.",
+      "has_person": false,
+      "credit": "NASA, Public domain",
+      "source_file": "File:GPB circling earth.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GPB_circling_earth.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "788d382c2bb5b93d-640.webp",
+        "320": "788d382c2bb5b93d-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A glowing yellow star on the left sends a wiggly light wave across dark space, with its waves stretching from blue to red as they reach a dark blue ball on the right.",
+      "caption": "As light travels away from a big, heavy object, its waves stretch out and turn redder.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Gravitational red-shifting.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gravitational_red-shifting.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "844962e0be2c15e8-640.webp",
+        "320": "844962e0be2c15e8-320.webp"
+      },
+      "width": 300,
+      "height": 352,
+      "alt": "A diagram on a black background shows several curved light paths starting from a blue dot on the right and bending around a gray circle in the middle, with axes marked in distances.",
+      "caption": "Light beams bending as they pass near a heavy object, just like gravity pulls on them!",
+      "has_person": false,
+      "credit": "Markus Poessel (Mapos), CC BY-SA 3.0",
+      "source_file": "File:Light deflection.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Light_deflection.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "In everyday life, gravity is the force that makes objects fall to the ground.",
+      "grade": 4.4,
+      "longest_sentence_words": 14,
+      "paragraphs": 20,
+      "words": 410
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Gravity, or gravitation is one of the fundamental forces of the universe. It is an attraction, or pull, between any two objects with mass. We discuss it here in three parts:",
+          "Everyday sense: the force which causes objects to fall to the ground; Newton's laws: how gravity keeps the Solar System and most major astronomical objects together; Einstein's theory of general relativity: the role of gravity in the universe.",
+          "Some physicists think gravity is caused by gravitons, but they are still unsure."
+        ]
+      },
+      {
+        "heading": "Weight vs mass",
+        "paragraphs": [
+          "In everyday talk, we say things fall because the Earth's gravity pulls on them. We talk as if our weight was a \"given\". Actually, weight changes when the pull of gravity changes. The Moon's pull of gravity is about one sixth smaller than Earth. So any object on the Moon weighs one sixth of its weight on Earth. What does not change is the amount of matter in an object. That is called conservation of mass. On Earth, mass and weight are the same for most purposes, though a sensitive gravimeter can detect the difference. The difference can be very different on other extraterrestrial objects such as the moon, and other planets.",
+          "The weight of an object is variable; its mass is constant.; The pull of gravity varies according to the mass of an object. The Earth pulls more strongly than the Moon. A person also exerts a gravitational pull, but it is so tiny it can be ignored for all practical purposes..",
+          "The Earth has mass. Every particle of matter has mass. So the Earth pulls on every object and person, and they pull on the Earth. This pulling force is called \"gravity\" and it gives weight."
+        ]
+      },
+      {
+        "heading": "Gravity vs gravitation",
+        "paragraphs": [
+          "These words mean almost the same thing in everyday use. Sometimes scientists use \"gravity\" for the force that pulls objects towards each other, and \"gravitation\" for the theory about the attraction."
+        ]
+      },
+      {
+        "heading": "Galileo",
+        "paragraphs": [
+          "According to one of his students, Galileo did a famous experiment about gravity where he dropped balls from the Tower of Pisa. He later rolled balls down inclines. With these experiments, Galileo showed that gravitation accelerates all objects at the same rate regardless of weight."
+        ]
+      },
+      {
+        "heading": "Kepler",
+        "paragraphs": [
+          "Johannes Kepler studied the motion of planets. In 1609 and 1616 he published his three laws governing the shape of their orbits and their speed along those orbits, but did not discover why they moved that way."
+        ]
+      },
+      {
+        "heading": "Newton",
+        "paragraphs": [
+          "In 1687, English mathematician Isaac Newton wrote the Principia. In this book, he wrote about the inverse-square law of gravitation. Newton, following an idea that had long been discussed by others, said that the closer two objects are to each other, the more gravity will affect them.",
+          "According to Newton's law of universal gravitation, gravity is a force between any two objects with mass. Three numbers affect its strength: the mass of each object, and the distance between them. These two objects will both pull on each other with the same force. However, a force has a greater effect on objects with less mass. The force between the Sun and the Earth makes the Earth orbit the Sun, but it only moves the Sun a small amount.",
+          "Newton's laws were used later to predict the existence of the planet Neptune based on changes in the orbit of Uranus, and again to predict the existence of another planet closer to the Sun than Mercury. When this was done, it was learned that his theory was not entirely correct. These mistakes in his theory were corrected by Albert Einstein's theory of General Relativity. Newton's theory is still commonly used for many things because it is simpler and is accurate enough for many uses."
+        ]
+      },
+      {
+        "heading": "Dynamic equilibrium",
+        "paragraphs": [
+          "Why does the Earth not fall into the Sun? The answer is simple but very important. It is because the Earth moving round the Sun is in a dynamic equilibrium. The speed of the Earth's movement creates a centrifugal force which balances the gravitational force between the Sun and the Earth. Why does the Earth continue spinning? Because there is no force to stop it.",
+          "Newton's first law: \"If a body is at rest it remains at rest or if it is in motion it moves at the same speed until it is acted on by an external force\".",
+          "There is a kind of analogy between centrifugal force and gravitational force, which led to the \"equivalence principle\" of general relativity."
+        ]
+      },
+      {
+        "heading": "Weightlessness",
+        "paragraphs": [
+          "In free fall an object's motion balances out the pull of gravity on it. This includes being in orbit."
+        ]
+      },
+      {
+        "heading": "General relativity",
+        "paragraphs": [
+          "The special theory of relativity describes systems where gravity is not an issue; by contrast, gravity is the central issue of the general theory of relativity.",
+          "In general relativity there is no gravitational force deflecting objects from their natural, straight paths. Instead, gravity is seen as changes in the properties of space and time. In turn, this changes the straightest-possible paths that objects will naturally follow. The curvature is, in turn, caused by the energy–momentum of matter. Spacetime tells matter how to move; matter tells spacetime how to curve.",
+          "For weak gravitational fields and slow speeds relative to the speed of light, the theory's predictions converge on those of Newton's law of universal gravitation. Newton's equations are used to plan journeys in our Solar System.",
+          "General relativity has a number of physical consequences."
+        ]
+      },
+      {
+        "heading": "Time dilation and frequency shift",
+        "paragraphs": [
+          "Gravity influences the passage of time. Light sent down into a gravity well is blueshifted, whereas light sent in the opposite direction (i.e., climbing out of the gravity well) is redshifted; collectively, these two effects are known as the gravitational frequency shift.",
+          "More generally, processes close to a massive body run more slowly when compared with processes taking place farther away; this effect is known as gravitational time dilation."
+        ]
+      },
+      {
+        "heading": "Light deflection and gravitational time delay",
+        "paragraphs": [
+          "General relativity predicts that the path of light is bent in a gravitational field; light passing a massive body is deflected towards that body. This effect has been confirmed by observing the light of stars or distant quasars being deflected as it passes the Sun.",
+          "Closely related to light deflection is the gravitational time delay (or Shapiro delay), the phenomenon that light signals take longer to move through a gravitational field than they would in the absence of that field. There have been numerous successful tests of this prediction.",
+          "A parameter called γ encodes the influence of gravity on the geometry of space."
+        ]
+      },
+      {
+        "heading": "Gravitational waves",
+        "paragraphs": [
+          "Gravitational waves are ripples in the curvature of spacetime. They move as a wave, travelling outward from the source. Einstein predicted them in 1915 on the basis of his theory of general relativity. In theory, gravitational waves transport energy as gravitational radiation. Sources of detectable gravitational waves might include binary star systems composed of white dwarfs, neutron stars, or black holes. In general relativity, gravitational waves cannot travel faster than the speed of light.",
+          "The 1993 Nobel Prize in Physics was awarded for measurements of the Hulse-Taylor binary star system. These measurements suggested gravitational waves are more than mathematical peculiarities.",
+          "On February 11, 2016, the LIGO Scientific Collaboration and Virgo Collaboration teams announced that they had made the first observation of gravitational waves, originating from a pair of merging black holes using the Advanced LIGO detectors. On June 15, 2016, a second detection of gravitational waves from coalescing black holes was announced. Besides LIGO, many other gravitational-wave observatories (detectors) are under construction."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:51:29+00:00",
+    "notes": ""
+  }
+}

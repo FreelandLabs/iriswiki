@@ -1,0 +1,127 @@
+{
+  "slug": "calendar",
+  "title": "Calendar",
+  "aliases": [
+    "Calendar"
+  ],
+  "packs": [
+    "time"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Calendar",
+    "revision": 10806770,
+    "url": "https://simple.wikipedia.org/wiki/Calendar",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Calendar&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T19:57:33+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A calendar is a tool for organizing days. People use calendars to remember past events and plan future ones.",
+  "sections": [
+    {
+      "heading": "What a Calendar Is",
+      "paragraphs": [
+        "A calendar is a tool for organizing days. People use calendars to say when something happened. They also use them to plan things that have not happened yet.",
+        "The calendar gives the [[Day|days]] names and numbers. These are called [[Calendar date|calendar dates]]. Dates are usually made based on how things in the [[Sky|sky]] seem to move.",
+        "The [[Year|year]] and [[Month|month]] are based on motions of the [[Sun|Sun]] and [[Moon|moon]]. Knowing what day something happened makes life easier.",
+        "Since the beginning of history, knowing when the seasons would start was very important for [[Farmer|farmers]]."
+      ]
+    },
+    {
+      "heading": "Basis",
+      "paragraphs": [
+        "Calendars are based on three natural things. The Earth turns all the way around its axis. The Moon goes all the way around the Earth. The Earth goes all the way around the Sun.",
+        "The Earth turns all the way around its axis in about 24 hours. This is called the [[Solar time|solar day]]. Days of most calendars are strongly based on the solar day.",
+        "The Moon goes all the way around the Earth in about 29 days, 12 hours, 44 minutes and 2 seconds. Months of some calendars are still strongly based on the Moon. These are called [[Lunar calendar|lunar calendars]]. They last about 354 to 355 days. [[Solar calendar|Solar calendars]] ignore the Moon. They depend entirely on the [[Sun|Sun]].",
+        "The Earth goes all the way around the Sun in about 365 days, 5 hours, 48 minutes and 46 seconds. This is called the [[Solar year|solar year]]. Years of most calendars are strongly based on the solar year."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "calendar date",
+      "definition": "A day's name and number on a calendar, such as the day you were born."
+    },
+    {
+      "word": "axis",
+      "definition": "An imaginary line through the middle of a planet that it spins around."
+    },
+    {
+      "word": "lunar calendar",
+      "definition": "A calendar whose months are based on the Moon going around the Earth."
+    },
+    {
+      "word": "solar year",
+      "definition": "The time it takes the Earth to go all the way around the Sun, about 365 days."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The Moon goes all the way around the Earth in about 29 days, 12 hours, 44 minutes and 2 seconds.",
+      "grade": 3.2,
+      "longest_sentence_words": 20,
+      "paragraphs": 8,
+      "words": 247
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A calendar is a tool for organizing days. People use calendars to say when something happened, and for planning things that have not happened yet. The calendar gives the days names and numbers, called calendar dates. The dates are usually made based on how things in the sky seem to move. The year and month are based on motions of the Sun and moon. By knowing what day something happened or will happen, people have an easier life. Since the beginning of history, knowing when the seasons would start for crops was very important for farmers.",
+          "Calendar systems have a beginning time or era. The calendar era is often a religion-based event, such as the birth of Jesus, but it may be a political event such as a coronation or the founding of a state. Dates that are counted from the coronation are called \"regnal\".",
+          "The three principal calendars most used today are the Gregorian, Hebrew, and Islamic calendars. Other calendar systems from many different parts of the world are also used."
+        ]
+      },
+      {
+        "heading": "Basis",
+        "paragraphs": [
+          "Calendars are based on three natural things:",
+          "The Earth turns all the way around its axis.; The Moon goes all the way around the Earth.; The Earth goes all the way around the Sun..",
+          "The Earth turns all the way around its axis about 24 hours. It is called the Solar Day. Days of most calendars are strongly based on the Solar Day.",
+          "The Moon turns all the way around the Earth about 29 days, 12 hours, 44 minutes and 2 seconds. Months of some calendars are still strongly based on the Moon. These are called Lunar calendars, which lasts about 354-355 days. Solar calendars ignore the moon, and depend entirely on the Sun.",
+          "The Earth goes all the way around the Sun in about 365 days, 5 hours, 48 minutes and 46 seconds. This is called the Solar year. Years of most calendars are strongly based on the Solar year."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T19:57:48+00:00",
+    "notes": ""
+  }
+}
