@@ -199,18 +199,17 @@
       "Other websites"
     ],
     "images_dropped": [],
-    "factcheck_issues": [
-      {
-        "claim": "Whales are large sea animals that are mammals.",
-        "problem": "The source says whales are cetacean mammals that live in the ocean. It does not describe them as 'large' in general, so this adds a detail the source does not state.",
-        "fix": "Whales are sea animals that are mammals."
-      }
-    ],
+    "factcheck_issues": [],
     "fixes_applied": [
       {
         "claim": "Logging is when a whale floats at the surface with very little movement.",
         "problem": "The source says logging is when a whale swims slowly at the surface with very little movement. 'Floats' changes the described behavior.",
         "fix": "Logging is when a whale swims slowly at the surface with very little movement."
+      },
+      {
+        "claim": "Whales are large sea animals that are mammals.",
+        "problem": "The source says whales are cetacean mammals that live in the ocean. It does not describe them as 'large' in general, so this adds a detail the source does not state.",
+        "fix": "Whales are sea animals that are mammals."
       }
     ],
     "readability": {
@@ -278,12 +277,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "fact check found 1 new or changed claim(s)"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-03T01:37:29+00:00",
     "notes": ""
   }
 }
