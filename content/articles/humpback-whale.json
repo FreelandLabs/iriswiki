@@ -1,0 +1,203 @@
+{
+  "slug": "humpback-whale",
+  "title": "Humpback whale",
+  "aliases": [
+    "Humpback whale"
+  ],
+  "packs": [
+    "whale"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Humpback whale",
+    "revision": 10423890,
+    "url": "https://simple.wikipedia.org/wiki/Humpback_whale",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Humpback_whale&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:04:57+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A humpback whale is a large sea animal. It is a kind of baleen whale that can be found in every ocean.",
+  "sections": [
+    {
+      "heading": "About humpback whales",
+      "paragraphs": [
+        "A humpback whale is a large [[Baleen whale|baleen whale]] with long [[Flipper|flippers]] and a knobbly head. They can be found in every [[Ocean|ocean]].",
+        "They can grow to 15–16 m (49–52 ft) long. They can weigh up to 40 metric tons."
+      ]
+    },
+    {
+      "heading": "Life history",
+      "paragraphs": [
+        "Humpback whales can live up to 45 years.",
+        "They usually live alone."
+      ]
+    },
+    {
+      "heading": "Feeding",
+      "paragraphs": [
+        "Humpback whales eat [[Krill|krill]] and small [[Fish|fish]]. Examples include [[Herring|herring]], capelin, and sand lance.",
+        "They scoop up their food in their large mouths. Sometimes they round up food by swimming in tight circles. Sometimes they round up their food by swimming in tight circles and blowing curtains of bubbles around it.",
+        "They often hunt in small groups called pods."
+      ]
+    },
+    {
+      "heading": "Other sounds",
+      "paragraphs": [
+        "Both males and females make sounds, such as moans and grunts, to [[Communicate|communicate]] with each other."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "baleen",
+      "definition": "A kind of whale that has bristly plates in its mouth instead of teeth."
+    },
+    {
+      "word": "flippers",
+      "definition": "The flat, wide arms a whale uses to swim and steer."
+    },
+    {
+      "word": "migrate",
+      "definition": "To move from one place to another, often with the seasons."
+    },
+    {
+      "word": "krill",
+      "definition": "Tiny sea animals that look like little shrimp."
+    },
+    {
+      "word": "pods",
+      "definition": "Small groups of whales that swim together."
+    },
+    {
+      "word": "communicate",
+      "definition": "To share news, feelings, or ideas with others."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "d842277eb44e1190-640.webp",
+        "320": "d842277eb44e1190-320.webp"
+      },
+      "width": 640,
+      "height": 367,
+      "alt": "A humpback whale swims through deep blue ocean water, showing its long white flipper, with part of another whale visible at the bottom left.",
+      "caption": "A humpback whale glides through the blue ocean, with its long, white flipper stretched out.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Humpback Whale underwater shot.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_underwater_shot.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "62e93dec11a4c7c3-640.webp",
+        "320": "62e93dec11a4c7c3-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "Several humpback whales surface together in dark green water with their huge mouths open, while a white seagull flies over a rocky shore.",
+      "caption": "Humpback whales work together to catch their dinner by lunging up through the water with their mouths wide open!",
+      "has_person": false,
+      "credit": "Evadb, Public domain",
+      "source_file": "File:Bubble Net Feeding 2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bubble_Net_Feeding_2.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "The male whale is known to sing for up to 22 hours at a time. Because whales do not have vocal cords, they make songs by forcing air through their nasal passages. Every male has a different song. We don't yet know why they sing, it might be to call a female or scare away other males. The songs are made up of a pattern of low notes repeated over a period of hours or days. The whales slowly change their songs over a period of years.",
+        "why": "sexual=1 (Brief mention of male whale song possibly used to call a female; basic, non-explicit.)"
+      },
+      {
+        "paragraph": "They migrate. In winter they go to places to feed. In summer they go to places to give birth.",
+        "why": "after rewrite: sexual=1 (mild mention of giving birth, basic biology)"
+      }
+    ],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "They also blow curtains of bubbles around their food.",
+        "problem": "The source says the bubble curtains are part of the same method used to round up prey, together with swimming in tight circles. The rewrite presents bubble-blowing as a separate action, which changes how the behavior works.",
+        "fix": "Sometimes they round up their food by swimming in tight circles and blowing curtains of bubbles around it."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Sometimes they round up their food by swimming in tight circles and blowing curtains of bubbles around it.",
+      "grade": 3.6,
+      "longest_sentence_words": 18,
+      "paragraphs": 8,
+      "words": 126
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A humpback whale (Megaptera novaeangliae) is a large baleen whale with long flippers and a knobbly head. They can be found in every ocean.",
+          "They can grow to 15–16 m (49–52 ft) long and weigh up to 40 metric tons."
+        ]
+      },
+      {
+        "heading": "Life history",
+        "paragraphs": [
+          "Humpback whales can live up to 45 years. They migrate between the places they feed in the winter and the places they give birth in the summer. They usually live alone."
+        ]
+      },
+      {
+        "heading": "Feeding",
+        "paragraphs": [
+          "Humpback whales eat krill and small fish, for example herring, capelin, and sand lance. They scoop up their food in their large mouths. Sometimes they round up their prey by swimming in tight circles and blowing curtains of bubbles around them. They often hunt in small groups, called pods."
+        ]
+      },
+      {
+        "heading": "Whale song",
+        "paragraphs": [
+          "The male whale is known to sing for up to 22 hours at a time. Because whales do not have vocal cords, they make songs by forcing air through their nasal passages. Every male has a different song. We don't yet know why they sing, it might be to call a female or scare away other males. The songs are made up of a pattern of low notes repeated over a period of hours or days. The whales slowly change their songs over a period of years."
+        ]
+      },
+      {
+        "heading": "Other sounds",
+        "paragraphs": [
+          "Both the male and female humpback whales make other sounds, such as moans and grunts, to communicate with each other."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T01:05:18+00:00",
+    "notes": ""
+  }
+}

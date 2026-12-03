@@ -1,0 +1,288 @@
+{
+  "slug": "whale",
+  "title": "Whale",
+  "aliases": [
+    "Whale"
+  ],
+  "packs": [
+    "whale"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Whale",
+    "revision": 10895152,
+    "url": "https://simple.wikipedia.org/wiki/Whale",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Whale&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:00:25+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Whales are large sea animals that are mammals. They breathe air, have a little hair, and stay warm inside.",
+  "sections": [
+    {
+      "heading": "What Are Whales?",
+      "paragraphs": [
+        "Whales are a group of [[Cetacea|cetacean]] [[Mammal|mammals]] that live in the ocean. Like other mammals, they breathe air. They have a small amount of hair. They are [[Temperature regulation|warm blooded]].",
+        "There are two basic kinds of whales. Together they include about 100 [[Species|species]].",
+        "People use the word whale in different ways. Some use it for all cetaceans, including [[Dolphin|dolphins]] and [[Porpoise|porpoises]]. Others separate them out. Most people do not call dolphins and porpoises whales, unless they are very large. There is no clear line between whales and dolphins.",
+        "Many countries now have laws that protect whales."
+      ]
+    },
+    {
+      "heading": "Diet",
+      "paragraphs": [
+        "[[Mysticeti|Baleen whales]] eat [[Plankton|plankton]] and [[Krill|krill]]. Plankton are clouds of very small fish floating in the water.",
+        "Baleen whales open their mouths very wide. They take in a big mouthful of sea water. Then they close their mouths and push the water out.",
+        "Their food stays inside because they have baleen instead of [[Teeth|teeth]]. Baleen is long, hard strips that work like a strainer. The water goes out, and the food is swallowed.",
+        "[[Toothed whale|Toothed whales]] eat larger fish or meat. They have sharp teeth. They can use [[Echolocation|echolocation]] to find things they cannot see."
+      ]
+    },
+    {
+      "heading": "Taxonomy",
+      "paragraphs": [
+        "Cetaceans are divided into two groups called suborders.",
+        "The larger group is [[Mysticeti|Mysticeti]], or baleen whales. They use baleen to filter plankton from the water.",
+        "The other group is [[Odontoceti|Odontoceti]], or toothed whales. They have sharp teeth for hunting. Dolphins and porpoises are also in this group.",
+        "Whales and hippopotamuses are grouped together in one super-order. Whales are the hippopotamus's closest living relatives."
+      ]
+    },
+    {
+      "heading": "Evolution",
+      "paragraphs": [
+        "All cetaceans, including whales, dolphins and porpoises, come from land-living mammals. Those mammals had even-toed feet.",
+        "They are related to Indohyus, an extinct animal that was partly water-living and looked like a deer. Cetaceans split from it around 54 million years ago.",
+        "Primitive whales probably first went to the sea about 50 million years ago. They became fully water-living about 5 to 10 million years later. [[Pakicetus|Pakicetus]] is an important fossil animal.",
+        "Scientists from the University of Plymouth studied many animals that dive and hold their breath. They found larger animals can hold their breath longer than smaller ones.",
+        "Larger animals can store more oxygen for their size. This difference was bigger for warm-blooded animals. This may explain why modern whales and extinct diving animals like [[Plesiosaurus|plesiosaurs]] became so large."
+      ]
+    },
+    {
+      "heading": "Physiology",
+      "paragraphs": [
+        "Unlike many animals, whales are conscious breathers. This means they decide when to breathe. Whales breathe through blowholes on the top of their head.",
+        "Baleen whales have two blowholes. Toothed whales have one. The animal can breathe while most of its body is underwater.",
+        "Breathing first pushes out extra water. This makes a jet into the air. Then the whale breathes air into its lungs.",
+        "All mammals sleep, including whales. But they must stay conscious enough to breathe. It is thought that only one half of a whale's brain sleeps at a time. This lets whales rest and still breathe. Whales are thought to sleep about eight hours a day.",
+        "Whales are known to teach, learn, cooperate, scheme, and even grieve."
+      ]
+    },
+    {
+      "heading": "Breaching",
+      "paragraphs": [
+        "Breaching is when a whale jumps into the air. Then it falls onto the water with a great splash. Sometimes it twirls in the air.",
+        "[[Scientist|Scientists]] are not sure why whales breach. It may be for play, to clean their skin, or to tell other whales something.",
+        "Logging is when a whale swims slowly at the surface with very little movement. It looks like a log in the water. Some scientists think this is a kind of rest.",
+        "Spyhopping is when a whale sits straight up with its head out of the water. Some scientists think it may be trying to see above the water.",
+        "Lobtailing is when a whale faces downward and slaps the water. The sound is thunderous. Scientists think it may warn other whales of danger, or help with feeding."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "mammals",
+      "definition": "Warm-blooded animals that have hair and feed their babies milk."
+    },
+    {
+      "word": "plankton",
+      "definition": "Tiny living things that float in the water."
+    },
+    {
+      "word": "baleen",
+      "definition": "Long, hard strips in a whale's mouth that catch food like a strainer."
+    },
+    {
+      "word": "echolocation",
+      "definition": "A way to find things by making sounds and listening for the echoes."
+    },
+    {
+      "word": "blowholes",
+      "definition": "Holes on top of a whale's head that it uses to breathe."
+    },
+    {
+      "word": "breaching",
+      "definition": "When a whale jumps out of the water and falls back down with a splash."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "e9a36a163d181815-640.webp",
+        "320": "e9a36a163d181815-320.webp"
+      },
+      "width": 640,
+      "height": 960,
+      "alt": "A dark whale leaps out of the sea with its head and upper body in the air, water splashing off it, with a flat brown coastline and blue sky behind.",
+      "caption": "A whale leaping high out of the sea, sending up a splash!",
+      "has_person": false,
+      "credit": "Michaël CATANZARITI, CC BY-SA 3.0",
+      "source_file": "File:Southern right whale.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Southern_right_whale.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "45948c314571c24d-640.webp",
+        "320": "45948c314571c24d-320.webp"
+      },
+      "width": 600,
+      "height": 400,
+      "alt": "A whale's dark tail fluke rises above the rippling green-grey ocean, with water dripping off its edges.",
+      "caption": "A sperm whale's big tail, called a fluke, splashing out of the sea!",
+      "has_person": false,
+      "credit": "Unknown author, CC BY 2.0",
+      "source_file": "File:Sperm whale fluke 2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_fluke_2.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "620a3938d0f94a41-640.webp",
+        "320": "620a3938d0f94a41-320.webp"
+      },
+      "width": 640,
+      "height": 449,
+      "alt": "A painting of a dark whale swimming in icy sea near small rowing boats full of whalers, with a tall sailing ship and snowy mountains behind them under a dramatic sky.",
+      "caption": "Dutch whalers chase a whale near the icy coast of Spitsbergen, painted long ago.",
+      "has_person": false,
+      "credit": "Abraham Storck, Public domain",
+      "source_file": "File:Walvisvangst bij de kust van Spitsbergen - Dutch whalers near Spitsbergen (Abraham Storck, 1690).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Walvisvangst_bij_de_kust_van_Spitsbergen_-_Dutch_whalers_near_Spitsbergen_(Abraham_Storck,_1690).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "61d6b9d512c4a5b6-640.webp",
+        "320": "61d6b9d512c4a5b6-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A large shiny black whale sculpture lies on a cobbled city square, tied with ropes, with old buildings behind it.",
+      "caption": "This big black whale is a sculpture called Gaia and the Whale, in Monza, Italy.",
+      "has_person": false,
+      "credit": "Brianza2008, CC BY-SA 3.0",
+      "source_file": "File:Gaiaelabalena.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gaiaelabalena.JPG",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "A baby whale is called a \"calf\". One calf is born every two or three years. Gestation takes up to a year. Nursing continues for more than a year in many species; there is a strong bond between mother and calf. Reproductive maturity occurs at seven to ten years. This mode of reproduction produces few offspring, but increases their chance of surviving. The effect of hunting is severe on these animals, who replace their numbers slowly.",
+        "why": "sexual=1 (Basic factual description of birth and reproduction; mild mention of hunting's effect on whale numbers.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Logging is when a whale floats at the surface with very little movement.",
+        "problem": "The source says logging is when a whale swims slowly at the surface with very little movement. 'Floats' changes the described behavior.",
+        "fix": "Logging is when a whale swims slowly at the surface with very little movement."
+      },
+      {
+        "claim": "Whales are large sea animals that are mammals.",
+        "problem": "The source says whales are cetacean mammals that live in the ocean. It does not describe them as 'large' in general, so this adds a detail the source does not state.",
+        "fix": "Whales are sea animals that are mammals."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "They are related to Indohyus, an extinct animal that was partly water-living and looked like a deer.",
+      "grade": 4.4,
+      "longest_sentence_words": 17,
+      "paragraphs": 27,
+      "words": 636
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Whales are a group of cetacean mammals that live in the ocean. Like other mammals, they breathe oxygen from the air, have a small amount of hair, and are warm blooded.",
+          "There are two basic kinds of whales, and about 100 species.",
+          "People use the word whale in different ways. Some use it for all Cetaceans including dolphins and porpoises. These people say that dolphins and porpoises are also whales, because they are also Cetaceans. Others separate out the dolphins and porpoises: common English-speaking people have never called them or thought of them as whales unless they are very large. Actually, there is no clear line between whales and dolphins.",
+          "Whales have been killed for meat and oil by whalers. However, many countries have laws saying not to kill whales anymore. Some countries, such as Iceland and Japan, do not have these laws. In other countries, such as the USA, only Eskimos and some American Indians may legally kill whales such as the blue whale and beluga whale."
+        ]
+      },
+      {
+        "heading": "Diet",
+        "paragraphs": [
+          "Baleen whales eat plankton and krill. Plankton are clouds of very small fish floating in the water. The whales' mouths are very large. They open their mouths very wide and hold a big mouthful of sea water. Their throats stretch very wide to make the space inside their mouth even bigger. Then they close their mouth and squeeze out the seawater. The food does not escape because, instead of teeth, these whales have filters called baleen. Baleen is long, hard strips that act like a strainer. The water goes through the baleen. Animals and plants in the water are trapped and swallowed, while the water goes back out. This is very different from the way that toothed whales eat.",
+          "Toothed whales eat larger fish or meat and are like big dolphins. They have sharp teeth and usually have a big forehead. Inside the big forehead is a chamber to make and direct sounds. They make all kinds of sounds, including sounds so loud they can shock fish. They can use echolocation to locate things that they can not see. Some toothed whales, such as the sperm whale, are almost never called dolphins. Some of them are always called dolphins. Others are like dolphins in some ways and like whales in others."
+        ]
+      },
+      {
+        "heading": "Taxonomy",
+        "paragraphs": [
+          "Cetaceans are divided into two suborders:",
+          "The largest suborder, Mysticeti (baleen whales) are characterized by baleen, a sieve-like structure in the upper jaw made of keratin, which it uses to filter plankton from the water.; Odontoceti (toothed whales) bear sharp teeth for hunting. Odontoceti also include dolphins and porpoises..",
+          "Both cetaceans and artiodactyl are now classified under the super-order Cetartiodactyla, which includes both whales and hippopotamuses. Whales are the hippopotamus's closest living relatives."
+        ]
+      },
+      {
+        "heading": "Evolution",
+        "paragraphs": [
+          "All cetaceans, including whales, dolphins and porpoises, are descendants of land-living mammals of the Artiodactyl order (even-toed ungulates). Both are related to Indohyus (an extinct semi-aquatic deer-like ungulate) from which they split around 54 million years ago. Primitive whales probably first took to the sea about 50 million years ago and became fully aquatic about 5-10 million years later. Pakicetus is an important transitional species.",
+          "Scientists from the University of Plymouth studied many animals that dive and hold their breath, from insects to whales, and they found that larger animals can hold their breath longer than smaller animals because they can store more oxygen for their size, and this difference was much bigger for warm-blooded animals than for cold-blooded animals. They said this may be why modern whales and extinct diving animals like plesiosaurs became so large."
+        ]
+      },
+      {
+        "heading": "Physiology",
+        "paragraphs": [
+          "Because of where they live (and unlike many animals), whales are conscious breathers: they decide when to breathe. Whales breathe through blowholes. Baleen whales have two and toothed whales have one. These are on the top of the head: the animal breathes while most of their body is underwater. Breathing first shoots out extra water from the blowhole, making a jet into the air, followed by inhaling air into the lungs.",
+          "All mammals sleep, including whales, but they cannot stay in an unconscious state for too long, because they need to be conscious to breathe. It is thought that only one hemisphere (half) of their brains sleeps at a time, so that whales are never completely asleep, but still get the rest they need. Whales are thought to sleep around eight hours a day.",
+          "A baby whale is called a \"calf\". One calf is born every two or three years. Gestation takes up to a year. Nursing continues for more than a year in many species; there is a strong bond between mother and calf. Reproductive maturity occurs at seven to ten years. This mode of reproduction produces few offspring, but increases their chance of surviving. The effect of hunting is severe on these animals, who replace their numbers slowly."
+        ]
+      },
+      {
+        "heading": "Socialization",
+        "paragraphs": [
+          "Whales are known to teach, learn, cooperate, scheme, and even grieve."
+        ]
+      },
+      {
+        "heading": "Breaching",
+        "paragraphs": [
+          "Breaching is what happens when a whale jumps into the air and then purposefully flops down on the water with a great splash. Sometimes it twirls in the air when it does this. Scientists are not sure whether breaching is done to play, to clean the whale's skin of things that are stuck to it, or to tell other whales something.",
+          "There are a number of other behaviors on the surface which are not well understood. 'Logging' is when a whale swims slowly at the surface of the ocean with very little movement. When a whale does this, it looks like a log in the water. Some scientists think this is a kind of rest or sleep for whales. 'Spyhopping' is when a whale sits straight up in the water with its head straight up and out of the water. It will sometimes turn around in circles as it spyhops. Some scientists think this might be because whales are trying to see what is happening above water. 'Lobtailing' is done when a whale faces downward in the water. It then slaps the water with a thunderous sound. Scientists think this might be done to warn other whales of danger, or as a method of feeding."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "fact check found 1 new or changed claim(s)"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-03T01:37:29+00:00",
+    "notes": ""
+  }
+}

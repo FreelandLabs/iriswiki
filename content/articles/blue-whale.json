@@ -1,0 +1,157 @@
+{
+  "slug": "blue-whale",
+  "title": "Blue whale",
+  "aliases": [
+    "Blue whale"
+  ],
+  "packs": [
+    "whale"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Blue whale",
+    "revision": 11021194,
+    "url": "https://simple.wikipedia.org/wiki/Blue_whale",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Blue_whale&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:03:12+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The blue whale is a very large sea animal. It is the biggest animal that has ever lived on Earth.",
+  "sections": [
+    {
+      "heading": "A Giant of the Sea",
+      "paragraphs": [
+        "The blue whale is a [[Marine mammal|marine mammal]] and a kind of [[Baleen whale|baleen whale]].",
+        "Blue whales grow to be about 30 meters long. That is about 98 feet.",
+        "The biggest one found weighed about 190 tons. Blue whales are the largest [[Animal|animals]] to ever live on [[Earth|Earth]]. They are even bigger than the largest [[Dinosaur|dinosaurs]]."
+      ]
+    },
+    {
+      "heading": "What They Eat",
+      "paragraphs": [
+        "Blue whales mostly eat very tiny creatures, like [[Krill|krill]].",
+        "Krill look like small [[Shrimp|shrimp]]. They are about one inch long. They are a kind of [[Crustacean|crustacean]]. Krill swim in large groups.",
+        "In the summer in the [[Antarctic|Antarctic]], there are so many krill that the water turns [[Orange (color)|orange]].",
+        "A blue whale can eat 8 to 10 tons of krill every day."
+      ]
+    },
+    {
+      "heading": "How They Look",
+      "paragraphs": [
+        "The blue whale has a long, slender body. Its top is bluish-grey. Its belly is a little lighter.",
+        "There are at least three kinds, called [[Subspecies|subspecies]]. One kind lives in the North Atlantic and North Pacific. Another lives in the [[Southern Ocean|Southern Ocean]]. A smaller kind, the pygmy blue whale, lives in the [[Indian Ocean|Indian Ocean]] and [[Pacific Ocean|South Pacific Ocean]].",
+        "Like other baleen whales, blue whales eat almost only small krill."
+      ]
+    },
+    {
+      "heading": "Blue Whales and People",
+      "paragraphs": [
+        "Blue whales were once common all over the world. In the nineteenth century, [[Whaling|whalers]] hunted them almost to extinction.",
+        "In 1966, they were finally protected by the International Community.",
+        "A 2002 report estimated there were 5,000 to 12,000 blue whales. They lived in at least five groups. Newer research on the pygmy subspecies suggests this may be too low.",
+        "Today, a group of blue whales can be seen in the Saguenay-St. Lawrence Marine Park near Tadoussac, QC, [[Canada|Canada]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "marine mammal",
+      "definition": "An animal that breathes air, has fur or hair, and lives in the ocean."
+    },
+    {
+      "word": "baleen whale",
+      "definition": "A big whale that uses bristly plates in its mouth to catch tiny food from the water."
+    },
+    {
+      "word": "krill",
+      "definition": "A very small, shrimp-like animal that swims in big groups in the sea."
+    },
+    {
+      "word": "crustacean",
+      "definition": "An animal with a hard shell and jointed legs, like a shrimp or crab."
+    },
+    {
+      "word": "subspecies",
+      "definition": "A smaller group within one kind of animal that looks or lives a little differently."
+    },
+    {
+      "word": "extinction",
+      "definition": "When every one of a kind of animal has died, so none are left."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "6db46538292fbfcf-640.webp",
+        "320": "6db46538292fbfcf-320.webp"
+      },
+      "width": 640,
+      "height": 443,
+      "alt": "An aerial view of a large blue whale swimming near the ocean surface, with its tail fluke raised at the back and a mist of breath rising from its head.",
+      "caption": "A blue whale swims through the deep blue ocean, leaving a misty trail of breath behind it.",
+      "has_person": false,
+      "credit": "NOAA Photo Library, Public domain",
+      "source_file": "File:Anim1754 - Flickr - NOAA Photo Library.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "In the summer in the Antarctic, there are so many krill that the water turns orange.",
+      "grade": 2.7,
+      "longest_sentence_words": 16,
+      "paragraphs": 14,
+      "words": 261
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The blue whale (Balaenoptera musculus) is a marine mammal of the suborder of baleen whales (called Mysticeti). They grow to be about 30 m (98 ft) long. The biggest blue whale found was 190 t (210 tons) and measured 98 ft (30 m) long. Larger specimens have been measured at 110 ft (34 m), but never been weighed. This makes blue whales the largest animals to ever live on Earth, even bigger than the largest dinosaurs.",
+          "The blue whale eats mostly very tiny creatures, like krill, which had decreased in population by 19%-29% due to the consumption of whales.These inch-long, shrimp-like crustacean swim in large swarms. In the Antarctic summer, there are so many of these krill that they turn the waters orange. A blue whale can eat 8 to 10 t (7.9 to 9.8 long tons; 8.8 to 11.0 short tons) of krill every day, Which had caused a rapid weight gain in whales, especially in the humpback whales.",
+          "The blue whale's body is long and slender. It can be various shades of bluish-grey above and somewhat lighter underneath. There are at least three different subspecies: B. m. musculus of the North Atlantic and North Pacific, B. m. intermedia of the Southern Ocean and B. m. brevicauda (also known as the pygmy blue whale) found in the Indian Ocean and South Pacific Ocean. B. m. indica, found in the Indian Ocean, may be another subspecies. As with other baleen whales, its diet consists almost exclusively of small krill.",
+          "Blue whales were once numerous around the world. In the nineteenth century, they were hunted almost to extinction by whalers. They were finally protected by the International Community in 1966. A 2002 report estimated there were 5,000 to 12,000 blue whales worldwide, located in at least five groups. More recent research into the Pygmy subspecies suggests this may be an underestimate. Before whaling, the largest population was in the Antarctic, numbering approximately 239,000 (range 202,000 to 311,000). There remain only much smaller (around 2,000) concentrations in each of the eastern North Pacific, Antarctic, and Indian Ocean groups. There are two more groups in the North Atlantic, and at least two in the Southern Hemisphere. The North Atlantic group of Blue Whales can be seen in the Saguenay-St. Lawrence Marine Park near Tadoussac QC, Canada."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T01:03:36+00:00",
+    "notes": ""
+  }
+}

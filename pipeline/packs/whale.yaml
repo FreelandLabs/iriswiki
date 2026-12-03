@@ -1,0 +1,47 @@
+# Topic pack: Whale
+# Created from a topic typed into the workflow on 2026-12-03.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: whale
+title: "Whale"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Whale"
+  - "Blue whale"
+  - "Humpback whale"
+  - "Sperm whale"
+  - "Orca"
+  - "Gray whale"
+  - "Right whale"
+  - "Bowhead whale"
+  - "Fin whale"
+  - "Sei whale"
+  - "Minke whale"
+  - "Beluga whale"
+  - "Narwhal"
+  - "Whale shark"
+  - "Pilot whale"
+  - "Bottlenose dolphin"
+  - "Dolphin"
+  - "Porpoise"
+  - "Cetacean"
+  - "Baleen"
+  - "Blubber"
+  - "Whale vocalization"
+  - "Blowhole"
+  - "Echolocation"
+  - "Plankton"
+  - "Krill"
+  - "Ocean"
+  - "Antarctica"
+  - "Marine mammal"
+  - "Mammal"
+  - "Dugong"
+  - "Manatee"
+  - "Whale watching"
+  - "Ambergris"
+  - "Marine life"
+  - "Sea otter"
+  - "Evolution of cetaceans"
