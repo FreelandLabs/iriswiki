@@ -1,0 +1,45 @@
+# Topic pack: Giant squid
+# Created from a topic typed into the workflow on 2026-12-03.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: giant-squid
+title: "Giant squid"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Giant squid"
+  - "Colossal squid"
+  - "Squid"
+  - "Cephalopod"
+  - "Octopus"
+  - "Cuttlefish"
+  - "Nautilus"
+  - "Mollusca"
+  - "Tentacle"
+  - "Sperm whale"
+  - "Deep sea"
+  - "Abyssal zone"
+  - "Bathypelagic zone"
+  - "Mesopelagic zone"
+  - "Bioluminescence"
+  - "Chromatophore"
+  - "Camouflage"
+  - "Cephalopod ink"
+  - "Hectocotylus"
+  - "Jet propulsion"
+  - "Plankton"
+  - "Nekton"
+  - "Marine biology"
+  - "Ocean exploration"
+  - "Remotely operated underwater vehicle"
+  - "Monterey Bay Aquarium Research Institute"
+  - "Smithsonian Institution"
+  - "Giant Pacific octopus"
+  - "Blue whale"
+  - "Kraken"
+  - "Sea monster"
+  - "Jules Verne"
+  - "Twenty Thousand Leagues Under the Seas"
+  - "Gigantism"
+  - "Ocean"

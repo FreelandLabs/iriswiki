@@ -1,0 +1,220 @@
+{
+  "slug": "squid",
+  "title": "Squid",
+  "aliases": [
+    "Squid"
+  ],
+  "packs": [
+    "giant-squid"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Squid",
+    "revision": 10703378,
+    "url": "https://simple.wikipedia.org/wiki/Squid",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Squid&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:04:19+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Squid are sea animals with eight arms and two long tentacles. They are close relatives of octopuses, and there are about 300 kinds.",
+  "sections": [
+    {
+      "heading": "What Squid Are",
+      "paragraphs": [
+        "Squid are [[Cephalopod|cephalopods]] of the [[Order (biology)|order]] Teuthida.",
+        "They are close relatives of the [[Octopod|octopods]]. Squid are [[Carnivore|carnivores]], but they are also hunted by other animals.",
+        "The largest squid, the giant and colossal squid, are eaten by sperm whales and sleeper sharks.",
+        "There are about 300 [[Species|species]] of squid."
+      ]
+    },
+    {
+      "heading": "Characteristics",
+      "paragraphs": [
+        "Squid, like [[Cuttlefish|cuttlefish]], have eight [[Arm|arms]] in pairs. They also have two longer [[Tentacles|tentacles]] with suckers.",
+        "Tentacles help squid move and catch food. Squid eat other animals, not [[Plant|plants]].",
+        "Like other cephalopods, squid are smart animals. Squid have a head-like part. Sense organs and brains sit at the front end.",
+        "Squid have no outside shell. They have a [[Vestigial|vestigial]] shell inside, made of [[Chitin|chitin]].",
+        "Squid skin has [[Chromatophore|chromatophores]]. These let the squid change colour to blend in with its surroundings. The [[Nervous system|nervous system]] controls this camouflage. It can change in real time."
+      ]
+    },
+    {
+      "heading": "Locomotion",
+      "paragraphs": [
+        "Most squid move by jet propulsion. Deep sea squid may use their fins instead. This saves energy.",
+        "To jet, a squid sucks water in through its [[Mantle (mollusc)|mantle]]. Then it pushes the water out through its [[Siphon (mollusc)|siphon]].",
+        "Squid have [[Gill|gills]] inside the mantle. The gills collect oxygen while the squid moves."
+      ]
+    },
+    {
+      "heading": "Size",
+      "paragraphs": [
+        "Most squid are no more than 60 centimetres (24 in) long. The [[Giant squid|giant squid]] may reach 13 metres (43 ft).",
+        "In February 2007, a New Zealand fishing vessel caught a [[Colossal squid|colossal squid]] off the coast of Antarctica. The squid weighed 495 kilograms (1,091 lb). It measured around 10 metres (33 ft).",
+        "This is the largest [[Invertebrate|invertebrate]] ever found. Squid also have the largest eyes in the animal kingdom."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "cephalopods",
+      "definition": "Sea animals with arms or tentacles around their heads, like squid and octopuses."
+    },
+    {
+      "word": "carnivores",
+      "definition": "Animals that eat other animals instead of plants."
+    },
+    {
+      "word": "chromatophores",
+      "definition": "Tiny color cells in skin that let an animal change color."
+    },
+    {
+      "word": "vestigial",
+      "definition": "A body part that is small and no longer does much work."
+    },
+    {
+      "word": "siphon",
+      "definition": "A tube that water or other liquid moves through."
+    },
+    {
+      "word": "invertebrate",
+      "definition": "An animal that does not have a backbone."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "384e7fb365a4d46f-640.webp",
+        "320": "384e7fb365a4d46f-320.webp"
+      },
+      "width": 640,
+      "height": 484,
+      "alt": "A Caribbean reef squid swims through clear blue water, showing its pinkish, speckled body, large eye, and long slender arm.",
+      "caption": "A Caribbean reef squid gliding through the sparkling sea!",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Caribbean reef squid.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caribbean_reef_squid.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 2,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "All squid have a mouth with a radula, and jet propulsion with the siphon from the mantle. The radulla is a scraping organ in the mouth that scrapes nutrients from food sources.",
+        "why": "keyword 'rape'"
+      },
+      {
+        "paragraph": "After a male and female mate, the female squid lays eggs. The eggs are laid inside an egg case. Since the squid is usually a part of a shoal, it is laid with many other egg cases from many other squids, and then anchored to the sea floor. Because of this, squid eggs are often (many times) found in clumps, and those clumps often look like a flower.",
+        "why": "sexual=1 (Basic mention of mating and laying eggs.)"
+      },
+      {
+        "paragraph": "Often, the male will die a short time after mating, and the female will die once she has released her eggs. Because of this, squids usually lay eggs only once. Squids do not live very long. Although there are some long-lived species, most squids live for only one or two years.",
+        "why": "sexual=1 (Mating mentioned; adults die after reproducing (factual).)"
+      },
+      {
+        "paragraph": "Giant squid are featured in literature and folklore with a frightening connotation. The Kraken is a legendary tentacled monster possibly based on sightings of real giant squid.",
+        "why": "scary=2 (Giant squid described with a frightening connotation; Kraken is a tentacled monster.)"
+      }
+    ],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Loligo vulgaris.jpg",
+        "why": "image check: The squid appears to be a dead or preserved specimen, with limp tentacles and a lifeless pose against a black background."
+      },
+      {
+        "file": "Giant squid melb aquarium03.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Most squid have no outside shell.",
+        "problem": "The source says squid lack exterior shells, with no exception for 'most'. Adding 'most' changes the meaning.",
+        "fix": "Squid have no outside shell."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "In February 2007, a New Zealand fishing vessel caught a colossal squid off the coast of Antarctica.",
+      "grade": 2.9,
+      "longest_sentence_words": 17,
+      "paragraphs": 15,
+      "words": 258
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Squid are cephalopods of the order Teuthida. They are the sister group to the octopods. Squid are carnivores, but they are also hunted as prey. The largest squid, the giant squid and colossal squid, are eaten by sperm whales and sleeper sharks.",
+          "There are about 300 species of squid."
+        ]
+      },
+      {
+        "heading": "Characteristics",
+        "paragraphs": [
+          "Squid, like cuttlefish, have eight arms arranged in pairs, and two longer tentacles with suckers.",
+          "All squid have a mouth with a radula, and jet propulsion with the siphon from the mantle. The radulla is a scraping organ in the mouth that scrapes nutrients from food sources.",
+          "Tentacles are used for locomotive power and capturing food sources. All squids are carnivores; they eat other animals, not plants.",
+          "Like other cephalopoda, squid are intelligent animals. Squids have a head-like structure, with sense organs and brains in the front end. Although the squids lack exterior shells they have a vestigial shell inside, made of chitin.",
+          "The skin is covered in chromatophores, which enable the squid to change colour to suit its surroundings, making it effectively camouflaged. Controlled by the nervous system, the camouflage can change in 'real time'."
+        ]
+      },
+      {
+        "heading": "Locomotion",
+        "paragraphs": [
+          "Squids mainly rely on moving via jet propulsion, though deep sea squids may use their fins instead to save energy. A squid sucks in water through its mantle, than pushing it out through its siphon. Squids also have their gills inside the mantle to collect oxygen while moving."
+        ]
+      },
+      {
+        "heading": "Squid reproduction",
+        "paragraphs": [
+          "After a male and female mate, the female squid lays eggs. The eggs are laid inside an egg case. Since the squid is usually a part of a shoal, it is laid with many other egg cases from many other squids, and then anchored to the sea floor. Because of this, squid eggs are often (many times) found in clumps, and those clumps often look like a flower.",
+          "Often, the male will die a short time after mating, and the female will die once she has released her eggs. Because of this, squids usually lay eggs only once. Squids do not live very long. Although there are some long-lived species, most squids live for only one or two years."
+        ]
+      },
+      {
+        "heading": "Size",
+        "paragraphs": [
+          "Most squid are no more than 60 centimetres (24 in) long, although the giant squid may reach 13 metres (43 ft).",
+          "In 1978, sharp, curved claws on the suction cups of squid tentacles cut up the rubber coating on the hull of the USS Stein. The size suggested the largest squid known at the time.",
+          "In February 2007, a New Zealand fishing vessel caught a colossal squid weighing 495 kilograms (1,091 lb) and measuring around 10 metres (33 ft) off the coast of Antarctica. This specimen is the largest invertebrate ever found. Squid have the largest eyes in the animal kingdom.",
+          "Giant squid are featured in literature and folklore with a frightening connotation. The Kraken is a legendary tentacled monster possibly based on sightings of real giant squid."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T01:04:53+00:00",
+    "notes": ""
+  }
+}

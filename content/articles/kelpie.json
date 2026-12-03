@@ -1,0 +1,176 @@
+{
+  "slug": "kelpie",
+  "title": "Kelpie",
+  "aliases": [
+    "Kelpie"
+  ],
+  "packs": [
+    "kelpie"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Kelpie",
+    "revision": 10981588,
+    "url": "https://simple.wikipedia.org/wiki/Kelpie",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Kelpie&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:01:24+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A kelpie is a mythical, shape-shifting water spirit from Scottish folklore. It is often described as a horse-like creature.",
+  "sections": [
+    {
+      "heading": "A Water Spirit",
+      "paragraphs": [
+        "A kelpie is a mythical, shape-shifting spirit. It lives in [[Loch|lochs]] in [[Scotland|Scottish]] folklore.",
+        "Kelpies are also found in ponds and streams. Many folktales from Yorkshire tell of them."
+      ]
+    },
+    {
+      "heading": "Where the Stories Are Told",
+      "paragraphs": [
+        "Tales of these water-horses are common across the [[British Isles|British Isles]]. They have different names in different places.",
+        "The stories appear in the [[Northern Isles|Northern Isles]], [[Ireland|Ireland]], [[The Isle of Man|the Isle of Man]], [[Northern England|Northern England]], and [[Wales|Wales]]."
+      ]
+    },
+    {
+      "heading": "What Kelpies Look Like",
+      "paragraphs": [
+        "Kelpies are usually described as grey or white horse-like creatures. They can change into humans.",
+        "Some stories say a kelpie still has hooves when it becomes human. Some people link this to the Christian idea of [[Satan|Satan]].",
+        "[[Robert Burns|Robert Burns]] mentioned this link in his 1786 poem \"Address to the Devil\"."
+      ]
+    },
+    {
+      "heading": "Kelpies Around the World",
+      "paragraphs": [
+        "Almost every large body of water in Scotland has a kelpie story. The most well-known story is about [[Loch Ness|Loch Ness]].",
+        "Similar creatures appear around the world. These include the Germanic nixie, the wihwin in Central America, and the Australian [[Bunyip|bunyip]]."
+      ]
+    },
+    {
+      "heading": "Why the Stories Were Told",
+      "paragraphs": [
+        "The exact origins of these stories are unclear. They likely helped keep children away from dangerous water.",
+        "They may also have warned young women about trusting attractive strangers."
+      ]
+    },
+    {
+      "heading": "Kelpies in Art and Places",
+      "paragraphs": [
+        "Kelpies have appeared in many forms in art and literature.",
+        "Two steel sculptures called The Kelpies were put up in October 2013 in [[Falkirk|Falkirk, Scotland]]. Each one is 30 meters (100 feet) high."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "mythical",
+      "definition": "Mythical means something that comes from old stories and is not real."
+    },
+    {
+      "word": "shape-shifting",
+      "definition": "Shape-shifting means being able to change from one form into another."
+    },
+    {
+      "word": "folklore",
+      "definition": "Folklore is the old stories, songs, and beliefs that people share over time."
+    },
+    {
+      "word": "origins",
+      "definition": "Origins are the starting points or where something began."
+    },
+    {
+      "word": "sculptures",
+      "definition": "Sculptures are works of art made by carving, shaping, or joining materials like stone or metal."
+    },
+    {
+      "word": "literature",
+      "definition": "Literature is books, poems, and stories that people write."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "a4c90432f4e239b3-640.webp",
+        "320": "a4c90432f4e239b3-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A dark metal statue of a rearing water horse, half sunk in rippling brown water, with a silver water jet spraying beside it.",
+      "caption": "This shiny statue of a water horse, called a kelpie, rears up out of the water in a fountain.",
+      "has_person": false,
+      "credit": "Thomas Nugent, CC BY-SA 2.0",
+      "source_file": "File:Globe fountain detail - geograph.org.uk - 894643.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Globe_fountain_detail_-_geograph.org.uk_-_894643.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "They may also have warned young women about trusting strangers.",
+        "problem": "The source says the stories warned young women about trusting attractive strangers. The rewrite drops the word \"attractive,\" which broadens the warning to all strangers.",
+        "fix": "They may also have warned young women about trusting attractive strangers."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "The stories appear in the Northern Isles, Ireland, the Isle of Man, Northern England, and Wales.",
+      "grade": 4.4,
+      "longest_sentence_words": 16,
+      "paragraphs": 13,
+      "words": 213
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A kelpie is a mythical shape-shifting spirit that lives in lochs in Scottish folklore. They are also found in ponds and streams in many folktale stories from Yorkshire.",
+          "Tales of these water-horses, known by different names, are common across the British Isles, including the Northern Isles, Ireland, the Isle of Man, Northern England, and Wales.",
+          "Kelpies are usually described as grey or white horse-like creatures that can change into humans. Some stories say that when a kelpie becomes human, it still has hooves. This has caused some to link it to the Christian idea of Satan, as mentioned by Robert Burns in his 1786 poem \"Address to the Devil\".",
+          "Almost every large body of water in Scotland has a kelpie story, but the most well-known is about Loch Ness.",
+          "Similar creatures appear around the world, like the Germanic nixie, the wihwin in Central America, and the Australian bunyip.",
+          "The exact origins of these stories are unclear, but they likely served to keep children away from dangerous water and to warn young women about trusting attractive strangers.",
+          "Kelpies have appeared in many forms in art and literature.",
+          "The Kelpies, two 30-meter (100-foot) high steel sculptures, were installed in October 2013 in Falkirk, Scotland."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T01:01:52+00:00",
+    "notes": ""
+  }
+}

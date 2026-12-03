@@ -1,0 +1,173 @@
+{
+  "slug": "australian-kelpie",
+  "title": "Australian Kelpie",
+  "aliases": [
+    "Australian Kelpie"
+  ],
+  "packs": [
+    "kelpie"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Australian Kelpie",
+    "revision": 10854220,
+    "url": "https://simple.wikipedia.org/wiki/Australian_Kelpie",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Australian_Kelpie&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:03:36+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The Australian Kelpie is a sheepdog from Australia. It is a medium-sized dog that is very good at herding livestock.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "The Australian Kelpie, or simply Kelpie, is an [[Australia|Australian]] [[Sheepdog|sheepdog]]. The word 'Kelpie' is [[Gaelic|Gaelic]] and means \"water sprite.\"",
+        "They are very good at [[Herding|herding]] and driving [[Livestock|livestock]] with little or no guidance. The Kelpie is a medium-sized dog.",
+        "They come in both tan markings and solid colors. The Kelpie has been exported all over the world. It is mainly used to herd [[Sheep|sheep]], [[Cattle|cattle]] and [[Goat|goats]]."
+      ]
+    },
+    {
+      "heading": "Characteristics",
+      "paragraphs": [
+        "The Kelpie can do the work of several men. They are tireless workers. They can work all day in the hottest [[Climate|climates]].",
+        "Kelpies can travel more than 50 kilometres (31 mi) in a single day. Like the [[Border Collie|Border Collie]], the Kelpie locks [[Eye|eyes]] with an [[Animal|animal]] to get it to move.",
+        "Unlike the Border Collie, the Kelpie also nips at the [[Heel|heels]] of herd animals. This gets them moving and keeps them moving. A typical Kelpie weighs 25 to 45 pounds.",
+        "Their [[Life expectancy|life expectancy]] is 10 to 14 years on average. Kelpies have natural [[Oil|oils]] in their [[Skin|skin]]. These oils keep their [[Hair|coat]] [[Weather|weather]] resistant.",
+        "For that reason, they should be [[Bath|bathed]] only when absolutely necessary. This helps avoid drying out their skin. An occasional rubdown with a [[Towel|towel]] keeps them clean."
+      ]
+    },
+    {
+      "heading": "Types",
+      "paragraphs": [
+        "The breed has been separated into two distinct varieties. These are the Show (or Bench) Kelpie and the Working Kelpie.",
+        "The Show Kelpie is seen at dog shows in some countries. It is chosen for how it looks, rather than for working [[Instinct|instinct]].",
+        "The Working Kelpie is bred for its ability to work. It is not bred for how it looks."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sheepdog",
+      "definition": "A dog that helps a farmer take care of sheep."
+    },
+    {
+      "word": "herding",
+      "definition": "Moving a group of animals from one place to another."
+    },
+    {
+      "word": "livestock",
+      "definition": "Farm animals, such as cows, sheep, and goats."
+    },
+    {
+      "word": "exported",
+      "definition": "Sent to another country to be sold or used there."
+    },
+    {
+      "word": "breed",
+      "definition": "A group of animals of one kind that share the same special features."
+    },
+    {
+      "word": "instinct",
+      "definition": "A natural way an animal knows how to act without being taught."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "79d504ac4e5ddffd-640.webp",
+        "320": "79d504ac4e5ddffd-320.webp"
+      },
+      "width": 500,
+      "height": 427,
+      "alt": "A red and tan Australian Kelpie dog with large upright ears stands on green grass in a park, wearing a patterned collar and leash.",
+      "caption": "An Australian Kelpie with a glossy red and tan coat, standing proudly in the grass.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 3.0",
+      "source_file": "File:Australien Kelpie.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Australien_Kelpie.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "b12972d872b3f691-640.webp",
+        "320": "b12972d872b3f691-320.webp"
+      },
+      "width": 640,
+      "height": 853,
+      "alt": "A black and tan dog stands among a crowd of woolly sheep in a pen, walking over their backs.",
+      "caption": "A kelpie walks across the backs of sheep to get through the herd!",
+      "has_person": false,
+      "credit": "Peter Shanks from Lithgow, Australia, CC BY 2.0",
+      "source_file": "File:Backing sheep at sheepdog competition.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Backing_sheep_at_sheepdog_competition.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The word 'Kelpie' is Gaelic and means \"water sprite.\" They are very good at herding and driving livestock with little or no guidance.",
+      "grade": 3.5,
+      "longest_sentence_words": 23,
+      "paragraphs": 11,
+      "words": 260
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Australian Kelpie, or simply Kelpie, is an Australian sheepdog. The word 'Kelpie' is Gaelic and means \"water sprite\". They are very successful at herding and driving livestock with little or no guidance. The Kelpie is a medium-sized dog. They come in both the tan markings and solid colors. The Kelpie has been exported throughout the world and is used mainly to herd sheep, cattle and goats."
+        ]
+      },
+      {
+        "heading": "Characteristics",
+        "paragraphs": [
+          "The Kelpie can do the work of several men. They are tireless workers and can work all day in the hottest climates. Kelpies are able to travel more than 50 kilometres (31 mi) in a single day. Like the Border Collie the Kelpie is an intimidator. It locks eyes with an animal to get it to move. Unlike the Border Collie, the Kelpie also nips at the heels of herd animals to get and keep them moving. A typical Kelpie weighs from 25 to 45 pounds. They have a life expectancy of from 10 to 14 years on average. Kelpies have natural oils in their skin that keeps their coat weather resistant. For that reason they should be bathed only when absolutely necessary to avoid drying out their skin. An occasional rubdown with a towel keeps them clean."
+        ]
+      },
+      {
+        "heading": "Types",
+        "paragraphs": [
+          "The breed has been separated into two distinct varieties: the Show (or Bench) Kelpie and the Working Kelpie. The Show Kelpie is seen at conformation dog shows in some countries and is selected for appearance rather than working instinct, while the Working Kelpie is bred for working ability rather than appearance."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T01:04:00+00:00",
+    "notes": ""
+  }
+}

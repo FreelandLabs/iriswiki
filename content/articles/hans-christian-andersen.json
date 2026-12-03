@@ -1,0 +1,38 @@
+{
+  "slug": "hans-christian-andersen",
+  "title": "Hans Christian Andersen",
+  "aliases": [
+    "Hans Christian Andersen"
+  ],
+  "packs": [
+    "mermaid"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Hans Christian Andersen",
+    "revision": 10821643,
+    "url": "https://simple.wikipedia.org/wiki/Hans_Christian_Andersen",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Hans_Christian_Andersen&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:05:55+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "",
+  "sections": [],
+  "glossary": [],
+  "images": [],
+  "checks": {
+    "gate": "exclude",
+    "gate_reason": "category 'bisexual christians' matches excluded 'sexual'"
+  },
+  "review": {
+    "decision": "excluded",
+    "reasons": [
+      "category 'bisexual christians' matches excluded 'sexual'"
+    ],
+    "by": "pipeline",
+    "at": "2026-12-03T01:05:55+00:00",
+    "notes": ""
+  }
+}

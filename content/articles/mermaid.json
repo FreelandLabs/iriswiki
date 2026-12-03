@@ -1,0 +1,288 @@
+{
+  "slug": "mermaid",
+  "title": "Mermaid",
+  "aliases": [
+    "Mermaid"
+  ],
+  "packs": [
+    "mermaid"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Mermaid",
+    "revision": 11072629,
+    "url": "https://simple.wikipedia.org/wiki/Mermaid",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Mermaid&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:01:53+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A mermaid is a mythological creature. It has a human woman's head and upper body, and a fish's tail.",
+  "sections": [
+    {
+      "heading": "What is a mermaid?",
+      "paragraphs": [
+        "A mermaid is also called a merwoman. She has a female human head and upper body. She has the tail of a [[Fish|fish]].",
+        "Mermaids are said to live mostly in the [[Water|water]]. Sometimes they sit on large rocks above the [[Sea|sea]].",
+        "Long ago, people thought mermaids could make boats crash with their [[Siren|siren]]-like calls.",
+        "In Greek myths, sirens were birds with women's heads. Later stories sometimes show them as mermaid-like.",
+        "Selkies are animals that can change from [[Pinniped|seals]] into humans."
+      ]
+    },
+    {
+      "heading": "Old stories",
+      "paragraphs": [
+        "A popular Greek legend says Alexander the Great's sister became a mermaid after she died. She asked sailors one question: \"Is King Alexander alive?\"",
+        "In \"The Adventures of Bulukiya,\" the main character Bulukiya explores the seas. He meets some mermaids.",
+        "In British [[Folklore|folklore]], mermaids were seen as unlucky signs. Mermaids can also be a sign of bad weather.",
+        "Sometimes, mermaids were kinder. They taught people how to cure diseases.",
+        "Mermen were thought to be more wild and ugly than mermaids."
+      ]
+    },
+    {
+      "heading": "Art, symbols and stories",
+      "paragraphs": [
+        "The mermaid, or syrenka, is the symbol of [[Warsaw|Warsaw]]. Images of a mermaid have shown Warsaw on its crest since the middle of the 14th century.",
+        "In [[Heraldry|heraldry]], mermaids are often shown with a comb or a mirror. They are also thought to be very vain.",
+        "John William Waterhouse made a famous picture called A Mermaid from 1895 to 1905. It was lost until the 1970s. It is now in the Royal Academy's collection.",
+        "Hans Christian Andersen wrote the [[Fairy tale|fairy tale]] The Little Mermaid in 1836. It has been translated into many languages. Disney later made a popular musical version of it."
+      ]
+    },
+    {
+      "heading": "Sightings and hoaxes",
+      "paragraphs": [
+        "Some people claim to have seen mermaids, dead or living. Reports come from places such as Java and British Columbia.",
+        "In August 2009, the town of Kiryat Yam in Israel offered a prize of 1 million dollars. The prize was for anyone who could prove mermaids exist off its coast. The prize has not yet been awarded.",
+        "In the 19th century, P. T. Barnum showed a fake mermaid called the Fiji mermaid in his museum. This was a [[Hoax|hoax]]. Other hoaxes were made from paper-mâché or parts of dead monkeys and fish."
+      ]
+    },
+    {
+      "heading": "Sea animals called mermaids",
+      "paragraphs": [
+        "[[Sirenia|Sirenia]] are [[Herbivore|plant-eating]] [[Mammal|mammals]]. They live only in rivers, [[Swamp|swamps]], and other large areas of water.",
+        "Sailors long ago called these animals mermaids."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "folklore",
+      "definition": "Folklore is the old stories, songs, and beliefs passed down by people over time."
+    },
+    {
+      "word": "heraldry",
+      "definition": "Heraldry is a special way of designing symbols and pictures that stand for a family, town, or person."
+    },
+    {
+      "word": "hoax",
+      "definition": "A hoax is something fake that someone makes to trick people."
+    },
+    {
+      "word": "mammal",
+      "definition": "A mammal is an animal with hair or fur that feeds its babies milk."
+    },
+    {
+      "word": "swamps",
+      "definition": "Swamps are wet lands where the ground is soft and covered with water."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "The word is a compound of mere, the Old English word for \"sea\", and maid, a woman. The male equivalent is a merman. Much like sirens, mermaids sometimes sing to people and gods and enchant them, distracting them from their work and causing them to walk off the deck or run their ships aground. Other stories depict them squeezing the life out of drowning men while attempting to rescue them. They are also said to carry humans down to their underwater kingdoms or drown them.",
+        "why": "violence=2 (mermaids said to squeeze drowning men and drown humans, ships run aground)"
+      },
+      {
+        "paragraph": "The One Thousand and One Nights includes several tales have \"Sea People\", such as Djullanar the Sea-girl. Unlike other mythologies, these are almost the same as humans, except the fact that they can breathe and live underwater. They also breed with land humans, the children of them being able to live underwater.",
+        "why": "sexual=1 (mild mention of breeding with humans)"
+      },
+      {
+        "paragraph": "Sirenomelia, also called \"mermaid syndrome\", is a rare disorder. It happens when a child is born with his or her legs grown together and little or no genitalia. This, however, is as rare as conjoined twins, and only happens to one out of every 100,000 live births. It is usually very bad for the kidney and bladder, and only about four survivors were known to be alive as of July 2003.",
+        "why": "sexual=1 (medical birth condition mentioning genitalia and high infant mortality)"
+      },
+      {
+        "paragraph": "In Thai folklore \"Phra Abhai Manee\" there is a beautiful mermaid named \"Praphanpheloung\". She is a beautiful lady who has tail instead of legs. The story told us about a charming prince who was taken by the giantess \"Pisua Samudr\" and lived together with her until they have a son named \"Sin -Samudr\". One day Sin Samudr went out of a cave and took a merman to his father who was locked in the cave. The merman knew the story well about a young prince so he want to help him and his son escape from the giantess. The story also mention about what mermaid look like. They are very beautiful with long black hair and pale skin. They love to sing and swim under the moon. Their eyes can be able to see in the dark but blur vision in the sun. Thai folklore \"Phra Abhai Manee\" was written by the famous poet named \"Sunthornphu\" because of the story happened near the shore so people placed his characters statues such as a giantess, the prince and a mermaid at Rayong, Thailand",
+        "why": "sexual=1 (giantess takes a prince captive; mild mention of couple having a son)"
+      },
+      {
+        "paragraph": "The first known mermaid stories came from Assyria, about 1000 BC. In one story, the goddess Atargatis loved a shepherd.",
+        "why": "after rewrite: sexual=1 (mild romantic mention (goddess loved a shepherd))"
+      },
+      {
+        "paragraph": "She was very sad. She jumped into a lake to become a fish. But the waters would not hide her beauty, so she became a mermaid.",
+        "why": "after rewrite: self_harm=1 (character is very sad and jumps into a lake; mild, implied self-harm attempt)"
+      }
+    ],
+    "dropped_sections": [
+      "In popular culture",
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [
+      {
+        "file": "John William Waterhouse A Mermaid.jpg",
+        "why": "image check: The painting shows a mermaid with bare breasts (nudity in art), which is not suitable for young children."
+      },
+      {
+        "file": "MermenLubok.jpg",
+        "why": "image check: The engraving shows a mermaid with bare breasts, which counts as nudity in art."
+      },
+      {
+        "file": "John Collier - The Land Baby.jpg",
+        "why": "image check: The painting shows nudity: a mermaid is depicted without clothing and a young child is shown fully nude."
+      },
+      {
+        "file": "Leighton-The Fisherman and the Syren-c. 1856-1858.jpg",
+        "why": "image check: The painting shows a nude mermaid with bare breasts, which is nudity in art."
+      },
+      {
+        "file": "Warsaw Sirene 1659.PNG",
+        "why": "image check: The painted figure is shown without clothing (bare chest), which counts as nudity in art. The figure also holds a sword."
+      },
+      {
+        "file": "Zennor Mermaid Chair.JPG",
+        "why": "image check: The carved mermaid figure is shown with a bare upper body, which counts as nudity in art."
+      },
+      {
+        "file": "Songkhla mermaid.jpg",
+        "why": "image check: The bronze statue shows a bare upper body (nudity in art), which is not suitable for a children's encyclopedia."
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "She asked sailors one question: \"Is King Alexander alive?\" In \"The Adventures of Bulukiya,\" the main character Bulukiya explores the seas.",
+      "grade": 4.0,
+      "longest_sentence_words": 21,
+      "paragraphs": 19,
+      "words": 377
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A mermaid, also known as a merwoman, is a mythological creature with a female human head and upper body and the tail of a fish. Mermaids are said to live mostly in the water, although sometimes they are known to come out of the water and sit on the large rocks above the sea. It was thought that they would make boats crash with their siren-like calls."
+        ]
+      },
+      {
+        "heading": "Overview and etymology",
+        "paragraphs": [
+          "The word is a compound of mere, the Old English word for \"sea\", and maid, a woman. The male equivalent is a merman. Much like sirens, mermaids sometimes sing to people and gods and enchant them, distracting them from their work and causing them to walk off the deck or run their ships aground. Other stories depict them squeezing the life out of drowning men while attempting to rescue them. They are also said to carry humans down to their underwater kingdoms or drown them.",
+          "According to Disney (1989), the sirens of Greek mythology are sometimes portrayed in later folklore as mermaid-like. But in the Odyssey they are described as birds with women's heads, not women with fish tails. Some languages use the same word for both bird and fish creatures, such as the Maltese word 'sirena'. Other related types of mythical or legendary creatures are water fairies (e.g., various water nymphs) and selkies, animals that can transform themselves from seals to humans."
+        ]
+      },
+      {
+        "heading": "Ancient Near East",
+        "paragraphs": [
+          "The first known mermaid stories appeared in Assyria, ca. 1000 BC. The goddess Atargatis loved a shepherd and accidentally killed him. She was so sad she jumped into a lake to become a fish, but the waters would not let her beauty be hidden. Because of this, she took the form of a mermaid.",
+          "A popular Greek legend turns Alexander the Great's sister into a mermaid after she died. She lived, it was said, in the Aegean that when she met a ship, she asked its sailors only one question: \"Is King Alexander alive?\" (Greek: \"Ζει ο Βασιλιάς Αλέξανδρος;\") The answer was \"He lives and reigns and conquers the world\" (Greek: \"Ζει και βασιλεύει και τον κόσμο κυριεύει\"). If they answered her question correctly, she calmed the waters for the ship, but any other answer would make her angry, and raise a storm."
+        ]
+      },
+      {
+        "heading": "Arabian Nights",
+        "paragraphs": [
+          "The One Thousand and One Nights includes several tales have \"Sea People\", such as Djullanar the Sea-girl. Unlike other mythologies, these are almost the same as humans, except the fact that they can breathe and live underwater. They also breed with land humans, the children of them being able to live underwater.",
+          "In \"The Adventures of Bulukiya\", the protagonist Bulukiya's explore the seas, and meets some mermaids."
+        ]
+      },
+      {
+        "heading": "British Isles",
+        "paragraphs": [
+          "Mermaids were noted in British folklore as unlucky omens. Several parts of the song Sir Patrick Spens is about a mermaid speaking to doomed ships, or telling them they will never see land again. Mermaids can also be a sign of bad weather.",
+          "Some mermaids were described as very big, up to 2,000 feet (610 m).",
+          "Mermaids could also swim up rivers to freshwater lakes. One day, in a lake near his house, the Laird of Lorntie went to help a woman he thought drowning, and a servant of his pulled him back, warning that it was a mermaid, and the mermaid screamed after him that she would have killed him if it were not for his servant.",
+          "Sometimes, though, mermaids could appear as nicer characters, teaching humans how to cure diseases.",
+          "Mermen were thought of as more wild and ugly than mermaids, but they also were not interested in humans."
+        ]
+      },
+      {
+        "heading": "Warsaw Mermaid",
+        "paragraphs": [
+          "The mermaid, or syrenka, is the symbol of Warsaw. Images of a mermaid symbolized Warsaw on its crest since the middle of the 14th century."
+        ]
+      },
+      {
+        "heading": "Mermaid Sighting",
+        "paragraphs": [
+          "Some people claim to have seen dead or living mermaids from places such as Java and British Columbia. There are two Canadian reports from the area of Vancouver and Victoria, BC, one from sometime between 1870 and 1890, the other from 1967.",
+          "In August 2009, the town of Kiryat Yam in Israel offered a prize of 1 million dollars for anyone who could prove that mermaids existed off its coast, after dozens of people said they had seen a mermaid leaping out of the water like a dolphin and doing tricks in the air before returning back to where it had come from. The prize has not yet been awarded."
+        ]
+      },
+      {
+        "heading": "Art and literature",
+        "paragraphs": [
+          "One famous image was created by John William Waterhouse, from 1895 to 1905, called A Mermaid (see the top of this article). It was an example of late British Academy style art, but disappeared and was not found until the 1970s. It is again in the collection of the Royal Academy.",
+          "The most famous in more recent centuries is Hans Christian Andersen's fairy tale The Little Mermaid (1836), which has been translated into many languages.",
+          "The best known musical about mermaids are those by Felix Mendelssohn in his Fair Melusina and the three \"Rhine daughters\" in Richard Wagner's Der Ring des Nibelungen.",
+          "Movies with mermaids in them are drama television series such as Charmed. Animated movies include Disney's popular musical version of Andersen's tale, and Hayao Miyazaki's Ponyo."
+        ]
+      },
+      {
+        "heading": "Heraldry",
+        "paragraphs": [
+          "In heraldry, mermaids are most well known to be presented with a comb or a mirror, and also thought of to be very vain.",
+          "A mermaid that had a shield and sword (Syrenka) is on the official Coat of arms of Warsaw. The city of Norfolk, Virginia also uses a mermaid as a symbol.",
+          "The personal coat of arms of Michaëlle Jean, Canada's Governor General, features two mermaids."
+        ]
+      },
+      {
+        "heading": "Hoaxes",
+        "paragraphs": [
+          "In the 19th century, P. T. Barnum showed in his museum a taxidermal hoax called the Fiji mermaid. Others have made similar hoaxes, which are usually made by paper-mâché or parts of dead creatures, usually monkeys and fish, stitched together too look like a mermaid. In the wake of the 2004 tsunami, pictures of Fiji \"mermaids\" came up on the Internet as examples of items that had washed up onto the beach, though they were no more real than Barnum's exhibit."
+        ]
+      },
+      {
+        "heading": "Sirenia",
+        "paragraphs": [
+          "Sirenia is a type of plant-eating mammal like the manatee the dugong that only live in rivers, swamps, and in other large areas of water. Mariners used to call these animals mermaids."
+        ]
+      },
+      {
+        "heading": "Sirenomelia",
+        "paragraphs": [
+          "Sirenomelia, also called \"mermaid syndrome\", is a rare disorder. It happens when a child is born with his or her legs grown together and little or no genitalia. This, however, is as rare as conjoined twins, and only happens to one out of every 100,000 live births. It is usually very bad for the kidney and bladder, and only about four survivors were known to be alive as of July 2003."
+        ]
+      },
+      {
+        "heading": "Mermaids in Thai folklore",
+        "paragraphs": [
+          "In Thai folklore \"Phra Abhai Manee\" there is a beautiful mermaid named \"Praphanpheloung\". She is a beautiful lady who has tail instead of legs. The story told us about a charming prince who was taken by the giantess \"Pisua Samudr\" and lived together with her until they have a son named \"Sin -Samudr\". One day Sin Samudr went out of a cave and took a merman to his father who was locked in the cave. The merman knew the story well about a young prince so he want to help him and his son escape from the giantess. The story also mention about what mermaid look like. They are very beautiful with long black hair and pale skin. They love to sing and swim under the moon. Their eyes can be able to see in the dark but blur vision in the sun. Thai folklore \"Phra Abhai Manee\" was written by the famous poet named \"Sunthornphu\" because of the story happened near the shore so people placed his characters statues such as a giantess, the prince and a mermaid at Rayong, Thailand"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "random sample of auto-approved articles"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

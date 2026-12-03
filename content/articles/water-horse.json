@@ -1,0 +1,224 @@
+{
+  "slug": "water-horse",
+  "title": "Water horse",
+  "aliases": [
+    "Water horse"
+  ],
+  "packs": [
+    "kelpie"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Water horse",
+    "revision": 1385285116,
+    "url": "https://en.wikipedia.org/wiki/Water_horse",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Water_horse&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T01:05:18+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A water horse is a mythical creature. It appears in many forms in old Celtic and Nordic folklore.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "A water horse is a [[Mythical creature|mythical creature]] that appears in many forms. It is found in [[Celtic nations|Celtic]] and [[Nordic folklore|Nordic folklore]].",
+        "Celtic forms include the Welsh [[Ceffyl Dŵr|Ceffyl Dŵr]], the Irish [[Each uisce|each uisce]], and the Scottish [[Each-uisge|each-uisge]] and [[Kelpie|kelpie]].",
+        "In Nordic folklore, the water horse is a shape taken by the [[Nixie (folklore)|nixie]]. In Swedish it is called bäckahästen, or \"the brook horse.\" In Faroese and Icelandic it is called nykur, or \"nixie.\""
+      ]
+    },
+    {
+      "heading": "Etymology",
+      "paragraphs": [
+        "The term \"water horse\" was first a name for the [[Kelpie|kelpie]]. A kelpie is similar to a [[Hippocampus (mythology)|hippocamp]].",
+        "A kelpie has a horse's head, neck and mane. It has front legs like a horse, [[Webbed feet|webbed feet]], and a long, whale-like tail.",
+        "People also use \"water horse\" as a nickname for [[Lake monsters|lake monsters]], such as [[Ogopogo|Ogopogo]] and [[Loch Ness Monster|Nessie]].",
+        "Some people think \"water horse\" and \"kelpie\" mean the same thing. Others think they are different.",
+        "Some say a water horse lives in lakes. They say a kelpie lives in fast-moving water, like rivers and waterfalls. The name [[Water bull|water bull]] has been used for either one.",
+        "The Breton king [[Gradlon|Gradlon]] had a magical sea horse named [[Morvarc'h|Morvarc'h]]. Its name means \"sea horse\" in [[Brittany|Breton]].",
+        "It was said to gallop upon the waves of the sea. This is like the water horses of [[Cornish folklore|Cornish]] legend."
+      ]
+    },
+    {
+      "heading": "Other lake monsters",
+      "paragraphs": [
+        "The water horse is often used to describe other lake monsters. These include [[Loch Ness Monster|Nessie]] and the [[Lake Champlain|Lake Champlain]] monster called [[Champ (cryptozoology)|Champ]].",
+        "[[Loch Morar|Loch Morar]] is said to be home to [[Morag (loch monster)|Morag]]. It is a [[Lake monster|lake monster]] shown as a water horse."
+      ]
+    },
+    {
+      "heading": "Settings",
+      "paragraphs": [
+        "Most Scottish and Celtic [[Folklore|folklore]] places the water horse in a [[Loch|loch]]. Many of these lochs are famous for lake monsters, like [[Loch Ness|Loch Ness]], [[Loch Morar|Loch Morar]], and [[Loch Lomond|Loch Lomond]].",
+        "Some [[Breton people|Breton]] and [[Cornish people|Cornish]] tales place water horses in the ocean. There they are [[Sea monster|sea monsters]].",
+        "Most Highland lochs have some kind of water-horse tradition. A study of 19th-century writing found only about sixty lochs and lochans were mentioned. Scotland has thousands of bodies of water.",
+        "The water horse said to live in Loch Ness appeared most often in Highland writing."
+      ]
+    },
+    {
+      "heading": "Sightings",
+      "paragraphs": [
+        "Water horse sightings were reported often during the 18th century. But they were not recorded until the 19th century."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "folklore",
+      "definition": "old stories that people have told for many years."
+    },
+    {
+      "word": "mythical",
+      "definition": "from made-up stories, not from real life."
+    },
+    {
+      "word": "Celtic",
+      "definition": "having to do with old peoples of Europe, such as the Irish, Welsh and Scottish."
+    },
+    {
+      "word": "Nordic",
+      "definition": "having to do with the lands of northern Europe, such as Sweden and Iceland."
+    },
+    {
+      "word": "loch",
+      "definition": "a lake in Scotland."
+    },
+    {
+      "word": "sightings",
+      "definition": "times when someone says they saw something."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "a572320096e419f1-640.webp",
+        "320": "a572320096e419f1-320.webp"
+      },
+      "width": 640,
+      "height": 422,
+      "alt": "A painting of a white horse leaping out of a dark lake, with a rider's dark-clad legs clinging to its back, while a shadowy figure crouches among the reeds on the shore.",
+      "caption": "A magical white water horse leaps out of the lake in this painting.",
+      "has_person": false,
+      "credit": "Theodor Kittelsen, Public domain",
+      "source_file": "File:Gutt på hvit hest.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gutt_p%C3%A5_hvit_hest.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "46a7f7e7ed84028d-640.webp",
+        "320": "46a7f7e7ed84028d-320.webp"
+      },
+      "width": 351,
+      "height": 213,
+      "alt": "A black and white line drawing of a creature with a horse's head and front legs, and a curly fish-like tail, swimming over wavy lines of water.",
+      "caption": "The hippocamp is a sea creature with the head of a horse and the tail of a fish!",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Hippokampos, Nordisk familjebok.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hippokampos,_Nordisk_familjebok.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "e021c229f87b0dba-640.webp",
+        "320": "e021c229f87b0dba-320.webp"
+      },
+      "width": 640,
+      "height": 453,
+      "alt": "A painting of two riders on dark and white horses galloping through stormy, foamy sea waves, while a woman in a red dress is being lifted from the water.",
+      "caption": "King Gradlon and his magical horse Morvarc'h race through the stormy sea.",
+      "has_person": false,
+      "credit": "Évariste-Vital Luminais, Public domain",
+      "source_file": "File:Evariste-Vital Luminais - Fuite de Gradlon.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Evariste-Vital_Luminais_-_Fuite_de_Gradlon.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "See also",
+      "References",
+      "Citations",
+      "Bibliography"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "In Swedish it is called bäckahästen, or \"the brook horse.\" In Faroese and Icelandic it is called nykur, or \"nixie.\" The term \"water horse\" was first a name for the kelpie.",
+      "grade": 3.7,
+      "longest_sentence_words": 31,
+      "paragraphs": 17,
+      "words": 360
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A water horse (also compounded as: waterhorse) is a mythical creature that appears in multiple forms in Celtic and Nordic folklore. Celtic incarnations includes: the Welsh Ceffyl Dŵr, Irish each uisce, the Scottish each-uisge and kelpie. In Nordic folklore, the water horse is a shape taken on by the nixie, in Swedish called bäckahästen (\"the brook horse\"), in Faroese and Icelandic nykur (\"nixie\")."
+        ]
+      },
+      {
+        "heading": "Etymology",
+        "paragraphs": [
+          "The term \"water horse\" was originally a name given to the kelpie, a creature similar to the hippocamp, which has the head, neck and mane of a normal horse, front legs like a horse, webbed feet, and a long, two-lobed, whale-like tail. The term has also been used as a nickname for lake monsters, particularly Ogopogo and Nessie. The name \"kelpie\" has often been a nickname for many other Scottish lake monsters, such as each uisge and Morag of Loch Morar and Lizzie of Loch Lochy. Other names for these sea monsters include \"seahorse\" (not referring to the seahorse fish) and \"hippocampus\" (which is the genus name for seahorses).",
+          "The usage of \"water horse\" or \"kelpie\" can often be a source of confusion; some consider the two terms to be synonymous, while others distinguish the water horse as a denizen of lochs and the kelpie of turbulent water such as rivers, fords, and waterfalls. Some authors call one creature of a certain place a kelpie while others call it a water horse. The name \"water bull\" has been used for either creature.",
+          "The Breton King Gradlon's magical \"horse of the sea\" Morvarc'h (whose name literally means \"sea horse\" in Breton) was said to have the ability to gallop upon the waves of the sea, in a similar fashion to the water horses of Cornish legend."
+        ]
+      },
+      {
+        "heading": "Other lake monsters",
+        "paragraphs": [
+          "The water horse has often become a basic description of other lake monsters such as the Nessie and the Lake Champlain monster known as Champ. Loch Morar is reputedly home to \"Morag\", a lake monster that has been portrayed as a water horse."
+        ]
+      },
+      {
+        "heading": "Settings",
+        "paragraphs": [
+          "While most Scottish/Celtic folklore places the water horse in a loch (particularly a loch that is famous for a lake monster, such as Loch Ness, Loch Morar or Loch Lomond), some Breton and Cornish tales of water horses place them in the ocean, making them sea monsters.",
+          "Most Highland lochs have some kind of water-horse tradition, although a study of 19th-century literature of the time showed that only about sixty lochs and lochans merited a mention out of the thousands of bodies of water in Scotland. The water horse that was reputed to inhabit Loch Ness gained the most mentions in Highland literature."
+        ]
+      },
+      {
+        "heading": "Sightings",
+        "paragraphs": [
+          "Water horse sightings were reported regularly during the 18th century, but it was not until the 19th century that sightings were recorded."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "a sentence has 31 words: \"In Swedish it is called bäckahästen, or \"the brook horse.\" In Faroese …\""
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
