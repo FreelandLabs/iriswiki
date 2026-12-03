@@ -1,0 +1,202 @@
+{
+  "slug": "sea-monster",
+  "title": "Sea monster",
+  "aliases": [
+    "Sea monster"
+  ],
+  "packs": [
+    "leviathan"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Sea monster",
+    "revision": 11088566,
+    "url": "https://simple.wikipedia.org/wiki/Sea_monster",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Sea_monster&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T00:45:20+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A sea monster is a monster that some people say lives in the sea. Some sea monsters are fictional, which means they are made up.",
+  "sections": [
+    {
+      "heading": "What Is a Sea Monster?",
+      "paragraphs": [
+        "A sea monster is also called a water monster. It is a [[Monster|monster]] found in the [[Sea|sea]]. People have reported seeing sea monsters. One of the most famous sightings is the [[Loch Ness Monster|Loch Ness Monster]].",
+        "Sea monsters also show up in [[Application|apps]], like a mystery creature in [[Google Maps|Google Maps]]. It roams the [[Ocean|ocean]]. Some people think sea monsters exist. Other people say they are not real at all. Some [[Fiction|fictional]] creatures from long ago may be called sea monsters too. Some fictional creatures from long ago may be called sea monsters too. Scientists call that time prehistoric.",
+        "Although sea monsters are not real, some real animals can look like them. These include the [[Anglerfish|anglerfish]], the [[Giant squid|giant squid]], the [[Colossal squid|colossal squid]], and the [[Blobfish|blobfish]]."
+      ]
+    },
+    {
+      "heading": "Loch Ness Monster",
+      "paragraphs": [
+        "The [[Loch Ness Monster|Loch Ness Monster]], better known as Nessie, is one of the most popular sea monsters.",
+        "In 1934, a man named Robert Kenneth Wilson took four photos of the monster. Only two came out clearly. The first one was very popular. The second one was not, because it was blurry.",
+        "However, most people agree that it is a hoax. This famous photo is called the surgeon's photograph."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "fictional",
+      "definition": "Made up by people, like a story. It is not real."
+    },
+    {
+      "word": "prehistoric",
+      "definition": "From a very long time ago, before people wrote things down."
+    },
+    {
+      "word": "hoax",
+      "definition": "A trick that makes people believe something false."
+    },
+    {
+      "word": "blurry",
+      "definition": "Not clear, so it is hard to see the details."
+    },
+    {
+      "word": "creature",
+      "definition": "A living animal, or a made-up animal in a story."
+    },
+    {
+      "word": "sightings",
+      "definition": "Times when someone sees something, like a strange animal."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "5ea130ac5646a495-640.webp",
+        "320": "5ea130ac5646a495-320.webp"
+      },
+      "width": 640,
+      "height": 567,
+      "alt": "A blurry black-and-white photo of a dark, long-necked shape rising out of rippled water.",
+      "caption": "The \"surgeon's photograph\" is a famous picture that many people think shows a sea monster.",
+      "has_person": false,
+      "credit": "M. A. Wetherell, Public domain",
+      "source_file": "File:Loch Ness Monster Surgeon's photograph.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loch_Ness_Monster_Surgeon%27s_photograph.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "aab42289b316b4e9-640.webp",
+        "320": "aab42289b316b4e9-320.webp"
+      },
+      "width": 456,
+      "height": 582,
+      "alt": "A black and white drawing of a curled, swirling creature rising above rippling waves, with a dark shape in the water below.",
+      "caption": "A swirly sea creature rises up above the waves!",
+      "has_person": false,
+      "credit": "Unknown authorUnknown author, Public domain",
+      "source_file": "File:Charybdis.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charybdis.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Gallery",
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "St augustine carcass.jpg",
+        "why": "image check: Shows a large dead, decayed animal carcass lying on the sand, which is disturbing for young children."
+      },
+      {
+        "file": "Destruction of Leviathan.png",
+        "why": "image check: The engraving shows a huge, menacing sea monster thrashing in dark, churning waves while a figure above strikes at it with a spear. The dark, dramatic scene may frighten young children."
+      },
+      {
+        "file": "Two Fishermen on an Aspidochelone, c. 1270 (cropped) (cropped).JPG",
+        "why": "image check: Shows sailors in a boat in danger from a huge sea monster, with a man apparently falling or being pulled toward its open jaws. This is a frightening scene for young children."
+      },
+      {
+        "file": "Scylla Louvre CA1341.jpg",
+        "why": "image check: The painted figure is shown with a bare torso (nudity in art)."
+      }
+    ],
+    "factcheck_issues": [
+      {
+        "claim": "A sea monster is a monster that some people say lives in the sea.",
+        "problem": "The source defines a sea monster as a monster found dwelling in the sea. The rewrite turns that definition into a rumor by adding 'some people say,' which changes its meaning.",
+        "fix": "A sea monster is a monster that is found living in the sea."
+      },
+      {
+        "claim": "Scientists call that time prehistoric.",
+        "problem": "The source does not mention scientists or define 'prehistoric' this way. This is an added claim not supported by the source.",
+        "fix": ""
+      }
+    ],
+    "fixes_applied": [
+      {
+        "claim": "Many sea monsters are fictional, which means they are made up.",
+        "problem": "The source only says that the prehistoric creatures that may be called sea monsters are not real (fictional). It does not say that many sea monsters in general are fictional. It also says some people think sea monsters exist, so the claim overgeneralizes.",
+        "fix": "Some sea monsters are fictional, which means they are made up."
+      },
+      {
+        "claim": "They lived in the past, long before people.",
+        "problem": "The source says only that these are prehistoric creatures that are not real. It does not say they lived long before people, so this detail is added.",
+        "fix": "Some fictional creatures from long ago may be called sea monsters too."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "The Loch Ness Monster, better known as Nessie, is one of the most popular sea monsters.",
+      "grade": 3.4,
+      "longest_sentence_words": 16,
+      "paragraphs": 6,
+      "words": 189
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A sea monster, also known as a water monster, is a monster that is found dwelling in the sea. People have reported seeing sea monsters. One of the most famous monster sightings is the Loch Ness Monster.",
+          "There are also sea monster sightings in apps, such as a mysterious creature in Google Maps found roaming the ocean. Some people think sea monsters exist. Other people say they aren’t real at all. There are also prehistoric creatures that may be called sea monsters. They are not real, so we refer them to as fictional creatures.",
+          "Although they are not real, some creatures can look like sea monsters, such as anglerfish (Lophiiformes), giant squid (Architeuthis dux), colossal squid (Mesonychoteuthis hamiltoni), and the blobfish (Psychrolutes marcidus)."
+        ]
+      },
+      {
+        "heading": "Loch Ness Monster",
+        "paragraphs": [
+          "The Loch Ness Monster, better known as Nessie, is one of the most popular sea monsters. In 1934, a gynaecologist named Robert Kenneth Wilson took four photos of the monster. Only two came out clearly. The first was very popular while the second one wasn't due to being blurry. However, we mostly agree that it is indeed a hoax. This is called the surgeon's photograph."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "fact check found 2 new or changed claim(s)"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

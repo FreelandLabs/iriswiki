@@ -1,0 +1,53 @@
+# Topic pack: Leviathan
+# Created from a topic typed into the workflow on 2026-12-03.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: leviathan
+title: "Leviathan"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Sea monster"
+  - "Kraken"
+  - "Giant squid"
+  - "Colossal squid"
+  - "Blue whale"
+  - "Sperm whale"
+  - "Humpback whale"
+  - "Whale"
+  - "Narwhal"
+  - "Orca"
+  - "Dolphin"
+  - "Manatee"
+  - "Octopus"
+  - "Ichthyosaur"
+  - "Plesiosaur"
+  - "Behemoth"
+  - "Book of Jonah"
+  - "Loch Ness Monster"
+  - "Sea serpent"
+  - "Anglerfish"
+  - "Chambered nautilus"
+  - "Sea turtle"
+  - "Sea otter"
+  - "Sea lion"
+  - "Beluga whale"
+  - "Whale vocalization"
+  - "Baleen"
+  - "Krill"
+  - "Plankton"
+  - "Echolocation"
+  - "Bioluminescence"
+  - "Marine biology"
+  - "Oceanography"
+  - "Coral reef"
+  - "Kelp forest"
+  - "Deep sea"
+  - "Mariana Trench"
+  - "Twenty Thousand Leagues Under the Seas"
+  - "Sylvia Earle"
+  - "Mermaid"
+  - "Lighthouse"
+  - "Animal migration"
+  - "Myth"

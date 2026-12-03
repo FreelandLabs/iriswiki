@@ -1,0 +1,52 @@
+# Topic pack: Hippocampus
+# Created from a topic typed into the workflow on 2026-12-03.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: hippocampus
+title: "Hippocampus"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Hippocampus"
+  - "Seahorse"
+  - "Brain"
+  - "Human brain"
+  - "Memory"
+  - "Long-term memory"
+  - "Short-term memory"
+  - "Neuron"
+  - "Synapse"
+  - "Dendrite"
+  - "Axon"
+  - "Myelin"
+  - "Neuroplasticity"
+  - "Neurogenesis"
+  - "Nervous system"
+  - "Cerebrum"
+  - "Limbic system"
+  - "Sleep"
+  - "Rapid eye movement sleep"
+  - "Dream"
+  - "Learning"
+  - "Study skills"
+  - "Spatial memory"
+  - "Cognitive map"
+  - "Wayfinding"
+  - "Navigation"
+  - "Map"
+  - "Global Positioning System"
+  - "Maze"
+  - "Place cell"
+  - "Grid cell"
+  - "Bird migration"
+  - "Rat"
+  - "Mnemonic"
+  - "Method of loci"
+  - "Forgetting curve"
+  - "Hermann Ebbinghaus"
+  - "Santiago Ramón y Cajal"
+  - "John O'Keefe"
+  - "Brenda Milner"
+  - "Nobel Prize in Physiology or Medicine"
+  - "Imagination"

@@ -1,0 +1,171 @@
+{
+  "slug": "colossal-squid",
+  "title": "Colossal squid",
+  "aliases": [
+    "Colossal squid"
+  ],
+  "packs": [
+    "kraken"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Colossal squid",
+    "revision": 10515200,
+    "url": "https://simple.wikipedia.org/wiki/Colossal_squid",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Colossal_squid&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T00:48:48+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The colossal squid is the biggest squid in the world. It lives deep in the dark waters of the Southern Ocean.",
+  "sections": [
+    {
+      "heading": "The biggest squid",
+      "paragraphs": [
+        "The colossal squid, Mesonychoteuthis hamiltoni, is the biggest [[Squid|squid]] in the world. It is 9 to 10 [[Metre|metres]] (30 to 33 [[Foot (unit of length)|feet]]) long."
+      ]
+    },
+    {
+      "heading": "Body and home",
+      "paragraphs": [
+        "The colossal squid's body is reddish brown. It lives up to 2000 m below the surface of the [[Southern Ocean|Southern Ocean]].",
+        "It is the main food eaten by [[Sperm Whale|sperm whales]]. Its body contains [[Ammonium chloride|ammonium chloride]], so it tastes bad to humans."
+      ]
+    },
+    {
+      "heading": "Size and eyes",
+      "paragraphs": [
+        "The colossal squid is bigger than the [[Giant squid|giant squid]]. Its eye is 27 cm (10.63 in) wide, with a [[Lens (eye)|lens]] 12 cm across. This is the largest eye of any known animal.",
+        "These measurements come from a partly collapsed dead squid. When alive, the eye was probably 30 to 40 cm (12 to 16 in) across.",
+        "The Museum of New Zealand Te Papa Tongarewa shows this squid in an exhibition. It opened in 2008. A website about the squid is also available."
+      ]
+    },
+    {
+      "heading": "Food and energy",
+      "paragraphs": [
+        "The colossal squid uses [[Bioluminescence|bioluminescence]] to catch its [[Prey|prey]] in the deep, very dark ocean. Scientists believe it eats [[Chaetognatha|chaetognatha]] worms, large [[Fish|fish]] like the Patagonian toothfish, and other [[Squid|squid]].",
+        "The colossal squid is thought to have a slow [[Metabolism|metabolic rate]]. It needs only about 30 grams of prey each day.",
+        "It is a slow-moving [[Ambush predator|ambush predator]]. It uses its large eyes mostly to spot prey, not for active hunting. This comes from estimates of its energy needs."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bioluminescence",
+      "definition": "Light that a living thing makes inside its body."
+    },
+    {
+      "word": "prey",
+      "definition": "An animal that is hunted and eaten by another animal."
+    },
+    {
+      "word": "metabolic rate",
+      "definition": "How fast or slow an animal's body uses energy."
+    },
+    {
+      "word": "ambush predator",
+      "definition": "A hunter that waits quietly and then jumps on its food."
+    },
+    {
+      "word": "lens",
+      "definition": "The clear part of an eye that helps it focus on things."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "a2cfc084f0ee5d15-640.webp",
+        "320": "a2cfc084f0ee5d15-320.webp"
+      },
+      "width": 640,
+      "height": 916,
+      "alt": "A large reddish-brown illustration of a colossal squid with long tentacles and a big fin, next to a small black silhouette of a diver for scale.",
+      "caption": "A colossal squid is much bigger than the diver swimming beside it!",
+      "has_person": false,
+      "credit": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0, CC BY 3.0",
+      "source_file": "File:Calmarcolossal.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Calmarcolossal.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "It lives deep in the cold, dark waters of the Southern Ocean.",
+        "problem": "The source says the squid lives up to 2000 m below the surface of the Southern Ocean and describes the deep ocean as very dark. It does not say the water is cold.",
+        "fix": "It lives deep in the dark waters of the Southern Ocean."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "When alive, the eye was probably 30 to 40 cm (12 to 16 in) across.",
+      "grade": 4.1,
+      "longest_sentence_words": 15,
+      "paragraphs": 9,
+      "words": 223
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The colossal squid, Mesonychoteuthis hamiltoni, is the biggest squid in the world, 9–10 metres (30–33 feet) long."
+        ]
+      },
+      {
+        "heading": "Characteristics",
+        "paragraphs": [
+          "The colossal squid's body is reddish brown and it lives up to 2000m below the surface of the Southern Ocean. It is the main food eaten by sperm whales. The colossal squid has ammonium chloride in its body, so it tastes bad for humans."
+        ]
+      },
+      {
+        "heading": "Size",
+        "paragraphs": [
+          "The colossal squid is bigger than a giant squid. The eye is 27 cm (10.63 in) wide, with a lens 12 cm across. This is the largest eye of any known animal. These measurements are based on a partly collapsed dead squid; when living the eye was probably 30 to 40 cm (12 to 16 in) across.",
+          "The Museum of New Zealand Te Papa Tongarewa is displaying this specimen in an exhibition which opened in 2008. A website on the squid specimen is also available."
+        ]
+      },
+      {
+        "heading": "Diet & metabolic rate",
+        "paragraphs": [
+          "The colossal squid uses bioluminescence to catch their prey in the deep ocean (which is very dark). Scientists believe the colossal squid feeds on chaetognatha worms, large fish like the Patagonian toothfish, and other squid.",
+          "The colossal squid is thought to have a slow metabolic rate, requiring only around 30 g of prey daily. It is a slow-moving ambush predator, using its large eyes mostly to detect prey rather than in active hunting, according to estimates of the colossal squid's energy demands."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T00:49:09+00:00",
+    "notes": ""
+  }
+}

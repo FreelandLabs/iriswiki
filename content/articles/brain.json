@@ -1,0 +1,255 @@
+{
+  "slug": "brain",
+  "title": "Brain",
+  "aliases": [
+    "Brain"
+  ],
+  "packs": [
+    "hippocampus"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Brain",
+    "revision": 10802795,
+    "url": "https://simple.wikipedia.org/wiki/Brain",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Brain&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T00:49:10+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The brain is the part of the body that lets living things think. It tells the rest of the body what to do.",
+  "sections": [
+    {
+      "heading": "The brain",
+      "paragraphs": [
+        "The brain is the part of the body that lets living beings think. It tells the rest of the body what to do.",
+        "Almost all [[Animal|animals]] have a brain. Some animals do not. Examples are [[Sponge (animal)|sponges]], [[Cnidarian|cnidarians]], and [[Lancelet|lancelets]]. [[Plant|Plants]] and [[Fungi|fungi]] do not have brains. They still react to changes around them.",
+        "The brain is made of special [[Cell|cells]] called [[Nerve|nerves]]. These nerves connect with each other. They also connect with nerves in the body. The brain gets information from [[Sense organs|sense organs]]. It changes [[Behavior|behavior]] in response. In humans, the brain also controls [[Language|language]]. It can do abstract [[Thought|thought]]. The brain is the main control center of the whole body.",
+        "In all animals, the brain is protected in some way. In humans and all [[Vertebrates|vertebrates]], the bones of the [[Skull|skull]] protect it."
+      ]
+    },
+    {
+      "heading": "Function",
+      "paragraphs": [
+        "The brain does the [[Thinking|thinking]], learning, and feeling for the body. In humans, it is the source of [[Consciousness|consciousness]]. It also controls automatic actions. These include [[Breathing|breathing]], [[Digestion|digestion]], and [[Heartbeat|heartbeat]].",
+        "Information from our [[Senses|senses]] travels through nerves into the brain. This lets us see, hear, smell, taste, and feel. The brain processes this information. We experience it as pictures, sounds, and more. The brain also uses nerves to tell the body what to do. For example, it tells muscles to move.",
+        "This is generally true. But the [[Spinal cord|spinal cord]] sometimes acts on its own. For example, [[Reflex|reflex]] actions do not involve the brain. All [[Vertebrates|vertebrates]] have brains. Over time, their brains have [[Evolved|evolved]] to become more complex. Some simple animals, like [[Sponge|sponges]], have nothing like a brain."
+      ]
+    },
+    {
+      "heading": "Main parts",
+      "paragraphs": [
+        "In [[Mammal|mammals]], the brain has three main parts. These are the [[Cerebrum|cerebrum]], the [[Cerebellum|cerebellum]], and the [[Brainstem|brainstem]]. The outer surface of the cerebrum is the [[Cerebral cortex|cerebral cortex]]. All vertebrates have one. Mammals also have an extra layer, the [[Neocortex|neocortex]]. This layer is key to the usual behavior of mammals, especially humans.",
+        "The cortex has sensory, motor, and association areas. Sensory areas get and process information from the senses. Motor areas control movements you choose to make, especially fine hand movements. The right half controls the left side of the body. The left half controls the right side. Association areas help make the world feel meaningful. They support abstract thinking and language."
+      ]
+    },
+    {
+      "heading": "Smaller parts",
+      "paragraphs": [
+        "The [[Thalamus|thalamus]] gathers information from most of the [[Senses|senses]]. It helps make the picture we have of the world outside us. It sits in the middle, under the cerebral cortex.",
+        "The cerebellum helps muscles work together. It is the center for position, balance, and motor skills. It sits at the back, under the cerebral cortex.",
+        "The [[Brain stem|brain stem]] is at the back of the brain. In humans, it is actually under the brain. It joins the brain with the [[Spinal cord|spinal cord]]. It controls jobs like breathing, [[Heart|heartbeat]], sneezing, [[Eye|eye]] blinking, and swallowing. Parts of the brain stem also control body temperature and hunger."
+      ]
+    },
+    {
+      "heading": "Size",
+      "paragraphs": [
+        "The human brain is very large for the size of the body. Compared to most other animals, its volume is very large. Its [[Cerebral cortex|cortex]] is very wrinkled. This gives it a large surface for its size. If the human cortex were flat, it would be close to a square [[Metre|meter]]. Some animals, like [[Dolphin|dolphins]] and [[Elephant|elephants]], also have wrinkled brains.",
+        "A [[Rule of thumb|rule of thumb]] says larger animals have larger brains. Even so, the human brain is very large. Its neocortex grew about four times over several million years of [[Evolution|evolution]]. No one is quite sure why. Many ideas link it to complex social life and language."
+      ]
+    },
+    {
+      "heading": "Brain cells",
+      "paragraphs": [
+        "A human brain is about 2% of the body's weight. It uses about 20% of the body's energy. It has about 50 to 100 billion nerve [[Cell|cells]] called [[Neuron|neurons]]. It also has about as many support cells, called [[Glia|glia]].",
+        "Neurons receive and send [[Information|information]] to and from the body. Glia provide [[Nutrients|nutrients]] and guide blood flow to the neurons. Each nerve cell can connect with as many as 10,000 other nerve cells. These connections are called [[Synapse|synapses]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "vertebrates",
+      "definition": "animals that have a backbone, like humans, dogs, and fish."
+    },
+    {
+      "word": "cerebrum",
+      "definition": "the biggest part of the brain, which helps with thinking and feeling."
+    },
+    {
+      "word": "cerebellum",
+      "definition": "a part of the brain that helps muscles work together and keeps you balanced."
+    },
+    {
+      "word": "neurons",
+      "definition": "special brain cells that receive and send messages around the body."
+    },
+    {
+      "word": "nutrients",
+      "definition": "things in food that the body needs to grow and stay healthy."
+    },
+    {
+      "word": "thalamus",
+      "definition": "a part of the brain that puts together information from most of the senses."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "67fd04466cc37de3-640.webp",
+        "320": "67fd04466cc37de3-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A colourful diagram of a human brain seen from the side, with each region of the outer layer shown in a different colour and labelled with its job.",
+      "caption": "The coloured areas of the brain's outer layer, each with its own special job, like seeing, moving, feeling and talking.",
+      "has_person": false,
+      "credit": "BruceBlaus. When using this image in external sources it can be cited as: Blausen.com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436., CC BY 3.0",
+      "source_file": "File:Blausen 0102 Brain Motor&Sensory (flipped).png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blausen_0102_Brain_Motor%26Sensory_(flipped).png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "589248ee737ca731-640.webp",
+        "320": "589248ee737ca731-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "Three pencil drawings of brains in side view, from smallest to largest: a songbird, a rat or mouse, and a much bigger human brain, with weight labels and bars showing their sizes.",
+      "caption": "Brains come in all different sizes! Compare the tiny songbird brain, the rat or mouse brain, and the large human brain.",
+      "has_person": false,
+      "credit": "Profprestos, CC BY-SA 4.0",
+      "source_file": "File:Brain size comparison between bird, rodent, and human with relative scale width lines.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brain_size_comparison_between_bird,_rodent,_and_human_with_relative_scale_width_lines.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "06f286c3a841b640-640.webp",
+        "320": "06f286c3a841b640-320.webp"
+      },
+      "width": 299,
+      "height": 168,
+      "alt": "Many branching brain cells, called neurons, stretch out like tree branches against a glowing purple background, with one cell highlighted in orange.",
+      "caption": "Brain cells, called neurons, reach out to talk to each other.",
+      "has_person": false,
+      "credit": "7mike5000, Public domain",
+      "source_file": "File:Neural signaling-human brain.gif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neural_signaling-human_brain.gif",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [
+      {
+        "file": "Gehirn eines Rehbocks - brain of a roebuck.jpg",
+        "why": "image check: The picture shows a real brain, likely from a dead animal, with visible red blood vessels. This is gory and disturbing for young children."
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "If the human cortex were flat, it would be close to a square meter.",
+      "grade": 4.4,
+      "longest_sentence_words": 14,
+      "paragraphs": 16,
+      "words": 657
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The brain is the part of the body which lets living beings think. It does some bodily functions, such as telling the rest of the body what to do. Almost all animals have a brain: the exceptions are sponges, cnidarians, and lancelets. Plants and fungi do not have brains, although they do react to changes in their environment.",
+          "The brain is made up of special cells called nerves, which are connected with each other and with other nerves in our body. The brain gets input from sense organs, and changes behavior in response to this information. In humans, the brain also controls our use of language, and is capable of abstract thought. The brain is the main control centre of the whole body.",
+          "In all animals, the brain is protected in some way. In ourselves, and all vertebrates, it is protected by the bones of the skull."
+        ]
+      },
+      {
+        "heading": "Function",
+        "paragraphs": [
+          "The brain does the thinking, learning, and feeling for the body. For humans, it is the source of consciousness. The brain also controls basic autonomic body actions, like breathing, digestion, and heartbeat, that happen automatically. These activities, and much else, are governed by unconscious functions of the brain and nervous system. All the information about the world gathered by our senses is sent through nerves into the brain, allowing us to see, hear, smell, taste, and feel things. The brain processes this information, and we experience it as pictures, sounds, and so on. The brain also uses nerves to tell the body what to do, for example by telling muscles to move or our heart to beat faster.",
+          "This is generally true but some activity is caused by the spinal cord directly. For example, reflex actions do not involve the brain. In lower animals, a lot is done without their brain being involved.",
+          "All vertebrates have brains and, over time, their brains have evolved to become more complex. Some simple animals, however, like sponges, do not have anything like a brain. Segmented invertebrates have ganglions in each segment, and a ring of nervous tissue around the alimentary canal at the front. This acts to bring sense data from the front into play with the movement of the body."
+        ]
+      },
+      {
+        "heading": "Parts",
+        "paragraphs": [
+          "In mammals, the brain is made of three main parts: the cerebrum, the cerebellum, and the brainstem. The surface of the cerebrum is the cerebral cortex, which all vertebrates have. Mammals also have an extra layer, the neocortex. This is the key to the behaviour which is typical of mammals, especially humans."
+        ]
+      },
+      {
+        "heading": "Cerebral cortex",
+        "paragraphs": [
+          "The cortex has sensory, motor, and association areas. The sensory areas are the areas that get and process information from the senses. The motor areas control voluntary movements, especially fine movements performed by the hand. The right half of the motor area controls the left side of the body, and vice versa. Association areas produce a meaningful experience of the world and supports abstract thinking and language. This enables us to interact effectively. Most connections are from one area of the cortex to another, rather than to subcortical areas; The figure may be as high as 99%."
+        ]
+      },
+      {
+        "heading": "Thalamus",
+        "paragraphs": [
+          "The thalamus puts together the input from most of the senses. It is the place in the brain which makes the \"picture\" we have of the world outside us. The thalamus sits centrally under the cerebral cortex."
+        ]
+      },
+      {
+        "heading": "Cerebellum",
+        "paragraphs": [
+          "The cerebellum coordinates muscles so they work together. It is also the centre of keeping position and balance, and motor skills. It is one of the most ancient parts of the brain and sits at the back underneath the cerebral cortex."
+        ]
+      },
+      {
+        "heading": "Brain stem",
+        "paragraphs": [
+          "The brain stem is at the back of the brain (actually underneath it in humans). It joins the rest of the brain with the spinal cord. It has lots of different parts that control different jobs in the body: for instance, the brain stem controls breathing, heartbeat, sneezing, eye blinking, and swallowing. Body temperature and hunger are also controlled by parts of the brain stem. Roughly speaking, it deals with the more automated aspects of nervous function."
+        ]
+      },
+      {
+        "heading": "Size",
+        "paragraphs": [
+          "The volume of the human brain (relative to the size of the whole body) is very large, compared to that of most other animals. The human brain also has a very large surface (called cortex) for its size, which is possible because it is very wrinkled. If the human cortex were flattened, it would be close to a square meter in area. Some other animals also have very wrinkled brains, such as dolphins and elephants. Here is a rule of thumb: the larger an animal is, the larger its brain will be. Even allowing for that, the human brain, and in particular the neocortex, is very large. We know it increased in size four-fold over the last several million years of evolution. There are ideas about why this happened, but no-one is quite sure. Most theories suggest complex social activity and the evolution of language would make a larger brain advantageous. As an additional note, Einstein's brain weighed only 1,230 grams, which is less than the average adult male brain (about 1,400 grams). The detailed organisation of a brain obviously matters, but in ways which are not understood at present."
+        ]
+      },
+      {
+        "heading": "Number of cells",
+        "paragraphs": [
+          "A human brain accounts for about 2% of the body's weight, but it uses about 20% of its energy. It has about 50–100 billion nerve cells (also called neurons), and roughly the same number of support cells, called glia. The job of neurons is to receive and send information to and from the rest of the body, while glia provide nutrients and guide blood flow to the neurons, allowing them to do their job. Each nerve cell has contact with as many as 10,000 other nerve cells through connections called synapses."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T00:50:39+00:00",
+    "notes": ""
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "kraken",
+  "title": "Kraken",
+  "aliases": [
+    "Kraken"
+  ],
+  "packs": [
+    "kraken",
+    "leviathan"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Kraken",
+    "revision": 10552702,
+    "url": "https://simple.wikipedia.org/wiki/Kraken",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Kraken&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T00:46:07+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A kraken is a huge sea creature from old stories. People told tales about it near Norway, Greenland, and Iceland.",
+  "sections": [
+    {
+      "heading": "About the Kraken",
+      "paragraphs": [
+        "A kraken is a huge [[Legendary creature|mythical sea creature]]. In [[Scandinavia|Scandinavian]] and [[Norwegian language|Norwegian]] mythology, krakens lived off the [[Coast|coasts]] of [[Norway|Norway]], [[Greenland|Greenland]], and [[Iceland|Iceland]].",
+        "[[Literature|Literary works]] talked about this sea monster as far back as 1180. That is according to [[Paleontology|paleontologist]] Rodrigo Brincalepe Salvador. The first known sighting was in 1769.",
+        "The legend may have started from sightings of real [[Giant squid|giant squid]]. They are [[Estimation|estimated]] to grow to 13 meters (40 feet) or more, including the [[Tentacle|tentacles]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "mythical",
+      "definition": "Made up in stories and not real."
+    },
+    {
+      "word": "mythology",
+      "definition": "The old stories a group of people tell about gods, heroes, and creatures."
+    },
+    {
+      "word": "paleontologist",
+      "definition": "A scientist who studies animals and plants that lived long ago."
+    },
+    {
+      "word": "sighting",
+      "definition": "When someone sees something, often something rare."
+    },
+    {
+      "word": "estimated",
+      "definition": "Guessed about how big or how much something is."
+    },
+    {
+      "word": "tentacles",
+      "definition": "Long, bendy arms that some sea animals use to grab things."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "Other websites",
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Colossal octopus by Pierre Denys de Montfort.jpg",
+        "why": "image check: Shows a giant sea monster wrapping its tentacles around a sailing ship, a frightening attack scene for young children."
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "In Scandinavian and Norwegian mythology, krakens lived off the coasts of Norway, Greenland, and Iceland.",
+      "grade": 2.5,
+      "longest_sentence_words": 15,
+      "paragraphs": 3,
+      "words": 76
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A kraken is a huge mythical sea creature. In Scandinavian and Norwegian mythology, kraken lived off the coasts of Norway, Greenland, and Iceland.",
+          "Literary works discussed this mysterious sea monster as far back as 1180, according to paleontologist Rodrigo Brincalepe Salvador. The first known sighting was in 1769.",
+          "The legend may actually have originated from sightings of real giant squid. They are estimated to grow to 13 meters (40 feet) or more, including the tentacles."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "too thin after cuts (3 paragraphs, 76 words)"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

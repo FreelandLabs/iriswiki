@@ -1,0 +1,206 @@
+{
+  "slug": "giant-squid",
+  "title": "Giant squid",
+  "aliases": [
+    "Giant squid"
+  ],
+  "packs": [
+    "kraken",
+    "leviathan"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Giant squid",
+    "revision": 11016430,
+    "url": "https://simple.wikipedia.org/wiki/Giant_squid",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Giant_squid&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T00:47:40+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The giant squid is a very big squid. It lives in the deep ocean. No one had officially seen a live giant squid until 2004.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "paragraphs": [
+        "The giant squid (Architeuthis dux) is a [[Species|species]] of squid. It lives in the deep ocean.",
+        "Giant squid can grow very big. The largest are about 12 metres or 13 metres long for females. Males can reach 10 metres.",
+        "Length is measured from the [[Fin|fin]] to the tips of the two long [[Tentacle|tentacles]]. A larger squid is called the [[Colossal Squid|Colossal Squid]].",
+        "Scientists do not agree on how many species belong to the [[Genus|genus]] Architeuthis."
+      ]
+    },
+    {
+      "heading": "Seeing a live squid",
+      "paragraphs": [
+        "Until 2004, no one had officially seen a live giant squid. Only dead ones had been found.",
+        "On 30 September 2004, researchers from [[Japan|Japan]] took the first images of a live giant squid. It was in its natural [[Habitat|habitat]]. Several of the 556 photographs were released a year later.",
+        "The same team filmed a live adult giant squid for the first time on December 4, 2006."
+      ]
+    },
+    {
+      "heading": "Fishermen's reports",
+      "paragraphs": [
+        "Many generations of fishermen told stories about giant squids at sea. In these stories, an enormous squid wrapped its arms around a whale.",
+        "Some whalers used squid parts as [[Bait|bait]]. Others threw them back into the sea. This happened before [[Scientist|scientists]] could examine them."
+      ]
+    },
+    {
+      "heading": "Giant squid specimens",
+      "paragraphs": [
+        "In 1861, a [[France|French]] ship brought back parts of a giant squid. Scientists could then study them.",
+        "In the late [[19th century|19th century]], several whole giant squids washed up on [[Shore|shore]]. This proved giant squids really exist. Many more were later found washed ashore or dead at sea.",
+        "Scientists think giant squids spend most of their time in the deep, cold [[Ocean|ocean]].",
+        "In December 2007, the Melbourne [[Aquarium|Aquarium]] in [[Australia|Australia]] got an intact giant squid body. It was preserved in a large block of [[Ice|ice]]. Fishermen had caught it off the coast of New Zealand's [[South Island|South Island]] that year.",
+        "Close to 600 giant squid specimens were known in 2004. New ones are reported each year."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "species",
+      "definition": "A group of living things that are alike and can have young together."
+    },
+    {
+      "word": "tentacles",
+      "definition": "Long, bendy arms that some sea animals use to grab things."
+    },
+    {
+      "word": "habitat",
+      "definition": "The natural home where a plant or animal lives."
+    },
+    {
+      "word": "specimens",
+      "definition": "Examples of a plant or animal that scientists collect and study."
+    },
+    {
+      "word": "preserved",
+      "definition": "Kept in a way that stops it from breaking down over time."
+    },
+    {
+      "word": "genus",
+      "definition": "A group of closely related species that share many features."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "cc8e3236f3fbc7f4-640.webp",
+        "320": "cc8e3236f3fbc7f4-320.webp"
+      },
+      "width": 404,
+      "height": 179,
+      "alt": "A black and white drawing of a giant squid with a long, pointed body, large eyes, and many long arms spreading out, with two much longer tentacles.",
+      "caption": "A giant squid has eight arms and two very long tentacles.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Architeuthis princeps image modified.PNG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Architeuthis_princeps_image_modified.PNG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "5ebace26b4d8d5e4-640.webp",
+        "320": "5ebace26b4d8d5e4-320.webp"
+      },
+      "width": 512,
+      "height": 256,
+      "alt": "A world map in oval shape with oceans in blue and land in beige, with red dots scattered across the seas where giant squid have been found.",
+      "caption": "Red dots on this map show where giant squid have been spotted around the world.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Architeuthis distribution.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Architeuthis_distribution.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Whalers said that sometimes, when they caught a whale, it would have scars as big as dinner plates on its body. Other times, when they cut open the stomach of some of their whales, they would find squid arms as long as 30 ft with suckers up to four inches wide.",
+        "why": "violence=2 (Describes injuries to whales (large scars) and cutting open whale stomachs.)"
+      }
+    ],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Giant squid melb aquarium03.jpg",
+        "why": "license 'GFDL 1.2' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Few people saw a live one until 2004.",
+        "problem": "The source says nobody had officially seen a live giant squid until 2004. \"Few people saw\" implies some people did, which changes the meaning.",
+        "fix": "No one had officially seen a live giant squid until 2004."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "The same team filmed a live adult giant squid for the first time on December 4, 2006.",
+      "grade": 2.8,
+      "longest_sentence_words": 17,
+      "paragraphs": 14,
+      "words": 298
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The giant squid (Architeuthis dux) is a species of squid that live in the deep ocean. Giant squid can grow to a tremendous size: recent estimates put the maximum size at 12 metres (39 ft) or 13 metres (43 ft) for females and 10 metres (33 ft) for males from caudal fin to the tip of the two long tentacles.",
+          "While the giant squid is very big, there is a larger squid, known as the Colossal Squid.",
+          "Until 2004, nobody had officially ever seen a live giant squid. Only dead giant squids had been found. On 30 September 2004, researchers from Japan took the first images of a live giant squid in its natural habitat. Several of the 556 photographs were released a year later. The same team successfully filmed a live adult giant squid for the first time on December 4, 2006.",
+          "There is no agreement as to how many species are members of the genus Architeuthis. The mythical sea monster called the Kraken may have been inspired by giant squid."
+        ]
+      },
+      {
+        "heading": "Fishermen's reports",
+        "paragraphs": [
+          "Many generations of fishermen told stories about giant squids at sea. According to these stories, an enormous squid would wrap its arms around a whale, causing a terrible fight to start.",
+          "Whalers said that sometimes, when they caught a whale, it would have scars as big as dinner plates on its body. Other times, when they cut open the stomach of some of their whales, they would find squid arms as long as 30 ft with suckers up to four inches wide.",
+          "The whalers who told these stories either chopped up the squid parts to eat or use as bait, or they threw them back out to sea before scientists were ever able to examine them."
+        ]
+      },
+      {
+        "heading": "Giant squid specimens",
+        "paragraphs": [
+          "in 1861, a French ship was able to bring back parts of a giant squid so scientists could study them.",
+          "In the late 19th century, several whole giant squids washed up on shore. This proved giant squids really exist. After that, many giant squids were found washed ashore or dead at sea. Scientists grew very interested in these mysterious creatures, but few ever saw them alive. Scientists think they spend most of their time in deep, cold ocean.",
+          "In December 2007, the Melbourne Aquarium in Australia got the intact body of a giant squid, preserved in a giant block of ice. It had been caught by fishermen off the coast of New Zealand's South Island that year.",
+          "The number of known giant squid specimens was close to 600 in 2004, and new ones are reported each year."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T00:48:13+00:00",
+    "notes": ""
+  }
+}

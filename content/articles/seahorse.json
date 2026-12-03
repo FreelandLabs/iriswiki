@@ -1,0 +1,334 @@
+{
+  "slug": "seahorse",
+  "title": "Seahorse",
+  "aliases": [
+    "Seahorse"
+  ],
+  "packs": [
+    "hippocampus"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Seahorse",
+    "revision": 11082292,
+    "url": "https://simple.wikipedia.org/wiki/Seahorse",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Seahorse&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T00:48:13+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Seahorses are a type of fish that live in tropical oceans. They got their name because their head looks like a horse's head.",
+  "sections": [
+    {
+      "heading": "What is a seahorse?",
+      "paragraphs": [
+        "Seahorses are a type of [[Teleost|teleost]] [[Fish|fish]]. They are in the [[Genus|genus]] Hippocampus.",
+        "They are called 'seahorses' because their head looks like a [[Horse|horse's]] head. There are about 32–48 [[Species|species]] of seahorse.",
+        "Seahorses live in [[Tropical|tropical]] [[Ocean|oceans]]. They use [[Camouflage|camouflage]] to hide."
+      ]
+    },
+    {
+      "heading": "Fossil record",
+      "paragraphs": [
+        "The earliest known seahorse fossils are H. sarmaticus and H. slovenicus."
+      ]
+    },
+    {
+      "heading": "Reproduction",
+      "paragraphs": [
+        "The eggs then hatch."
+      ]
+    },
+    {
+      "heading": "Birth",
+      "paragraphs": [
+        "Smaller species may release as few as 5. Some release as many as 1,500."
+      ]
+    },
+    {
+      "heading": "Surviving as a baby",
+      "paragraphs": [
+        "Like almost all other fish, seahorses do not care for their young after birth. Young seahorses are at risk from [[Predation|predators]]. [[Ocean current|Ocean currents]] can also carry them away from food.",
+        "Fewer than 0.5% of young reach adulthood. That is why so many young are born at once.",
+        "Their protected birth process helps them survive better than many other fish. Most other fish leave their eggs right after fertilization."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "teleost",
+      "definition": "A group of fish with bony skeletons and fins that are easy to move."
+    },
+    {
+      "word": "genus",
+      "definition": "A group of closely related living things. Seahorses share one genus."
+    },
+    {
+      "word": "species",
+      "definition": "One kind of living thing. Animals of the same species can have babies together."
+    },
+    {
+      "word": "camouflage",
+      "definition": "Colors or shapes that help an animal blend in with its surroundings."
+    },
+    {
+      "word": "fossils",
+      "definition": "Remains or marks of living things from very long ago, kept in rock."
+    },
+    {
+      "word": "predators",
+      "definition": "Animals that hunt and eat other animals."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "c33e37f6095dd23e-640.webp",
+        "320": "c33e37f6095dd23e-320.webp"
+      },
+      "width": 640,
+      "height": 853,
+      "alt": "A brownish seahorse curls its tail around a yellow seaweed stem in dark water.",
+      "caption": "A seahorse holding on tightly to a stem of seaweed.",
+      "has_person": false,
+      "credit": "Hans Hillewaert, CC BY-SA 4.0",
+      "source_file": "File:Hippocampus hippocampus (on Ascophyllum nodosum).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "37246b1161825de7-640.webp",
+        "320": "37246b1161825de7-320.webp"
+      },
+      "width": 640,
+      "height": 853,
+      "alt": "A pale, bumpy seahorse clings to pale coral branches on the sandy seafloor, with green seaweed in the background.",
+      "caption": "A seahorse hides among the coral on the seabed.",
+      "has_person": false,
+      "credit": "Nhobgood Nick Hobgood, CC BY-SA 3.0",
+      "source_file": "File:Hippocampus kuda (Estuary seahorse).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hippocampus_kuda_(Estuary_seahorse).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "8072653af8d1ffd2-640.webp",
+        "320": "8072653af8d1ffd2-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A spiky, brown and orange thorny seahorse with a curled tail rests on sandy sea floor beside a bright orange sponge.",
+      "caption": "A thorny seahorse hiding on the sandy sea floor.",
+      "has_person": false,
+      "credit": "Nhobgood Nick Hobgood, CC BY-SA 3.0",
+      "source_file": "File:Hippocampus histrix (Thorny seahorse).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hippocampus_histrix_(Thorny_seahorse).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "20ce546475ee5fdd-640.webp",
+        "320": "20ce546475ee5fdd-320.webp"
+      },
+      "width": 640,
+      "height": 425,
+      "alt": "Several seahorses blend into green seaweed and brown branches above a sandy aquarium floor.",
+      "caption": "Seahorses are very good at hiding among plants and branches!",
+      "has_person": false,
+      "credit": "Andrew &amp; Wendy Mc from Birkenhead, England, CC BY 2.0",
+      "source_file": "File:Sea horses.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_horses.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "dc2833c01752382d-640.webp",
+        "320": "dc2833c01752382d-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A bright yellow seahorse and a dark grey seahorse swim close together among green underwater plants in an aquarium.",
+      "caption": "Two seahorses swim side by side in the plants, getting ready to court each other!",
+      "has_person": false,
+      "credit": "Gulf Specimen, CC BY-SA 3.0",
+      "source_file": "File:Seahorse mating dance.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seahorse_mating_dance.JPG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9d7b7572312da589-640.webp",
+        "320": "9d7b7572312da589-320.webp"
+      },
+      "width": 640,
+      "height": 360,
+      "alt": "Two brown seahorses curl around each other in blue water, next to green aquarium plants.",
+      "caption": "Two seahorses entwine their tails during courtship, a dance they perform together.",
+      "has_person": false,
+      "credit": "Bae Jiwon (뽀그르), CC BY-SA 4.0",
+      "source_file": "File:Hippocampus haema mating.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hippocampus_haema_mating.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 2,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Seahorses are unique because the male hatches the eggs in a pouch on his belly. The female inserts her ovipositor into the male’s brood pouch. She places dozens to thousands of eggs in the pouch. As the female releases her eggs, her body slims while his swells. The male releases his sperm directly into the water. The sperm then fertilize the eggs in the pouch. The fertilised eggs are then embedded in the pouch wall. They get nutrition and oxygen from the fluid in the pouch. In the pouch, the salinity of the water is controlled. This prepares the newborns for life in the sea.",
+        "why": "sexual=2 (Detailed description of mating and fertilization (ovipositor insertion, sperm release) goes beyond basic biology for a young child.)"
+      },
+      {
+        "paragraph": "Throughout gestation, which in most species requires two to four weeks, his mate visits him daily for 'morning greetings'. They interact for about 6 minutes. The female then swims away until the next morning, and the male vacuums up food through his snout.",
+        "why": "sexual=1 (Mild mention of mating partners visiting each other during pregnancy.)"
+      },
+      {
+        "paragraph": "Research published in 2007 shows that the males release sperm into the surrounding sea water during fertilization, and not directly into the pouch as previously thought.",
+        "why": "sexual=1 (Mild mention of sperm release during fertilization.)"
+      },
+      {
+        "paragraph": "When the fry are ready to be born, the male expels them with muscular contractions. He gives birth at night and is ready for the next batch of eggs by morning when his mate returns.",
+        "why": "sexual=1 (Mild, factual description of birth.)"
+      },
+      {
+        "paragraph": "Seahorses are the only fish that experience true male pregnancy.",
+        "why": "sexual=1 (Basic mention of male pregnancy.)"
+      },
+      {
+        "paragraph": "Seahorses exhibit four phases of courtship.",
+        "why": "sexual=1 (Mention of courtship.)"
+      },
+      {
+        "paragraph": "This initial courtship takes place about 30 minutes after dawn on each courtship day. In this phase, the males and females will remain apart during the night, but after dawn they will come together in a side-by-side position, brighten, and engage in courtship.",
+        "why": "sexual=1 (Courtship behavior described briefly.)"
+      },
+      {
+        "paragraph": "This phase begins with the female beginning her pointing posture, by leaning her body towards the male, who will lean away and quiver. It can last up to 54 minutes.",
+        "why": "sexual=1 (Courtship behavior described briefly.)"
+      },
+      {
+        "paragraph": "The third phase begins with the females brightening and assuming the pointing position. It lasts for 9 minutes.",
+        "why": "sexual=1 (Courtship behavior described briefly.)"
+      },
+      {
+        "paragraph": "The final phase includes 5–8 bouts of courtship. Each bout begins with both the male and female anchored to the same plant about 3 cm apart; usually they are facing each other and are still bright from the previous phase.",
+        "why": "sexual=1 (Courtship behavior described briefly.)"
+      },
+      {
+        "paragraph": "Both animals then sink back into the seagrass. She swims away.",
+        "why": "after rewrite: sexual=1 (Brief mention of the animals' mating behavior, a mild basic-biology reference.)"
+      },
+      {
+        "paragraph": "The male seahorse releases many young. Most species average 100 to 200 young.",
+        "why": "after rewrite: sexual=1 (Basic reproduction: the male releases young.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Like almost all other fish, seahorses do not care for their young after birth.",
+      "grade": 3.2,
+      "longest_sentence_words": 14,
+      "paragraphs": 9,
+      "words": 139
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Seahorses are a type of teleost fish. They are in the genus Hippocampus. They are called 'seahorses' because their head looks like a horse's head. There are about 32–48 species of seahorse. Seahorses live in tropical oceans.",
+          "Seahorses use camouflage to hide."
+        ]
+      },
+      {
+        "heading": "Fossil record",
+        "paragraphs": [
+          "The earliest known seahorse fossils are H. sarmaticus and H. slovenicus."
+        ]
+      },
+      {
+        "heading": "Reproduction",
+        "paragraphs": [
+          "Seahorses are unique because the male hatches the eggs in a pouch on his belly. The female inserts her ovipositor into the male’s brood pouch. She places dozens to thousands of eggs in the pouch. As the female releases her eggs, her body slims while his swells. The male releases his sperm directly into the water. The sperm then fertilize the eggs in the pouch. The fertilised eggs are then embedded in the pouch wall. They get nutrition and oxygen from the fluid in the pouch. In the pouch, the salinity of the water is controlled. This prepares the newborns for life in the sea.",
+          "Both animals then sink back into the seagrass and she swims away. The eggs then hatch",
+          "Throughout gestation, which in most species requires two to four weeks, his mate visits him daily for 'morning greetings'. They interact for about 6 minutes. The female then swims away until the next morning, and the male vacuums up food through his snout.",
+          "Research published in 2007 shows that the males release sperm into the surrounding sea water during fertilization, and not directly into the pouch as previously thought."
+        ]
+      },
+      {
+        "heading": "Birth",
+        "paragraphs": [
+          "The number of young released by the male seahorse averages 100-200 for most species, but may be as low as 5 for the smaller species, or as high as 1,500.",
+          "When the fry are ready to be born, the male expels them with muscular contractions. He gives birth at night and is ready for the next batch of eggs by morning when his mate returns.",
+          "Like almost all other fish species, seahorses do not take care of their young after birth. Infants are susceptible to predators or ocean currents which wash them away from feeding grounds or into temperatures too extreme for their bodies. Fewer than 0.5% of infants survive to adulthood. This is why litters are so large. These survival rates are actually fairly high compared to other fish, because of their protected gestation. This makes the process worth the cost to the father. The eggs of most other fish are abandoned immediately after fertilization.",
+          "Seahorses are the only fish that experience true male pregnancy."
+        ]
+      },
+      {
+        "heading": "Phases of courtship",
+        "paragraphs": [
+          "Seahorses exhibit four phases of courtship."
+        ]
+      },
+      {
+        "heading": "Phase one",
+        "paragraphs": [
+          "This initial courtship takes place about 30 minutes after dawn on each courtship day. In this phase, the males and females will remain apart during the night, but after dawn they will come together in a side-by-side position, brighten, and engage in courtship."
+        ]
+      },
+      {
+        "heading": "Phase two",
+        "paragraphs": [
+          "This phase begins with the female beginning her pointing posture, by leaning her body towards the male, who will lean away and quiver. It can last up to 54 minutes."
+        ]
+      },
+      {
+        "heading": "Phase three",
+        "paragraphs": [
+          "The third phase begins with the females brightening and assuming the pointing position. It lasts for 9 minutes."
+        ]
+      },
+      {
+        "heading": "Phase four",
+        "paragraphs": [
+          "The final phase includes 5–8 bouts of courtship. Each bout begins with both the male and female anchored to the same plant about 3 cm apart; usually they are facing each other and are still bright from the previous phase."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-03T00:48:46+00:00",
+    "notes": ""
+  }
+}

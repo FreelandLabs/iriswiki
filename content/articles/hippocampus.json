@@ -1,0 +1,226 @@
+{
+  "slug": "hippocampus",
+  "title": "Hippocampus",
+  "aliases": [
+    "Hippocampus"
+  ],
+  "packs": [
+    "hippocampus"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Hippocampus",
+    "revision": 9928135,
+    "url": "https://simple.wikipedia.org/wiki/Hippocampus",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Hippocampus&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-03T00:46:23+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The hippocampus is a part of the brain. It helps with memory and with finding your way around.",
+  "sections": [
+    {
+      "heading": "What the hippocampus is",
+      "paragraphs": [
+        "The hippocampus is part of the brain of a [[mammal]]. It belongs to the [[Limbic system|limbic system]].",
+        "Humans and other mammals have two hippocampi. One is on each side of the brain. Each sits under the [[Cerebral cortex|cerebral cortex]].",
+        "The hippocampus helps with spatial memory. Spatial memory means memory of places. It also helps with navigation, or finding your way. It helps turn [[Short-term memory|short-term memory]] into [[Long-term memory|long-term memory]].",
+        "The hippocampus is named after the [[Seahorse|seahorse]]. Its shape is like a seahorse's. Its cells are arranged in neat layers."
+      ]
+    },
+    {
+      "heading": "Hippocampus and memory",
+      "paragraphs": [
+        "A famous report linked the hippocampus to memory. An operation was done on the hippocampus. It tried to ease [[Epilepsy|epileptic seizures]].",
+        "After the operation, the patient had serious [[Anterograde amnesia|anterograde amnesia]]. He could not make new memories of events. He could not remember things from just before the operation.",
+        "He still had memories from many years before. Those went back to when he was a child. Since then, scientists have studied this part of the brain. They did thousands of tests.",
+        "The hippocampus does play a key role in memory. Its exact role is still not clear. Newer reviews say it helps put together memories of past events."
+      ]
+    },
+    {
+      "heading": "Hippocampus and finding your way",
+      "paragraphs": [
+        "[[Neurons|Neurons]] in a rat's hippocampus show activity. The activity is linked to where the rat is. Most scientists agree this kind of coding matters.",
+        "In studies with rats and mice, many neurons become active when an animal passes a spot. In one study with people, [[electrodes]] were placed in their hippocampus. A computer moved them through a [[Virtual reality|virtual reality]] town.",
+        "In the 1970s, place cells were found. This led to an idea. The hippocampus might act as a [[cognitive map]]. A cognitive map is a map of a place made by brain cells."
+      ]
+    },
+    {
+      "heading": "Evolution",
+      "paragraphs": [
+        "The hippocampus looks much the same in mammals. Mammals range from the [[Echidna|echidna]] to [[Primate|primates]], such as humans.",
+        "Compared to body size, the hippocampus grows more slowly than the [[Neocortex|neocortex]]. So in rodents, it takes up a bigger part of the cortex. That is more than in primates.",
+        "Some other animals have areas that may be [[Homologous|homologous]] to the hippocampus. Some insects and the [[Octopus|octopus]] also have strong spatial learning. They also have strong skills for finding their way."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "mammal",
+      "definition": "An animal that has hair or fur and feeds its babies milk."
+    },
+    {
+      "word": "limbic system",
+      "definition": "A group of brain parts that work together on feelings and memory."
+    },
+    {
+      "word": "anterograde amnesia",
+      "definition": "Trouble making new memories after something happens."
+    },
+    {
+      "word": "neurons",
+      "definition": "Special cells in the brain and nerves that send messages."
+    },
+    {
+      "word": "cognitive map",
+      "definition": "A map of a place that is made inside the brain."
+    },
+    {
+      "word": "homologous",
+      "definition": "Parts in different animals that match up with each other."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "d6b24e6bf4f0befa-640.webp",
+        "320": "d6b24e6bf4f0befa-320.webp"
+      },
+      "width": 500,
+      "height": 379,
+      "alt": "An engraved illustration of a human brain seen from the side, with the hippocampus highlighted in bright blue and labelled.",
+      "caption": "The hippocampus is highlighted in blue inside this brain drawing.",
+      "has_person": false,
+      "credit": "Henry Vandyke Carter, Public domain",
+      "source_file": "File:Gray739-emphasizing-hippocampus.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "c398ed8fd35f1327-640.webp",
+        "320": "c398ed8fd35f1327-320.webp"
+      },
+      "width": 640,
+      "height": 365,
+      "alt": "A labelled cross-section diagram of the brain inside an outline of a human head, showing the hippocampus, amygdala, thalamus and other brain parts in different colours.",
+      "caption": "The hippocampus sits deep inside the brain, near the amygdala and thalamus.",
+      "has_person": false,
+      "credit": "OpenStax College, CC BY 3.0",
+      "source_file": "File:1511 The Limbic Lobe.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1511_The_Limbic_Lobe.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "0e2ec5db8c124eb3-640.webp",
+        "320": "0e2ec5db8c124eb3-320.webp"
+      },
+      "width": 640,
+      "height": 623,
+      "alt": "A grey brain scan seen from the front, with a small red area in the middle of the brain marked by two black arrows.",
+      "caption": "This red area shows the hippocampus, a part of the brain that helps us make and remember memories.",
+      "has_person": false,
+      "credit": "Amber Rieder, Jenna Traynor, CC0",
+      "source_file": "File:MRI Location Hippocampus up..png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MRI_Location_Hippocampus_up..png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "40b7a676aa06dfe0-640.webp",
+        "320": "40b7a676aa06dfe0-320.webp"
+      },
+      "width": 360,
+      "height": 250,
+      "alt": "A golden-brown drawing of a curled, seahorse-shaped part of the brain, with fine lines spreading across it.",
+      "caption": "A drawing of the hippocampus, a curled part of the brain, made by the scientist Camillo Golgi.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Golgi Hippocampus.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golgi_Hippocampus.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "In studies with rats and mice, many neurons become active when an animal passes a spot.",
+      "grade": 5.1,
+      "longest_sentence_words": 16,
+      "paragraphs": 14,
+      "words": 365
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The hippocampus is part of the mammalian brain, and belongs to the limbic system. Humans and other mammals have two, one in each side of the brain. The hippocampus is under the cerebral cortex. It is important in spatial memory and navigation, and helps turn short-term memory into long-term memory. The hippocampus is named after the seahorse because its shape is similar.",
+          "In Alzheimer's disease, the hippocampus is one of the first regions of the brain to suffer damage; memory loss and disorientation are included among the early symptoms. People with extensive, bilateral hippocampal damage may experience anterograde amnesia – the inability to form or retain new memories.",
+          "The different neuronal cell types are neatly organized into layers in the hippocampus. It has often been used as a model system for studying neurophysiology. Long-term potentiation (LTP), a neural mechanism for storing memory, was first discovered to occur in the hippocampus."
+        ]
+      },
+      {
+        "heading": "Hippocampus and memory",
+        "paragraphs": [
+          "The connection of hippocampus with memory was made by a famous report. This gave the results of the destruction of the hippocampi by surgery (an attempt to relieve epileptic seizures). The unexpected outcome of the surgery was severe anterograde and partial retrograde amnesia. The patient could not form new memories of events after his surgery, and could not remember any events that occurred just before his surgery. However, he did remember events from many years earlier, right back to his childhood.",
+          "This case attracted widespread professional interest. Later, other patients with similar damage and amnesia (caused by accident or disease) have also been studied. Thousands of experiments have studied the physiology of changes in synaptic connections in the hippocampus after activity. The hippocampi do play an important role in memory. However, the precise nature of this role remains unclear.",
+          "Recent reviews say how the hippocampus puts together our memories of past events, and helps us remember aspects of complex events."
+        ]
+      },
+      {
+        "heading": "Hippocampus and orientation",
+        "paragraphs": [
+          "Neurons in the rat hippocampus show activity related to the rat's position in its environment. As with the memory theory, there is now almost universal agreement that spatial coding plays an important role in hippocampal function, but the details are widely debated.",
+          "Studies conducted on freely moving rats and mice have shown that many hippocampal neurons have \"place fields\", that is, they fire bursts of action potentials when a rat passes through a particular part of the environment. In humans, cells with location-specific firing patterns have been reported in a study. Patients with drug-resistant epilepsy had diagnostic electrodes put in their hippocampus. Then a computer was used to move them around in a virtual reality town.",
+          "The discovery of place cells in the 1970s led to a theory that the hippocampus might act as a cognitive map –a neural representation of the layout of the environment. The \"cognitive map hypothesis\" has been further advanced by recent discoveries of direction cells in several parts of the rodent brain which are strongly connected to the hippocampus."
+        ]
+      },
+      {
+        "heading": "Evolution",
+        "paragraphs": [
+          "The hippocampus has a generally similar appearance across the mammals from monotremes such as the echidna to primates such as humans. The hippocampal size to body-size ratio increases: it is about twice as large for primates as for the echidna. It does not, however, increase at anywhere close to the rate of the neocortex to body-size ratio. Therefore, the hippocampus takes up a larger fraction of the cortex in rodents than in primates.",
+          "Other vertebrates have areas which may be homologous to the hippocampus of mammals. Some insects, and cephalopods such as the octopus, have strong spatial learning and navigation abilities. These appear to work differently from the mammalian spatial system, and have evolved independently of the mammalian system."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "reading grade 5.1 outside 1.0-4.5"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}
