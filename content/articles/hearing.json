@@ -1,0 +1,130 @@
+{
+  "slug": "hearing",
+  "title": "Hearing",
+  "aliases": [
+    "Hearing"
+  ],
+  "packs": [
+    "sound"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Hearing",
+    "revision": 8764368,
+    "url": "https://simple.wikipedia.org/wiki/Hearing",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Hearing&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:18:59+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Hearing is one of the five senses. It lets animals notice sounds, which are vibrations in the air.",
+  "sections": [
+    {
+      "heading": "Hearing in Animals",
+      "paragraphs": [
+        "Hearing is one of the five [[Sensory system|senses]]. [[Ear|Ears]] detect [[Vibration|vibrations]] in the [[Air|air]]. These vibrations are [[Sound|sounds]].",
+        "Most [[Animal|animals]] can hear. Most land [[Vertebrate|vertebrates]] hear through [[Ear|ears]].",
+        "[[Fish|Fish]] hear in several different ways. Many use their [[Swim bladder|swim bladder]] to hear. Many also use their [[Lateral line|lateral line]]."
+      ]
+    },
+    {
+      "heading": "Outer and Middle Ear",
+      "paragraphs": [
+        "In [[Mammal|mammals]], sound travels through three main parts of the ear. These are the outer, middle and inner ear.",
+        "The outer ear has a part we can see, called the pinna. Inside is the ear canal. Sound travels through both to the [[Eardrum|eardrum]]. The sound makes the eardrum vibrate.",
+        "Next, sound travels deeper into the ear. Three of the smallest bones in the body help it. They are the hammer, anvil and stirrup."
+      ]
+    },
+    {
+      "heading": "Inner Ear",
+      "paragraphs": [
+        "Sound reaches the [[Inner ear|inner ear]]. Here is a small tube shaped like a snail shell. It is called the [[Cochlea|cochlea]].",
+        "Inside the cochlea is a fluid. The fluid moves tiny hairs. The hairs send signals to the brain.",
+        "The brain interprets these signals. This helps you understand and hear sounds."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "vibrations",
+      "definition": "Quick back-and-forth movements that make sound."
+    },
+    {
+      "word": "mammals",
+      "definition": "Animals with fur or hair that feed their babies milk."
+    },
+    {
+      "word": "pinna",
+      "definition": "The part of the outer ear that you can see."
+    },
+    {
+      "word": "eardrum",
+      "definition": "A thin piece inside the ear that moves when sound hits it."
+    },
+    {
+      "word": "cochlea",
+      "definition": "A tube in the inner ear shaped like a snail shell."
+    },
+    {
+      "word": "swim bladder",
+      "definition": "A body part in many fish that helps them hear."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The outer ear has a part we can see, called the pinna.",
+      "grade": 1.7,
+      "longest_sentence_words": 12,
+      "paragraphs": 9,
+      "words": 169
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Hearing is one of the five senses. Ears detect vibrations in the air. These vibrations are sounds. Most animals can hear. Most land vertebrates hear through ears. Fish hear in several different ways. Many use their swim bladder to hear, and many use their lateral line.",
+          "In mammals, sound travels through three main parts of the ear to be heard. These are the outer, middle and inner ear.",
+          "Outer Ear - This is the part of the ear that we can see called the pinna as well as the inside of the ear called the ear canal. Sound first travels through the pinna and ear canal then to the eardrum at the end of the canal which the sound makes vibrate.; Middle Ear - Sound continues to travel deeper into the ear and is helped by three of the smallest bones in the body - hammer, anvil and stirrup - to reach the inner ear.; Inner Ear - Here the sound reaches a small tube shaped like a snail shell, called the cochlea. Inside the cochlea is a fluid, which moves tiny hairs that send signals to the brain which interprets sounds for you to understand and hear."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-04T03:19:11+00:00",
+    "notes": ""
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "sound",
+  "title": "Sound",
+  "aliases": [
+    "Sound"
+  ],
+  "packs": [
+    "sound"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Sound",
+    "revision": 10921598,
+    "url": "https://simple.wikipedia.org/wiki/Sound",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Sound&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:16:34+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Sound is caused by waves of pressure called sound waves. We hear sound when it travels through a medium to our ears.",
+  "sections": [
+    {
+      "heading": "What Is Sound?",
+      "paragraphs": [
+        "Sound is caused by [[Wave (physics)|waves]] of [[Pressure|pressure]] called sound waves. We can [[Hearing|hear]] sound when it goes through a [[Transmission medium|medium]] to the [[Ear|ear]].",
+        "All sounds are made by [[Vibration|vibrations]] of [[Molecules|molecules]]. When a person hits a [[Drum|drum]] or a [[Cymbal|cymbal]], the object vibrates. These vibrations make [[Air|air]] [[Molecule|molecules]] move.",
+        "Sound waves move away from where they came from. When vibrating air molecules reach our [[Ear|ears]], the [[Eardrum|eardrum]] vibrates. The [[Bone|bones]] of the ear vibrate the same way as the object that made the sound.",
+        "These vibrations let you hear many things. Even [[Music|music]] is vibrations. Irregular vibrations are [[Noise|noise]]. People can make very [[Complexity|complex]] sounds, and we use them for [[Speech|speech]]."
+      ]
+    },
+    {
+      "heading": "Vacuum",
+      "paragraphs": [
+        "Sound is a vibration of a [[Transmission medium|medium]]. So it cannot go through a [[Vacuum|vacuum]].",
+        "A vacuum is a place with no medium, like [[Outer space|outer space]]. The word comes from the [[Latin|Latin]] word vacuus, which means \"vacant\" or \"void.\"",
+        "This is why [[Astronaut|astronauts]] cannot talk to each other in space. They need a [[Radio|radio]] to hear each other."
+      ]
+    },
+    {
+      "heading": "Speed of sound",
+      "paragraphs": [
+        "Sound waves can travel through [[Solid|solids]], [[Liquid|liquids]], and [[Gas|gases]]. Sound moves faster through water than through air.",
+        "Sound travels fastest through solids. Particles in a solid are closer together than in gases and liquids. Sound is even faster in [[Stone|stone]], [[Iron|iron]], and [[Steel|steel]].",
+        "At [[Room temperature|room temperature]] and normal air pressure, sound travels at 344 m/s (1134 ft/s), or 761 [[Miles per hour|miles per hour]]. Temperature and pressure change with [[Altitude|altitude]] in the air. So the speed of sound will vary too."
+      ]
+    },
+    {
+      "heading": "Pitch and Intensity",
+      "paragraphs": [
+        "Pitch is how high or low a sound is. [[Pitch (music)|Pitch]] is how humans hear different [[Frequency|frequencies]]. Frequency is the number of vibrations per second.",
+        "The highest key on a [[Piano|piano]] vibrates 4,000 times per second. Its frequency is 4000 [[Hertz|hertz]] (Hz), or 4 kilohertz (kHz). Lower keys have lower frequencies. A note one [[Octave|octave]] higher has twice the frequency.",
+        "The [[Intensity (physics)|intensity]] of sound is how much sound energy passes through a [[Square meter|square meter]] each second. Sound is more intense closer to its source. Farther away, it is less intense.",
+        "Sound intensity can range from very quiet to very loud. The [[Decibel|decibel]] scale makes these numbers easier to use. When the decibel number goes up by 10, the intensity is ten times as much. Loudness is how people sense the intensity of sound. It also depends on the sound's frequency and the person's hearing."
+      ]
+    },
+    {
+      "heading": "Heard and not seen",
+      "paragraphs": [
+        "Humans can hear sounds with frequencies from 20 [[Hertz|Hz]] to 20 kHz. These are called audible sounds. People hear best between 1000 Hz and 6000 Hz. Older people have a smaller hearing range.",
+        "Sound waves above 20 kHz are called [[Ultrasound|ultrasound]]. Sound waves below 20 Hz are called [[Infrasound|infrasound]]. People cannot hear them. Some animals, like [[Bat|bats]] and [[Dolphin|dolphins]], use them."
+      ]
+    },
+    {
+      "heading": "The Doppler Effect",
+      "paragraphs": [
+        "When a sound source moves toward someone, the frequency seems to go up. The same thing happens when someone moves toward the sound source.",
+        "The frequency seems to go down when someone moves away from the source. It also goes down when the source moves away. This is called the [[Doppler effect|Doppler effect]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "medium",
+      "definition": "The material that sound travels through, such as air, water, or solid things."
+    },
+    {
+      "word": "vacuum",
+      "definition": "A space with nothing in it, not even air."
+    },
+    {
+      "word": "frequency",
+      "definition": "How many vibrations happen in one second."
+    },
+    {
+      "word": "intensity",
+      "definition": "How much sound energy passes through a space in one second."
+    },
+    {
+      "word": "decibel",
+      "definition": "A unit that helps us measure how loud a sound is."
+    },
+    {
+      "word": "infrasound",
+      "definition": "Sound that is too low for people to hear."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The word comes from the Latin word vacuus, which means \"vacant\" or \"void.\" This is why astronauts cannot talk to each other in space.",
+      "grade": 3.6,
+      "longest_sentence_words": 24,
+      "paragraphs": 18,
+      "words": 503
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Sound is caused by waves of pressure called sound waves. It can be heard when it goes through a medium to the ear. All sounds are made by vibrations of molecules. For example, when a person hits a drum or a cymbal the object vibrates. These vibrations make air molecules move. Sound waves move away from where they came from. When the vibrating air molecules reach our ears, the eardrum vibrates, too. The bones of the ear vibrate in the way the object that started the sound wave vibrates.",
+          "There are three different mediums. They are solids, liquids and gas. Sound travels fastest through solids because the particles in a solid are closer together than they are in gases and liquids.",
+          "These vibrations let you hear different things. Even music is vibrations. Irregular vibrations are noise. People can make very complex sounds. We use them for speech.",
+          "Sound waves are longitudinal waves with two parts: compression and rarefaction. Compression is the part of the sound waves where the air molecules are pushed (compressed) together. Rarefaction is the part of the waves where the molecules are far away from each other. Sound waves are a sequence of compression and rarefaction."
+        ]
+      },
+      {
+        "heading": "Vacuum",
+        "paragraphs": [
+          "Since sound is a vibration of a transmission medium, it cannot go through a vacuum. A vacuum is a place where there is no medium, for example in outer space. The word comes from the Latin adjective vacuus for \"vacant\" or \"void\". This is why astronauts cannot talk to each other in space: they need a radio to hear each other."
+        ]
+      },
+      {
+        "heading": "Speed of sound",
+        "paragraphs": [
+          "Sound waves can travel through solids, liquids, and gases. Sound can travel through water faster than through air; and even faster in solids like stone, iron, and steel. At room temperature and normal atmospheric pressure, sound travels at 344 m/s (1134 ft/s), 761 miles per hour). Because the temperature and pressure change with altitude in the atmosphere, speed will vary as well."
+        ]
+      },
+      {
+        "heading": "Pitch and Intensity",
+        "paragraphs": [
+          "Pitch is the highness or lowness of sound. Pitch is how humans hear different frequencies. Frequency is determined by the number of vibrations per second. The highest key played on a piano, for instance, vibrates 4,000 times per second. It has a frequency of 4000 hertz (Hz), or 4 kilohertz (kHz). Lower keys have lower frequencies. A note an octave higher than another note has a frequency twice of that note.",
+          "The intensity of sound is how much sound energy goes through a square meter in one second. Sound waves with higher amplitude (bigger vibration) have higher intensity. The intensity of sound is higher closer to the sound source. Farther away, it's less intense. The inverse-square law shows how sound intensity becomes smaller, farther from the source. \"Inverse square\" says that when distance gets multiplied by a number, sound intensity gets divided by that number squared (the number times itself). Thus, twice the distance means a quarter the intensity.",
+          "Sound intensities can be very different. They can range from 0.000000000001, which are barely heard, to 1 W/m (painfully loud). The decibel scale makes sound intensity numbers easier to work with. A 0.000000000001 W/m intensity is 0 dB (decibels). It is an exponential scale, so when the decibel number increases by 10, the intensity is ten times as much. So, a 1 W/m intensity is 120 dB.",
+          "Loudness is how people sense the intensity of sound. Loudness depends on sound intensity, sound frequency, and the person's hearing.",
+          "There is a limit on how loud a sound can be before it is considered a shockwave. In the Earth's atmosphere, this limit is 194 dB. Anything beyond that, the sound does not move through the air, the sound pushes the air along with it, creating a wall of pressurized air."
+        ]
+      },
+      {
+        "heading": "Heard and not seen",
+        "paragraphs": [
+          "Audible sound has frequencies between 20 Hz to 20 kHz. Human beings can hear audible sound. Sound waves that have a frequency above 20 kHz are called ultrasound waves. Sound waves that have a frequency below 20 Hz are called infrasound waves. Human beings cannot hear ultrasound waves and infrasound waves, but some animals, like bats and dolphins, use them. Older people have an even smaller hearing range. People are best at hearing sounds between 1000 Hz and 6000 Hz."
+        ]
+      },
+      {
+        "heading": "The Doppler Effect",
+        "paragraphs": [
+          "When a sound source is moving towards someone, the frequency seems to increase. The same thing happens when someone moves toward the sound source. Frequency seems to decrease when someone moves away from the sound source. It also decreases when the sound source moves away from someone. This is called the Doppler effect."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-04T03:17:05+00:00",
+    "notes": ""
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "slug": "salzburg",
+  "title": "Salzburg",
+  "aliases": [
+    "Salzburg"
+  ],
+  "packs": [
+    "mozart"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Salzburg",
+    "revision": 10864935,
+    "url": "https://simple.wikipedia.org/wiki/Salzburg",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Salzburg&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:22:39+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Salzburg is a city in Austria. It is the capital of the Austrian state of Salzburg, and it is known for its history and famous people.",
+  "sections": [
+    {
+      "heading": "About Salzburg",
+      "paragraphs": [
+        "Salzburg is the capital of the Austrian state of Salzburg. It is also a district of that state.",
+        "About 150,000 people live in Salzburg. It is the fourth largest city in Austria. The name means \"Salt Fortress.\"",
+        "Wolfgang Amadeus Mozart was one of its most famous citizens. The physicist Christian Doppler also lived here. He found the Doppler effect.",
+        "The Salzach river flows through the city. UNESCO named the old town a World Heritage Site in 1996. Salzburg was also one of the settings for the movie The Sound of Music."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "People have lived in Salzburg since the New Stone Age. The oldest find in the city dates to around 4500 B.C.",
+        "From 15 B.C., the Romans ruled the area. They called the city Iuvavum. The Romans left around the year 500. Little is known about the history up to 696.",
+        "In 696, Duke Theodo II. of Bavaria gave the city to Bishop Rupert. Rupert founded two monasteries, St. Peter and Nonnberg. In 739, Salzburg became the seat of a bishop.",
+        "In 774, the first cathedral was built. In 998, Salzburg became an archbishopric. It ruled the whole Bavarian area.",
+        "In the early 1800s, Napoleon Bonaparte promoted the Duchy of Salzburg. Later, it became part of the Kingdom of Bavaria. It changed hands several times between Bavaria and Austria. In 1918, Salzburg became a state of the new Republic of Austria.",
+        "In 1938, Germany annexed Austria. Salzburg became part of Germany. In 1945, Austria became independent from Germany again. Salzburg became a state again."
+      ]
+    },
+    {
+      "heading": "Monuments",
+      "paragraphs": [
+        "Salzburg is a World Heritage Site. It has many places to visit. The old town is one of them.",
+        "You can see the Hohensalzburg Fortress and the Cathedral. You can also visit Getreidegasse, a famous street.",
+        "The Residenz was where the archbishop once lived. Residenzplatz has a fountain in front of the Residenz.",
+        "The Mirabell Palace has a garden. Hellbrunn palace is another place to see."
+      ]
+    },
+    {
+      "heading": "Famous citizens",
+      "paragraphs": [
+        "Many famous people came from Salzburg. Wolfgang Amadeus Mozart was a composer. Herbert von Karajan was a conductor.",
+        "Hans Makart was a painter. Georg Trakl was a lyric poet. Gerhard Amanshauser was a writer."
+      ]
+    },
+    {
+      "heading": "Sister cities",
+      "paragraphs": [
+        "Salzburg has sister cities in other countries. Reims in France has been a sister city since 1964.",
+        "Atlanta in the [[United States|USA]] has been one since 1967. Bern in Switzerland has been one since 2006."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "physicist",
+      "definition": "A scientist who studies matter, energy, and how things move."
+    },
+    {
+      "word": "annexed",
+      "definition": "Taken over by another country or place."
+    },
+    {
+      "word": "cathedral",
+      "definition": "A very large and important church where a bishop works."
+    },
+    {
+      "word": "composer",
+      "definition": "A person who writes music."
+    },
+    {
+      "word": "fortress",
+      "definition": "A strong building or place that was built to protect a city."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "54dfcdacb2e749e0-640.webp",
+        "320": "54dfcdacb2e749e0-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A view over the city of Salzburg with white and grey buildings, a green dome, a church with a red-and-white tower, a river in the foreground, and snowy mountains behind.",
+      "caption": "Salzburg is a beautiful city with lots of old buildings, a river, and high mountains behind it.",
+      "has_person": false,
+      "credit": "Jorge Franganillo, CC BY 2.0",
+      "source_file": "File:Salzburg (48489551981).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salzburg_(48489551981).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "dc514de05d20c33d-640.webp",
+        "320": "dc514de05d20c33d-320.webp"
+      },
+      "width": 640,
+      "height": 413,
+      "alt": "A large white fortress with dark roofs and towers sits on top of a hill, surrounded by green trees under a blue sky with clouds.",
+      "caption": "The Hohensalzburg Fortress sits high on a hill above the city of Salzburg.",
+      "has_person": false,
+      "credit": "Andreas Stiasny, CC BY-SA 4.0",
+      "source_file": "File:Festung Hohensalzburg von Nordost.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Festung_Hohensalzburg_von_Nordost.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "aa9daee2cea5a626-640.webp",
+        "320": "aa9daee2cea5a626-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A view over the rooftops of Salzburg, with church towers and a green domed church under a clear blue sky.",
+      "caption": "The green domes and church towers rise above the rooftops of Salzburg.",
+      "has_person": false,
+      "credit": "Rafa Esteve, CC BY-SA 4.0",
+      "source_file": "File:Salzburg - Salzburger Dom 02 - 2018-08-20.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Salzburger_Dom_02_-_2018-08-20.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "74edce6da49bcb6d-640.webp",
+        "320": "74edce6da49bcb6d-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A covered stone arcade with tall columns, plants in window boxes, and a market stall with a red and white striped umbrella, while a person walks a bicycle in the distance.",
+      "caption": "A lovely arcade in Salzburg, where you can stroll past market stalls and colourful flowers.",
+      "has_person": false,
+      "credit": "Jorge Franganillo, CC BY 2.0",
+      "source_file": "File:Salzburg courtyard view.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salzburg_courtyard_view.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "2e232348c007112c-640.webp",
+        "320": "2e232348c007112c-320.webp"
+      },
+      "width": 640,
+      "height": 384,
+      "alt": "A narrow old town street in Salzburg lined with shops, decorative iron signs, and tall cream-coloured buildings, with a few small people walking in the distance.",
+      "caption": "A lively shopping street in the old town of Salzburg, with colourful signs and tall historic buildings.",
+      "has_person": false,
+      "credit": "Jorge Franganillo, CC BY 2.0",
+      "source_file": "File:A view from Getreidegasse (Salzburg).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_view_from_Getreidegasse_(Salzburg).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "aa15ca4ad9ce6139-640.webp",
+        "320": "aa15ca4ad9ce6139-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A city of old buildings and church domes lit up at night beside a calm river, with a large hilltop castle glowing above the trees.",
+      "caption": "Salzburg looks magical after dark, with its glowing castle high on the hill above the river.",
+      "has_person": false,
+      "credit": "Jiuguang Wang, CC BY-SA 3.0",
+      "source_file": "File:Old Town Salzburg across the Salzach river.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_Town_Salzburg_across_the_Salzach_river.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 1,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "In the Middle Ages Salzburg became wealthy by the trade with salt from the nearby Dürnberg in Hallein. Till the 14th century Salzburg became independent from Bavaria and was a state within the Holy Roman Empire. The citizens of Salzburg were under the command of the archbishop unlike other cities in the empire. In the baroque era the look of today's city was shaped. The cathedral was rebuilt in the baroque style. Most of the architects came from Italy. 1622 a university was founded. Due to the fact that it was a catholic state Protestants had a severe standing in Salzburg. Yet 1731 Protestants, who came not back to the catholic belief had do leave Salzburg within eight days.",
+        "why": "hate=1 (Mild historical mention that Protestants faced hardship and were forced to leave for their religion.)"
+      },
+      {
+        "paragraph": "Josef Preis 1919 - 1927; Max Ott 1927 - 1935; Richard Hildmann 1935 - 1938; Anton Giger, 1938 - 1945 - „Oberbürgermeister der Gauhauptstadt Salzburg“ during Nazi occupation.",
+        "why": "hate=1 (Brief factual mention of the Nazi occupation.)"
+      },
+      {
+        "paragraph": "Salzburg City Tourist Office – Official tourist board website.; Visit Salzburg Archived 2011-01-07 at the Wayback Machine - Local information; Salzburger Nachrichten Archived 2009-04-30 at the Wayback Machine – Tourism site maintained by the local newspaper, Salzburger Nachrichten.; Salzburg Tourism Archived 2009-12-13 at the Wayback Machine Tourist attractions in Salzburg, with descriptions and maps (in English); Pictureserver Archived 2007-01-21 at the Wayback Machine Views of Salzburg; Georgia Salzburger Society Archived 2011-07-11 at the Wayback Machine – The website of the Georgia Salzburger Society, descendents of the refugees who settled in Georgia after their expulsion from Salzburg in 1731.; LonelyPlanet Salzburg; Main touristic attractions in Salzburg Archived 2009-01-19 at the Wayback Machine; Tourism related information about main sights and sights off the beaten track Archived 2008-06-25 at the Wayback Machine; Tourism related information Archived 2009-02-28 at the Wayback Machine.",
+        "why": "hate=1 (Mild mention of refugees expelled from Salzburg for their religion in 1731.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "Other websites",
+      "Notes",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The name means \"Salt Fortress.\" Wolfgang Amadeus Mozart was one of its most famous citizens.",
+      "grade": 2.6,
+      "longest_sentence_words": 15,
+      "paragraphs": 18,
+      "words": 388
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Salzburg (Austrian German:; German: (listen); literally \"Salt Fortress\"; Austro-Bavarian: Soizbuag) is the capital and also a district of the Austrian state of Salzburg or Salzburgerland. The population is about 150,000 and is the 4th largest city of Austria.",
+          "Its most famous citizen was Wolfgang Amadeus Mozart. Another famous inhabitant of Salzburg was the physicist Christian Doppler who found the Doppler effect which was named after him.",
+          "The Salzach river crosses the city. The old town was adopted by the UNESCO as World Heritage Site in 1996. Known is Salzburg also for being one of the settings for the movie \"The Sound of Music\" which based on the musical by Richard Rodgers and Oscar Hammerstein."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "People lived in Salzburg since the New Stone Age till present. The oldest finding in the city area is dated around 4500 B.C. From 15 B.C. onwards after the Roman occupation the city was called Iuvavum. The roman city was in today's old town around the Waagplatz. The city became an important place from the east to the province of Germania. The Romans left on the beginning of the barbarian migration around 500. Up to 696 only little can be said about the history. In 696 the city was given to bishop Rupert by Duke Theodo II. of Bavaria.",
+          "Rupert was ordered by the Duke to bring Christianity to the east and southeast of his country. Rupert founded the monastery St. Peter and for women the monastery Nonnberg. 739 Salzburg became the seat of a bishop and 774 the first cathedral was built. 998 Salzburg became archbishopric ruling the whole Bavarian area.",
+          "In the Middle Ages Salzburg became wealthy by the trade with salt from the nearby Dürnberg in Hallein. Till the 14th century Salzburg became independent from Bavaria and was a state within the Holy Roman Empire. The citizens of Salzburg were under the command of the archbishop unlike other cities in the empire. In the baroque era the look of today's city was shaped. The cathedral was rebuilt in the baroque style. Most of the architects came from Italy. 1622 a university was founded. Due to the fact that it was a catholic state Protestants had a severe standing in Salzburg. Yet 1731 Protestants, who came not back to the catholic belief had do leave Salzburg within eight days.",
+          "In the early 19th century Napoleon Bonaparte promoted the Duchy of Salzburg, than later was a part of the Kingdom of Bavaria. Then, Salzburg was annexed by Austria, returned to Bavarian and divided between Bavaria and Austria. 1918 Salzburg became a federal state of the new Republic of Austria.",
+          "In 1938, Germany annexed Austria and Salzburg was a part of Germany. In 1945, when Austria was independent from Germany. It became a federal state again."
+        ]
+      },
+      {
+        "heading": "1816 - 1875",
+        "paragraphs": [
+          "Magistrat without mayor 1816 bis 1818; Anton von Heffter 1818 - 1831; Alois Lergetporer 1831 - 1847; Mathias Gschnitzer 1847 - 1850; Franz Xaver Späth 1850 - 1853; Alois Spängler 1854 - 1861; Heinrich Ritter von Mertens 1861 - 1872; Ignaz Harrer 1872 - 1875."
+        ]
+      },
+      {
+        "heading": "1875 - 1919",
+        "paragraphs": [
+          "Rudolf Biebl 1875 - 1885; Leopold Scheibl 1885 - 1888; Albert Schumacher 1888 - 1890; Franz von Hueber 1890 - 1894; Gustav Zeller 1894 - 1898; Eligius Scheibl 1898 - 1900; Franz Berger 1900 - 1912; Max Ott 1912 - 1919."
+        ]
+      },
+      {
+        "heading": "1919 bis 1945",
+        "paragraphs": [
+          "Josef Preis 1919 - 1927; Max Ott 1927 - 1935; Richard Hildmann 1935 - 1938; Anton Giger, 1938 - 1945 - „Oberbürgermeister der Gauhauptstadt Salzburg“ during Nazi occupation."
+        ]
+      },
+      {
+        "heading": "1945 bis 1999",
+        "paragraphs": [
+          "Richard Hildmann 1945 - 1946; Anton Neumayr 1946 - 1951; Stanislaus Pacher 1952 - 1957; Alfred Bäck 1957 - 1970; Heinrich Salfenauer 1970 - 1980; Josef Reschen 1980 - 1990; Harald Lettner 1990 - 1992; Josef Dechant 1992 - 1999."
+        ]
+      },
+      {
+        "heading": "Monuments",
+        "paragraphs": [
+          "Salzburg is a World Heritage. There are some places of interest like:",
+          "Altstadt (Old City) with Franziskaner church Cathedral Getreidegasse Residenz(here the archbishop had his residence) Residenzplatz with Residenz fountain Kollegienkirche (University church) Festspielhaus Pferdeschwemme St. Peter's cemetery Fortress Hohensalzburg; Franziskaner church; Cathedral; Getreidegasse; Residenz(here the archbishop had his residence); Residenzplatz with Residenz fountain; Kollegienkirche (University church); Festspielhaus; Pferdeschwemme; St. Peter's cemetery; Fortress Hohensalzburg."
+        ]
+      },
+      {
+        "heading": "Other places of interest",
+        "paragraphs": [
+          "Mirabell Palace with Mirabell Garden; Augustiner Bräustübl Mülln (beer garden of the Augustiner brewery); Hellbrunn palace."
+        ]
+      },
+      {
+        "heading": "Famous citizens",
+        "paragraphs": [
+          "Wolfgang Amadeus Mozart, composer; Gerhard Amanshauser, writer; Gerd Bacher, journalist; Christian Doppler, mathematician and physicist; Herbert von Karajan, conductor; Angelika Kirchschlager, singer; Genia Kühmeier, singer; Hans Makart, painter; Georg Trakl, lyric poet; Irma von Troll-Borostyáni, early feminist."
+        ]
+      },
+      {
+        "heading": "Sister cities",
+        "paragraphs": [
+          "Reims, France, since 1964; Atlanta, USA, since 1967; Verona, Italy, since 1973; Dresden, Germany, since 1991; Kawasaki, Japan, since 1992; Merano, Italy, since 2000; Shanghai, China, since 2004; Bern, Switzerland, since 2006."
+        ]
+      },
+      {
+        "heading": "Tourism-related",
+        "paragraphs": [
+          "Salzburg City Tourist Office – Official tourist board website.; Visit Salzburg Archived 2011-01-07 at the Wayback Machine - Local information; Salzburger Nachrichten Archived 2009-04-30 at the Wayback Machine – Tourism site maintained by the local newspaper, Salzburger Nachrichten.; Salzburg Tourism Archived 2009-12-13 at the Wayback Machine Tourist attractions in Salzburg, with descriptions and maps (in English); Pictureserver Archived 2007-01-21 at the Wayback Machine Views of Salzburg; Georgia Salzburger Society Archived 2011-07-11 at the Wayback Machine – The website of the Georgia Salzburger Society, descendents of the refugees who settled in Georgia after their expulsion from Salzburg in 1731.; LonelyPlanet Salzburg; Main touristic attractions in Salzburg Archived 2009-01-19 at the Wayback Machine; Tourism related information about main sights and sights off the beaten track Archived 2008-06-25 at the Wayback Machine; Tourism related information Archived 2009-02-28 at the Wayback Machine."
+        ]
+      },
+      {
+        "heading": "City Tours and Tour operators in Salzburg",
+        "paragraphs": [
+          "Salzburg Tours, Sound of Music Tours, Hallstatt, Bavarian Mountains, etc. - Bob's Special Tours; Panorama Tours - Panorama Tours; Hop on hop off tours in the city Archived 2005-08-29 at the Wayback Machine - Salzburg Sightseeing Tours; City Guides of Salzburg - Salzburg Guides."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-04T03:23:19+00:00",
+    "notes": ""
+  }
+}

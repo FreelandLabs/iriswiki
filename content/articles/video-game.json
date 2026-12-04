@@ -1,0 +1,208 @@
+{
+  "slug": "video-game",
+  "title": "Video game",
+  "aliases": [
+    "Video game"
+  ],
+  "packs": [
+    "game"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Video game",
+    "revision": 10959862,
+    "url": "https://simple.wikipedia.org/wiki/Video_game",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Video_game&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:21:41+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A video game is an electronic game played on a video screen. People play video games on TVs, computer screens, and handheld machines.",
+  "sections": [
+    {
+      "heading": "What video games are",
+      "paragraphs": [
+        "A video game is an electronic game played on a video screen. The screen is usually a television or a computer monitor. Handheld machines have their own built-in screen.",
+        "There are many [[List of video game genres|genres]] of video games. Some examples are role-playing games, shooters, side-scrollers, and platformers.",
+        "Video games usually come on CDs or DVDs. Many games can also be downloaded. Many older games came in a cartridge. A [[Video game console|console]] is a special device for playing video games at home. Some of the first consoles were the Atari 2600 and the Sega Master System. The newest consoles include Microsoft's Xbox Series X and Series S, Sony's PlayStation 5, and Nintendo's Switch 2.",
+        "People can also play games on computers. These are sometimes called PC games. Some old console games can run on PCs through an emulator. People can play games on phones and tablets too. Competitions for video game players are called electronic sports, or e-sports."
+      ]
+    },
+    {
+      "heading": "Current handheld consoles",
+      "paragraphs": [
+        "The Nintendo Switch looks like a tablet computer. It can also be plugged into a TV. It was released in March 2017. It is the first \"hybrid console\" that works as a TV model and a handheld.",
+        "Sony's PlayStation Portable came out in 2004. A new version, the PlayStation Vita, came out in 2012. In 2023, Sony released the PlayStation Portal. It needs an active PS5 to work.",
+        "In 2004, Nintendo released the Nintendo DS. It has two screens, and one of them is a touchscreen. The Nintendo 3DS came out in 2011. It was the first handheld console with 3D graphics.",
+        "Valve released the Steam Deck in February 2022 in North America. It is a handheld that can play games made for personal computers. Asus released the ROG Ally in June 2023."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The first video game is believed to be Tennis for Two. It was a simple tennis game for two people. Another early example is Spacewar!, developed in 1962.",
+        "In the 1950s, when the first computers were being made, some people had ideas for video games. In 1951, Ralph Baer, an American engineer, tried to create \"the best television.\" He proposed adding a gaming part, but his employer did not like the idea. Later, he made the first video game console, the Odyssey.",
+        "In 1952, A.S. Douglas from the University of Cambridge made a computer game called OXO. It was a tic-tac-toe game for one player against a computer. In the 1950s, Willy Higinbotham made a game similar to Pong. He made it to entertain visitors at the Brookhaven National Laboratory."
+      ]
+    },
+    {
+      "heading": "Space Invaders",
+      "paragraphs": [
+        "One of the most famous games of all time is Space Invaders. It was made in 1978 as a coin-operated [[Arcade game|arcade game]]. A version has been made for most game consoles and home computers."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "console",
+      "definition": "A special machine you plug into a TV to play video games."
+    },
+    {
+      "word": "emulator",
+      "definition": "A program that lets one computer copy another system so its games can run."
+    },
+    {
+      "word": "cartridge",
+      "definition": "A small plastic case that holds a game inside it."
+    },
+    {
+      "word": "handheld",
+      "definition": "Small enough to hold in your hands while you play."
+    },
+    {
+      "word": "arcade game",
+      "definition": "A game you play at a public machine in a game room, usually by putting in coins."
+    },
+    {
+      "word": "genre",
+      "definition": "A kind or type of thing, such as a type of video game."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "e779fba529bd0aee-640.webp",
+        "320": "e779fba529bd0aee-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "Two boys sit on a bright green couch, holding game controllers and playing an old-fashioned video game on a retro TV.",
+      "caption": "Two friends try out an old Pong console, the very first kind of video game!",
+      "has_person": true,
+      "credit": "Shadowgate, CC BY 2.0",
+      "source_file": "File:Universum TV Multispiel 2006.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Universum_TV_Multispiel_2006.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "5eaa78e9caca7355-640.webp",
+        "320": "5eaa78e9caca7355-320.webp"
+      },
+      "width": 640,
+      "height": 960,
+      "alt": "A curly-haired child in an orange striped shirt sits on a red chair, holding a game controller and looking toward a screen, with bookshelves behind.",
+      "caption": "A kid having fun playing a video game on a GameCube console!",
+      "has_person": true,
+      "credit": "quinn norton, CC BY 2.0",
+      "source_file": "File:Attention span.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Attention_span.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "5d647bfaa4af0c43-640.webp",
+        "320": "5d647bfaa4af0c43-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "Several people stand and play on old-fashioned arcade cabinets in a dimly lit room with blue walls and glowing screens.",
+      "caption": "People play on video game arcade cabinets.",
+      "has_person": true,
+      "credit": "George Hotelling, CC BY-SA 2.0",
+      "source_file": "File:ArcadeGames.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ArcadeGames.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "In 1951, Ralph Baer, an American engineer, tried to create \"the best television.\" He proposed adding a gaming part, but his employer did not like the idea.",
+      "grade": 3.8,
+      "longest_sentence_words": 27,
+      "paragraphs": 12,
+      "words": 451
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A video game is an electronic game played on a video screen (normally a television, computer monitor, or built-in screen when played on a handheld machine).",
+          "There are many types, or genres, of video games: role-playing games; shooters, first-person shooters, side-scrollers, and platformers.",
+          "Video games usually come on CDs, DVDs or downloaded digitally. Many games used to come inside of a cartridge. A specialized device used to play video games at home is called a console. There have been many types of consoles and home computers used to play video games. Some of the first consoles made were the Atari 2600 in the 1970s and the Sega Master System and Nintendo Entertainment System in the 1980s. The newest line of video game consoles are Microsoft's Xbox Series X or Series S Sony's PlayStation 5 and Nintendo's Nintendo Switch 2. The best-selling video game console to date is the PlayStation 2, made by Sony.",
+          "People can also use computers to play games, which are sometimes called PC games. Older gaming consoles do not get many games after a while, but in recent years newer consoles rarely get the older games. A lot of the time console games which are unplayable or are on older hardware are ported or emulated on PCs (see emulator). This means that new computers can play many old console games along with games made just for new computers. Older games are emulated because of the ease of downloading them as opposed to having to use older hardware. Additionally, emulating games usually provides better performance as opposed to using the older hardware to access the games.",
+          "People can play portable video games anywhere. Mobile devices (running operating systems such as iOS or Android) also can download games, making them a popular choice for gaming out and about. Mobile phones have many games, and some games on console are accessible by using a mobile emulator. Not all PC or console games are on mobile or iPad/ iPod/Tablet without an emulator.",
+          "Competitions of video game players are called electronic sports, also known as e-sports."
+        ]
+      },
+      {
+        "heading": "Current handheld consoles",
+        "paragraphs": [
+          "One handheld console that is supported today is the Switch, which looks like a tablet computer but can also be plugged into a TV. It is the first example of a \"hybrid console\" that can be used as both as a TV-based model and a handheld device. It was released in March 2017.",
+          "Sony's PlayStation Portable (PSP) came out in 2004. A new version, the PlayStation Vita, first came out in 2012. Additionally, Sony released the PlayStation Portal in 2023, but it requires an active PS5.",
+          "Also, in 2004, Nintendo released the Nintendo DS (Dual Screen), which has two separate screens, where one of which is a touchscreen. New versions came out in later years, such as the Nintendo DSi in 2008 and the Nintendo DSi XL. The Nintendo 3DS, the first handheld console with 3D graphics, came out in 2011. The 2DS followed in 2013. The New 3DS XL, which is similar to the 3DS but with updated graphical capabilities, was released in 2015. The latest entry into the DS lineup is the \"New 2DS XL\", released on the 28th of July 2017.",
+          "Valve released the Steam Deck in Feb 2022 in the North America region. The Steam Deck is a handheld console that can play games made for personal computers.",
+          "Asus released the ROG Ally in June 2023."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "The first video game is believed to be Tennis for Two, a rudimentary tennis game to be played with two people developed in 1958. Another early example is Spacewar!, developed in 1962.",
+          "In the 1950s, when the first computers began creation, three people had some ideas to create the basis of video games. In 1951, Ralph Baer, an American engineer of Loral Electronics, tried to create \"the best television\", proposing to add a gaming module, but his employer did not like his idea. Even though his idea was never agreed on, he is the first man to have thought about creating video games. Additionally, later on in his life, Ralph made the first video game console, the Odyssey. In 1952, A.S Douglas, from the University of Cambridge in the UK, made a video game on a computer to illustrate one of his speeches. The game, called OXO, was a tic-tac-toe game, with two players (one person vs a computer). In 1953, Willy Higinbotham made a game called Tennis for Two, similar to Pong, to entertain visitors at the Brookhaven National Laboratory. Another early video game was some version of checkers, but this is commonly overlooked.",
+          "One of the most famous games of all time is called Space Invaders. Space Invaders Keplerians was made in 1978 as a coin operated arcade game, but a version has been made for most game consoles and home computers available."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "a sentence has 27 words: \"In 1951, Ralph Baer, an American engineer, tried to create \"the best …\"",
+      "3 photo(s) of real people"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

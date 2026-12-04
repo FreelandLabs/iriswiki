@@ -1,0 +1,138 @@
+{
+  "slug": "maria-anna-mozart",
+  "title": "Maria Anna Mozart",
+  "aliases": [
+    "Maria Anna Mozart"
+  ],
+  "packs": [
+    "mozart"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Maria Anna Mozart",
+    "revision": 8652313,
+    "url": "https://simple.wikipedia.org/wiki/Maria_Anna_Mozart",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Maria_Anna_Mozart&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:18:44+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Maria Anna Mozart was a musician. She was the older sister of Wolfgang Amadeus Mozart.",
+  "sections": [
+    {
+      "heading": "About Maria Anna Mozart",
+      "paragraphs": [
+        "Maria Anna Walburga Ignatia Mozart was born on 30 July 1751. Her friends and family called her Nannerl. She was a musician. She was the older sister of [[Wolfgang Amadeus Mozart|Wolfgang Amadeus Mozart]].",
+        "She died on 29 October 1829, at the age of 78. She was buried in St Peter's Cemetery in Salzburg."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "musician",
+      "definition": "A person who makes music, such as by playing an instrument or singing."
+    },
+    {
+      "word": "buried",
+      "definition": "Placed in the ground after someone has died."
+    },
+    {
+      "word": "cemetery",
+      "definition": "A special place where people who have died are buried."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "68e20b6ee6b116bd-640.webp",
+        "320": "68e20b6ee6b116bd-320.webp"
+      },
+      "width": 640,
+      "height": 822,
+      "alt": "A painted portrait of a young girl with pale powdered hair and a pink dress with lace trim, sitting beside a harpsichord with sheet music.",
+      "caption": "Maria Anna, as a child, sitting by a harpsichord in her pretty pink dress.",
+      "has_person": false,
+      "credit": "Pietro Antonio Lorenzoni, Public domain",
+      "source_file": "File:Maria Anna Mozart (Lorenzoni).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Anna_Mozart_(Lorenzoni).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "715e367293a534ff-640.webp",
+        "320": "715e367293a534ff-320.webp"
+      },
+      "width": 340,
+      "height": 356,
+      "alt": "A painted portrait of two young people sitting side by side at a keyboard instrument: a young woman in a brown dress with a tall pink ribbon in her hair, and a young man in a red jacket with gold trim, playing the keys.",
+      "caption": "Brother and sister making music together at the keyboard, painted in 1780!",
+      "has_person": false,
+      "credit": "Johann Nepomuk della Croce, Public domain",
+      "source_file": "File:Wolfgang Amadeus and Maria Anna Mozart 1780.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_and_Maria_Anna_Mozart_1780.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Mozart toured Europe as a pianist with her brother. When she was 11 years old, she was able to play hard sonatas on the piano. Like her brother, she was very good with music. When she reached the age when she was able to marry, her father thought that her interests should change, and she should pay more attention to her family. All her music that is left are small pieces for the piano. On 23 August 1783, she married Johann Baptist Reichsfreiherr Berchtold von Sonnenburg (1736 – 1801). Johann Baptist was 15 years older than she was. She lived in St. Gilgen, in his apartment, in the house where her mother was born. She had five children, from two marriages. She bore him three children. When he died, she returned to Salzburg with her two surviving children, Leopold and Jeanette.",
+        "why": "sexual=1 (Mild, factual mention of marriage and having children, suitable for a young child.)"
+      }
+    ],
+    "dropped_sections": [],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Maria Anna Walburga Ignatia Mozart was born on 30 July 1751.",
+      "grade": 0.1,
+      "longest_sentence_words": 11,
+      "paragraphs": 2,
+      "words": 51
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Maria Anna Walburga Ignatia Mozart (30 July 1751 – 29 October 1829), called Nannerl by her friends and family, was a musician and Wolfgang Amadeus Mozart's older sister.",
+          "Mozart toured Europe as a pianist with her brother. When she was 11 years old, she was able to play hard sonatas on the piano. Like her brother, she was very good with music. When she reached the age when she was able to marry, her father thought that her interests should change, and she should pay more attention to her family. All her music that is left are small pieces for the piano. On 23 August 1783, she married Johann Baptist Reichsfreiherr Berchtold von Sonnenburg (1736 – 1801). Johann Baptist was 15 years older than she was. She lived in St. Gilgen, in his apartment, in the house where her mother was born. She had five children, from two marriages. She bore him three children. When he died, she returned to Salzburg with her two surviving children, Leopold and Jeanette.",
+          "Marianne died on 29 October 1829, at 78 years, and was buried in St Peter's Cemetery, Salzburg."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "too thin after cuts (2 paragraphs, 51 words)",
+      "reading grade 0.1 outside 1.0-4.5"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

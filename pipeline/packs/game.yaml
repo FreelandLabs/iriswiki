@@ -1,0 +1,47 @@
+# Topic pack: Game
+# Created from a topic typed into the workflow on 2026-12-04.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: game
+title: "Game"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Game"
+  - "Board game"
+  - "Video game"
+  - "Chess"
+  - "Checkers"
+  - "Go (game)"
+  - "Tic-tac-toe"
+  - "Snakes and ladders"
+  - "Ludo"
+  - "Monopoly (game)"
+  - "Scrabble"
+  - "Connect Four"
+  - "Jigsaw puzzle"
+  - "Hopscotch"
+  - "Hide-and-seek"
+  - "Tag (game)"
+  - "Rock paper scissors"
+  - "Mahjong"
+  - "Dominoes"
+  - "Playing card"
+  - "Hangman (game)"
+  - "Pac-Man"
+  - "Tetris"
+  - "Minecraft"
+  - "Sudoku"
+  - "Crossword"
+  - "Charades"
+  - "Twister (game)"
+  - "Mancala"
+  - "Backgammon"
+  - "Rubik's Cube"
+  - "Marble (toy)"
+  - "Musical chairs"
+  - "Simon Says"
+  - "Tug of war"
+  - "Kendama"
+  - "Yo-yo"
