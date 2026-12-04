@@ -1,0 +1,272 @@
+{
+  "slug": "game",
+  "title": "Game",
+  "aliases": [
+    "Game"
+  ],
+  "packs": [
+    "game"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Game",
+    "revision": 10883837,
+    "url": "https://simple.wikipedia.org/wiki/Game",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Game&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:17:06+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A game is something people often do for fun. Games come in many kinds, and people have played them for thousands of years.",
+  "sections": [
+    {
+      "heading": "What Is a Game?",
+      "paragraphs": [
+        "A game is something that people often do for fun. It is different from [[Labour (economics)|work]]. Many [[Sport|sports]] are games. There are many professional sports. In those cases, people can make money, since sports are a type of [[Entertainment|entertainment]].",
+        "There are many kinds of games, and they use many kinds of equipment. In video games, people often use controllers or a keyboard. They control what happens on a screen. Screens include [[Television|television]], [[Mobile phone|mobile]] screens and computer screens. In [[Card game|card games]], players use [[Playing card|playing cards]]. Some games use your body, such as the [[Kinect|Kinect]]. Most games need equipment, but not always. Children's street games often need no equipment.",
+        "In [[Board game|board games]], players may move pieces on a flat surface called a [[Board game|board]]. The goal of a game can vary. In race games like [[Ludo|ludo]], the goal is to reach the end first. In [[Go (board game)|go]], the goal is to surround more space. In [[Soccer|soccer]], also known as football, the goal is to score more goals. Some games have complicated rules. Some have simple rules."
+      ]
+    },
+    {
+      "heading": "Thinking About Games",
+      "paragraphs": [
+        "[[Ludwig Wittgenstein|Ludwig Wittgenstein]] was probably the first academic philosopher to write about the meaning of the word game. He showed that parts of games, such as [[Play (activity)|play]], rules, and [[Competition|competition]], do not really define what games are. He decided that people use the word game for things that are related, but not closely.",
+        "Dutch [[Johan Huizinga|Johan Huizinga]] was a historian who wrote Homo Ludens (Playing Man) in 1938. The book discusses how important play is in [[Culture|culture]] and [[Society|society]]. Huizinga suggests that play is needed for culture to form.",
+        "French sociologist Roger Caillois said a game is an activity that is free, separate, uncertain, and non-productive. It is also governed by rules and fictitious. Free means it is voluntary. Fictitious means the players know it is not reality.",
+        "Computer [[Game designer|game designer]] Chris Crawford said a game is an interactive, goal-oriented activity. It has [[Conflict|opponents]] to play against. Players and opponents can interfere with each other. Other people have offered their own definitions. One says a game is a form of play with goals and structure."
+      ]
+    },
+    {
+      "heading": "Early History of Games",
+      "paragraphs": [
+        "[[Herodotus|Herodotus]], an ancient Greek historian, wrote a book called The Histories. He wrote it around 440 BC, nearly 2,500 years ago. Some of his stories were not true. It is unknown if this one is.",
+        "Herodotus wrote about King Atys. He ruled about 5,500 years ago in [[Lydia|Lydia]], in western [[Asia Minor|Asia Minor]]. His lands had little food, because the [[Climate|climate]] was bad for [[Agriculture|agriculture]]. The people waited patiently for good times to return. When things did not get better, they tried a plan. They played games for one whole day, so they would not think about food. They ate the next day. They ate every second day for 18 years. In that time they invented [[Dice|dice]], balls, and other games played today.",
+        "Huizinga says games are older than human culture. Ancient people used bones to make the first games. The oldest gaming pieces ever found are 49 small painted stones. They are about 5,000 years old and come from Turkey. One of the first board games, Senet, appeared in [[Ancient Egypt|ancient Egypt]] around 3,500 years ago. The [[Ancient Greece|ancient Greeks]] had a board game like checkers, and many ball games.",
+        "Games appear in all cultures around the world. They bring people together. Games are used to teach, to build friendships, and to show status."
+      ]
+    },
+    {
+      "heading": "The Game of Go",
+      "paragraphs": [
+        "The first mention of [[Go (board game)|Go]] is in [[Ancient China|Chinese]] records. Those records are about 2,400 years old. Go is a two-player strategy game. Players try to win more territory. They place black and white stones on a board of 19 lines by 19 lines.",
+        "In ancient China, a gentleman had to know Go. He also needed [[Calligraphy|calligraphy]], painting, and music. These were seen as the four most important skills. A gentleman needed them to get a good government job. The Chinese brought Go to [[Korea|Korea]]. It entered [[Japan|Japan]] about 1,500 years ago, and it has been popular ever since.",
+        "In March 2016, a [[DeepMind|DeepMind]] [[Computer program|computer program]] beat the best Go players in the world. Go is believed to be the most complex board game ever created. The computer beat South Korean Go master Lee Se-dol. Lee was surprised by the result. He admitted defeat after three and a half hours. [[Demis Hassabis|Demis Hassabis]], who made the program, called it an important moment. Such programs rely on [[Artificial intelligence|artificial intelligence]]."
+      ]
+    },
+    {
+      "heading": "Computer Games",
+      "paragraphs": [
+        "The first [[Video game|computer game]] was probably [[OXO|OXO]]. Alexander Douglas made it in 1952. It was a version of tic-tac-toe. Most people think the first true computer game with players was [[Tennis for Two|Tennis for Two]]. A [[Physics|physics]] scientist named William Higginbotham made it in 1958. He wanted to teach about gravity.",
+        "Early computer games needed a small room full of computers to work. [[Spacewar!|Spacewar!]] was made in 1961 by MIT student [[Steve Russell (computer scientist)|Steve Russell]]. In 1972, the company [[Atari, Inc.|Atari]] made the [[Pong|Pong]] game. It was a huge commercial success, meaning it made a lot of money. This was the true start of computer games played at home."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "entertainment",
+      "definition": "Something that people watch or do to enjoy themselves."
+    },
+    {
+      "word": "philosopher",
+      "definition": "A person who thinks deeply about big questions, like what things mean."
+    },
+    {
+      "word": "historian",
+      "definition": "A person who studies and writes about the past."
+    },
+    {
+      "word": "calligraphy",
+      "definition": "Beautiful, decorated handwriting done with pens or brushes."
+    },
+    {
+      "word": "opponents",
+      "definition": "People or teams that you try to beat in a game or contest."
+    },
+    {
+      "word": "artificial intelligence",
+      "definition": "Computer systems that can do tasks that seem smart, like thinking through a game."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "f347fa32a75fa0a7-640.webp",
+        "320": "f347fa32a75fa0a7-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "An ancient wooden Senet game box with carved hieroglyphs on its side, shown open with small game pieces and a rolled stick scattered on a dark surface.",
+      "caption": "Senet, the first known board game, made in ancient Egypt.",
+      "has_person": false,
+      "credit": "ddenisen (D. Denisenkov), CC BY-SA 2.0",
+      "source_file": "File:Senet game pieces (Tutankhamun).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Senet_game_pieces_(Tutankhamun).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "c8c54b62aeb73887-640.webp",
+        "320": "c8c54b62aeb73887-320.webp"
+      },
+      "width": 640,
+      "height": 620,
+      "alt": "A wooden Go board with many black and white stones placed across its grid, sitting on a tatami mat next to a dark lacquer bowl.",
+      "caption": "Go is played on a wooden board with black and white stones.",
+      "has_person": false,
+      "credit": "Goban1, Public domain",
+      "source_file": "File:FloorGoban.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FloorGoban.JPG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "76ab157c25d92caa-640.webp",
+        "320": "76ab157c25d92caa-320.webp"
+      },
+      "width": 640,
+      "height": 437,
+      "alt": "A pie chart with a black circle and lines pointing to text labels showing the timeline of games, from ancient times like 5,500 years ago to the 2016 Google program that beat the best Go player.",
+      "caption": "This simple pie chart shows how games have changed over thousands of years!",
+      "has_person": false,
+      "credit": "Kevin Jon Johnson, CC BY-SA 4.0",
+      "source_file": "File:Simple Pie Chart Timeline of the History of Games.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Simple_Pie_Chart_Timeline_of_the_History_of_Games.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "6d0f1b5dea3cb401-640.webp",
+        "320": "6d0f1b5dea3cb401-320.webp"
+      },
+      "width": 640,
+      "height": 524,
+      "alt": "Two men in old-fashioned clothes sit at a wooden table with an orange cloth, holding playing cards while one of them smokes a pipe.",
+      "caption": "Two friends enjoy a friendly game of cards.",
+      "has_person": false,
+      "credit": "Paul Cézanne, Public domain",
+      "source_file": "File:Paul Cézanne, 1892-95, Les joueurs de carte (The Card Players), 60 x 73 cm, oil on canvas, Courtauld Institute of Art, London.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_1892-95,_Les_joueurs_de_carte_(The_Card_Players),_60_x_73_cm,_oil_on_canvas,_Courtauld_Institute_of_Art,_London.jpg",
+      "keep": false
+    },
+    {
+      "files": {
+        "640": "e0baf32bc3d1e3c5-640.webp",
+        "320": "e0baf32bc3d1e3c5-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A smiling woman in a blue cap and red striped shirt pulls on a thick rope in a tug of war, with other people pulling behind her on a sandy field.",
+      "caption": "Tug of war is a fun game that you can play almost anywhere with just a rope!",
+      "has_person": true,
+      "credit": "Tech. Sgt. Dan Neely, Public domain",
+      "source_file": "File:Tug-of-war.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tug-of-war.jpg",
+      "keep": false
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "He showed that parts of games, such as play, rules, and competition, do not really define what games are.",
+      "grade": 3.8,
+      "longest_sentence_words": 19,
+      "paragraphs": 16,
+      "words": 826
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A game is something that people often do for fun. It is different from work. Many sports are games, and there are many professional sports. In those cases, people can make money, because it is a type of entertainment.",
+          "There are different kinds of games using many kinds of equipment. For example, in video games, people often use controllers or their keyboard to control what happens on a screen, such as television, mobile screens and computer ones too. In card games, players use playing cards. There are also games that use your body, such as the Kinect. Most games need equipment, but not always. Children's street games often need no equipment.",
+          "In board games, players may move pieces on a flat surface called a board. The object of the game varies. In race-type games like ludo, the object is to reach the end first. In go, the object is to surround more space. In soccer, also known as football, it is to score more goals. Some games have complicated rules, some have simple rules."
+        ]
+      },
+      {
+        "heading": "Ludwig Wittgenstein",
+        "paragraphs": [
+          "Ludwig Wittgenstein was most likely the first academic philosopher to talk about the meaning of the word game. In his Philosophical Investigations, Wittgenstein showed that the elements (parts) of games, such as play, rules, and competition, all fail to really define what games are. He decided that people apply the term game to a range of different human things that are related, but not closely related."
+        ]
+      },
+      {
+        "heading": "Homo Ludens",
+        "paragraphs": [
+          "Homo Ludens (Playing Man) is a book written in 1938 by Dutch historian Johan Huizinga. It discusses the importance of the play element in culture and society. Huizinga suggests that play is a condition for the generation of culture. Indian tevar simulator"
+        ]
+      },
+      {
+        "heading": "Roger Caillois",
+        "paragraphs": [
+          "French sociologist Roger Caillois, in his book Les jeux et les hommes (Games and Men), said that a game is an activity which is these things:",
+          "free: the activity is voluntary; separate: the activity cannot happen everywhere or, all the time; uncertain: the people doing the activity do not know how it will end; non-productive: doing the activity does not make or do anything useful; governed by rules: the activity has rules that are different from everyday life; fictitious: the people doing the activity know that the game is not reality."
+        ]
+      },
+      {
+        "heading": "Chris Crawford",
+        "paragraphs": [
+          "Computer game designer Chris Crawford tried to define the word game using a series of comparisons:",
+          "Something creative is art if it was made because it is beautiful, and entertainment if it was made for money.; Something that is entertainment is a plaything if it is interactive. Movies and books are entertainment, but not interactive.; If a plaything does not have any goals to complete, it is a 'toy. If a plaything has goals, it is a challenge.; If a challenge does not have an opponent, it is a puzzle. If it has an opponent, it is a conflict.; If the player can do better at something than an opponent but cannot affect the opponent, the conflict is a competition. Racing and figure skating are competitions. However, if attacks are allowed, then the conflict qualifies as a game..",
+          "Crawford's definition of a game is: an interactive, goal-oriented activity, with opponents to play against, and where players and opponents can interfere with each other."
+        ]
+      },
+      {
+        "heading": "Other definitions",
+        "paragraphs": [
+          "\"A game is a system in which players engage in an artificial conflict, defined by rules, that results in a quantifiable outcome\".; \"A game is a form of art in which participants, termed players, make decisions in order to manage resources through game tokens in the pursuit of a goal\". (by Greg Costikyan); \"A game is an activity among two or more independent decision-makers seeking to achieve their objectives in some limiting context\".; \"At its most elementary level then we can define game as an exercise of voluntary control systems in which there is an opposition between forces, confined by a procedure and rules in order to produce a disequilibrial outcome\".; \"A game is a form of play with goals and structure\".."
+        ]
+      },
+      {
+        "heading": "History of Games",
+        "paragraphs": [
+          "The first writer of history was Herodotus, an ancient Greek historian. He wrote a book called “The Histories” around 440 BC, which is nearly 2500 years ago. Some of the stories he wrote were not true, and it is unknown if this is one of those.",
+          "Herodotus wrote about king Atys; he ruled about 5,500 [five thousand five hundred] years ago in a country called Lydia. His country was in western Asia Minor, near modern Greece. Atys had a serious problem; his lands had very little food because the climate was not good for agriculture. The people of Lydia demonstrated patience and hoped that the good times of plenty would return.",
+          "But when things failed to get better, the people of Lydia thought up a strange solution for their problem. The path they took to fight their natural need to eat – the hungry times caused by the unusually hard climate - was to play games for one entire day so that they would not think about food. On the next day they would eat, so eating occurred every second day. In this way they passed 18 years, and in that time they invented dice, balls, and other the games commonly played today.",
+          "Games appear in all cultures all over the world, an ancient custom that brings people together for social opportunities. Games allow people to go beyond the limit of the immediate physical experience, to use their imagination. Common features of games include a finish that cannot be predicted, agreed upon rules, competition, separate place and time, imaginary elements, elements of chance, established goals and personal enjoyment. Games are used to teach, to build friendships, and to indicate status.",
+          "In his 1938 history book the Dutch writer, Johan Huizinga, says that games are older than human culture. He sees games as the beginning of complex human activities such as language, law, war, philosophy and art. Ancient people used bones to make the first games. Dice are very early game pieces. Games began as part of ancient religions. The oldest gaming pieces ever found – 49 [forty nine] small painted stones with pictures cut into them from 5,000 [five thousand] years ago – come from Turkey, so perhaps the history of Herodotus is true. One of the first board games, Senet, appears in ancient Egypt around 3,500 [three thousand five hundred] years ago. The ancient Greeks had a board game similar to checkers, and also many ball games.",
+          "The first reference to the game of Go occurs in Chinese records from around 2,400 [two thousand four hundred] years ago. Go is a two-player game of strategy. Players compete to win more territory by placing black and white “stones” on a board made up of 19 [nineteen] lines by 19 [nineteen] lines. Originally the game Go was used by political leaders to develop skill in strategy and mental skill. Knowing how to play Go was required by a Chinese gentleman, along with the skills of artistic writing or calligraphy, painting and the ability to play a musical instrument. These were regarded as the four most important skills. In ancient China, a gentleman had to pass a test in these four key skills in order to get a good paying job in the government. The Chinese brought Go to Korea, and it entered Japan around 1,500 [one thousand five hundred] years ago, and it has been popular ever since.",
+          "In March 2016 a DeepMind computer program beat the best Go players in the world. Go is believed to be the most complex board game ever created. The computer beat the South Korean Go master Lee Se-dol, and Lee was surprised by the result. He acknowledged defeat after three and a half hours of play. Demis Hassabis, who made the DeepMind program, called it an important moment in history, because a machine beat the best person in the world in an intelligent game. Such computer programs rely on what is called artificial intelligence.",
+          "The first computer game that was ever created was probably the game OXO by Alexander Douglas in 1952. It was a version of tic-tac-toe. Most people consider the first true computer game where players actually participate to be Tennis for Two developed in 1958 by the physics scientist William Higginbotham. He wanted to teach about gravity, the force of attraction between masses. These men who created the early computer games did not predict the potential for the popular use of games, because at that period in modern history it took a small room full of computers to make these games work. Another early game was Spacewar!, developed in 1961 by MIT university student Steve Russell. In 1972 the company Atari produced the Pong game which was a huge commercial success; being a commercial success means that it made a lot of money. This was the true beginning of computer games that could be played at home."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "1 photo(s) of real people"
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-04T18:59:37+00:00",
+    "notes": ""
+  }
+}

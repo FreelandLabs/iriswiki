@@ -1,0 +1,38 @@
+{
+  "slug": "unicorn",
+  "title": "Unicorn",
+  "aliases": [
+    "Unicorn"
+  ],
+  "packs": [
+    "unicorn"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Unicorn",
+    "revision": 10904352,
+    "url": "https://simple.wikipedia.org/wiki/Unicorn",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Unicorn&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:14:58+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "",
+  "sections": [],
+  "glossary": [],
+  "images": [],
+  "checks": {
+    "gate": "exclude",
+    "gate_reason": "category 'human gender and sexuality symbols' matches excluded 'sexuality'"
+  },
+  "review": {
+    "decision": "excluded",
+    "reasons": [
+      "category 'human gender and sexuality symbols' matches excluded 'sexuality'"
+    ],
+    "by": "pipeline",
+    "at": "2026-12-04T03:14:58+00:00",
+    "notes": ""
+  }
+}

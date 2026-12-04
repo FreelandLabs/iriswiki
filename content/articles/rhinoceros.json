@@ -1,0 +1,235 @@
+{
+  "slug": "rhinoceros",
+  "title": "Rhinoceros",
+  "aliases": [
+    "Rhinoceros"
+  ],
+  "packs": [
+    "unicorn"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Rhinoceros",
+    "revision": 10628754,
+    "url": "https://simple.wikipedia.org/wiki/Rhinoceros",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Rhinoceros&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:19:32+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A rhinoceros, or rhino for short, is an animal. Rhinos are in a family called Rhinocerotidae.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "A rhino is any [[Animal|animal]] in the [[Family (biology)|family]] Rhinocerotidae. Rhinos are in the [[Order (biology)|order]] [[Perissodactyla|Perissodactyla]].",
+        "Rhinos are also called [[Odd-toed ungulates|odd-toed ungulates]]. There are five living [[Species|species]] of rhino. Two live in [[Africa|Africa]]. Three live in southern parts of [[Asia|Asia]]."
+      ]
+    },
+    {
+      "heading": "Taxonomy",
+      "paragraphs": [
+        "The five kinds are the [[Black rhinoceros|Black rhino]], Diceros bicornis. The [[White rhinoceros|White rhino]] is also called the square-lipped rhino. Its name is Ceratotherium simum.",
+        "The other kinds are the [[Javan rhinoceros|Javan rhino]], Rhinoceros sondaicus. The [[Indian rhinoceros|Indian rhino]] is Rhinoceros unicornis. The [[Sumatran rhinoceros|Sumatran rhino]] is Dicerorhinus sumatrensis."
+      ]
+    },
+    {
+      "heading": "Habitat",
+      "paragraphs": [
+        "All five rhino species live in Africa or Asia. The two African species are the White rhino and the Black rhino.",
+        "The three Asian species are the Javan, Sumatran, and Indian rhinos. Their homes include islands of [[Indonesia|Indonesia]]."
+      ]
+    },
+    {
+      "heading": "Life",
+      "paragraphs": [
+        "A rhino is a [[Herbivore|herbivore]]. That means it eats plants. Its favorite food is plants, branches, bushes, or grass.",
+        "Rhinos have a large horn on the nose. Their horns are not like those of other horned mammals. A rhino's horn is made of [[Keratin|keratin]]. The keratin is packed together very tightly.",
+        "A rhino can weigh up to 2,000 kilograms (4,400 pounds). It can be up to 375 centimeters (12.30 feet) tall."
+      ]
+    },
+    {
+      "heading": "Rhinos and humans",
+      "paragraphs": [
+        "Only the white rhino is not in critical danger of becoming extinct. Rhinos are protected. Still, poaching is a danger.",
+        "Poachers take rhinos for their horns. Rhino horns are used in Asian medicine. They are also used for dagger handles in [[Yemen|Yemen]] and [[Oman|Oman]].",
+        "Losing their [[Habitat|habitat]] is also a danger to rhinos. Governments have made [[Logging|logging]] in rhino habitat illegal. They have made poaching illegal too."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "herbivore",
+      "definition": "An animal that eats only plants."
+    },
+    {
+      "word": "habitat",
+      "definition": "The place where an animal or plant naturally lives."
+    },
+    {
+      "word": "keratin",
+      "definition": "A strong, hard material that is also found in hair and nails."
+    },
+    {
+      "word": "extinct",
+      "definition": "No longer living anywhere on Earth."
+    },
+    {
+      "word": "species",
+      "definition": "One kind of living thing, such as one kind of rhino."
+    },
+    {
+      "word": "poaching",
+      "definition": "Hunting or taking animals or plants illegally."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "d2481f7071715f97-640.webp",
+        "320": "d2481f7071715f97-320.webp"
+      },
+      "width": 640,
+      "height": 426,
+      "alt": "A grid of four photos showing four different rhinoceroses standing or walking outdoors, each with a different body shape and skin color.",
+      "caption": "Four rhinos, each looking a little different from the others!",
+      "has_person": false,
+      "credit": "PaleoMatt, CC BY-SA 4.0",
+      "source_file": "File:Rhino collage.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rhino_collage.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "b0edde051ac423d1-640.webp",
+        "320": "b0edde051ac423d1-320.webp"
+      },
+      "width": 640,
+      "height": 401,
+      "alt": "A grey world map showing the original and current ranges of five rhinoceros species, with coloured outlines and orange or purple patches across Africa and Asia.",
+      "caption": "This map shows where the different kinds of rhinoceros live, past and present.",
+      "has_person": false,
+      "credit": "NordNordWest (talk · contribs), CC BY-SA 3.0",
+      "source_file": "File:Rhinocerotidae distribution map en.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rhinocerotidae_distribution_map_en.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9d71b0bc23fc4d6f-640.webp",
+        "320": "9d71b0bc23fc4d6f-320.webp"
+      },
+      "width": 640,
+      "height": 320,
+      "alt": "A colourful diagram showing overlapping outlines of five rhinoceros species, each in a different colour, standing side by side against a height scale from 0.0m to 2.0m.",
+      "caption": "Five rhinoceros species drawn one over another so you can compare how big each one is.",
+      "has_person": false,
+      "credit": "WikipedianProlific at English Wikipedia, CC BY-SA 3.0",
+      "source_file": "File:Rhinosizes.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rhinosizes.png",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9b1b68a262fa6323-640.webp",
+        "320": "9b1b68a262fa6323-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A large grey white rhinoceros stands beside its small calf on dry grass and dirt in the African bush.",
+      "caption": "A white rhinoceros mother and her baby calf exploring together.",
+      "has_person": false,
+      "credit": "Flickr user James Temple, CC BY 2.0",
+      "source_file": "File:Ceratotherium simum pair Sabi Sand.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceratotherium_simum_pair_Sabi_Sand.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Only the white rhino is not in serious danger of becoming extinct.",
+        "problem": "The source says the white rhino is not in 'critical danger' of extinction. 'Serious danger' changes the degree of the threat level.",
+        "fix": "Only the white rhino is not in critical danger of becoming extinct."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "The two African species are the White rhino and the Black rhino.",
+      "grade": 3.5,
+      "longest_sentence_words": 12,
+      "paragraphs": 12,
+      "words": 259
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A rhinoceros (rhino for short) is any animal in the family Rhinocerotidae. They are in the order Perissodactyla, or odd-toed ungulates. There are five living species. Two of these species are native to Africa. Three of these species are also native to Southern parts of Asia."
+        ]
+      },
+      {
+        "heading": "Taxonomy",
+        "paragraphs": [
+          "Black rhinoceros, Diceros bicornis; White rhinoceros, or square-lipped rhinoceros Ceratotherium simum; Javan rhinoceros, Rhinoceros sondaicus; Indian rhinoceros, Rhinoceros unicornis; Sumatran rhinoceros, Dicerorhinus sumatrensis."
+        ]
+      },
+      {
+        "heading": "Habitat",
+        "paragraphs": [
+          "All five rhinoceros species are native to Africa or Asia. The two species in Africa are the White rhinoceros and the Black rhinoceros. The three species in Asia (including islands of Indonesia) are the Javan rhinoceros, Sumatran rhinoceros, and Indian rhinoceros."
+        ]
+      },
+      {
+        "heading": "Life",
+        "paragraphs": [
+          "The rhinoceros is a herbivore. Its favourite food is plants, branches and bushes (if it is a browser species), or grass (if it is a grazer species).",
+          "Rhinoceroses have a large horn on the nose. Their horns are not like those of other horned mammals: the rhinoceros' horn is made of keratin packed together very tightly.",
+          "The rhinoceroses can weigh up to 2,000 kilograms (4,400 lb) and be up to 375 centimetres (12.30 ft) tall."
+        ]
+      },
+      {
+        "heading": "Rhinoceros and humans",
+        "paragraphs": [
+          "Only the white rhinoceros is not in critical danger of becoming extinct. They are protected, but hunted mainly by poachers, for their horns. The horns are used in Asian medicine, similar to elephants and tigers, and for dagger handles in Yemen and Oman. Loss of habitat is also a danger to rhinos. Governments have made logging their habitat and poaching illegal."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-04T03:20:25+00:00",
+    "notes": ""
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "slug": "board-game",
+  "title": "Board game",
+  "aliases": [
+    "Board game"
+  ],
+  "packs": [
+    "game"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Board game",
+    "revision": 10440324,
+    "url": "https://simple.wikipedia.org/wiki/Board_game",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Board_game&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:19:12+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A board game is a game played with pieces on a board. Many board games have a long history in some cultures, and many others are newer.",
+  "sections": [
+    {
+      "heading": "What is a board game?",
+      "paragraphs": [
+        "A board game is a [[Game|game]] usually played with pieces on a [[Board|board]]. Sometimes the board is just an area with marked spaces.",
+        "Most board games use pieces. Players may move, place, or trade them, based on the rules. The pieces may be [[Money|money]], chips, pawns, or other objects. Board games often use chance with [[Dice|dice]] or cards."
+      ]
+    },
+    {
+      "heading": "Popular games",
+      "paragraphs": [
+        "Many board games have a long history in some cultures. Examples include [[Chess|chess]], [[Checkers|checkers]], [[Backgammon|backgammon]], [[Parqués|parqués]], and [[Go (board game)|go]].",
+        "A great number of popular games were made in the past hundred years. Among them are [[Scrabble|Scrabble]], [[Monopoly (game)|Monopoly]], and [[Sorry! (game)|Sorry!]]"
+      ]
+    },
+    {
+      "heading": "Game boards",
+      "paragraphs": [
+        "Chess and most versions of checkers are played on an 8x8 [[Square (geometry)|square]] board. It has 32 white squares and 32 black squares.",
+        "International checkers is played on a 10x10 square board."
+      ]
+    },
+    {
+      "heading": "Old games",
+      "paragraphs": [
+        "Tafl is older than chess, but not by much. It is pronounced 'tabl' and was later called hneftafl.",
+        "Tafl is an old [[Norse|Norse]] board game with just two types of pieces. Its pieces found in [[Britain|Britain]] have often been wrongly linked to chess.",
+        "Chess has a different board. It also has six kinds of pieces."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pawns",
+      "definition": "Small game pieces, often shaped like little people."
+    },
+    {
+      "word": "dice",
+      "definition": "Small cubes with dots on each side that you roll to get a number."
+    },
+    {
+      "word": "Norse",
+      "definition": "Having to do with the old people who lived in parts of northern Europe long ago."
+    },
+    {
+      "word": "tafl",
+      "definition": "An old board game from the Norse people, played with just two kinds of pieces."
+    },
+    {
+      "word": "square",
+      "definition": "A shape with four equal sides and four square corners."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "34bdc138b0482cd7-640.webp",
+        "320": "34bdc138b0482cd7-320.webp"
+      },
+      "width": 532,
+      "height": 399,
+      "alt": "A wooden tafl board with Celtic knot patterns carved around its edges, shown on a white tablecloth with light and dark game pieces placed on the grid.",
+      "caption": "A reconstructed tafl board with its game pieces, ready to play!",
+      "has_person": false,
+      "credit": "Andreas Zautner, Public domain",
+      "source_file": "File:ZHNEFA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ZHNEFA.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Many board games are very old, and many others are newer.",
+        "problem": "The source says only that many board games have a long history in some cultures. It does not say many are 'very old' overall, which overstates it.",
+        "fix": "Many board games have a long history in some cultures, and many others are newer."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "A board game is a game usually played with pieces on a board.",
+      "grade": 2.5,
+      "longest_sentence_words": 13,
+      "paragraphs": 9,
+      "words": 182
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A board game is a game usually played with pieces on a board, or some area with marked spaces.",
+          "Most board games use pieces that may be moved, placed, or traded depending on the rules of the game. These pieces may be money, chips, pawns, or other objects. Board games may often involve some random chance with dice or cards. There are many board games with a long history in some cultures. Examples of these games are chess, checkers, backgammon, parqués, and go. There are also a great number of popular board games that have been created more recently, in the past hundred years. Among these games are Scrabble, Monopoly and Sorry!.",
+          "Chess, and most versions of checkers, are played on a 8x8 square board with 32 white squares and 32 black squares. International checkers is played on a 10x10 square board.",
+          "Older than chess, but not by much, is tafl (pronounced 'tabl'), later called \"hneftafl\". This is an old Norse board game with just two types of pieces. Its pieces, when found in Britain, have often been wrongly ascribed to chess. In chess, of course, the board is different, and there are six kinds of pieces."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-04T03:19:31+00:00",
+    "notes": ""
+  }
+}

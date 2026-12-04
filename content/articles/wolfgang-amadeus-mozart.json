@@ -1,0 +1,244 @@
+{
+  "slug": "wolfgang-amadeus-mozart",
+  "title": "Wolfgang Amadeus Mozart",
+  "aliases": [
+    "Wolfgang Amadeus Mozart"
+  ],
+  "packs": [
+    "mozart"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Wolfgang Amadeus Mozart",
+    "revision": 11037600,
+    "url": "https://simple.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Wolfgang_Amadeus_Mozart&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:14:59+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Wolfgang Amadeus Mozart was a composer and music teacher. He played instruments and wrote more than 800 musical works.",
+  "sections": [
+    {
+      "heading": "Who was Mozart?",
+      "paragraphs": [
+        "Wolfgang Amadeus Mozart was a [[Composer|composer]]. He also played instruments. He was a music teacher too.",
+        "He was born in [[Salzburg, Austria|Salzburg]]. Salzburg is now in Austria. He was the youngest child of Leopold and Anna Maria Mozart.",
+        "Mozart showed great talent for music from a [[Child prodigy|very early age]]. He toured [[Europe|Europe]] with his parents and older sister. He played for royalty and the top nobles.",
+        "Mozart wrote more than 800 musical works. Many are of the best quality. His [[The Marriage of Figaro|The Marriage of Figaro]], [[Don Giovanni|Don Giovanni]], and [[The Magic Flute|The Magic Flute]] are operas.",
+        "Many people put him with [[Johann Sebastian Bach|Bach]] and [[Ludwig van Beethoven|Beethoven]]. They think all three are among the greatest composers ever."
+      ]
+    },
+    {
+      "heading": "Family and early years",
+      "paragraphs": [
+        "Leopold Mozart was a [[Violin|violinist]] in the [[Orchestra|orchestra]] of the archbishop of Salzburg. He also wrote a book for beginners. The book teaches how to play the violin. It sold very well.",
+        "Young Mozart was very talented from an early age. He played the [[Harpsichord|harpsichord]] and the [[Violin|violin]] by age five. He was also writing little pieces of music. His sister Nannerl was talented too. Their father taught them music and schoolwork.",
+        "The family toured Europe for some years. In London, Mozart played for King [[George III of Great Britain|George III]]. He met [[Johann Christian Bach|Johann Christian Bach]]. He was a son of [[Johann Sebastian Bach|Johann Sebastian Bach]].",
+        "In Italy, Mozart heard a piece called Miserere by [[Gregorio Allegri|Gregorio Allegri]]. He wrote it down from [[Memory|memory]]. He heard it only once. He met the [[Pope|Pope]]. He was given a [[Knighthood|knighthood]].",
+        "In 1782, Mozart wrote a hit opera. It was called Die Entführung aus dem Serail. After Emperor Joseph II heard it, he said, \"Too many notes, dear Mozart.\" Mozart replied, \"Just as many as are necessary, Your Majesty.\" He became friends with the composer [[Joseph Haydn|Joseph Haydn]]. Haydn told Leopold Mozart that his son was the greatest composer he knew."
+      ]
+    },
+    {
+      "heading": "Mozart's music",
+      "paragraphs": [
+        "Mozart's music is among the very best of the [[Classical music period|Classical style]]. People saw form, balance, and elegance as more important than [[Counterpoint|counterpoint]]. Mozart was the first great composer to write music for the piano.",
+        "When Mozart was young, a [[Symphony|symphony]] was usually a short, simple piece. Mozart made the symphony a carefully worked-out piece. It could last up to half an hour. His concertos were also much more advanced than earlier ones.",
+        "Mozart understood people's characters very well. His operas show this clearly. Lorenzo Da Ponte wrote the words for three famous Italian operas. Mozart was also very good at mixing voices together.",
+        "Mozart also wrote popular music. Everybody knows some of his tunes today. One famous piece is a serenade called [[Eine kleine Nachtmusik|Eine kleine Nachtmusik]]."
+      ]
+    },
+    {
+      "heading": "Catalogue of works",
+      "paragraphs": [
+        "Some time after Mozart died, a man named Köchel studied all of Mozart's music. Köchel put the works in [[Chronology|chronological]] order. Köchel gave each work a number. The letter K stands for Köchel.",
+        "The lower numbers are for pieces Mozart wrote when he was young. The higher numbers are for later works. The highest Köchel number is 626. It is for his requiem mass."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "composer",
+      "definition": "A person who writes music."
+    },
+    {
+      "word": "harpsichord",
+      "definition": "An old keyboard instrument that makes sounds by plucking strings."
+    },
+    {
+      "word": "counterpoint",
+      "definition": "Music where two or more separate tunes play at the same time."
+    },
+    {
+      "word": "knighthood",
+      "definition": "An honor given to a person by a king, queen, or the Pope."
+    },
+    {
+      "word": "chronological",
+      "definition": "Put in order by the time things happened."
+    },
+    {
+      "word": "opera",
+      "definition": "A play where the story is sung to music."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "c153d7ffa118c05a-640.webp",
+        "320": "c153d7ffa118c05a-320.webp"
+      },
+      "width": 640,
+      "height": 820,
+      "alt": "A painted portrait of a young man with pale powdered hair tied back, wearing a bright red coat with gold embroidery and white lace at the collar.",
+      "caption": "A painted portrait of a young man in a bright red coat with gold trim and lace.",
+      "has_person": false,
+      "credit": "Barbara Krafft, Public domain",
+      "source_file": "File:Wolfgang-amadeus-mozart 1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "326d65a8ce2e53e8-640.webp",
+        "320": "326d65a8ce2e53e8-320.webp"
+      },
+      "width": 640,
+      "height": 1003,
+      "alt": "A painted watercolour of a man in a red coat playing a violin, a young boy in a blue suit sitting at a harpsichord, and a girl in a pale flowered dress beside him, with tall columns and trees behind them.",
+      "caption": "Leopold, Wolfgang, and Nannerl, about 1763. Father, son, and daughter making music together outdoors.",
+      "has_person": false,
+      "credit": "Louis Carrogis Carmontelle, Public domain",
+      "source_file": "File:Louis Carrogis dit Carmontelle - Portrait de Wolfgang Amadeus Mozart (Salzbourg, 1756-Vienne, 1791) jouant à Paris avec son père Jean... - Google Art Project.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Carrogis_dit_Carmontelle_-_Portrait_de_Wolfgang_Amadeus_Mozart_(Salzbourg,_1756-Vienne,_1791)_jouant_%C3%A0_Paris_avec_son_p%C3%A8re_Jean..._-_Google_Art_Project.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "930336d83ae91923-640.webp",
+        "320": "930336d83ae91923-320.webp"
+      },
+      "width": 640,
+      "height": 885,
+      "alt": "A painted portrait of a man with light brown powdered hair, turned to the side with his eyes cast downward, wearing a brown coat and a white lace cravat against a dark background.",
+      "caption": "An unfinished painted portrait from 1782, showing a man in a brown coat with a white lace cravat.",
+      "has_person": false,
+      "credit": "Joseph Lange, Public domain",
+      "source_file": "File:Mozart (unfinished) by Lange 1782.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mozart_(unfinished)_by_Lange_1782.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 2,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "In 1777, he went on a journey with his mother. In Mannheim, he fell in love with Aloysia Weber. She was 16 years old and studying singing. Mozart wanted to take her to Italy to make her famous, but his father stopped these plans. By 1778, Mozart and his mother were in Paris. His mother died there.",
+        "why": "sexual=1 (Mild romantic mention ('fell in love'); mild mention of mother's death.)"
+      },
+      {
+        "paragraph": "There are several stories about Mozart’s last illness and death, and it is not easy to be sure what happened. He was working on an opera The Magic Flute. It is one of his best works and a very popular opera today. It is written in German, not Italian, like most of his other operas. In some ways, it is like an English pantomime. At the same time that he was working on this, a stranger asked him to compose a requiem. The stranger told him to write it in secret. Mozart also had to write an Italian opera La Clemenza di Tito. The opera was first performed in Prague during September 1791. At the end of September, The Magic Flute was first performed. Mozart then worked very hard at the Requiem. He must have realized that he was already very ill, and that in a way the requiem (a mass for the dead) was for himself. He died in Vienna before he could finish it. Constanze asked another composer, a man called Franz Xaver Süssmayr, to finish the work. Mozart was buried in the St. Marx Cemetery. Mozart had a very simple funeral, even though he was popular. We do not really know exactly why he died, but that it was some disease or illness.",
+        "why": "scary=2 (Death and final illness discussed, with a mysterious stranger and a requiem for himself; mild death detail with an eerie tone.)"
+      },
+      {
+        "paragraph": "As a young man, Mozart worked in Paris, Mannheim and Munich. He later moved to Vienna, where he had some success. There he married Constanze Weber. He died in Vienna after a brief illness. The cause is still unknown.",
+        "why": "after rewrite: sexual=1 (Mild mention of marriage; mild factual mention of death after an illness with unknown cause.)"
+      }
+    ],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "After Emperor Joseph II heard it, he said, \"Too many notes, dear Mozart.\" Mozart replied, \"Just as many as are necessary, Your Majesty.\" He became friends with the composer Joseph Haydn.",
+      "grade": 3.4,
+      "longest_sentence_words": 31,
+      "paragraphs": 16,
+      "words": 488
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Wolfgang Amadeus Mozart (January 27, 1756 – December 5, 1791; pronounced MOHT-sart) was a composer, instrumentalist, and music teacher. His full baptised name was Johannes Chrysostomus Wolfgangus Theophilus Mozart. He was born in Salzburg (then a free archbishopric city within the Holy Roman Empire, now Austria). He was the youngest child of Leopold and Anna Maria Mozart. From a very early age, the young Mozart showed great musical talent. He toured Europe with his parents and older sister \"Nannerl\" for several years. In these tours, he performed for royalty and the aristocratic elite.",
+          "As a young man, Mozart worked in Paris, Mannheim and Munich. He returned to Salzburg. In Salzburg, he worked for the court of the Archbishop of Salzburg. He was restless, aware of his genius, and thought Salzburg too small for his talent. He moved to Vienna where he had some success. In Vienna, he married Constanze Weber. They had two sons. He died in Vienna after a brief but unknown illness.",
+          "Mozart wrote more than 800 musical works. Many have the highest musical quality. His works include the operas The Marriage of Figaro, Don Giovanni, Così fan tutte and The Magic Flute; the symphonies in E-flat major, G minor, and C major (\"Jupiter\"). He wrote concertos for piano, violin, and different wind instruments. He also wrote many chamber pieces, church music, minuets, dances, songs, and a Requiem. Along with Bach and Beethoven, Mozart is viewed as one of the greatest composers who ever lived."
+        ]
+      },
+      {
+        "heading": "Family and early years",
+        "paragraphs": [
+          "Wolfgang Amadeus Mozart (\"Wolfi\" or Wolferl\") was born in Salzburg to Leopold and Anna Maria Mozart. Leopold was a violinist in the orchestra of the archbishop of Salzburg. He was the author of a best-selling introduction to playing the violin.",
+          "Young Mozart had great musical talent at a very early age. He was playing the harpsichord and the violin at the age of five. He was also writing little pieces of music.",
+          "Mozart's sister Maria Anna (\"Nannerl\") was a talented girl. The two children received their musical and academic education from their father. The family toured Europe for a few years. They performed for royals and aristocrats.",
+          "Mozart performed in Munich, Prague, Paris, The Hague and London. In London, he performed for King George III. He met the composer Johann Christian Bach, one of the sons of Johann Sebastian Bach. He sat on the knee of Johann Christian Bach (1735–1782) and improvised a fugue. And here, at the age of eight, he heard his ﬁrst two symphonies performed.",
+          "Eventually, the Mozarts made their way back to Salzburg. But in 1768, they were off again to Vienna. In Vienna, the now twelve-year-old Wolfgang staged a production of his ﬁrst opera, Bastien und Bastienne. And he got sick and had smallpox. He recovered but his face was pock-marked for life. He went to Italy. In Italy, he heard music by many famous Italian composers. Mozart heard a piece called Miserere by Gregorio Allegri. This piece had been written for the Pope for the choir of the Vatican to sing. No one was allowed to see the written music. The reason was so that no one else could copy and sing it. But, Mozart heard the piece once and then wrote it all down from memory. He met the Pope and was given a knighthood (Order of the Golden Spur).",
+          "In 1777, he went on a journey with his mother. In Mannheim, he fell in love with Aloysia Weber. She was 16 years old and studying singing. Mozart wanted to take her to Italy to make her famous, but his father stopped these plans. By 1778, Mozart and his mother were in Paris. His mother died there.",
+          "Mozart wrote some small operas when he was young, but his first really important opera was Idomeneo. It was first performed in Munich in 1780. The next year he went to Vienna. By this time he was working, like his father, for the Archbishop of Salzburg. When he went back to Salzburg he argued with the Archbishop. The Archbishop kicked him out for this. Mozart went off to Vienna. He would spend the rest of his life there.",
+          "In 1782, he married Constanze Weber. She was one of the three younger sisters of Aloysia (who by now was married to someone else). They had seven children, but five of them died in childhood. Mozart’s father did not approve of the marriage. Constanze was a loving wife, but, like Mozart, she was not good at looking after money so they were often very poor.",
+          "In that same year, 1782, Mozart wrote another very successful opera: Die Entführung aus dem Serail (\"The Abduction from the Seraglio\"). There is a famous story about the first performance of the opera. The story is about a short conversation between emperor Joseph II and Mozart. After the emperor heard the opera, he said to Mozart: “too many notes, dear Mozart, too many notes.” Mozart answered: “Just as many as are necessary, Your Majesty.”",
+          "Mozart started many concerts in which he played his own piano concertos. He composed these concertos himself and conducted from the keyboard. Mozart's piano concertos are still very popular today. He wrote 27 piano concertos. All the concertos have a number to know which is which. Popular piano concertos are numbers (Nos.) 20, 21, 23, 24 and 27. Many of the concertos are some of Mozart's best works.",
+          "He met the composer Joseph Haydn and the two men became great friends. They often played together in a string quartet. Haydn said to Leopold Mozart one day: \"Before God and as an honest man I tell you that your son is the greatest composer known to me either in person or by name. He has taste, and what is more, the most profound knowledge of composition.\" Mozart was in the same Masonic Lodge as Haydn. This meant the two were part of a group with similar interests. Mozart dedicated six string quartets to Haydn. They are called the \"Haydn\" Quartets. There are two famous \"Haydn\" Quartets. One of them is called the \"Hunt\" and the other is called \"Dissonance.\"",
+          "In his later years, Mozart was earning less money than before. Aristocrats could not support him with money. The reason was because there was a war. The audiences in Vienna did not give Mozart much support after a few years. That is why he often went to Prague where the audiences loved him. His opera The Marriage of Figaro was very popular. In 1787, he gave the first performance there of his opera Don Giovanni."
+        ]
+      },
+      {
+        "heading": "Illness and death",
+        "paragraphs": [
+          "There are several stories about Mozart’s last illness and death, and it is not easy to be sure what happened. He was working on an opera The Magic Flute. It is one of his best works and a very popular opera today. It is written in German, not Italian, like most of his other operas. In some ways, it is like an English pantomime. At the same time that he was working on this, a stranger asked him to compose a requiem. The stranger told him to write it in secret. Mozart also had to write an Italian opera La Clemenza di Tito. The opera was first performed in Prague during September 1791. At the end of September, The Magic Flute was first performed. Mozart then worked very hard at the Requiem. He must have realized that he was already very ill, and that in a way the requiem (a mass for the dead) was for himself. He died in Vienna before he could finish it. Constanze asked another composer, a man called Franz Xaver Süssmayr, to finish the work. Mozart was buried in the St. Marx Cemetery. Mozart had a very simple funeral, even though he was popular. We do not really know exactly why he died, but that it was some disease or illness."
+        ]
+      },
+      {
+        "heading": "Mozart’s music",
+        "paragraphs": [
+          "Mozart's music, like that of Haydn, is the very best of what we call the Classical style. At the time Mozart started to compose, the Baroque period was just coming to an end. Tastes were changing in music. Form, balance and elegance were thought of as more important than counterpoint. Form is about rhythm, melody, harmony (how the notes fit together), repetition and variation. Mozart was the first great composer to write music for the piano, an instrument which had only just become popular. He wrote almost every kind of music: symphonies, operas, solo concertos, chamber music, especially string quartets and string quintets, and the piano sonata. He also wrote a lot of religious music, including masses. He composed popular music like dances, divertimenti and serenades.",
+          "When Mozart was young, a symphony was usually a short, simple piece for entertainment. Mozart made the symphony into a carefully worked-out piece lasting up to half an hour. His last three symphonies are especially fine masterpieces. They are Symphonies number (shortened as Nos.) 39, 40 and 41. Other popular symphonies are numbers 25, 29, 35, 36 and 38. His concertos, especially his piano concertos, are far more advanced than anything that had been written before. There are many recordings of these concertos, because they are so popular.",
+          "Although Mozart behaved in truly childish ways at times, he was good at understanding human character. This is clear in his operas, where he introduced many subtle effects to describe the characters in the story. Several of his operas were very complex for the time. Many people did not understand them. Mozart's operas are among his greatest works. He understood people's characters very well. He was able to write music which tells us everything about the personalities in the operas. All the operas have a text called a libretto. Usually, the composer writes the music and someone else writes the text. Lorenzo Da Ponte wrote the words and text for three famous operas in Italian. These three Italian operas are: Don Giovanni, Le Nozze di Figaro (The Marriage of Figaro) and Cosi fan tutte. Mozart was very good at combining voices. In these operas, there are clever ensembles and several characters sing at the same time. Mozart creates beautiful symmetry and harmony with these combined voices.",
+          "As well as many great masterpieces, Mozart wrote many pieces in a more popular style, including some tunes that everybody knows today. Famous pieces include his serenade Eine kleine Nachtmusik K525, the Turkish Rondo from his Piano Sonata in A K331, the opening of the Symphony No. 40 in G minor K550, and the birdcatcher’s song from The Magic Flute K620.",
+          "Mozart used many instruments for composing and performing. In his early years, he got to know pianos made by Franz Jakob Späth from Regensburg. Later in Augsburg Mozart got impressed by pianos from Stein. After moving to Vienna the composer purchased an instrument by Walter. Mozart also had his own special violin. It is called the \"Klotz\" violin. The violin still exists today and is in a museum called the Salzburg Mozarteum."
+        ]
+      },
+      {
+        "heading": "Catalogue of works",
+        "paragraphs": [
+          "Some time after Mozart’s death a man called Köchel studied all Mozart’s music. Köchel tried to put them in chronological order, and gave them a number. The lower numbers are music pieces that Mozart composed when he was young. The higher numbers are for later works. The number helps us to know exactly which work is meant, for example Symphony in G minor K183 is not the same piece as Symphony in G minor K550 (K stands for Köchel. Sometimes it is written \"KV550\" standing for \"Köchel Verzeichnis\" i.e. \"Köchel Catalogue\"). The highest Köchel number is 626, his requiem mass."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "approved",
+    "reasons": [
+      "a sentence has 31 words: \"After Emperor Joseph II heard it, he said, \"Too many notes, dear …\""
+    ],
+    "by": "sarajarjoura",
+    "at": "2026-12-04T19:00:57+00:00",
+    "notes": ""
+  }
+}

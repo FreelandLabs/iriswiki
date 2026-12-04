@@ -1,0 +1,181 @@
+{
+  "slug": "ear",
+  "title": "Ear",
+  "aliases": [
+    "Ear"
+  ],
+  "packs": [
+    "sound"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Ear",
+    "revision": 10647432,
+    "url": "https://simple.wikipedia.org/wiki/Ear",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Ear&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:21:16+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The ear is the part of the body that lets animals hear. Many animals do not hear through ears at all.",
+  "sections": [
+    {
+      "heading": "How the ear works",
+      "paragraphs": [
+        "The ear lets animals, including [[Human|people]], hear. People and most [[Mammal|mammals]] have ears. Non-mammals, such as lizards or frogs, can also hear.",
+        "They may have holes instead of external ears. The ear works by sending sound waves to the [[Inner ear|inner ear]].",
+        "[[Vibration|Vibrations]] travel to the brain through an organized group of [[Nerve|nerves]]. This system is called the [[Auditory system|auditory system]]. Auditory means relating to hearing.",
+        "The ear is self-cleaning. Muscles and parts of the head or face push [[Earwax|earwax]] out to the outer ear, like a conveyor belt."
+      ]
+    },
+    {
+      "heading": "Parts of the ear",
+      "paragraphs": [
+        "Mammals have special parts for hearing. Even other land [[Vertebrate|vertebrates]] do not have them.",
+        "These parts include the external ear. They also include three little bones called the [[Ossicles|ossicles]], which carry sounds to the brain.",
+        "The part that sticks out and can be seen is called the pinna."
+      ]
+    },
+    {
+      "heading": "Ears in other ways",
+      "paragraphs": [
+        "Ears are also used in other ways. [[African elephant|African elephants]] use their large ears to cool themselves when it is very hot.",
+        "[[Bat|Bats]] use their ears to find food by [[Echolocation|echolocation]]. Some animals use their ears for [[Signal (biology)|signalling]], or sending messages to each other."
+      ]
+    },
+    {
+      "heading": "Other hearing",
+      "paragraphs": [
+        "In everyday talk, \"ear\" means this [[Sensory receptor|receptor]]. It carries sound and sends signals to the brain.",
+        "The word does not cover the many other ways that fish and [[Invertebrate|invertebrates]] hear. Many animals do not hear through ears.",
+        "[[Spider|Spiders]] have small [[Hair|hairs]] on their [[Leg|legs]] that they hear with."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "mammals",
+      "definition": "Animals that have hair or fur and feed their babies milk from the mother."
+    },
+    {
+      "word": "vibrations",
+      "definition": "Quick back-and-forth shaking movements that make sound."
+    },
+    {
+      "word": "nerves",
+      "definition": "Thin strands that carry messages between the body and the brain."
+    },
+    {
+      "word": "earwax",
+      "definition": "A sticky, yellow substance that keeps the inside of the ear clean."
+    },
+    {
+      "word": "ossicles",
+      "definition": "Three tiny bones inside the ear that carry sound to the brain."
+    },
+    {
+      "word": "echolocation",
+      "definition": "Finding things by listening to the echoes of sounds that bounce back."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "c4b8978913dd040d-640.webp",
+        "320": "c4b8978913dd040d-320.webp"
+      },
+      "width": 640,
+      "height": 919,
+      "alt": "A close-up photo of a person's left ear, with light blonde hair falling around it.",
+      "caption": "This is a left human ear. Can you see the soft curves inside it?",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Earcov.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Earcov.JPG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "7eabd5e89902ac70-640.webp",
+        "320": "7eabd5e89902ac70-320.webp"
+      },
+      "width": 640,
+      "height": 487,
+      "alt": "A labelled diagram of the human ear showing the outer ear, ear canal, eardrum, tiny ear bones, cochlea, semicircular canals and nerves.",
+      "caption": "This drawing shows the parts inside and around your ear that help you hear.",
+      "has_person": false,
+      "credit": "Dan Pickard, Public domain",
+      "source_file": "File:HumanEar.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HumanEar.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Ears help many animals sense sound in different ways.",
+        "problem": "The SOURCE does not say this. It says many animals do not hear through ears at all, and that fish and invertebrates use other hearing methods. The sentence wrongly suggests ears help animals hear in many different ways.",
+        "fix": "Many animals do not hear through ears at all."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Muscles and parts of the head or face push earwax out to the outer ear, like a conveyor belt.",
+      "grade": 4.1,
+      "longest_sentence_words": 19,
+      "paragraphs": 12,
+      "words": 226
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The ear is the part of the body which allows animals (including people) to hear. People and most mammals have ears. Non-mammals, such as lizards or frogs, can also hear, but may have holes instead of external ears. The ear works by directing sound waves to the inner ear. These vibrations are sent to the brain by an organized group of nerves. This system is called the auditory system — auditory meaning relating to hearing and how we hear. The ear is self-cleaning. It uses muscles (such as when the person is chewing or talking) and part of the head or face to push earwax like a \"conveyor belt\" out of the ear, to the outer ear.",
+          "The inner ear is in most vertebrates, but mammals have special adaptations for hearing which even other land vertebrates do not have. These include the external ear and the three little bones which transmit sounds to the brain (the ossicles). The part of the ear that sticks out and can be seen is called the pinna.",
+          "Ears are also used in other ways. African elephants use their large ears to cool themselves when it is very hot. Bats rely on their ears to find prey by echolocation. Some animals use their ears for signalling (sending messages) to each other."
+        ]
+      },
+      {
+        "heading": "Other hearing",
+        "paragraphs": [
+          "In ordinary language, \"ear\" refers to this receptor which conducts sound and sends signals to the brain. It does not refer to the many other methods of hearing found in fish and invertebrates. Many animals do not hear through ears. Spiders have small hairs on their legs that they can hear with."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-04T03:21:40+00:00",
+    "notes": ""
+  }
+}

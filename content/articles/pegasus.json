@@ -1,0 +1,171 @@
+{
+  "slug": "pegasus",
+  "title": "Pegasus",
+  "aliases": [
+    "Pegasus"
+  ],
+  "packs": [
+    "unicorn"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Pegasus",
+    "revision": 9749261,
+    "url": "https://simple.wikipedia.org/wiki/Pegasus",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Pegasus&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:22:17+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Pegasus is a flying horse with wings. He comes from Greek mythology, which is a collection of old Greek stories.",
+  "sections": [
+    {
+      "heading": "Who Is Pegasus?",
+      "paragraphs": [
+        "Pegasus is a flying [[Horse|horse]] with wings in [[Greek mythology|Greek mythology]]. He is the son of [[Poseidon|Poseidon]] and the [[Gorgon|Gorgon]] [[Medusa|Medusa]].",
+        "The myth of Pegasus is interesting. It helps us understand a time long ago."
+      ]
+    },
+    {
+      "heading": "A White Horse",
+      "paragraphs": [
+        "Pegasus is a white horse with wings that can fly. He is very beautiful.",
+        "He can only be controlled with a golden bridle. [[Athena|Athena]] gave the bridle to Bellerophon."
+      ]
+    },
+    {
+      "heading": "Catching Pegasus",
+      "paragraphs": [
+        "Years later, a young man named Bellerophon lived in Corinth. He always longed to ride Pegasus.",
+        "But Pegasus refused to be tamed. Bellerophon prayed to [[Athena|Athena]], the Greek goddess of wisdom. She gave him a golden bridle. With it, he could capture Pegasus."
+      ]
+    },
+    {
+      "heading": "The Chimera",
+      "paragraphs": [
+        "Later, a king's brother sent Bellerophon on a quest. He had to defeat the Chimera, a legendary beast.",
+        "The Chimera had a lion's head and a goat's head on its back. It had the [[Tail|tail]] of a snake and breathed fire. Together, they defeated it. Bellerophon was honored."
+      ]
+    },
+    {
+      "heading": "A Trip to Mount Olympus",
+      "paragraphs": [
+        "Bellerophon decided he wanted to be immortal. He tried to fly with Pegasus to Mount Olympus, home of the gods.",
+        "[[Zeus|Zeus]] was angry. He sent a gadfly to sting Pegasus. Pegasus bucked Bellerophon back to Earth."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bridle",
+      "definition": "A set of straps that fits over a horse's head so a rider can steer it."
+    },
+    {
+      "word": "Chimera",
+      "definition": "A make-believe beast in old stories, made from parts of different animals."
+    },
+    {
+      "word": "quest",
+      "definition": "A long trip or task that a person sets out to do."
+    },
+    {
+      "word": "immortal",
+      "definition": "Able to live forever and never die."
+    },
+    {
+      "word": "gadfly",
+      "definition": "A flying insect that bites or stings animals."
+    },
+    {
+      "word": "goddess",
+      "definition": "A female god, or a god who is a woman, in old stories."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "22b4d46e3c4091d7-640.webp",
+        "320": "22b4d46e3c4091d7-320.webp"
+      },
+      "width": 640,
+      "height": 890,
+      "alt": "A painted illustration of a rider in a green tunic and cap holding reins while flying on a white winged horse, Pegasus, against a pale blue sky above hills with trees.",
+      "caption": "Bellerophon flies through the sky on the winged horse Pegasus!",
+      "has_person": false,
+      "credit": "Mary Hamilton Frye, Public domain",
+      "source_file": "File:The-Winged-Horse.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The-Winged-Horse.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 2,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 2,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Long ago, Perseus killed the monster Medusa using a reflective shield and winged sandals. He cut off her head, which had the hair of poisonous snakes and was so ugly it would turn to stone anyone who looked at it straight on, and from her blood sprang the winged horse Pegasus. Some stories say that Perseus rode Pegasus away, but other stories say he left before Pegasus was born.",
+        "why": "violence=2, scary=2 (Decapitation of Medusa with a weapon is described, plus a monster with snake hair whose gaze turns people to stone and blood is mentioned.)"
+      },
+      {
+        "paragraph": "After Pegasus left Bellerophon, he sired children by horses, and produced offspring, Pegasi.",
+        "why": "sexual=1 (Mild, basic mention of horses having offspring.)"
+      }
+    ],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The Chimera had a lion's head and a goat's head on its back.",
+      "grade": 2.3,
+      "longest_sentence_words": 13,
+      "paragraphs": 10,
+      "words": 190
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Pegasus (Greek: Πήγασος, Pégasos, 'strong') is a flying horse with wings in Greek mythology. He is the son of Poseidon and the Gorgon Medusa.",
+          "The myth of the Pegasus is interesting and educational, and helps us understand an era gone by.",
+          "The Pegasus is a white horse with wings that can fly. It is very beautiful, and can only be controlled with a golden bridle given to Bellerophon by Athena.",
+          "Long ago, Perseus killed the monster Medusa using a reflective shield and winged sandals. He cut off her head, which had the hair of poisonous snakes and was so ugly it would turn to stone anyone who looked at it straight on, and from her blood sprang the winged horse Pegasus. Some stories say that Perseus rode Pegasus away, but other stories say he left before Pegasus was born.",
+          "Years later, there was a young man named Bellerophon, living in Corinth. Bellerophon had always longed to ride Pegasus, but Pegasus refused to be tamed. Bellerophon decided to pray to Athena, who was the Greek goddess of wisdom. Athena gave him a golden bridle that allowed him to capture Pegasus.",
+          "Later, the brother of a king sent Bellerophon on a quest to defeat the Chimera, a legendary beast with the head of a lion that breathed fire, a goat’s head sprouting from its back, and the tail of a snake. Together, they defeated it and Bellerophon was honored. Then Bellerophon decided he wanted to be immortal and tried to fly with Pegasus to Mount Olympus, home of the gods. Zeus, angry, sent a gadfly to sting Pegasus, who bucked Bellerophon back to Earth.",
+          "After Pegasus left Bellerophon, he sired children by horses, and produced offspring, Pegasi."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-04T03:22:38+00:00",
+    "notes": ""
+  }
+}

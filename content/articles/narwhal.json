@@ -1,0 +1,182 @@
+{
+  "slug": "narwhal",
+  "title": "Narwhal",
+  "aliases": [
+    "Narwhal"
+  ],
+  "packs": [
+    "unicorn"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Narwhal",
+    "revision": 10844804,
+    "url": "https://simple.wikipedia.org/wiki/Narwhal",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Narwhal&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-04T03:18:18+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The narwhal is a rarely seen whale that lives in the Arctic. Males have a long tusk, so it is called the unicorn of the sea.",
+  "sections": [
+    {
+      "heading": "Description",
+      "paragraphs": [
+        "Large male narwhals can grow to about 5 meters (15 feet) long. They can weigh up to two tons.",
+        "After its first year, a male narwhal's left tooth grows outward in a spiral. This long tusk can grow to 3 meters (8.75 feet). Some narwhals have two tusks, but this is less common.",
+        "It is not known for sure what the tusk is used for. It may help in getting food or in contests between males. It is not used for hunting.",
+        "Long ago, narwhal sightings may have helped start [[Unicorn|unicorn]] stories. People once found a dead narwhal's horn washed up on the shore. They thought it was a unicorn's horn.",
+        "Narwhals can dive down to about 800 meters. Some can dive as deep as 1,500 meters. This makes them one of the deepest diving sea [[Mammals|mammals]]."
+      ]
+    },
+    {
+      "heading": "Habitat",
+      "paragraphs": [
+        "Narwhals live in the icy waters of the Arctic seas. Thick skin called blubber keeps them warm in the cold water. They do not go far from [[Ice|ice]]. They live in groups of 10 to 100.",
+        "Narwhals are migrating animals. They move from one place to another for a while. In summer, many move closer to land. They can be seen in bays in [[Greenland|Greenland]], northern [[Canada|Canada]], and as far east as [[Russia|Russia]]. In winter, they return to icy waters. There they breathe through small holes in the ice.",
+        "Narwhals can hunt under ice. They like to eat Arctic [[Fish|fish]], such as Greenland halibut and cod. They also eat [[Shrimp|shrimp]] and [[Squid|squid]]. They suck in their prey when it gets close.",
+        "The [[Inuit|Inuit]] people are still allowed to hunt narwhals. They hunt them for meat and for the tusks."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Arctic",
+      "definition": "The very cold region around the North Pole, where it is icy most of the year."
+    },
+    {
+      "word": "blubber",
+      "definition": "A thick layer of fat under an animal's skin that keeps it warm."
+    },
+    {
+      "word": "tusk",
+      "definition": "A long, pointed tooth that sticks out from an animal's mouth."
+    },
+    {
+      "word": "migrating",
+      "definition": "Moving from one place to another, often with the seasons, and then coming back."
+    },
+    {
+      "word": "pregnancy",
+      "definition": "The time when a female animal is growing a baby inside her body before it is born."
+    },
+    {
+      "word": "spiral",
+      "definition": "A shape that winds around and around, like a curly staircase or a snail shell."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "683f1c8f89bcde04-640.webp",
+        "320": "683f1c8f89bcde04-320.webp"
+      },
+      "width": 640,
+      "height": 331,
+      "alt": "Three narwhals with speckled grey-and-white skin swim near the surface of blue-green sea water, and the one on the left has a long, straight tusk pointing forward.",
+      "caption": "Narwhals swimming together in the cool Arctic sea, with one showing off its long tusk!",
+      "has_person": false,
+      "credit": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER, Public domain",
+      "source_file": "File:Pod Monodon monoceros.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "9197303b73951e28-640.webp",
+        "320": "9197303b73951e28-320.webp"
+      },
+      "width": 640,
+      "height": 725,
+      "alt": "A map of the Arctic Ocean showing in solid blue the areas where narwhals regularly live, around Greenland, Canada and Scandinavia, and in striped blue the central Arctic areas where they are seen rarely.",
+      "caption": "Narwhals live mostly in the solid blue areas of this map, but also live in the striped blue areas.",
+      "has_person": false,
+      "credit": "Sansculotte, CC BY-SA 2.5",
+      "source_file": "File:Narwhal distribution map.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Narwhal_distribution_map.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "A female can have a baby once every three years. Her pregnancy lasts 15 months. A newborn is about 2 meters (5 feet) long.",
+        "why": "after rewrite: sexual=1 (Basic mention of pregnancy and birth, factual and suitable for a young child.)"
+      }
+    ],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "They can be seen in bays in Greenland, northern Canada, and as far east as Russia.",
+      "grade": 2.2,
+      "longest_sentence_words": 16,
+      "paragraphs": 9,
+      "words": 276
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The narwhal or narwhale (Monodon monoceros) is a rarely seen Arctic whale. This social whale is known as the \"unicorn of the sea\" because the male has a very long tusk. Very little is known about this whale. Narwhal means \"corpse whale\" in Old Norse."
+        ]
+      },
+      {
+        "heading": "Description",
+        "paragraphs": [
+          "Large male narwhals can grow to a length of 5 m (15 ft), and weigh up to two tons. A female can give birth once every three years, after a pregnancy of 15 months. At birth, the baby narwhal is about 2 m (5 ft) long and weighs about 82 kg (180 lb).",
+          "All narwhals have two teeth in their upper jaw and a tusk. After the first year of a male narwhal's life, its left tooth grows outward, spirally. There are some narwhals that are double-tusked, but they are not as common. This long, single or double tooth projects from its upper jaw and can grow to be 3 m (8.75 ft) long. Tusks are usually twisted in a counterclockwise direction and are hollow inside. The tusk's function is uncertain, perhaps used as a formidable jousting weapon in courtship and dominance rivalry, in getting food, and/or for channeling and amplifying sonar pulses (which they emit). The tusk is not used in hunting. Long ago, narwhal sightings probably reinforced (or started) the unicorn legends. In fact, when people found the horn of a dead narwhal washed up on shore, they thought that they had found the horn of a unicorn.",
+          "Narwhal can dive deep into the sea to around 800 meters, but can also sometimes dive up to 1,500 meters. This makes them one of the deepest diving sea mammals."
+        ]
+      },
+      {
+        "heading": "Habitat",
+        "paragraphs": [
+          "Narwhals live in the icy waters of the Arctic seas. The Narwhal's thick skin, called blubber, keep them warm in the cold water. They do not go far away from ice. Narwhals live in groups of between 10 and 100. Narwhals are migrating animals who like to move from one place to live in another place for a while. In summer, groups of them move closer to land, where they can sometimes be seen in the estuaries, deep fjords, and bays of Greenland, Northern Canada and as far eastern Russia. In Winter they move back to the icy waters, where they breathe from small holes in the ice.",
+          "Narwhals can hunt under ice and like to eat Arctic fish such as the flatfish Greenland halibut, the polar and Arctic cod, shrimp and squid. They suck in their prey when they get close.",
+          "Narwhals are both hunted by polar bears and killer whales. The native Inuit people, sometimes called the Eskimos, are still allowed to hunt the Narwhals for their meat and for the tusks. The tusks are sold with or without carving. The annual value received from Narwhal hunts in Hudson Bay is $530,000, of which $370,000 is for meat, $150,000 for tusks, bones and teeth of males, and $10,000 for teeth and bones of females."
+        ]
+      },
+      {
+        "heading": "Pictures",
+        "paragraphs": [
+          "Paul Nicklen, Canada Archived 2010-08-25 at the Wayback Machine National Geographic Magazine; On National Geographic."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-04T03:18:44+00:00",
+    "notes": ""
+  }
+}
