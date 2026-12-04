@@ -233,12 +233,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "a sentence has 31 words: \"After Emperor Joseph II heard it, he said, \"Too many notes, dear …\""
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-04T19:00:57+00:00",
     "notes": ""
   }
 }

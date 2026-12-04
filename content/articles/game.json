@@ -147,7 +147,7 @@
       "credit": "Paul Cézanne, Public domain",
       "source_file": "File:Paul Cézanne, 1892-95, Les joueurs de carte (The Card Players), 60 x 73 cm, oil on canvas, Courtauld Institute of Art, London.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_1892-95,_Les_joueurs_de_carte_(The_Card_Players),_60_x_73_cm,_oil_on_canvas,_Courtauld_Institute_of_Art,_London.jpg",
-      "keep": true
+      "keep": false
     },
     {
       "files": {
@@ -162,7 +162,7 @@
       "credit": "Tech. Sgt. Dan Neely, Public domain",
       "source_file": "File:Tug-of-war.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tug-of-war.jpg",
-      "keep": true
+      "keep": false
     }
   ],
   "checks": {
@@ -261,12 +261,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "1 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-04T18:59:37+00:00",
     "notes": ""
   }
 }

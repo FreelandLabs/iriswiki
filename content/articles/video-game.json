@@ -108,7 +108,7 @@
       "credit": "quinn norton, CC BY 2.0",
       "source_file": "File:Attention span.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Attention_span.jpg",
-      "keep": true
+      "keep": false
     },
     {
       "files": {
@@ -196,13 +196,13 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "a sentence has 27 words: \"In 1951, Ralph Baer, an American engineer, tried to create \"the best …\"",
       "3 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-04T19:00:16+00:00",
     "notes": ""
   }
 }

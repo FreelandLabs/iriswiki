@@ -123,7 +123,7 @@
       "credit": "Vladimir Barskij, CC BY-SA 3.0",
       "source_file": "File:Ding Liren 2018 (cropped).jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Ding_Liren_2018_(cropped).jpg",
-      "keep": true
+      "keep": false
     },
     {
       "files": {
@@ -168,7 +168,7 @@
       "credit": "Sofonisba Anguissola, Public domain",
       "source_file": "File:The Chess Game - Sofonisba Anguissola.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:The_Chess_Game_-_Sofonisba_Anguissola.jpg",
-      "keep": true
+      "keep": false
     },
     {
       "files": {
@@ -449,12 +449,12 @@
     ]
   },
   "review": {
-    "decision": "pending",
+    "decision": "approved",
     "reasons": [
       "1 photo(s) of real people"
     ],
-    "by": "",
-    "at": "",
+    "by": "sarajarjoura",
+    "at": "2026-12-04T18:59:10+00:00",
     "notes": ""
   }
 }
