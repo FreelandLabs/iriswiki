@@ -1,6 +1,7 @@
 name: Topic requests
 
-# Collects topics grown-ups asked for on the site's "Ask Jasper" page into one GitHub issue, every Monday.
+# Every Monday, posts the topics grown-ups asked for on the site's "Ask Jasper" page since last week as a new
+# GitHub issue, then archives them off the site's request list so they aren't posted again.
 # Needs the REPORTS_TOKEN secret (the same value you gave the worker with `wrangler secret put REPORTS_TOKEN`).
 on:
   schedule:
@@ -39,12 +40,21 @@ jobs:
           jq -n --arg t "$TOPIC" '{topics: [$t]}' | curl -fsS -X POST "$SITE_URL/api/requests/clear" \
             -H "authorization: Bearer $REPORTS_TOKEN" -H "content-type: application/json" -A KidzNook-topic-requests --data-binary @-
       - name: Build the list
-        if: steps.ready.outputs.go == 'true'
-        run: python3 .github/scripts/topic_requests.py requests.md
-      - name: Update the issue
+        id: build
         if: steps.ready.outputs.go == 'true'
         run: |
+          python3 .github/scripts/topic_requests.py requests.md archive.json
+          echo "count=$(jq length archive.json)" >> "$GITHUB_OUTPUT"
+      - name: Open this week's issue
+        if: steps.ready.outputs.go == 'true' && steps.build.outputs.count != '0'
+        run: |
           gh label create topic-requests --color 7C5CFF --description "Topics asked for on the site" 2>/dev/null || true
-          num=$(gh issue list --label topic-requests --state open --json number --jq '.[0].number')
-          if [ -n "$num" ]; then gh issue edit "$num" --body-file requests.md
-          else gh issue create --title "Topic requests" --label topic-requests --body-file requests.md; fi
+          gh issue create --title "Topic requests – $(date -u +%Y-%m-%d)" --label topic-requests --body-file requests.md
+      - name: Archive the posted topics
+        if: steps.ready.outputs.go == 'true' && steps.build.outputs.count != '0'
+        run: |
+          # The worker clears at most 100 topics per call.
+          for i in $(seq 0 100 $(( $(jq length archive.json) - 1 ))); do
+            jq -c --argjson i "$i" '{topics: .[$i:$i+100]}' archive.json | curl -fsS -X POST "$SITE_URL/api/requests/clear" \
+              -H "authorization: Bearer $REPORTS_TOKEN" -H "content-type: application/json" -A KidzNook-topic-requests --data-binary @-
+          done

@@ -87,7 +87,7 @@ To see them:
 2. In `worker/`, run `npx wrangler secret put REPORTS_TOKEN` and paste it.
 3. Add the same value as a GitHub secret named `REPORTS_TOKEN` in the `default` environment.
 
-Every Monday the **Topic requests** workflow updates one issue labelled `topic-requests` with the most-asked topics. To add one, paste it into **Process a topic pack**; that removes it from the list. To drop one, run **Topic requests** with it in *clear*.
+Every Monday the **Topic requests** workflow opens a new issue labelled `topic-requests` with the topics asked for since the week before, then archives them off the site's list so they aren't posted again (a topic asked for again later shows up in a later week's issue). To add one, paste it into **Process a topic pack**; close the issue when you're done with it.
 
 ## Popular articles (optional)
 
