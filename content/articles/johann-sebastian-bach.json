@@ -1,0 +1,214 @@
+{
+  "slug": "johann-sebastian-bach",
+  "title": "Johann Sebastian Bach",
+  "aliases": [
+    "Johann Sebastian Bach"
+  ],
+  "packs": [
+    "bach"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Johann Sebastian Bach",
+    "revision": 10642050,
+    "url": "https://simple.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Johann_Sebastian_Bach&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:17:26+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Johann Sebastian Bach was a German composer and organist. He lived in the Baroque period and wrote many famous works of music.",
+  "sections": [
+    {
+      "heading": "Who was Bach?",
+      "paragraphs": [
+        "Johann Sebastian Bach was born in 1685 in Eisenach. He died in 1750 in Leipzig. His name is pronounced BAHK.",
+        "In his time, Bach was better known as an organist. He is famous for works like the Brandenburg Concertos and the Mass in B minor. He lived in the last part of the [[Baroque music|Baroque]] period.",
+        "Bach wrote almost every kind of music except opera. Most of his life, he worked in a church and wrote church music.",
+        "Most composers later wrote in a new style called the Classical style. Bach always wrote in the Baroque style. Some people thought he was old-fashioned. Today, we know his work is some of the very best Baroque music. Like [[Wolfgang Amadeus Mozart|Mozart]] and [[Ludwig van Beethoven|Beethoven]], Bach is seen as one of the greatest composers ever."
+      ]
+    },
+    {
+      "heading": "Early life",
+      "paragraphs": [
+        "Bach came from a very musical family. His father, Johann Ambrosius Bach, was a trumpeter. Many of his relatives were musicians too. Most of them played several instruments.",
+        "Bach had twenty children. Several became famous composers. These include Carl Philipp Emanuel Bach and Johann Christian Bach.",
+        "When Bach was fifteen, he moved to the small town of [[Lüneburg|Lüneburg]]. At first he sang in the choir. Then his voice got lower, so he played instruments instead.",
+        "He learned by listening to famous organists, like [[Dietrich Buxtehude|Dietrich Buxtehude]]. In 1703 he got his first job, in Arnstadt. He was only 18. He spent four years there as an organist.",
+        "The church members did not understand the extra notes he added to hymn tunes. Bach left and took a job in Mühlhausen. After a year, he moved to the big town of Weimar."
+      ]
+    },
+    {
+      "heading": "Weimar years (1708–1717)",
+      "paragraphs": [
+        "Bach became organist to the Duke of Saxe-Weimar. He wrote many great organ works during this time. Other big churches invited him to play. He was also asked to give advice on organ building.",
+        "Bach was extremely good at [[Improvisation|improvisation]]. Once, a French organist named Louis Marchant was set to compete with him in Dresden. Marchant heard Bach practice the day before. He realized Bach would win, so he left.",
+        "In 1714 Bach became Konzertmeister. This job paid more money. He wrote cantatas for church services. In 1717 he was offered a better-paying job in Cöthen. The Duke did not want him to go, but Bach left."
+      ]
+    },
+    {
+      "heading": "Cöthen (1717–1723)",
+      "paragraphs": [
+        "At Cöthen, Bach worked for Prince Leopold. The Prince loved music and treated Bach well. Bach was in charge of the Prince's music as Kapellmeister, or director of music.",
+        "The organ was not very good, so Bach wrote no organ music here. Nearly all of his orchestra music was written in Cöthen. This includes the [[Brandenburg Concertos|Brandenburg Concertos]]. He also wrote music for violin, cello, and [[Harpsichord|harpsichord]].",
+        "In 1719, the composer George Frideric Handel visited Germany to see his mother. He was only 30 km away from Bach. The two famous musicians never met. Handel wanted to spend his time with his mother, who was old and weak.",
+        "Bach's first wife, Maria Barbara Bach, died in 1720. They had seven children. Soon after, Bach married Anna Magdalena. They had thirteen more children."
+      ]
+    },
+    {
+      "heading": "Leipzig (1723–1750)",
+      "paragraphs": [
+        "In 1723 Bach moved to Leipzig to become Cantor at [[St. Thomas Church, Leipzig|St Thomas Church]]. He was in charge of the music there and at another nearby church. The job was more secure than working at a court. The schools were good for his sons. He stayed in Leipzig until he died.",
+        "Church services were very long, about three hours. Bach wrote many cantatas for them. He directed the choir and orchestra himself. There were about 16 singers and 18 players.",
+        "He wrote the [[St. Matthew Passion|St Matthew Passion]] and the [[St. John Passion|St John Passion]]. These long works tell about the life and death of Jesus. They are among the most famous music ever written.",
+        "Life was not always easy. Sometimes Bach argued with church leaders. He stayed calm and got his way without making enemies. Once, he argued about who could lead the choir sections. The case went to court, and Bach won.",
+        "In 1747 Bach visited King Frederick the Great near [[Berlin|Berlin]]. The king gave him a theme to improvise on the harpsichord. Bach made a fugue from it. Later, he wrote a long piece based on that theme. He called it The Musical Offering and sent it to the king.",
+        "Bach wrote many fugues. He planned a collection called The Art of Fugue. He died before he could finish it. In his last years, Bach became blind, even after two eye operations. In the 1800s, many more people became interested in his music."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "composer",
+      "definition": "A person who writes music."
+    },
+    {
+      "word": "organist",
+      "definition": "A person who plays the organ, a large instrument with pipes and keys."
+    },
+    {
+      "word": "Baroque",
+      "definition": "The name for a time in music history, from about 1600 to 1750."
+    },
+    {
+      "word": "cantatas",
+      "definition": "Pieces of music with singing and instruments, often written for church."
+    },
+    {
+      "word": "improvisation",
+      "definition": "Making up music while you play, instead of reading it from a page."
+    },
+    {
+      "word": "harpsichord",
+      "definition": "An old keyboard instrument that makes a plucked sound."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "11883cf3ef584168-640.webp",
+        "320": "11883cf3ef584168-320.webp"
+      },
+      "width": 640,
+      "height": 831,
+      "alt": "A painted portrait of a man with a white curly wig, dressed in a dark jacket with gold buttons and a white collar, holding a sheet of handwritten music.",
+      "caption": "A painting of Johann Sebastian Bach from 1748, holding some music he wrote.",
+      "has_person": false,
+      "credit": "Elias Gottlob Haussmann, Public domain",
+      "source_file": "File:Johann Sebastian Bach.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "215d02b0d90f4d33-640.webp",
+        "320": "215d02b0d90f4d33-320.webp"
+      },
+      "width": 500,
+      "height": 699,
+      "alt": "An old oil painting of a man with curly, powdered hair, wearing a grey coat with buttons, a white cravat, and a red cloak draped over his shoulder.",
+      "caption": "A painted portrait of Johann Sebastian Bach from 1715, with curly hair and a grey coat.",
+      "has_person": false,
+      "credit": "Johann Ernst Rentsch the Elder (d. 1723), Public domain",
+      "source_file": "File:Young Bach2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_Bach2.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "He is famous for works like the Brandenburg Concertos and the Mass in B minor.",
+      "grade": 2.7,
+      "longest_sentence_words": 15,
+      "paragraphs": 22,
+      "words": 747
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Johann Sebastian Bach (31 March 1685 in Eisenach – 28 July 1750 in Leipzig; pronounced BAHK) was a German composer, who was more known as an organist in his time. He lived in the last part of the Baroque period. He is most famous for his work Toccata and Fugue in D Minor, St. Matthew Passion, St. John Passion, Mass in B minor, and the Brandenburg Concertos. He spent several years working at courts of noblemen. Here he wrote most of his chamber music and orchestral music. Most of his life, however, he worked in a church where he was expected to write church music. Bach wrote almost every kind of music except opera. During the last part of his life most composers were writing in a new style called the Classical style, but Bach always wrote in the Baroque style. That made some people at the time think he was old-fashioned, but today we know that his work is the very best of Baroque music. Along with Mozart and Beethoven, Bach is regarded as one of the greatest composers who has ever lived."
+        ]
+      },
+      {
+        "heading": "Early life",
+        "paragraphs": [
+          "Bach came from a highly musical family. His father, Johann Ambrosius Bach, was a trumpeter at the court of Saxe-Eisenach. Many of his relatives were professional musicians of some sort: violinists and town musicians, organists, Cantors (Directors of Music in a church), court musicians and Kapellmeisters (Directors of Music at a royal court). Most of them played several instruments. Of his twenty children, several became quite famous composers, especially Carl Philipp Emanuel Bach (1714–1788), Johann Christian Bach (1735–1782), Johann Christoph Friedrich Bach and Wilhelm Friedemann Bach (1710–1784).",
+          "When he was fifteen, he went to the small town of Lüneburg. At first he sang treble in the choir and was said to have a very fine treble voice, but his voice very soon got lower, so he made himself useful playing instruments. He learned by listening to famous organists like Reincken (1623–1722) and Dietrich Buxtehude (1637–1707). Bach got his first job in 1703 in Arnstadt. It was a well-paid job for a young boy who was 18 years old. There was a new organ in the church, and Bach already knew a lot about organ building as well as being a brilliant organist. They asked him to examine the new organ, and then they offered him a job. Bach spent four years as organist there. He composed some organ works. Unfortunately, the congregation were not musical enough to like it. They did not understand the ornamental notes he added to the hymn tunes. Bach got rather fed up with the priests who were always complaining about it, so he resigned and took another job in Mühlhausen, not far away. After a year there, he gave up that job and went to a big town called Weimar."
+        ]
+      },
+      {
+        "heading": "Weimar years (1708–1717)",
+        "paragraphs": [
+          "Johann Sebastian was made organist to the Duke of Saxe-Weimar. At the Duke’s court there was a chapel with an organ. Bach composed many of his great organ works at this time. He became very famous as an organist and was invited to play in other big churches and to give advice on organ building. He was extremely good at improvisation. On one occasion he was in Dresden at the same time as a French organist named Louis Marchant. There was going to be a competition between the two men to see who was better at improvisation. Bach was practicing the day before and Marchant heard him. He realized that Bach would win, so he left.",
+          "In 1714 the Duke made Bach Konzertmeister (Concertmaster, a job that paid more money). He had to write cantatas for church services. In 1717 he was offered a job in the town of Cöthen, where he would earn an even better salary. The Duke was angry and did not want him to go, but Bach insisted. So the Duke put Bach in prison for a month. In the end, he had to let him go."
+        ]
+      },
+      {
+        "heading": "Cöthen (1717–1723)",
+        "paragraphs": [
+          "At Cöthen, Bach worked for Prince Leopold. The Prince was very musical and a wonderful man to work for. Bach was Kapellmeister (Director of Music) and was treated well. The organ was not very good, and it was not used much, so Bach did not write any organ music during this period. The Duke had an orchestra, and Bach was in charge. Nearly all Bach’s orchestral works were written in Cöthen: the Brandenburg Concertos, the violin concertos, the orchestral suites, the solo music for violin and for cello, and a lot of keyboard music for harpsichord or clavichord.",
+          "During 1719, the great composer George Frideric Handel, who had moved to England, came to Germany to visit his mother. Bach wanted to meet Handel, who was only 30 km away, but these two famous musicians never met. Handel wanted to spend his limited time in Germany with his mother who was old and frail, knowing that it would be the last time he would see her.",
+          "Bach’s first wife, Maria Barbara Bach, died in 1720. The couple had seven children. Soon afterwards, he married Anna Magdalena with whom he had another thirteen children. However, several of his children died young."
+        ]
+      },
+      {
+        "heading": "Leipzig (1723–1750)",
+        "paragraphs": [
+          "In 1723 Bach moved to Leipzig to take the job of Cantor at the St Thomas Church, a very large church in the town. As Cantor he was in charge of all the music, both at St Thomas and at another church nearby. He also had to compose music for the town. It was an excellent job, and more secure than being at a court. The schools were good for his sons. Bach stayed in Leipzig until his death. He loved his job most of the time and worked very hard. He composed many cantatas for the church services. These services were very long, lasting about three hours. Many of the cantatas he wrote last about 30 minutes. He had assistants to play the organ. Bach himself directed the choir and the orchestra. There were probably 16 singers in the choir and 18 players in the orchestra. He wrote the St Matthew Passion and the St John Passion. Both these works, which are very long, tell the story of Jesus dying on the cross. They are among the most famous pieces of music ever written. He also wrote cantatas for special occasions such as weddings or funerals.",
+          "Life was not always easy, and sometimes there were arguments with the people who ruled the church. The sub-deacon wanted to choose some of the hymns, but this was the Cantor’s job. Bach was a sensible man, and he managed to get his way without making enemies. On another occasion he argued with the headmaster of the school (Bach had to do some teaching at the church school) about who was allowed to choose the choir section leaders. This actually went to court, and Bach won the case.",
+          "Bach often made journeys to other towns. In 1747 he visited the court of Prussian King Frederick the Great near Berlin. The king, a music lover, gave Bach a theme to improvise from on the harpsichord. Bach sat down and improvised a fugue using this theme. Later Bach wrote a very long composition for flute, violin and harpsichord with cello accompaniment, in many movements, all based on this theme. At the end, the theme is heard in 5 of the 6 voices. Bach called it The Musical Offering and he sent it to the king.",
+          "Bach wrote many fugues, eventually he decided to write a collection called The Art of Fugue. His plan was to publish it, but he died before he could finish it (his son later published it in his honor, as Bach's last published piece). In the last year or two of his life, he became blind in spite of two eye operations. In the 19th century more people became interested in Bach, and many of his works were published after he had been dead more than a hundred years."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:18:10+00:00",
+    "notes": ""
+  }
+}

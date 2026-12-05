@@ -1,0 +1,164 @@
+{
+  "slug": "crystal",
+  "title": "Crystal",
+  "aliases": [
+    "Crystal"
+  ],
+  "packs": [
+    "geodes"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Crystal",
+    "revision": 10794932,
+    "url": "https://simple.wikipedia.org/wiki/Crystal",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Crystal&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:25:40+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A crystal is a solid. Its atoms, or molecules, are arranged in a repeating pattern.",
+  "sections": [
+    {
+      "heading": "How Crystals Form",
+      "paragraphs": [
+        "Crystals are made from fluids by [[Crystallization|crystallization]]. This is a kind of [[Phase change|phase change]].",
+        "Usually the fluid is a [[Liquid|liquid]]. But crystals can form from a [[Gas|gas]] too.",
+        "For example, [[Snow|snow]] is water crystals, called [[Ice|ice]]. It forms from air that contains [[Water vapor|water vapor]].",
+        "Crystallization can happen by [[Freezing|freezing]]. It can also happen from a [[Solution|solution]].",
+        "Sometimes heat and [[Pressure|pressure]] are needed. [[Diamond|Diamond]] is a [[Carbon|carbon]] crystal formed under heat and pressure.",
+        "Crystals are found in nature. They can also be made artificially."
+      ]
+    },
+    {
+      "heading": "Facets",
+      "paragraphs": [
+        "The surface of a crystal often has flat areas. These flat areas are called facets.",
+        "Facets form naturally as crystals form. Flat layers of atoms are usually the most stable.",
+        "The atoms in a facet make a regular pattern. It can look like a [[Chess|chess]] board or a [[Honeycomb|honeycomb]].",
+        "Facets reflect light. This gives crystals their shiny or sparkly look.",
+        "Cutting or grinding a crystal can make facets in any shape. This is how some [[Gemstones|gemstones]] for jewelry are made."
+      ]
+    },
+    {
+      "heading": "Kinds of Crystals",
+      "paragraphs": [
+        "Different substances form different types of crystals. Some substances can form more than one type.",
+        "The study of how atoms are arranged in crystals is called [[Crystallography|crystallography]].",
+        "Well-known crystals include [[Table salt|table salt]], [[Diamond|diamond]], and [[Quartz|quartz]]. Table salt crystals are [[Cube|cubes]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "atoms",
+      "definition": "Tiny pieces that everything is made of."
+    },
+    {
+      "word": "crystallization",
+      "definition": "The way a crystal forms from a liquid, gas, or mix of substances."
+    },
+    {
+      "word": "facets",
+      "definition": "Flat, smooth spots on the outside of a crystal."
+    },
+    {
+      "word": "pressure",
+      "definition": "A hard push on something from all sides."
+    },
+    {
+      "word": "crystallography",
+      "definition": "The study of how atoms are arranged inside crystals."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "97fe3de246bd27ac-640.webp",
+        "320": "97fe3de246bd27ac-320.webp"
+      },
+      "width": 640,
+      "height": 644,
+      "alt": "A cluster of clear, pointed quartz crystals fanning out against a black background, with a 1 cm scale bar in the bottom corner.",
+      "caption": "A sparkling cluster of quartz crystals.",
+      "has_person": false,
+      "credit": "Didier Descouens, CC BY-SA 4.0",
+      "source_file": "File:Quartz oisan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quartz_oisan.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "fc2b79e07c04f17a-640.webp",
+        "320": "fc2b79e07c04f17a-320.webp"
+      },
+      "width": 410,
+      "height": 372,
+      "alt": "A 3D diagram of a cube made of small balls and lines, with green balls at the corners and face centres and light blue balls in between, showing how atoms are arranged in a salt crystal.",
+      "caption": "Sodium and chloride ions arranged in a neat, repeating cube pattern, just like in table salt!",
+      "has_person": false,
+      "credit": "H Padleckas, Public domain",
+      "source_file": "File:Sodium chloride crystal.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sodium_chloride_crystal.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "The study of how atoms are arranged in crystals is called crystallography.",
+      "grade": 3.7,
+      "longest_sentence_words": 12,
+      "paragraphs": 14,
+      "words": 203
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A crystal is a solid whose atoms (or molecules) are arranged in a repeating pattern.",
+          "Crystals are made from fluids by Crystallization, which is a kind of phase change. Usually the fluid is a liquid, but crystals can form from a gas too. For example, snow is water crystals (ice) formed from air that contains water vapor (evaporated water). Crystallization can be by freezing from a simple fluid or from a solution. Sometimes heat and pressure needs to be applied to a substance for crystals to form. Diamond is a carbon crystal formed under heat and pressure. Crystals are found naturally or can be made artificially.",
+          "The surface of crystals often have regions that are flat, called facets. Facets occur naturally as crystals form, because flat layers of atoms are usually the most stable. The atoms in a facet are arranged in a regular pattern, such as the pattern of a chess board or a honeycomb. There facets reflect light to give crystals their shiny or sparky appearance. Artificial facets can be made in any shape by cutting or grinding a crystal, which is how some gemstones for jewelry are made.",
+          "Different substances form different types of crystals, and some can form more than one type. The study of the arrangement of atoms in crystals is crystallography. Well-known substances that form crystals are table salt (whose crystals are cubes), diamond, and quartz."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:25:59+00:00",
+    "notes": ""
+  }
+}

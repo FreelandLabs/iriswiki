@@ -1,0 +1,196 @@
+{
+  "slug": "quartz",
+  "title": "Quartz",
+  "aliases": [
+    "Quartz"
+  ],
+  "packs": [
+    "geodes"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Quartz",
+    "revision": 10939252,
+    "url": "https://simple.wikipedia.org/wiki/Quartz",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Quartz&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:24:06+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Quartz is a common mineral found in Earth's crust. It is known for being clear and smooth, and it has many forms.",
+  "sections": [
+    {
+      "heading": "What quartz is",
+      "paragraphs": [
+        "Quartz is a kind of [[Silicate mineral|silicate mineral]]. It is the second most common [[Mineral|mineral]] in [[Earth|Earth's]] [[Continental crust|continental crust]].",
+        "Its [[Crystal structure|crystal structure]] is built from silicon and oxygen. Each piece shares an oxygen atom with another piece.",
+        "Its chemical formula is [[Silicon dioxide|SiO2]], also called [[Silica|silica]]. Quartz is known for being very clear and smooth. This comes from what it is made of."
+      ]
+    },
+    {
+      "heading": "Varieties and uses",
+      "paragraphs": [
+        "There are many kinds of quartz. Some kinds are semi-precious [[Gemstone|gemstones]].",
+        "People have used quartz for a long time. It is used to make [[Jewellery|jewelry]] and carvings. [[Agate|Agate]], [[Amethyst|amethyst]], and [[Rose quartz|rose quartz]] are all forms of quartz.",
+        "Quartz crystals are used in [[Oscillator|oscillators]], such as [[Quartz clock|quartz clocks]]. People also take out [[Silicon|silicon]] to make [[Semiconductor|semiconductors]]. Most sand is tiny bits of quartz.",
+        "Quartz has a hardness of 7 on the [[Mohs scale|Mohs scale]]. The word \"quartz\" comes from the German word \"quarz\"."
+      ]
+    },
+    {
+      "heading": "Fused quartz",
+      "paragraphs": [
+        "Fused quartz is glass made of [[Silicon dioxide|silica]]. It is not [[Crystal|crystalline]].",
+        "Other glass has added ingredients that lower its [[Melting point|melting point]]. Fused quartz does not have these ingredients.",
+        "Fused silica can handle high working and melting temperatures. For some uses, it is better than other glass because it is pure. It is used in many high-tech products."
+      ]
+    },
+    {
+      "heading": "Shocked quartz",
+      "paragraphs": [
+        "Shocked quartz is a form of quartz with a different tiny structure. It forms under intense pressure, but not very high heat. Its crystal structure bends along flat planes inside it. These planes look like lines under a microscope.",
+        "Shocked quartz is found around the world. It is common in [[Impact crater|impact craters]] and in a thin layer between [[Cretaceous|Cretaceous]] and [[Paleogene|Paleogene]] rocks. It is more evidence, along with [[Iridium|iridium]], that a large impact caused the change between these two periods.",
+        "[[Eugene Shoemaker|Eugene Shoemaker]] found shocked quartz in building stones in [[Nördlingen|Nördlingen]], a town in [[Bavaria|Bavaria]]. The stones came from shocked [[Metamorphic|metamorphic]] rocks from a meteor crater."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "mineral",
+      "definition": "A natural solid that is found in the ground and has a set makeup."
+    },
+    {
+      "word": "silica",
+      "definition": "Another name for silicon dioxide, the mix of silicon and oxygen that makes up quartz."
+    },
+    {
+      "word": "gemstone",
+      "definition": "A rock or mineral that is cut and polished to be worn as jewelry."
+    },
+    {
+      "word": "crystalline",
+      "definition": "Made of crystals, which are solids with flat sides and a regular shape."
+    },
+    {
+      "word": "semiconductor",
+      "definition": "A material that carries electricity better than some materials but not as well as metal."
+    },
+    {
+      "word": "microscope",
+      "definition": "A tool that makes very tiny things look big enough to see."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "97fe3de246bd27ac-640.webp",
+        "320": "97fe3de246bd27ac-320.webp"
+      },
+      "width": 640,
+      "height": 644,
+      "alt": "A cluster of clear, pointed quartz crystals fanning out against a black background, with a small scale bar in the corner.",
+      "caption": "A sparkling cluster of quartz crystals!",
+      "has_person": false,
+      "credit": "Didier Descouens, CC BY-SA 4.0",
+      "source_file": "File:Quartz oisan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quartz_oisan.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "d67f34fbedaac21c-640.webp",
+        "320": "d67f34fbedaac21c-320.webp"
+      },
+      "width": 360,
+      "height": 320,
+      "alt": "A rough, cloudy white rock with a pointed top sits on a dark blue cloth against a bright blue background.",
+      "caption": "A lump of white quartz, a rock with a rough, sparkly surface.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:QuartzUSGOV.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:QuartzUSGOV.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "aa41ace06d6462a4-640.webp",
+        "320": "aa41ace06d6462a4-320.webp"
+      },
+      "width": 640,
+      "height": 505,
+      "alt": "A magnified view under a microscope of a pale, clear crystal grain with many fine diagonal lines running through it, set in a golden-brown rocky background.",
+      "caption": "A tiny grain of quartz seen through a microscope, with fine lines cutting across it.",
+      "has_person": false,
+      "credit": "Martin Schmieder, CC BY 3.0",
+      "source_file": "File:Suvasvesi shocked quartz.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suvasvesi_shocked_quartz.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "It is more evidence, along with iridium, that a large impact caused the change between these two periods.",
+      "grade": 3.9,
+      "longest_sentence_words": 18,
+      "paragraphs": 13,
+      "words": 304
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Quartz is a tectosilicate mineral that is the second most common mineral in Earth's continental crust. Its crystal structure is a framework of SiO4 silicon–oxygen tetrahedra. Each shares an oxygen atom with another tetrahedron, so the overall chemical formula is SiO2 or silica. It is also known for its incredibly clear and smooth nature because of its composition.",
+          "There are many different varieties of quartz, some of which are semi-precious gemstones. They have been used for a long time to make jewelry and hardstone carvings. Agate, amethyst, rose quartz are all forms of quartz.",
+          "Quartz crystals are used in oscillators, for example in quartz clocks. People also extract the silicon to make semiconductors. The majority of sand is small quartz bits. Quartz has a mineral hardness of 7. (mohs scale).",
+          "The word \"quartz\" comes from the German word \"quarz\".",
+          "'Fused quartz' is glass made of silica in non-crystalline form. It does not contain other ingredients that are added to other glass to lower the melting point. Fused silica has high working and melting temperatures. For some purposes, fused quartz is better than other types of glass due to its purity. The glass is used in a number of high-tech products.",
+          "Quartz comes in many different types such as clear quartz, smoky quartz, tiger's eye, lemon quartz and many more. There are many microcrystalline types of quartz, like Jasper, Onyx, Agate and Carnelian."
+        ]
+      },
+      {
+        "heading": "Shocked quartz",
+        "paragraphs": [
+          "Shocked quartz is a form of quartz that has a microscopic structure different from normal quartz. Under intense pressure (but limited temperature), the crystalline structure of quartz is deformed along planes inside the crystal. These planes show up as lines under a microscope.",
+          "Shocked quartz is found worldwide, especially in impact craters and in the thin Cretaceous–Paleogene boundary layer. This is at the contact between Cretaceous and Paleogene rocks. It is further evidence (in addition to iridium enrichment) that the transition between the two geologic periods was caused by a large impact. Eugene Shoemaker discovered it in building stones in the Bavarian town of Nördlingen. The stones were from shocked metamorphic rocks, such as breccia, of a meteor crater."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:24:35+00:00",
+    "notes": ""
+  }
+}

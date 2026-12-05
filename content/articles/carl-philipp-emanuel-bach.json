@@ -1,0 +1,217 @@
+{
+  "slug": "carl-philipp-emanuel-bach",
+  "title": "Carl Philipp Emanuel Bach",
+  "aliases": [
+    "Carl Philipp Emanuel Bach"
+  ],
+  "packs": [
+    "bach"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Carl Philipp Emanuel Bach",
+    "revision": 10985050,
+    "url": "https://simple.wikipedia.org/wiki/Carl_Philipp_Emanuel_Bach",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Carl_Philipp_Emanuel_Bach&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:25:03+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Carl Philipp Emanuel Bach was a German musician and composer. He was said to be one of the greatest harpsichord players of his time.",
+  "sections": [
+    {
+      "heading": "Early life",
+      "paragraphs": [
+        "Bach was born in [[Weimar|Weimar]] on 8 March 1714. His [[Godparent|godfather]] was the composer [[Georg Philipp Telemann|Georg Philipp Telemann]]. He stayed in contact with him throughout his life.",
+        "His father taught him to play music when he was young. In 1723, his father moved the family to [[Leipzig|Leipzig]]. His father had a position as Kantor at the Thomasschule. After finishing school, Bach went to Leipzig University. He trained as a lawyer."
+      ]
+    },
+    {
+      "heading": "Hamburg",
+      "paragraphs": [
+        "After Telemann died at the end of 1767, Bach replaced him. He became the director of [[Church music|church music]] for five churches in [[Hamburg|Hamburg]]. His duties included teaching music. He organized about 200 musical performances a year.",
+        "This job let Bach write church music. His works include 21 settings of the Passion, 70 [[Cantata|cantatas]], [[Motet|motets]] and [[Christian liturgy|liturgies]]. He also organized concerts and other performances all year.",
+        "Bach became ill in the summer of 1788. He died from a chest illness on 14 December. He was buried in the Church of St. Michael in Hamburg. His grave was forgotten. It was found again in 1925."
+      ]
+    },
+    {
+      "heading": "Composer",
+      "paragraphs": [
+        "Bach wrote nearly 200 keyboard works while he was in Berlin. Most of them were [[Sonata|sonatas]]. He built a network of people around Europe. They sold printed copies of his pieces. This brought him a large income.",
+        "The king did not see Bach as a composer. Bach still dedicated some of his pieces to the king. In 1773, Bach wrote that many of his works were written as a business to make money.",
+        "Bach also helped his father's music become better known. He arranged the printing and sales of it. He kept his father's original manuscripts safe. Because of this, some survived, including the St. John Passion and the St. Matthew Passion. Other manuscripts were given to [[Wilhelm Friedemann Bach|Wilhelm Friedemann Bach]], who sold them. They are now lost.",
+        "Bach also wrote pieces for himself. They helped him test his ideas and theories about music. In 1768, he moved to [[Hamburg|Hamburg]]. There he began writing music with more [[Emotion|emotion]]. He called it \"Empfindsamer,\" meaning \"sentimental.\"",
+        "This was a time of big changes in music. Music moved from the [[Baroque|baroque]] style of his father to the [[Classical music period|classical]] works of Mozart and Haydn. His music has parts of both styles. It does not fit easily into later categories. So it is not played as often today. His father's music is much more famous. Still, C. P. E. Bach's music had a bigger influence on later composers.",
+        "Most keyboard instruments Bach used were made by [[Gottfried Silbermann|Gottfried Silbermann]]. Silbermann was a well-known builder at that time. In the 21st century, people can hear the instruments Bach used. Some modern piano builders have recreated them."
+      ]
+    },
+    {
+      "heading": "Writer",
+      "paragraphs": [
+        "Bach wrote his book, Essay on the True Art of Playing Keyboard Instruments, in 1755 while in Berlin. The book is important for two reasons. It was the first book to teach players to use their thumbs. Today, this is standard practice.",
+        "It was also the first book to say that emotion is an important part of a performer's skills. Bach said it is as important as technical ability. The book is still used today as a reference. It explains how to play [[Ornamentation (music)|ornamentation]] and how to improvise in the late baroque style.",
+        "Bach wrote his [[Autobiography|autobiography]] in 1773. It shows that his father was mainly influenced by religion. Bach was influenced by ideas from art and philosophy. He had a collection of 400 paintings. They showed people whose ideas and works he admired."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "cantatas",
+      "definition": "Short musical pieces with singing, often written for church."
+    },
+    {
+      "word": "sonatas",
+      "definition": "Music pieces for one instrument, usually in several parts."
+    },
+    {
+      "word": "ornamentation",
+      "definition": "Extra notes and decorations added to music to make it more fancy."
+    },
+    {
+      "word": "autobiography",
+      "definition": "A book that a person writes about their own life."
+    },
+    {
+      "word": "baroque",
+      "definition": "A style of music from about 1600 to 1750, with lots of detail and feeling."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "55e650f152ab3be8-640.webp",
+        "320": "55e650f152ab3be8-320.webp"
+      },
+      "width": 640,
+      "height": 841,
+      "alt": "A soft, old-fashioned painted portrait of a man with white curled hair and a light brown coat, looking toward the viewer.",
+      "caption": "A painted portrait of a man from long ago, with white hair and a warm tan coat.",
+      "has_person": false,
+      "credit": "After Johann Philipp Bach, Public domain",
+      "source_file": "File:Carl Philipp Emanuel Bach.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Philipp_Emanuel_Bach.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "b637381113af2f77-640.webp",
+        "320": "b637381113af2f77-320.webp"
+      },
+      "width": 640,
+      "height": 439,
+      "alt": "A grand palace room with a glittering chandelier, where a man in a fancy coat plays the flute standing beside a music stand, while a crowd of people in elegant old-fashioned clothes listens and another man sits at a keyboard.",
+      "caption": "King Frederick II plays the flute while Bach accompanies him on the keyboard in a splendid palace room.",
+      "has_person": false,
+      "credit": "Adolph von Menzel, Public domain",
+      "source_file": "File:Adolph Menzel - Flötenkonzert Friedrichs des Großen in Sanssouci - Google Art Project.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Fl%C3%B6tenkonzert_Friedrichs_des_Gro%C3%9Fen_in_Sanssouci_-_Google_Art_Project.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "a526dfd9a141135f-640.webp",
+        "320": "a526dfd9a141135f-320.webp"
+      },
+      "width": 640,
+      "height": 462,
+      "alt": "An old printed page of music with four staff lines of notes and German song words, under the heading 'Geistliche Oden und Lieder mit Melodien'.",
+      "caption": "A page from an old songbook, with music and words for a hymn that Bach's family might have sung.",
+      "has_person": false,
+      "credit": "Carl Philip Emanuel Bach (music), Christian Fürchtegott Gellert (text), George Ludewig Winter (publisher), Public domain",
+      "source_file": "File:CPEBach-Gellert-Oden-example1771.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CPEBach-Gellert-Oden-example1771.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 1,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "In 1740 he moved to Berlin to become the harpsichord player for Frederick the Great. Frederick played the flute, and it was Bach's job to provide the keyboard accompaniment. This left him with plenty of time to compose music. Bach married Johanna Maria Dannemann in 1744. They had a number of children, but only three lived to be adults. His son, also named Johann Sebastian Bach, became a painter in Rome, but died at the age of 30. Life in Berlin became difficult for Bach during the Seven Years' War. Frederick was often away and so there was little musical activity in the court. He was paid with paper money which did not keep its value, and so he had to be careful with his spending. There was also criticism of his playing style, it was becoming \"affected\", too modern for the conservative tastes of Frederick's court.",
+        "why": "sexual=1 (Mild mention of the Seven Years' War; marriage and having children (basic, factual); a son's death at age 30.)"
+      }
+    ],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Bach wrote his book, Essay on the True Art of Playing Keyboard Instruments, in 1755 while in Berlin.",
+      "grade": 3.7,
+      "longest_sentence_words": 18,
+      "paragraphs": 14,
+      "words": 574
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Carl Philipp Emanuel Bach (8 March 1714 – 14 December 1788) was a German musician and composer. He was the second of five sons of Johann Sebastian Bach and Maria Barbara Bach. He was said to be one of the greatest harpsichord players of his time. He wrote a book called Essay on the True Art of Playing Keyboard Instruments (1755), which was used by Mozart, Haydn and Beethoven."
+        ]
+      },
+      {
+        "heading": "Early life",
+        "paragraphs": [
+          "Bach was born in Weimar on 8 March 1714. His godfather was the composer Georg Philipp Telemann, and he stayed in contact with him throughout his life. He was taught to play music at an early age by his father. His father moved the family to Leipzig in 1723 where he had a position as Kantor at the Thomasschule. After finishing school Bach went to Leipzig University and trained as a lawyer."
+        ]
+      },
+      {
+        "heading": "Berlin",
+        "paragraphs": [
+          "In 1740 he moved to Berlin to become the harpsichord player for Frederick the Great. Frederick played the flute, and it was Bach's job to provide the keyboard accompaniment. This left him with plenty of time to compose music. Bach married Johanna Maria Dannemann in 1744. They had a number of children, but only three lived to be adults. His son, also named Johann Sebastian Bach, became a painter in Rome, but died at the age of 30. Life in Berlin became difficult for Bach during the Seven Years' War. Frederick was often away and so there was little musical activity in the court. He was paid with paper money which did not keep its value, and so he had to be careful with his spending. There was also criticism of his playing style, it was becoming \"affected\", too modern for the conservative tastes of Frederick's court."
+        ]
+      },
+      {
+        "heading": "Hamburg",
+        "paragraphs": [
+          "After Telemann died at the end of 1767, Bach was able to replace him as the director of church music for the five churches in Hamburg. His duties included teaching music, and organising about 200 musical performances a year. This position allowed Bach to write church music including 21 settings of the Passion, 70 cantatas, motets and liturgies. He also organised concerts and other performances throughout the year. Bach became ill in the summer of 1788 and died from a chest ailment on 14 December. He was buried in the Church of St. Michael in Hamburg. His grave was forgotten, and only rediscovered in 1925."
+        ]
+      },
+      {
+        "heading": "Composer",
+        "paragraphs": [
+          "Bach wrote nearly 200 keyboard works, mainly sonatas while at Berlin. He was able to develop a network of people around Europe who were able to sell printed copies of his pieces which brought in a considerable income. The king however did not regard him as a composer, even though Bach dedicated some of his compositions to him. Bach wrote in 1773 that many of his compositions were simply written as a business to make money. Bach also helped make his father's music more widely known. he arranged the printing and sales of his music. Bach protected his father's original manuscripts, and it is because of this that some of them, including the St. John Passion and the St. Matthew Passion, have survived. Other manuscripts of Johann Sebastian's were given to Wilhelm Friedemann Bach, who sold them and they are now lost.",
+          "There were other compositions that C. P. E. Bach wrote for himself, to develop his ideas and theories of music. After leaving Berlin and moving to Hamburg in 1768 he began writing music with more emotion, which he described as \"Empfindsamer\" meaning \"sentimental\". This was a time of great changes in musical style, from the baroque work of his father, to the classical works of Mozart and Haydn. His music has elements of both, and does not easily fit into the categories that have been created since. Because of this, his music is not played as much in modern times. His father's music has become much more famous, but C. P. E. Bach's music had a greater influence on the composers that came after him.",
+          "Most of the keyboard instruments used by Bach (clavichord and fortepiano) were made by Gottfried Silbermann, at that time a well-known builder of keyboard instruments. In the 21st century, people have a chance to hear the instruments used by Bach, because the are being recreated by some modern piano builders."
+        ]
+      },
+      {
+        "heading": "Writer",
+        "paragraphs": [
+          "Bach wrote his book, the Essay on the True Art of Playing Keyboard Instruments in 1755 while in Berlin. This book is important for two reasons. It was the first book to teach players to use their thumbs, which is now standard practice. Secondly it was the first to talk about emotion as being an important part of a performer's skills; as important as technical ability. It is still in use today as the reference book on how to correctly play the ornamentation and how to improvise in the late baroque style. Bach wrote his autobiography in 1773. This shows that where his father was mainly influenced by religion, Bach was influenced by ideas from art and philosophy. He had a collection of 400 paintings of people whose ideas and works he admired."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:25:39+00:00",
+    "notes": ""
+  }
+}

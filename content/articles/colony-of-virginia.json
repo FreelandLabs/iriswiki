@@ -1,0 +1,187 @@
+{
+  "slug": "colony-of-virginia",
+  "title": "Colony of Virginia",
+  "aliases": [
+    "Colony of Virginia"
+  ],
+  "packs": [
+    "thirteen-american-colonies"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Colony of Virginia",
+    "revision": 9798136,
+    "url": "https://simple.wikipedia.org/wiki/Colony_of_Virginia",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Colony_of_Virginia&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:18:58+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The Colony of Virginia was the first of the thirteen colonies in North America. It later became one of the first states in the United States.",
+  "sections": [
+    {
+      "heading": "Virginia Colony",
+      "paragraphs": [
+        "The Colony of Virginia was also called Virginia Colony. It was the first of the [[Thirteen Colonies|thirteen colonies]] in [[North America|North America]]."
+      ]
+    },
+    {
+      "heading": "Location",
+      "paragraphs": [
+        "When Virginia was first settled, it was a huge [[Geography|geographic area]]. It was [[England|England]]'s claim on all of North America.",
+        "After the United States was formed, the new government made several areas from the colony.",
+        "The new government formed the entire state of Illinois, Indiana, Kentucky, and West Virginia. Parts of Ohio and all of Virginia were also formed."
+      ]
+    },
+    {
+      "heading": "Name",
+      "paragraphs": [
+        "The name Virginia was first used by [[Walter Raleigh|Sir Walter Raleigh]] and [[Elizabeth I|Queen Elizabeth I]] in 1584.",
+        "After the [[English Civil War|English Civil War]] in the mid-[[17th century|17th century]], [[Charles II of England|King Charles II]] gave the colony a nickname. He called it \"The Old [[Dominion|Dominion]].\"",
+        "The nickname honored the colony's [[Loyalty|loyalty]] to the [[British Crown|British Crown]]. This was during the [[Commonwealth of England|Commonwealth of England]] era, from 1649-1660. In that time, the [[Monarchy|monarchy]] was ended."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "European explorers first found modern-day Virginia in the late [[16th century|16th century]].",
+        "In 1584 England tried to start its first colony in the New World. It was the [[Roanoke Colony|Roanoke Colony]]. Because of the Anglo-Spanish War, no one could return for four years. When ships arrived in 1590, the colonists were mysteriously gone.",
+        "In 1607 people working for the Virginia Company of London settled Virginia again at [[Jamestown, Virginia|Jamestown]]. This time, the [[Colony|colony]] succeeded. Jamestown became the first successful English settlement in the New World.",
+        "The Virginia Company lost its charter in 1624. It had not made a [[Profit|profit]]. So it lost the legal rights to control the colony.",
+        "Then the British Crown took over the colony. It stayed an English colony until the [[American Revolution|American Revolution]]. Virginia was one of the first colonies to be [[U.S. state|made a state]] in the new United States of America."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "colony",
+      "definition": "A place that people from another land move to and live in, and that is ruled by that land."
+    },
+    {
+      "word": "charter",
+      "definition": "A special paper from a ruler that gives a group permission to do certain things."
+    },
+    {
+      "word": "profit",
+      "definition": "The money a business has left after it pays all its costs."
+    },
+    {
+      "word": "monarchy",
+      "definition": "A country that is ruled by a king or a queen."
+    },
+    {
+      "word": "loyalty",
+      "definition": "Being faithful and true to a person, group, or country."
+    },
+    {
+      "word": "settlement",
+      "definition": "A new place where people go to live and build homes."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "c0b6ec6a0e4e1bf1-640.webp",
+        "320": "c0b6ec6a0e4e1bf1-320.webp"
+      },
+      "width": 600,
+      "height": 627,
+      "alt": "A colourful historical map showing the Colony of Virginia from 1607 to 1776, with regions labelled for Virginia, North Carolina, Pennsylvania, New York, Maryland and claimed lands around the Great Lakes, plus the 1609 Virginia Charter lines.",
+      "caption": "This map shows how big the Colony of Virginia was before the American Revolution.",
+      "has_person": false,
+      "credit": "Unknown author, CC BY-SA 2.5",
+      "source_file": "File:Virginiacolony.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Virginiacolony.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References"
+    ],
+    "images_dropped": [
+      {
+        "file": "Richard of Jamestown; a story of the Virginia colony (1910) (14751110584).jpg",
+        "why": "license 'No restrictions' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "The new government formed the entire state of Illinois, Indiana, Kentucky, and West Virginia. Parts of Ohio and Virginia were also formed.",
+        "problem": "The source says the entire state of Virginia was formed from the colony, not just parts of it. Only Ohio was partly formed.",
+        "fix": "The new government formed the entire state of Illinois, Indiana, Kentucky, and West Virginia. Parts of Ohio and all of Virginia were also formed."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Virginia was one of the first colonies to be made a state in the new United States of America.",
+      "grade": 2.7,
+      "longest_sentence_words": 19,
+      "paragraphs": 12,
+      "words": 287
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Colony of Virginia (also known as Virginia Colony) was the first of thirteen colonies in North America."
+        ]
+      },
+      {
+        "heading": "Location",
+        "paragraphs": [
+          "When the Virginia Colony was first settled, it was a huge geographic area that was England's claim on all of North America.",
+          "After the United States was formed, the new government formed all of these areas from the Colony of Virginia:",
+          "The entire state of Illinois; The entire state of Indiana; The entire state of Kentucky; The entire state of West Virginia; Parts of Ohio; Virginia."
+        ]
+      },
+      {
+        "heading": "Name",
+        "paragraphs": [
+          "The name Virginia was first applied by Sir Walter Raleigh and Queen Elizabeth I in 1584.",
+          "After the English Civil War in the mid-17th century, King Charles II nicknamed the Virginia Colony \"The Old Dominion\". This name honored the Colony's loyalty to the British Crown during the Commonwealth of England era (a period from 1649-1660 when the monarchy was ended)."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "European explorers first found modern-day Virginia in the late 16th century. In 1584 England tried to establish its first colony in the New World: the Roanoke Colony. Because of the Anglo-Spanish War, nobody could return to re-supply the colony for four years. When ships finally arrived in 1590, the Roanoke colonists were mysteriously gone.",
+          "In 1607 Virginia was settled again at Jamestown by people working for the Virginia Company of London. This time, the colony succeeded. Jamestown became the first successful English settlement in the New World. However, the Virginia Company had its charter cancelled in 1624 for not making a profit. This meant they lost the legal rights to control the Virginia Colony.",
+          "At this point, the British Crown took over the colony. It remained an English colony until the American Revolution. Virginia was one of the first colonies to be made a state in the new United States of America."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:19:25+00:00",
+    "notes": ""
+  }
+}

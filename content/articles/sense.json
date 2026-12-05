@@ -1,0 +1,140 @@
+{
+  "slug": "sense",
+  "title": "Sense",
+  "aliases": [
+    "Sense"
+  ],
+  "packs": [
+    "senses"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Sense",
+    "revision": 5573302,
+    "url": "https://simple.wikipedia.org/wiki/Sense",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Sense&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:18:11+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Sense is a word with several meanings. This article looks at the senses people and animals use, and at how the word sense is used in language.",
+  "sections": [
+    {
+      "heading": "The sensory system of animals",
+      "paragraphs": [
+        "The human [[Sensory system|sensory system]] is usually said to have six senses.",
+        "[[Hearing|Hearing]] is the sense of sound. We hear sound with our [[Ear|ears]]. [[Sight|Sight]] is the sense of seeing things with our [[Eye|eyes]].",
+        "[[Touch|Touch]] is the sense of feeling things with our [[Skin|skin]]. [[Taste|Taste]] is the sense of flavor, which we notice with our [[Tongue|tongues]]. [[Olfaction|Smell]] is the sense of smelling things with our [[Nose|noses]].",
+        "[[Kinesthetic|Kinesthetic]] sense is knowing where your whole [[Body|body]] is. It also means knowing where it is not.",
+        "Other animals may have other senses. [[Fish|Fish]] have [[Lateral line|lateral lines]]. These detect changes in the water pressure around them. Some fish can also detect changes in [[Electric field|electric fields]]."
+      ]
+    },
+    {
+      "heading": "Sense in language",
+      "paragraphs": [
+        "When a word has several meanings, we can say it is used \"in the sense of\" some context. In [[Basic English|Simple English]], we avoid using words in unusual senses.",
+        "In language, sense is the meaning that words carry. People also use it to check if an [[Argument|argument]] or [[Statement|statement]] is correct and understood.",
+        "\"That makes no sense\" and \"That is nonsense\" are examples from everyday [[Speech|speech]].",
+        "Phrases like \"economic sense\" often signal a [[Political|political]] [[Dispute|dispute]]. Sometimes they show that terms were not defined correctly.",
+        "[[Common sense|Common sense]] is thinking based on wide experience of life. It once meant practical wisdom. The term has a long history in [[Politics|politics]]. It is often used to say an idea will be accepted or rejected because of [[Human nature|human nature]], which means what people are like."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sensory",
+      "definition": "Having to do with the senses, like seeing, hearing, and feeling."
+    },
+    {
+      "word": "kinesthetic",
+      "definition": "Knowing where your body is and how it is moving."
+    },
+    {
+      "word": "lateral line",
+      "definition": "A line of sense organs along a fish's side that feels water moving around it."
+    },
+    {
+      "word": "pressure",
+      "definition": "A push that a liquid or gas puts on things around it."
+    },
+    {
+      "word": "electric field",
+      "definition": "An area around something that has electricity where it can push or pull other things."
+    },
+    {
+      "word": "dispute",
+      "definition": "An argument or disagreement between people."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "It is often used to say an idea will be accepted or rejected because of human nature, which means what people are like.",
+      "grade": 4.2,
+      "longest_sentence_words": 23,
+      "paragraphs": 10,
+      "words": 239
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "There are several meanings of the word sense. This page is for disambiguation - there are more detailed articles on each meaning:",
+          "When a word has several meanings, one can refer to it as being used \"in the sense of...\" some context or other. In Simple English for instance we avoid using words in unusual senses."
+        ]
+      },
+      {
+        "heading": "The sensory system of animals",
+        "paragraphs": [
+          "The human sensory system is usually said to have six senses:",
+          "Hearing is the sense of sound that comes into our ears.; Sight is the sense of seeing things with our eyes.; Touch is the sense of feeling things with our skin.; Taste is the sense of the flavor of things with our tongues; Smell is the sense of smelling things with our noses.; Kinesthetic sense is knowing where your whole body is and where it is not..",
+          "Other animals may have other senses. Fish have lateral lines which detect changes in the water pressure around them, and some can detect changes in electric fields around them."
+        ]
+      },
+      {
+        "heading": "Sense in language",
+        "paragraphs": [
+          "Sense in this context is the meaning conveyed by language.",
+          "Another use is to flag whether an argument or statement is correct and understood. \"That makes no sense\" or \"That is nonsense\" are examples from everyday speech.",
+          "A variation of this is to say that something does not make \"economic sense\". Usually these words signal a political dispute or some failure to define terms correctly.",
+          "The term \"common sense\" is thinking based on a wide experience of life. It used to mean practical wisdom. It has a long history of being used in politics, often to mean that some idea will be accepted or rejected because of human nature (what people are like)."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:18:27+00:00",
+    "notes": ""
+  }
+}

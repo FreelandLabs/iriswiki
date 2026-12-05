@@ -1,0 +1,49 @@
+# Topic pack: Geodes
+# Created from a topic typed into the workflow on 2026-12-05.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: geodes
+title: "Geodes"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Geode"
+  - "Agate"
+  - "Quartz"
+  - "Crystal"
+  - "Amethyst"
+  - "Calcite"
+  - "Chalcedony"
+  - "Mineral"
+  - "Rock (geology)"
+  - "Sedimentary rock"
+  - "Igneous rock"
+  - "Volcanic rock"
+  - "Limestone"
+  - "Basalt"
+  - "Lava"
+  - "Volcano"
+  - "Crystallization"
+  - "Crystal structure"
+  - "Silicon dioxide"
+  - "Stalactite"
+  - "Stalagmite"
+  - "Cave"
+  - "Geology"
+  - "Gemstone"
+  - "Gemology"
+  - "Mineralogy"
+  - "Mohs scale"
+  - "Hematite"
+  - "Pyrite"
+  - "Opal"
+  - "Sediment"
+  - "Erosion"
+  - "Weathering"
+  - "Plate tectonics"
+  - "Rock cycle"
+  - "José Gervasio Artigas"
+  - "Lapidary"
+  - "Hexagon"
+  - "Earth's crust"

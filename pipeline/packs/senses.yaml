@@ -1,0 +1,53 @@
+# Topic pack: Senses
+# Created from a topic typed into the workflow on 2026-12-05.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: senses
+title: "Senses"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Sense"
+  - "Sensory nervous system"
+  - "Visual perception"
+  - "Hearing"
+  - "Taste"
+  - "Smell"
+  - "Somatosensory system"
+  - "Eye"
+  - "Ear"
+  - "Tongue"
+  - "Nose"
+  - "Skin"
+  - "Human eye"
+  - "Retina"
+  - "Cochlea"
+  - "Taste bud"
+  - "Color"
+  - "Rainbow"
+  - "Light"
+  - "Sound"
+  - "Echo"
+  - "Echolocation"
+  - "Synesthesia"
+  - "Optical illusion"
+  - "Kaleidoscope"
+  - "Prism"
+  - "Braille"
+  - "Sign language"
+  - "Helen Keller"
+  - "Louis Braille"
+  - "Stevie Wonder"
+  - "Guide dog"
+  - "Hearing aid"
+  - "Glasses"
+  - "Proprioception"
+  - "Umami"
+  - "Chocolate"
+  - "Perfume"
+  - "Honey bee"
+  - "Owl"
+  - "Star-nosed mole"
+  - "Music"
+  - "Musical instrument"

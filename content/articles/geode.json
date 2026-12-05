@@ -1,0 +1,240 @@
+{
+  "slug": "geode",
+  "title": "Geode",
+  "aliases": [
+    "Geode"
+  ],
+  "packs": [
+    "geodes"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Geode",
+    "revision": 1388900031,
+    "url": "https://en.wikipedia.org/wiki/Geode",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Geode&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:18:28+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "A geode is a hollow, round-ish rock. Many geodes have crystals or minerals growing inside them.",
+  "sections": [
+    {
+      "heading": "What is a geode?",
+      "paragraphs": [
+        "Geodes are hollow rocks that are a little round. Minerals fill the empty space inside them.",
+        "Crystals grow when minerals fill the empty spaces. The minerals come from water moving through the rock."
+      ]
+    },
+    {
+      "heading": "Formation",
+      "paragraphs": [
+        "Geodes can form in many kinds of holes. The word is usually used for round shapes in [[Igneous|igneous]] and [[Sedimentary rock|sedimentary]] rocks.",
+        "Geodes can form in gas bubbles in igneous rocks. They can also form in round holes in sedimentary rock, as in the [[Midwest|Midwest]].",
+        "Minerals slowly collect on the inside walls. Over time, crystals grow inside the hollow space.",
+        "Rock with geodes wears away over time. Geodes made of quartz can be left on the surface."
+      ]
+    },
+    {
+      "heading": "Coloration",
+      "paragraphs": [
+        "The colours in a geode come from the minerals present when the crystals formed.",
+        "Different minerals make different colours. Iron oxide and cobalt can make red, yellow, or purple. Titanium can make blue.",
+        "Chromium and nickel can make green. Manganese can make pink. Many geodes have bands of agate or chalcedony.",
+        "Quartz can look clear, white, or purple, as [[Amethyst|amethyst]]. Some geodes for sale are dyed in bright colours. Those colours do not form naturally."
+      ]
+    },
+    {
+      "heading": "Occurrence",
+      "paragraphs": [
+        "Geodes are found where the rock is right. Many geodes for sale come from Brazil, Uruguay, Namibia, and Mexico.",
+        "Geodes are common in parts of the United States. These include Indiana, Iowa, Missouri, western Illinois, Kentucky, and Utah.",
+        "In Somerset, England, geodes are called potato stones. They are common in the Mendip Hills.",
+        "If the rock is solid inside, it is called a [[Nodule (geology)|nodule]] or thunderegg."
+      ]
+    },
+    {
+      "heading": "Crystal caves",
+      "paragraphs": [
+        "Crystal cave can mean any large geode lined with crystals. Some famous crystal caves are in Ohio, Mexico, and Spain.",
+        "In 1999, people found a cave full of giant selenite crystals in Spain. Selenite is a kind of gypsum.",
+        "The cave was in an old silver mine near Pulpi, Spain. It measured 8.0 by 1.8 by 1.7 metres.",
+        "At that time, it was the largest crystal cave ever found. In 2019, the cave opened to visitors. Small groups visit with a tour guide."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "geode",
+      "definition": "A hollow rock that often has crystals or minerals growing inside it."
+    },
+    {
+      "word": "mineral",
+      "definition": "A natural solid, like quartz or calcite, that is found in the ground."
+    },
+    {
+      "word": "igneous",
+      "definition": "Rock that forms when hot melted rock cools and hardens."
+    },
+    {
+      "word": "sedimentary",
+      "definition": "Rock that forms in layers when bits of earth and other materials pile up and harden."
+    },
+    {
+      "word": "nodule",
+      "definition": "A small, round lump of rock or mineral that is solid all the way through."
+    },
+    {
+      "word": "gypsum",
+      "definition": "A soft, white mineral that is used to make things like plaster."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "ed239ce943debcbd-640.webp",
+        "320": "ed239ce943debcbd-320.webp"
+      },
+      "width": 640,
+      "height": 978,
+      "alt": "Two views of a rock-like geode: the top one is cut open to show sparkly white quartz crystals inside, and the bottom one shows its rough, bumpy outer shell.",
+      "caption": "A quartz-filled geode, seen from inside (top) and outside (bottom).",
+      "has_person": false,
+      "credit": "Manfred Heyde, CC BY-SA 3.0",
+      "source_file": "File:Geode inside outside.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Geode_inside_outside.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "c53178e98b1aa7a0-640.webp",
+        "320": "c53178e98b1aa7a0-320.webp"
+      },
+      "width": 640,
+      "height": 317,
+      "alt": "Two rounded rock geodes split open on a dark background, showing pink and orange crystal bumps inside a rough, pale outer shell.",
+      "caption": "Reddish chalcedony geodes, split open to show their sparkly pink insides!",
+      "has_person": false,
+      "credit": "Alina Zienowicz (Ala z), e-mail, CC BY-SA 3.0",
+      "source_file": "File:Chalcedon Maroko Sidi Rahal.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chalcedon_Maroko_Sidi_Rahal.JPG",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "63ce7d93baaf1cbb-640.webp",
+        "320": "63ce7d93baaf1cbb-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "Several large rock formations on display in a museum, some hollow and lined with sparkling purple crystals, lit by small spotlights.",
+      "caption": "These giant geodes are filled with sparkly purple amethyst and clear quartz crystals!",
+      "has_person": false,
+      "credit": "Pseudopanax at English Wikipedia, Public domain",
+      "source_file": "File:Amethyst and drusy quartz cathedrals in Crystal Mountain Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amethyst_and_drusy_quartz_cathedrals_in_Crystal_Mountain_Museum.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "ba591ffa28e4e69c-640.webp",
+        "320": "ba591ffa28e4e69c-320.webp"
+      },
+      "width": 640,
+      "height": 786,
+      "alt": "A cluster of pale purple amethyst crystals with pointed tips rising from a rough, whitish base against a black background.",
+      "caption": "Sparkling purple crystals like these can grow inside a geode!",
+      "has_person": false,
+      "credit": "Didier Descouens, CC BY-SA 4.0",
+      "source_file": "File:Amethyst sceptre2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amethyst_sceptre2.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "See also",
+      "References",
+      "Further reading",
+      "External links"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "They can also form in round holes in sedimentary rock, as in the Midwest.",
+      "grade": 3.3,
+      "longest_sentence_words": 14,
+      "paragraphs": 18,
+      "words": 333
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "A geode (; from Ancient Greek γεώδης (geṓdēs) 'earthlike') is a geological secondary formation within sedimentary and volcanic rocks. Geodes are hollow, vaguely spherical rocks, in which masses of mineral matter (which may include crystals) are secluded.",
+          "The crystals are formed by the filling of vesicles in volcanic and subvolcanic rocks by minerals deposited from hydrothermal fluids; or by the dissolution of syngenetic concretions and partial filling by the same or other minerals precipitated from water, groundwater, or hydrothermal fluids."
+        ]
+      },
+      {
+        "heading": "Formation",
+        "paragraphs": [
+          "Geodes can form in any cavity, but the term is usually reserved for more or less rounded formations in igneous and sedimentary rocks. They can form in gas bubbles in igneous rocks, such as vesicles in basaltic lava; or, as in the American Midwest, in rounded cavities in sedimentary formations. After rock around the cavity hardens, dissolved silicates and/or carbonates are deposited on the inside surface. Over time, this slow feed of mineral constituents from groundwater or hydrothermal solutions allows crystals to form inside the hollow chamber. Bedrock containing geodes eventually weathers and decomposes, leaving them present at the surface if they are composed of resistant material such as quartz."
+        ]
+      },
+      {
+        "heading": "Coloration",
+        "paragraphs": [
+          "The colours found inside geodes result from the minerals and trace elements present when the crystals formed. As mineral-rich water slowly deposits crystals within a cavity, different elements produce different hues: iron oxide and cobalt can yield reds, yellows or purples; titanium can create blues; chromium and nickel may produce greens; and manganese can give pink tones.",
+          "Many geodes contain banded agate or chalcedony, where changes in the chemistry of the solution over time produce the distinctive layers of colour. The type of mineral also affects colour: for example, quartz may appear colourless, white, or purple (as amethyst), while calcite, celestite or other minerals can produce earthy, pastel, or blue tones.",
+          "Some geodes on the market are artificially dyed, often in bright, unnatural colours such as electric blues or pinks, which would not form naturally. Generally, the intensity and pattern of colour in a geode reflect the chemical composition of the original solution and the conditions of crystal formation."
+        ]
+      },
+      {
+        "heading": "Occurrence",
+        "paragraphs": [
+          "Geodes are found where the geology is suitable with many of the commercially available ones coming from Brazil, Uruguay, Namibia, and Mexico. Large, amethyst-lined geodes are a feature of the basalts of the Paraná and Etendeka traps found in Brazil and Uruguay. Geodes are common in some formations in the United States (mainly in Indiana, Iowa, Missouri, western Illinois, Kentucky, and Utah).",
+          "Geodes are also abundant in the Mendip Hills in Somerset, England, where they are known locally as \"potato stones\". The term geode generally describes hollow formations. If the rock is completely solid inside, this would be classified as a nodule or thunderegg."
+        ]
+      },
+      {
+        "heading": "Crystal caves",
+        "paragraphs": [
+          "'Crystal cave' is both an informal term for any large crystal-lined geode and also used for specific geoheritage locations such as the Crystal Cave (Ohio), discovered in 1887 at the Heineman Winery on Put-In-Bay, Ohio, the Cave of the Crystals (Mexico), and the Pulpi Geode, discovered in 1999 in Spain.",
+          "In 1999, a mineralogist group discovered a cave filled with giant selenite (gypsum) crystals in an abandoned silver mine, Mina Rica, near Pulpi, Province of Almeria, Spain. The cavity, which measured 8.0 by 1.8 by 1.7 metres (26.2 ft × 5.9 ft × 5.6 ft), was, at the time, the largest crystal cave ever found. Following its discovery, the entrance to the cave was blocked by five tons of rock, with an additional police presence to prevent looters. In the summer of 2019 the cave, a significant geotourism resource and now named the 'Geoda de Pulpi', Pulpi Geode, was opened as a tourist attraction, allowing small groups to visit the caves with a tour guide."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:18:57+00:00",
+    "notes": ""
+  }
+}
