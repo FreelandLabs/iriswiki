@@ -1,0 +1,354 @@
+{
+  "slug": "agate",
+  "title": "Agate",
+  "aliases": [
+    "Agate"
+  ],
+  "packs": [
+    "geodes"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Agate",
+    "revision": 1381711419,
+    "url": "https://en.wikipedia.org/wiki/Agate",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Agate&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:20:49+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Agate is a striped stone. It is a banded form of chalcedony, with bands of many colors.",
+  "sections": [
+    {
+      "heading": "What is agate?",
+      "paragraphs": [
+        "Agate is a banded type of [[Chalcedony|chalcedony]]. Chalcedony is a form of silica made of very tiny crystals.",
+        "Agate stones have bands of different colors. Many also have small, visible [[Quartz|quartz]] crystals.",
+        "Agates are common. They can be found in many places around the world.",
+        "Most agates have bands that curve in circles. Some have bands in straight, parallel lines.",
+        "Some stones called agate are not true agates. Moss agate is one example. It has no bands."
+      ]
+    },
+    {
+      "heading": "Name",
+      "paragraphs": [
+        "The earliest known description of agate was written about 350 BCE. Theophrastus, a Greek philosopher, wrote it.",
+        "According to Theophrastus and the Roman writer Pliny the Elder, agate was named for a river in Sicily.",
+        "Experts think the river was probably named after the stone. The origin of the name is still uncertain.",
+        "The word agate first appeared in English in the 15th century."
+      ]
+    },
+    {
+      "heading": "What agate is made of",
+      "paragraphs": [
+        "Agate is mostly chalcedony. Most of the silica in chalcedony is quartz.",
+        "Agate also holds a small amount of water. It often has tiny mineral bits inside it.",
+        "Iron gives most agate bands their color. Red bands often get their color from tiny iron oxide balls.",
+        "The chalcedony in agate is made of tiny fibers. These fibers are twisted into a spiral shape."
+      ]
+    },
+    {
+      "heading": "Bands",
+      "paragraphs": [
+        "Agates have two main kinds of bands.",
+        "Wall banding follows the shape of the hollow space where the agate formed.",
+        "Level banding forms in straight, flat lines. It is less common, and it usually happens with wall banding.",
+        "Wall-banded agate is more fibrous and tightly packed. Level-banded agate has a more grainy texture."
+      ]
+    },
+    {
+      "heading": "How agate forms",
+      "paragraphs": [
+        "Most agates form inside [[Volcanic rock|volcanic rock]]. They start in gas bubbles that were trapped in cooling lava.",
+        "Hot water full of silica fills these hollow spaces. The water turns into a gel, which slowly becomes agate.",
+        "Agates are much harder than the rock around them. Some agates break free from their rock.",
+        "Agates can also form in cracks in rock, called [[Vein (geology)|veins]]. Fossil agates form when silica replaces the material of old plants or animals.",
+        "Scientists do not fully understand how agate bands form. No one has ever made agate in a lab."
+      ]
+    },
+    {
+      "heading": "Uses and colors",
+      "paragraphs": [
+        "Agate is a popular [[Gemstone|gemstone]]. People use it in jewelry such as necklaces, earrings, and bracelets.",
+        "Long ago, people carved agate into knives and marbles. Today, many people collect agate as a hobby.",
+        "Many pale or dull agates are dyed to make their colors brighter. Some dyes can fade in light or heat."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "chalcedony",
+      "definition": "a smooth, waxy kind of stone made of tiny crystals."
+    },
+    {
+      "word": "quartz",
+      "definition": "a hard, clear mineral that is found in many rocks."
+    },
+    {
+      "word": "silica",
+      "definition": "a material found in sand and many rocks."
+    },
+    {
+      "word": "veins",
+      "definition": "cracks in rock that are filled with other minerals."
+    },
+    {
+      "word": "gemstone",
+      "definition": "a stone that is cut and polished to be worn as jewelry."
+    },
+    {
+      "word": "dye",
+      "definition": "a color that is used to change the color of something."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "a8b7efa036774ecf-640.webp",
+        "320": "a8b7efa036774ecf-320.webp"
+      },
+      "width": 640,
+      "height": 530,
+      "alt": "A polished slice of agate rock showing curved bands of blue and grey around a bright red-orange centre.",
+      "caption": "Agate rocks often have beautiful bands of colour, like the blue and red in this slice.",
+      "has_person": false,
+      "credit": "James St. John, CC BY 2.0",
+      "source_file": "File:Malawi Agate (Malawi, southeastern Africa) (32734668126).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Malawi_Agate_(Malawi,_southeastern_Africa)_(32734668126).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "b783b0b23aa031e4-640.webp",
+        "320": "b783b0b23aa031e4-320.webp"
+      },
+      "width": 640,
+      "height": 512,
+      "alt": "A thin, glowing slice of agate with orange, cream and red bands, backlit against a dark background.",
+      "caption": "A thin slice of agate glows like a window when light shines through its colourful bands!",
+      "has_person": false,
+      "credit": "Marie-Lan Taÿ Pamart, CC BY 4.0",
+      "source_file": "File:Agate Rio Grande do Sul Caillois Donation MNHN n18.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Agate_Rio_Grande_do_Sul_Caillois_Donation_MNHN_n18.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "25244030cd291638-640.webp",
+        "320": "25244030cd291638-320.webp"
+      },
+      "width": 640,
+      "height": 517,
+      "alt": "A polished slice of agate with curved orange, red and cream bands, held up on a thin metal stand against a pink background.",
+      "caption": "Look at the beautiful curved stripes in this polished agate slice!",
+      "has_person": false,
+      "credit": "Marie-Lan Taÿ Pamart, CC BY 4.0",
+      "source_file": "File:Agate Rio Grande do Sul Caillois Donation MNHN n01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Agate_Rio_Grande_do_Sul_Caillois_Donation_MNHN_n01.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "7ebb334db9036ee0-640.webp",
+        "320": "7ebb334db9036ee0-320.webp"
+      },
+      "width": 640,
+      "height": 391,
+      "alt": "A polished slice of agate stone with bands of orange, cream and white around a hollow center lined with sparkling purple crystals.",
+      "caption": "A slice of agate with sparkly crystals growing inside its hollow center!",
+      "has_person": false,
+      "credit": "James St. John, CC BY 2.0",
+      "source_file": "File:Agate- & quartz-lined geode 5 (32375570960).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Agate-_%26_quartz-lined_geode_5_(32375570960).jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "a6cbc424eb22d16e-640.webp",
+        "320": "a6cbc424eb22d16e-320.webp"
+      },
+      "width": 640,
+      "height": 427,
+      "alt": "A slice of agate with curved grey, white, and brown stripes, glowing against a black background, with sparkly crystal patches along the bottom edge.",
+      "caption": "This agate has beautiful bands of colour, like the rings inside a tree trunk!",
+      "has_person": false,
+      "credit": "Marie-Lan Taÿ Pamart, CC BY 4.0",
+      "source_file": "File:Agate Rio Grande do Sul Caillois Donation MNHN n26.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Agate_Rio_Grande_do_Sul_Caillois_Donation_MNHN_n26.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "f016cfc1cf0e1519-640.webp",
+        "320": "f016cfc1cf0e1519-320.webp"
+      },
+      "width": 640,
+      "height": 439,
+      "alt": "A polished slice of agate showing many curved, colourful bands of white, grey, brown and red wrapped around a central cavity.",
+      "caption": "Agate rocks have beautiful layers of colour, like rings inside a stone.",
+      "has_person": false,
+      "credit": "James St. John, CC BY 2.0",
+      "source_file": "File:Crazy Lace Agate (Mexico) (32745236336).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crazy_Lace_Agate_(Mexico)_(32745236336).jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "Agates, particularly moss agates, were first used during the Stone Age to make tools such as arrow and spear points, needles, and hide scrapers. Artifacts from as early as 7000 BCE have been found in Mongolia, and the Natufian people of the Levant are known to have made knives and arrowheads from moss agate as early as 10000 BCE. Agate jewelry from Sumeria has been dated to c. 2500 BCE, and the Ancient Egyptians, Mycenaeans, and Romans all used agate in their jewelry. Archaeological recovery at the Knossos site on Crete illustrates the role of agates in Bronze Age Minoan culture. The ornamental use of agate was common in ancient Greece, in assorted jewelry and in the seal stones of Greek warriors.",
+        "why": "keyword 'rape'"
+      }
+    ],
+    "dropped_sections": [
+      "See also",
+      "Notes",
+      "References",
+      "Sources",
+      "External links"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "According to Theophrastus and the Roman writer Pliny the Elder, agate was named for a river in Sicily.",
+      "grade": 4.3,
+      "longest_sentence_words": 18,
+      "paragraphs": 25,
+      "words": 403
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Agate ( AG-it) is a banded variety of fibrous chalcedony. Agate stones are characterized by alternating bands of different colored chalcedony and often contain some visible quartz crystals. They are common in nature and can be found globally in a large number of different varieties. Most agates are concentrically banded, while some have bands that form parallel lines. Certain varieties of chalcedony without bands are commonly called agate (e.g. moss agate, fire agate), but these are not true agates. Moreover, not every banded chalcedony is an agate (e.g. banded chert).",
+          "Most agates form as nodules within volcanic rock, either as amygdules or thunder eggs. Agates also form in veins within any rock type and in silicified fossils. The processes that result in agate banding are not well understood; agate has never been made synthetically.",
+          "Agate has been popular as a gemstone in jewelry for thousands of years, and today it is also popular as a collector's stone. Many duller agates sold commercially are artificially treated to enhance their color."
+        ]
+      },
+      {
+        "heading": "Etymology",
+        "paragraphs": [
+          "The earliest known description of agate was c. 350 BCE by Theophrastus, a Greek philosopher and naturalist. According to both Theophrastus and the Roman naturalist Pliny the Elder, it was named for its discovery along the River Achates (Ancient Greek: Ἀχάτης) in Sicily. However, etymologists believe the river was probably named after the stone, and the origin of the name is uncertain. The word agate first appeared in English in the 15th century, derived from the Anglo-Norman French agathe and the Latin achātēs."
+        ]
+      },
+      {
+        "heading": "Composition",
+        "paragraphs": [
+          "Agate is composed principally of chalcedony, a microscopic (microcrystalline) or submicroscopic (cryptocrystalline) form of silica. Most of the silica in chalcedony is quartz, while less than 5% to 20% is moganite, a quartz polymorph. All forms of silica, including quartz and moganite, have a chemical composition of SiO2. They differ in that quartz has trigonal symmetry while moganite is monoclinic. Over time, the less-stable moganite is converted to quartz; as a result, no moganite has been found in agates dating from before the Silurian period.",
+          "Unlike macroscopic (macrocrystalline) quartz, which is anhydrous, the chalcedony in agate normally contains small amounts of water, between 0.5% and 3%. Most is chemically bound in the form of silanol (Si–OH), with lesser amounts of molecular H2O. Silanol presence decreases with age before levelling off at about 0.4% as a side effect of the conversion of moganite to quartz; this is a potentially useful indicator of age in younger agates. Macrocrystalline quartz is also present in most agates, particularly in the center as a solid core or geode, but also occasionally in bands.",
+          "Agate may also contain small amounts of opal, an amorphous form of silica containing up to 10% molecular water. Most is in the form of opal-CT, which consists of nanometer-sized crystals of the silica polymorphs cristobalite and tridymite and is therefore not truly amorphous. Fully amorphous opal-A is rare in agates. Like moganite, both varieties of opal are metastable and are eventually converted to quartz."
+        ]
+      },
+      {
+        "heading": "Impurities",
+        "paragraphs": [
+          "Agate often contains mineral inclusions or trace elements incorporated into the crystal structure. The most common trace elements present in agate are aluminum, calcium, potassium, sodium, and iron. Iron is responsible for producing the color of most agate bands; red and yellow bands are often colored by microscopic spheres of the iron oxides hematite and goethite, respectively. Manganese, chromium, and nickel may also be present in some colored bands. Some agates contain very small traces of uranium in the form of uranyl ions, causing them to fluoresce green under short-wave ultraviolet light. The most common mineral inclusions in agate are calcite and zeolites."
+        ]
+      },
+      {
+        "heading": "Fibers",
+        "paragraphs": [
+          "The chalcedony in agate is said to be fibrous, forming chain-like \"fibers\" of intergrown crystals. These fibers are twisted along their length, giving them a helical shape. Individual fibers were determined by X-ray diffraction to be 0.1-1.0 µm in diameter and up to several millimeters long. There are two different types of chalcedony fibers: length-slow (also known as quartzine) and length-fast. Agate primarily contains length-fast chalcedony fibers, consisting of crystals stacked perpendicular to the c-axis (side to side). Agate rarely contains quartzine, consisting of quartz crystals stacked parallel to the c-axis (tip to tip). Quartzine only occurs in the outer layer of agates or as thin intergrowths between layers of length-fast chalcedony fibers and macrocrystalline quartz."
+        ]
+      },
+      {
+        "heading": "Banding",
+        "paragraphs": [
+          "Agates are broadly separated into two categories based on the type of banding they exhibit:",
+          "Wall banding occurs when agate bands roughly follow the shape of the cavity they formed in. In wall-banded agates, chalcedony fibers grow radially from the cavity walls inward, perpendicular to the direction of the bands.; Level banding occurs when agate bands form in straight, parallel lines. In level-banded agates, chalcedony precipitates out of solution in the direction of gravity, resulting in horizontal layers of microscopic chalcedony spherulites..",
+          "Level banding is less common and usually occurs together with wall banding. Wall-banded agate is more fibrous than level-banded agate, which is more granular in texture. Consequently, wall-banded agate is denser and more compact."
+        ]
+      },
+      {
+        "heading": "Formation",
+        "paragraphs": [
+          "Geologists generally understand the early stages of agate formation, but the specific processes that result in band development are widely debated. Since they form in cavities within host rock, agate formation cannot be directly observed, and agate banding has never been successfully replicated in the lab."
+        ]
+      },
+      {
+        "heading": "Nodular agate",
+        "paragraphs": [
+          "Agates are most commonly found as nodules within volcanic rocks. In mafic rocks such as basalt and andesite, they form inside cavities called vesicles (amygdaloids when filled), gas bubbles that were trapped inside the lava when it cooled. Since mafic lavas are poor in free silica, there are multiple theories of where the silica originates from, including micro-shards of silica glass from volcanic ash or tuff deposits and decomposing plant or animal matter. In felsic rocks such as rhyolite and rhyolitic tuff, agates form in spherulite-filled cavities called lithophysae, commonly called thunder eggs when filled with agate.",
+          "The cavities are filled with hot, silica-rich water from the surrounding environment, forming a silica gel. This gel crystallizes through a complex process to form agates. Agates are much harder than the rocks they form in; some varieties (e.g. Lake Superior agates) are frequently found detached from their host rock.",
+          "In mafic rocks, the vesicle walls are often coated with thin layers of celadonite or chlorite, soft, green phyllosilicate minerals that form from the reaction of hot, silica-rich water with the rock. This coating provides a rough surface for the chalcedony fibers to form on, initially as radial spherulites. The rough surface also causes agate husks to have a pitted appearance once the coating has been weathered away or removed. Sometimes, the spherulites grow around mineral inclusions, resulting in eyes, tubes, and sagenitic agates.",
+          "The first layer of spherulitic chalcedony is typically clear, followed by successive growth bands of chalcedony alternated with chemically precipitated color bands, primarily iron oxides. The center is often macrocrystalline quartz, which can also occur in bands and possibly forms when there is not enough chemically bound water in the silica gel to promote chalcedony polymerization. When the silica concentration of the gel is too low, a hollow center forms, called an agate geode. In geodes, quartz forms crystals around the cavity, with the apex of each crystal pointing towards the center. Occasionally, quartz in agates may be colored, occurring in varieties such as amethyst or smoky quartz.",
+          "Level bands usually form at the base of the vesicle or in the center when the gel stops adhering to the vesicle walls. This is probably due to a decrease in bound water in the gel.",
+          "Less commonly, agates can form as nodules within sedimentary rocks such as limestone, dolomite or tuff. These agates form when silica replaces another mineral, or silica-rich water fills cavities left by decomposed plant or animal matter."
+        ]
+      },
+      {
+        "heading": "Vein agate",
+        "paragraphs": [
+          "Agates can also form within rock fissures, called veins. Vein agates form in a manner similar to nodular agates (see above), and they include lace agates such as blue lace agate and crazy lace agate. Veins may form in either volcanic rock or sedimentary rock."
+        ]
+      },
+      {
+        "heading": "Fossil agate",
+        "paragraphs": [
+          "Fossil agates form when silica replaces the original composition of an organic material. This process is called silicification, a form of petrification. Examples include petrified wood, agatized coral, and Turritella agate (Elimia tenera). Although these fossils are often referred to as being \"agatized\", they are only true agates if they contain bands."
+        ]
+      },
+      {
+        "heading": "Variations",
+        "paragraphs": [
+          "Besides the two fundamental types of banding (wall and level), agates can exhibit a wide variety of band patterns, internal structures, and optical effects."
+        ]
+      },
+      {
+        "heading": "Local varieties",
+        "paragraphs": [
+          "Agates are very common, and they have been found on every continent, including Antarctica. In addition to the structural varieties detailed in the previous section, numerous geological, local, and trade names are used to describe agates from different localities. Below is a table of agate varieties from different regions of the world."
+        ]
+      },
+      {
+        "heading": "Uses",
+        "paragraphs": [
+          "Agate is frequently used as a gemstone in jewelry such as pins, brooches, necklaces, earrings, and bracelets. Agates have also historically been used in the art of hardstone carving to make knives, inkstands, seals, marbles, and other objects. Today, they are widely used to make beads, decorative displays, carvings, and cabochons, as well as face-polished and tumble-polished specimens of varying size and origin. Agate collecting is a popular hobby, and agate specimens can be found in numerous gift shops, museums, galleries, and private collections.",
+          "Industrial uses of agate exploit its hardness, ability to retain a highly polished surface finish and resistance to chemical attack. Historically, it was used to make bearings for highly accurate laboratory balances and mortars and pestles to crush and mix chemicals. During the Second World War, black agate beads mined from Queensland, Australia were used in the turn and bank indicators of military aircraft.",
+          "Agates, particularly moss agates, were first used during the Stone Age to make tools such as arrow and spear points, needles, and hide scrapers. Artifacts from as early as 7000 BCE have been found in Mongolia, and the Natufian people of the Levant are known to have made knives and arrowheads from moss agate as early as 10000 BCE. Agate jewelry from Sumeria has been dated to c. 2500 BCE, and the Ancient Egyptians, Mycenaeans, and Romans all used agate in their jewelry. Archaeological recovery at the Knossos site on Crete illustrates the role of agates in Bronze Age Minoan culture. The ornamental use of agate was common in ancient Greece, in assorted jewelry and in the seal stones of Greek warriors.",
+          "Idar-Oberstein was a historically important location in Germany that made use of agate on an industrial scale, dating back to c. 1375 CE. Originally, locally found agates were used to make all types of objects for the European market, but it became a globalized business around the turn of the 20th century. Idar-Oberstein began to import large quantities of agate from Brazil, as ship's ballast. Making use of a variety of proprietary chemical processes, they produced colored beads that were sold around the globe."
+        ]
+      },
+      {
+        "heading": "Treatment and processing",
+        "paragraphs": [
+          "Many pale or dull agates are artificially treated to enhance their colors and make them more appealing to consumers. Chalcedony is one of the earliest stones to be artificially enhanced, with heating having been used for centuries to produce the rich red color of carnelian. Many varieties of chalcedony, including agate, are relatively porous and absorb dyes well. The classical methods of staining agates were developed in the early 19th century in Idar-Oberstein, Germany. After the agates were cut and cleaned, they were soaked for several days in a particular inorganic dye or sugar solution depending on the desired color to be achieved. This was often followed by an acid bath and/or heating (\"burning\") to oxidize the compounds:",
+          "Blue agates were produced by using a solution of potassium ferricyanide or ferrocyanide followed by iron sulfate, which forms iron ferricyanide (Prussian blue).; Red agates were produced either by burning alone, or if not enough natural iron was present in the stones, by first soaking them in a solution of iron nitrate and then burning them to form iron oxide.; Green agates were produced using solutions of nickel or chromium salts followed by burning.; Black agates were produced by soaking the stones in a sugar solution and then immersing them in sulfuric acid to carbonize the sugars; brown agates were also produced using a similar method.; Yellow agates were relatively unpopular. They could be produced by treating iron-stained agates with hydrochloric acid in combination with burning to reduce Fe to Fe..",
+          "Organic aniline dyes derived from coal tar began to be used later in the 19th century, which allowed for the production of agates of additional colors such as pink and purple. While the colors produced by the classical methods are typically permanent, the colors produced by organic dyes can fade with exposure to light or heat. Organic dyes can also only penetrate a short distance into the agate from the exposed surfaces. The practice of artificially treating agates remains popular today, and dyed Brazilian agates in particular are very common on the global market.",
+          "Larger agates are often cut into halves or slices with circular diamond saws. They can then be polished with lapidary grinding, sanding, and polishing wheels of successively greater grit sizes. Smaller agates and crushed agate fragments can alternatively be polished using rock tumblers or vibratory polishers. This equipment can generate large quantities of silica dust. Respiratory diseases such as silicosis, and a higher incidence of tuberculosis among workers involved in the agate industry, have been studied in India and China."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:21:30+00:00",
+    "notes": ""
+  }
+}

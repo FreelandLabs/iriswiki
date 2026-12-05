@@ -1,0 +1,153 @@
+{
+  "slug": "plymouth-colony",
+  "title": "Plymouth Colony",
+  "aliases": [
+    "Plymouth Colony"
+  ],
+  "packs": [
+    "thirteen-american-colonies"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Plymouth Colony",
+    "revision": 9945717,
+    "url": "https://simple.wikipedia.org/wiki/Plymouth_Colony",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Plymouth_Colony&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:24:36+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Plymouth Colony was an English colony in North America. It existed from 1620 to 1691 in what is now Massachusetts.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "paragraphs": [
+        "Plymouth Colony was an English [[Colony|colony]] in [[North America|North America]]. It existed from 1620 to 1691.",
+        "At its height, it covered most of the southeast part of the modern state of [[Massachusetts|Massachusetts]]."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The first [[Colony|settlement]] was at New Plymouth. It was the capital of the colony. Today it is the town of [[Plymouth, Massachusetts|Plymouth]], Massachusetts.",
+        "Separatists and Anglicans founded the colony. Together, they are called the Pilgrims. It was one of the earliest successful English colonies. It was one of the earliest successful English colonies, along with Jamestown and other settlements in Virginia Colony. It was the first large permanent English settlement in the New England region.",
+        "The colony made a [[Colony|treaty]] with [[Massasoit|Chief Massasoit]]. This helped the colony succeed. The colonists played a role in [[King Philip's War|King Philip's War]]. In 1691, the colony merged with the [[Massachusetts Bay Colony|Massachusetts Bay Colony]] and other areas. Together they formed the Province of Massachusetts Bay.",
+        "Plymouth holds a special role in [[American history|American history]]. Many colonists left England to worship in their own way. The colony's social and legal systems became tied to their religious beliefs and English custom. Many people and events from Plymouth Colony are now part of American [[Thanksgiving|folklore]]. These include [[Thanksgiving|Thanksgiving]] and [[Plymouth Rock|Plymouth Rock]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "colony",
+      "definition": "A place that people from another country move to and set up as their own new home."
+    },
+    {
+      "word": "settlement",
+      "definition": "A new place where people go to live and start a community."
+    },
+    {
+      "word": "treaty",
+      "definition": "A promise or agreement between two groups to keep peace or work together."
+    },
+    {
+      "word": "permanent",
+      "definition": "Meant to last for a long time, not just for a short while."
+    },
+    {
+      "word": "folklore",
+      "definition": "Old stories and traditions that people in a group share and pass down over time."
+    },
+    {
+      "word": "merged",
+      "definition": "Joined together to become one group or place."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "33bc8e5b36abd554-640.webp",
+        "320": "33bc8e5b36abd554-320.webp"
+      },
+      "width": 640,
+      "height": 638,
+      "alt": "A round yellow seal with Latin words around its edge, the year 1620 at the top, and four small drawn figures kneeling in the four sections.",
+      "caption": "This is the seal of Plymouth Colony, with the year 1620 printed at the top.",
+      "has_person": false,
+      "credit": "Unknown authorUnknown author, Public domain",
+      "source_file": "File:Plymouth Colony seal.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plymouth_Colony_seal.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "Related pages",
+      "References",
+      "Other websites"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "It was built with Jamestown and other settlements in Virginia Colony.",
+        "problem": "The source says Plymouth was one of the earliest successful English colonies, alongside Jamestown and other Virginia Colony settlements. It does not say Plymouth was built with them, so the sentence wrongly implies a joint construction.",
+        "fix": "It was one of the earliest successful English colonies, along with Jamestown and other settlements in Virginia Colony."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "It was one of the earliest successful English colonies, along with Jamestown and other settlements in Virginia Colony.",
+      "grade": 3.7,
+      "longest_sentence_words": 18,
+      "paragraphs": 6,
+      "words": 200
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Plymouth Colony was an English colony in North America. It existed from 1620 to 1691. At its height, Plymouth Colony occupied most of the southeastern part of the modern state of Massachusetts."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "The first settlement of the Plymouth Colony was at New Plymouth. This settlement served as the capital of the colony. It is today the modern town of Plymouth, Massachusetts.",
+          "Separatists and Anglicans (together, the \"Pilgrims\") founded the colony. With Jamestown and other settlements in Virginia Colony, it was one of the earliest successful English colonies in North America. It was the first sizable permanent English settlement in the New England region.",
+          "The colony made a treaty with Chief Massasoit. This helped to make the colony a success. The colonists played a role in King Philip's War. The colony merged with the Massachusetts Bay Colony and other territories in 1691. Together they formed the Province of Massachusetts Bay.",
+          "Plymouth holds a special role in American history. Many of the Plymouth colonists left England for a place to worship in their own way. The social and legal systems of the colony became tied to their religious beliefs, as well as English custom. Many of the people and events surrounding Plymouth Colony have become part of American folklore. These include Thanksgiving and Plymouth Rock."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:25:02+00:00",
+    "notes": ""
+  }
+}

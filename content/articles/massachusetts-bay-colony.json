@@ -1,0 +1,187 @@
+{
+  "slug": "massachusetts-bay-colony",
+  "title": "Massachusetts Bay Colony",
+  "aliases": [
+    "Massachusetts Bay Colony"
+  ],
+  "packs": [
+    "thirteen-american-colonies"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Massachusetts Bay Colony",
+    "revision": 11045895,
+    "url": "https://simple.wikipedia.org/wiki/Massachusetts_Bay_Colony",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Massachusetts_Bay_Colony&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:21:31+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The Massachusetts Bay Colony was an early British settlement in North America. It was started by people called Puritans on the East Coast.",
+  "sections": [
+    {
+      "heading": "A New Colony",
+      "paragraphs": [
+        "The Massachusetts Bay Colony was a [[17th century|17th-century]] British settlement. It was founded by [[Puritanism|Puritans]] on the [[East Coast of the United States|East Coast]] of [[North America|North America]].",
+        "Later it was called [[New England|New England]]. The colony included the states of [[Massachusetts|Massachusetts]], Maine, New Hampshire, Rhode Island, and Connecticut.",
+        "The Massachusetts Bay Company was founded in 1628. It brought around 20,000 people to the colony. It was one of two companies that brought [[Settler|settlers]] to the New World. The other, the Dorchester Company, was a failure."
+      ]
+    },
+    {
+      "heading": "Native American Tribes",
+      "paragraphs": [
+        "At first, the colonists had friendly relations with local [[Native American|Native American]] [[Tribe|tribes]]. These included the Massachusett, Wampanoag, Nipmuc, Narragansett, and Pequot tribes, among others.",
+        "Over time, more Europeans came to the New World. Conflicts arose over land borders. Differences in culture and customs added to the problems.",
+        "These conflicts led to the Pequot War (1636–1638) and King Philip's War (1675–1676). Some Native Americans moved away after the wars. Others stayed peacefully in the colony."
+      ]
+    },
+    {
+      "heading": "Trade and Government",
+      "paragraphs": [
+        "The colony did well economically. It made money by trading with England and the West Indies.",
+        "In 1692, Sir William Phips arrived. He combined the Massachusetts Bay and Plymouth Colonies. The colonists helped run the government and decide how to spend its money."
+      ]
+    },
+    {
+      "heading": "Earlier Times",
+      "paragraphs": [
+        "From the earliest times, many Native American tribes lived in what is now New England. They farmed and hunted within their own land borders. They usually did not cross each other's land.",
+        "Early in the 1600s, [[Samuel de Champlain|Samuel de Champlain]] and [[John Smith (explorer)|John Smith]] mapped New England and the places where various tribes lived.",
+        "Living in the New World was very hard work for the first settlers. Many became sick and died during the cold winter. There was not enough food. Many people decided to return to England after a year.",
+        "For a while, no one talked about settling people in the New World. English ships still came to New England to fish and trade with Native Americans."
+      ]
+    },
+    {
+      "heading": "Plymouth Colony",
+      "paragraphs": [
+        "In November 1620, a group of Europeans started the [[Plymouth Colony|Plymouth Colony]]. After nearby settlements failed, some of the group joined Plymouth or lived near it. Others returned to England.",
+        "The people of Plymouth faced many problems in the colony's first years. They could not pay back their [[Investor|investors]]. In 1627, the companies left the colonists to take care of themselves.",
+        "In 1622, two leaders, [[Edward Winslow (Mayflower passenger)|Edward Winslow]] and [[William Bradford (Mayflower passenger)|William Bradford]], published a booklet. It was about the [[Mayflower|Mayflower]] and the colony they created.",
+        "The booklet was called Mourt's Relation. The two men had different opinions. Still, the booklet aimed to encourage people to come and settle in the New World."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "settlement",
+      "definition": "A place where people go to live and build homes for the first time."
+    },
+    {
+      "word": "Puritans",
+      "definition": "A group of English Christians who wanted to make their church simpler and stricter."
+    },
+    {
+      "word": "tribes",
+      "definition": "Groups of people who share the same culture, language, and home area."
+    },
+    {
+      "word": "conflicts",
+      "definition": "Serious disagreements or fights between people or groups."
+    },
+    {
+      "word": "investors",
+      "definition": "People who give money to a business or project, hoping to get it back with more."
+    },
+    {
+      "word": "booklet",
+      "definition": "A small, thin book with a few pages and a paper cover."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "9f8757833c67ff6c-640.webp",
+        "320": "9f8757833c67ff6c-320.webp"
+      },
+      "width": 640,
+      "height": 440,
+      "alt": "A green map of southern New England showing the areas where different Native American tribes lived around 1600, with place names, rivers, the Atlantic Ocean, and a small inset map of North America.",
+      "caption": "This map shows where Native American tribes lived in southern New England around the year 1600.",
+      "has_person": false,
+      "credit": "Nikater; adapted to English by Hydrargyrum, CC BY-SA 3.0",
+      "source_file": "File:Tribal Territories Southern New England.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tribal_Territories_Southern_New_England.png",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References",
+      "References and further reading"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Many became sick during the cold winter.",
+        "problem": "The source says many became ill and died during the cold winter. The rewrite drops the deaths, which softens the hardship the settlers faced.",
+        "fix": "Many became sick and died during the cold winter."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Early in the 1600s, Samuel de Champlain and John Smith mapped New England and the places where various tribes lived.",
+      "grade": 3.4,
+      "longest_sentence_words": 20,
+      "paragraphs": 16,
+      "words": 420
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Massachusetts Bay Colony was a 17th-century British settlement founded by Puritans on the East Coast of North America. Later called New England, the colony included the states of Massachusetts, Maine, New Hampshire, Rhode Island, and Connecticut.",
+          "The Massachusetts Bay Company, founded in 1628, brought around 20,000 people to the colony. It was one of two companies which brought settlers in the New World. The other, called the Dorchester Company, was a failure.",
+          "At first the colonists had a friendly relationship with local Native American tribes. These included the Massachusett, Wampanoag, Nipmuc, Narragansett, and Pequot Mohegan tribes, among others. However, as more Europeans moved to the New World, conflicts over land borders arose. Along with differences in culture and customs, these conflicts led to the Pequot War (1636–1638) and then to King Philip's War (1675–1676). Some Native Americans moved to other places after these wars. Others remained peacefully in the Massachusetts Bay Colony.",
+          "The colony did well economically trading with England and the West Indies.",
+          "Initially the colony did well economically and made money trading with England and the West Indies. In 1692, Sir William Phips arrived and combined the Massachusetts Bay and Plymouth Colonies. The colonists helped run the government and decide how to spend its money."
+        ]
+      },
+      {
+        "heading": "Earlier times",
+        "paragraphs": [
+          "From the earliest times, many Native American tribes lived in what is now New England. They farmed and hunted within their own land borders and usually did not cross each other's land. Early in the 1600s, Samuel de Champlain and John Smith mapped New England and the location of various tribes.",
+          "Living in the New World was very hard work for the first settlers. Many became ill and died though the cold winter. There was not enough food, and many people in the group decided to return to England after a year. For a while there was no more talk of settling people in the New World, although English ships did still come to the New England area to fish and trade with Native Americans."
+        ]
+      },
+      {
+        "heading": "Plymouth Colony",
+        "paragraphs": [
+          "In November 1620, a group of Europeans started the Plymouth Colony. After nearby settlements failed, some of the group joined the Plymouth Colony or lived near it; others returned to England.",
+          "The people of Plymouth faced many problems during the colony's first years, and they could not pay back their investors. In 1627 the companies left the colonists to take care of themselves.",
+          "In 1622 two of the colony's leaders, Edward Winslow and William Bradford, published a booklet about the Mayflower and the colony they created. It was called Mourt's Relation (full title: A Relation or Journal of the Beginning and Proceedings of the English Plantation Settled at Plimoth in New England). Though the two men express differing opinions, the booklet's purpose was to encourage people to come and settle in the New World."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:22:03+00:00",
+    "notes": ""
+  }
+}

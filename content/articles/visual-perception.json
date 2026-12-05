@@ -1,0 +1,315 @@
+{
+  "slug": "visual-perception",
+  "title": "Visual perception",
+  "aliases": [
+    "Visual perception"
+  ],
+  "packs": [
+    "senses"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Visual perception",
+    "revision": 1387022455,
+    "url": "https://en.wikipedia.org/wiki/Visual_perception",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Visual_perception&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:22:53+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Visual perception is how eyes and brains work together to see. It uses light to make a picture of the world around us.",
+  "sections": [
+    {
+      "heading": "What is visual perception?",
+      "paragraphs": [
+        "Visual perception is the ability to detect light. It uses light to form an image of the world around it.",
+        "Most vertebrates can see in the day. They can also see at night. [[Photopic vision|Daytime vision]] and [[Scotopic vision|night vision]] are the two kinds.",
+        "Seeing is an active process. The brain sorts out what the eyes take in. What we already know also shapes what we see. We also expect certain things."
+      ]
+    },
+    {
+      "heading": "How the eye works",
+      "paragraphs": [
+        "Most vertebrates see in much the same way. Light enters the eye through the [[Cornea|cornea]].",
+        "A [[Lens (anatomy)|lens]] focuses the light onto the [[Retina|retina]]. The retina is a layer at the back of the eye. It senses light.",
+        "Special [[Photoreceptor cell|photoreceptor cells]] in the retina change light into electric signals. [[Cone cell|Cone cells]] and [[Rod cell|rod cells]] are the two main kinds.",
+        "The [[Optic nerve|optic nerve]] carries these signals to the brain."
+      ]
+    },
+    {
+      "heading": "Early ideas about sight",
+      "paragraphs": [
+        "Long ago, Greek thinkers had ideas about how we see. One idea said rays came out of the eyes. The rays touched objects.",
+        "Another idea said a thing came into the eyes from objects. Another idea said something came into the eyes from objects. It was only a guess, with no experiments to back it up.",
+        "[[Ibn al-Haytham|Alhazen]] tested ideas by trying them out. He showed that light bounces off objects and enters the eye.",
+        "Isaac Newton used a prism to study colors. He found objects look colored because of the light they bounce off."
+      ]
+    },
+    {
+      "heading": "Unconscious inference",
+      "paragraphs": [
+        "Many people say Hermann von Helmholtz started the modern study of how we see.",
+        "He thought the eye alone could not make a clear enough image. So he proposed an idea. It is called unconscious inference.",
+        "The brain makes guesses when information is missing. It uses past experience to fill in the gaps. For example, the brain assumes light comes from above."
+      ]
+    },
+    {
+      "heading": "How we see color",
+      "paragraphs": [
+        "Transduction is how light energy turns into nerve activity. It happens in the retina.",
+        "Rods help us see in dim light. Cones help us see color. There are three kinds of cones: red, green, and blue.",
+        "Each photoreceptor holds a special chemical. It is called a photopigment. Each human rod has about 10 million photopigment molecules."
+      ]
+    },
+    {
+      "heading": "Machines that see",
+      "paragraphs": [
+        "Artificial vision means teaching machines to understand scenes.",
+        "Ideas about human vision have inspired [[Computer vision|computer vision]]. It is also called [[Machine vision|machine vision]].",
+        "Special hardware and software help machines understand images. These images come from a camera or sensor."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "retina",
+      "definition": "A thin layer at the back of the eye that senses light."
+    },
+    {
+      "word": "cornea",
+      "definition": "The clear front part of the eye that lets light in."
+    },
+    {
+      "word": "photoreceptor cells",
+      "definition": "Special cells in the eye that change light into signals the brain can use."
+    },
+    {
+      "word": "vertebrates",
+      "definition": "Animals that have a backbone, such as birds, fish, and people."
+    },
+    {
+      "word": "photopigment",
+      "definition": "A special chemical inside photoreceptors that reacts to light."
+    },
+    {
+      "word": "unconscious inference",
+      "definition": "The brain's way of making good guesses about what we see, using past experience."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "41ea1ed2eff30bc3-640.webp",
+        "320": "41ea1ed2eff30bc3-320.webp"
+      },
+      "width": 287,
+      "height": 208,
+      "alt": "An old hand-drawn sketch of an eye, with many straight lines spreading out from one point on its surface and small letters written beside them.",
+      "caption": "Leonardo da Vinci drew the eye long ago. The straight lines show how things reach the eye through its middle line, so we can see them clearly.",
+      "has_person": false,
+      "credit": "Leonardo da Vinci, Public domain",
+      "source_file": "File:Eye Line of sight.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eye_Line_of_sight.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "89119823fa5e04d1-640.webp",
+        "320": "89119823fa5e04d1-320.webp"
+      },
+      "width": 640,
+      "height": 433,
+      "alt": "A blurred black-and-white scene with numbered circles showing zoomed-in areas such as faces and boots, connected by lines in order from 0 to 6 to show where the eyes looked.",
+      "caption": "Where our eyes go first: the numbered path shows the spots we looked at in the first 2 seconds.",
+      "has_person": false,
+      "credit": "Hans-Werner Hunziker, CC BY 3.0",
+      "source_file": "File:Vision 2 secondes.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vision_2_secondes.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "929f4fcdd2708730-640.webp",
+        "320": "929f4fcdd2708730-320.webp"
+      },
+      "width": 640,
+      "height": 425,
+      "alt": "A close-up of a dark fish with a big round eye, orange spotted patches on its head and body, and a blurry green background.",
+      "caption": "A close-up view of a colourful fish with a big round eye.",
+      "has_person": false,
+      "credit": "André Karwath aka Aka, CC BY-SA 2.5",
+      "source_file": "File:Astronotus ocellatus - closeup (aka).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Astronotus_ocellatus_-_closeup_(aka).jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "See also",
+      "References",
+      "Further reading",
+      "External links"
+    ],
+    "images_dropped": [
+      {
+        "file": "Nuvola apps kpdf2.png",
+        "why": "license 'LGPL' not allowed"
+      }
+    ],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "These ideas were not tested.",
+        "problem": "The source says only the intromission idea (Aristotle's) was 'speculation lacking any experimental foundation.' It does not say the emission theory was untested, so applying this to both ideas changes the meaning.",
+        "fix": "Another idea said something came into the eyes from objects. It was only a guess, with no experiments to back it up."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "Many people say Hermann von Helmholtz started the modern study of how we see.",
+      "grade": 3.5,
+      "longest_sentence_words": 14,
+      "paragraphs": 20,
+      "words": 387
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Visual perception is the ability to detect light and use it to form an image of the surrounding environment. Photodetection without image formation is classified as light sensing. In most vertebrates, visual perception can be enabled by photopic vision (daytime vision) or scotopic vision (night vision), with most vertebrates having both. Visual perception detects light (photons) in the visible spectrum reflected by objects in the environment or emitted by light sources. The visible range of light is defined by what is readily perceptible to humans, though the visual perception of non-humans often extends beyond the visual spectrum. The resulting perception is also known as vision, sight, or eyesight. The various physiological components involved in vision are referred to collectively as the visual system, and are the focus of much research in linguistics, psychology, cognitive science, neuroscience, and molecular biology, collectively referred to as vision science.",
+          "Visual perception is an active process in which the brain interprets and organizes sensory information rather than simply recording visual input. Perception is influenced by factors such as prior knowledge, expectations, and contextual information, allowing the visual system to construct meaningful representations of the surrounding environment.",
+          "Visual perception involves not only what we see but also how the brain process information, which is also adaptive and influenced by both lifelong experience and changing cognitive capacities."
+        ]
+      },
+      {
+        "heading": "Visual system",
+        "paragraphs": [
+          "Most vertebrates achieve vision through similar visual systems. Generally, light enters the eye through the cornea and is focused by the lens onto the retina, a light-sensitive membrane at the back of the eye. Specialized photoreceptor cells in the retina convert incoming light into electrical signals, initiating visual processing. The photoreceptors are broadly classed into cone cells and rod cells, which enable photopic and scotopic vision, respectively. These photoreceptors' signals are transmitted by the optic nerve, from the retina upstream to central ganglia in the brain. The lateral geniculate nucleus, which transmits the information to the visual cortex. Signals from the retina also travel directly from the retina to the superior colliculus.",
+          "The lateral geniculate nucleus sends signals to the primary visual cortex, also called striate cortex. Extrastriate cortex, also called visual association cortex is a set of cortical structures, that receive information from striate cortex, as well as each other. Recent descriptions of visual association cortex describe a division into two functional pathways, a ventral and a dorsal pathway. This conjecture is known as the two streams hypothesis."
+        ]
+      },
+      {
+        "heading": "Study",
+        "paragraphs": [
+          "The major problem in visual perception is that what people see is not simply a translation of retinal stimuli (i.e., the image on the retina), with the brain altering the basic information taken in. Thus people interested in perception have long struggled to explain what visual processing does to create what is actually seen."
+        ]
+      },
+      {
+        "heading": "Early studies",
+        "paragraphs": [
+          "There were two major ancient Greek schools, providing a primitive explanation of how vision works.",
+          "The first was the \"emission theory\" of vision which maintained that vision occurs when rays emanate from the eyes and are intercepted by visual objects. If an object was seen directly it was by 'means of rays' coming out of the eyes and again falling on the object. A refracted image was, however, seen by 'means of rays' as well, which came out of the eyes, traversed through the air, and after refraction, fell on the visible object which was sighted as the result of the movement of the rays from the eye. This theory was championed by scholars who were followers of Euclid's Optics and Ptolemy's Optics.",
+          "The second school advocated the so-called 'intromission' approach which sees vision as coming from something entering the eyes representative of the object. With its main propagator Aristotle (De Sensu), and his followers, this theory seems to have some contact with modern theories of what vision really is, but it remained only a speculation lacking any experimental foundation.",
+          "The most decisive development of the intromission theory came from the work of the 11th-century scholar Ibn al-Haytham (Alhazen). In his Book of Optics (Kitāb al-Manāẓir, c. 1021), he rejected both the extramission theory of Euclid and Ptolemy and the purely speculative account of Aristotle. Through systematic experimentation, he demonstrated that vision occurs when light rays reflected from objects enter the eye, where they are focused by the lens onto the retina. This empirical approach marked a turning point: Alhazen not only provided the first correct explanation of vision in terms of intromission but also introduced experimental methods that influenced later European scholars such as Roger Bacon, Kepler, and eventually Newton.",
+          "Both schools of thought relied upon the principle that \"like is only known by like\", and thus upon the notion that the eye was composed of some \"internal fire\" that interacted with the \"external fire\" of visible light and made vision possible. Plato makes this assertion in his dialogue Timaeus (45b and 46b), as does Empedocles (as reported by Aristotle in his De Sensu, DK frag. B17).",
+          "Alhazen (965 – c. 1040) carried out many investigations and experiments on visual perception, extended the work of Ptolemy on binocular vision, and commented on the anatomical works of Galen. He was the first person to explain that vision occurs when light bounces on an object and then is directed to one's eyes.",
+          "Leonardo da Vinci (1452–1519) is believed to be the first to recognize the special optical qualities of the eye. He wrote \"The function of the human eye... was described by a large number of authors in a certain way. But I found it to be completely different.\" His main experimental finding was that there is only a distinct and clear vision at the line of sight—the optical line that ends at the fovea. Although he did not use these words literally he actually is the father of the modern distinction between foveal and peripheral vision.",
+          "Isaac Newton (1642–1726/27) was the first to discover through experimentation, by isolating individual colors of the spectrum of light passing through a prism, that the visually perceived color of objects appeared due to the character of light the objects reflected, and that these divided colors could not be changed into any other color, which was contrary to scientific expectation of the day."
+        ]
+      },
+      {
+        "heading": "Unconscious inference",
+        "paragraphs": [
+          "Hermann von Helmholtz is often credited with the first modern study of visual perception. Helmholtz examined the human eye and concluded that it was incapable of producing a high-quality image. Insufficient information seemed to make vision impossible. He, therefore, concluded that vision could only be the result of some form of \"unconscious inference\", coining that term in 1867. He proposed the brain was making assumptions and conclusions from incomplete data, based on previous experiences.",
+          "Inference requires prior experience of the world.",
+          "Examples of well-known assumptions, based on visual experience, are:",
+          "light comes from above;; objects are normally not viewed from below;; faces are seen (and recognized) upright;; closer objects can block the view of more distant objects, but not vice versa; and; figures (i.e., foreground objects) tend to have convex borders..",
+          "The study of visual illusions (cases when the inference process goes wrong) has yielded much insight into what sort of assumptions the visual system makes.",
+          "Another type of unconscious inference hypothesis (based on probabilities) has recently been revived in so-called Bayesian studies of visual perception. Proponents of this approach consider that the visual system performs some form of Bayesian inference to derive a perception from sensory data. However, it is not clear how proponents of this view derive, in principle, the relevant probabilities required by the Bayesian equation. Models based on this idea have been used to describe various visual perceptual functions, such as the perception of motion, the perception of depth, and figure-ground perception. The \"wholly empirical theory of perception\" is a related and newer approach that rationalizes visual perception without explicitly invoking Bayesian formalisms."
+        ]
+      },
+      {
+        "heading": "Gestalt theory",
+        "paragraphs": [
+          "Gestalt psychologists working primarily in the 1930s and 1940s raised many of the research questions that are studied by vision scientists today.",
+          "The Gestalt Laws of Organization have guided the study of how people perceive visual components as organized patterns or wholes, instead of many different parts. \"Gestalt\" is a German word that partially translates to \"configuration or pattern\" along with \"whole or emergent structure\". According to this theory, there are eight main factors that determine how the visual system automatically groups elements into patterns: Proximity, Similarity, Closure, Symmetry, Common Fate (i.e. common motion), Continuity as well as Good Gestalt (pattern that is regular, simple, and orderly) and Past Experience."
+        ]
+      },
+      {
+        "heading": "Language model",
+        "paragraphs": [
+          "Following in the footsteps of George Berkeley, the Australian philosopher Colin Murray Turbayne argued in favor of an alternative to the classical \"geometric model,\" of visual perception by asserting that aspects of it have needlessly clouded our understanding of vision since the time of Euclid. Quoting the sculptor Naum Gabo he notes: \"Lines, shapes, color and movement have a language of their own, but reading takes time. It is not enough to look. you must see and \"see\" means \"read\". Turbayne argued that a \"language model peculiarly illuminates this ancient problem of how we see, shedding a bright light on dark areas dimly light by its great rival.\" Specifically, he highlighted the limitations found within a purely mechanistic explanation of vision by arguing that several cases of \"visual illusion\" can be more adequately explained through the utilization of the terms found within such a language model. With this in mind, he presented a comparative analysis of specific examples of visual distortion including: the \"Barrovian Case\", the case of the \"Horizontal Moon\" and the case of the \"Inverted Retinal Image.\""
+        ]
+      },
+      {
+        "heading": "Analysis of eye movement",
+        "paragraphs": [
+          "During the 1960s, technical development permitted the continuous registration of eye movement during reading, in picture viewing, and later, in visual problem solving, and when headset-cameras became available, also during driving.",
+          "The picture to the right shows what may happen during the first two seconds of visual inspection. While the background is out of focus, representing the peripheral vision, the first eye movement goes to the boots of the man (just because they are very near the starting fixation and have a reasonable contrast). Eye movements serve the function of attentional selection, i.e., to select a fraction of all visual inputs for deeper processing by the brain.",
+          "The following fixations jump from face to face. They might even permit comparisons between faces.",
+          "It may be concluded that the icon face is a very attractive search icon within the peripheral field of vision. The foveal vision adds detailed information to the peripheral first impression.",
+          "It can also be noted that there are different types of eye movements: fixational eye movements (microsaccades, ocular drift, and tremor), vergence movements, saccadic movements and pursuit movements. Fixations are comparably static points where the eye rests. However, the eye is never completely still, and gaze position will drift. These drifts are in turn corrected by microsaccades, very small fixational eye movements. Vergence movements involve the cooperation of both eyes to allow for an image to fall on the same area of both retinas. This results in a single focused image. Saccadic movements is the type of eye movement that makes jumps from one position to another position and is used to rapidly scan a particular scene/image. Lastly, pursuit movement is smooth eye movement and is used to follow objects in motion."
+        ]
+      },
+      {
+        "heading": "Face and object recognition",
+        "paragraphs": [
+          "There is considerable evidence that face and object recognition are accomplished by distinct systems. For example, prosopagnosic patients show deficits in face, but not object processing, while object agnosic patients (most notably, patient C.K.) show deficits in object processing with spared face processing. Behaviorally, it has been shown that faces, but not objects, are subject to inversion effects, leading to the claim that faces are \"special\". Further, face and object processing recruit distinct neural systems. Notably, some have argued that the apparent specialization of the human brain for face processing does not reflect true domain specificity, but rather a more general process of expert-level discrimination within a given class of stimulus, though this latter claim is the subject of substantial debate. Using fMRI and electrophysiology Doris Tsao and colleagues described brain regions and a mechanism for face recognition in macaque monkeys.",
+          "The inferotemporal cortex has a key role in the task of recognition and differentiation of different objects. A study by MIT shows that subset regions of the IT cortex are in charge of different objects. By selectively shutting off neural activity of many small areas of the cortex, the animal gets alternately unable to distinguish between certain particular pairments of objects. This shows that the IT cortex is divided into regions that respond to different and particular visual features. In a similar way, certain particular patches and regions of the cortex are more involved in face recognition than other object recognition.",
+          "Some studies tend to show that rather than the uniform global image, some particular features and regions of interest of the objects are key elements when the brain needs to recognise an object in an image. In this way, the human vision is vulnerable to small particular changes to the image, such as disrupting the edges of the object, modifying texture or any small change in a crucial region of the image.",
+          "Studies of people whose sight has been restored after a long blindness reveal that they cannot necessarily recognize objects and faces (as opposed to color, motion, and simple geometric shapes). Some hypothesize that being blind during childhood prevents some part of the visual system necessary for these higher-level tasks from developing properly. The general belief that a critical period lasts until age 5 or 6 was challenged by a 2007 study that found that older patients could improve these abilities with years of exposure."
+        ]
+      },
+      {
+        "heading": "Cognitive and computational approaches",
+        "paragraphs": [
+          "In the 1970s, David Marr developed a multi-level theory of vision, which analyzed the process of vision at different levels of abstraction. In order to focus on the understanding of specific problems in vision, he identified three levels of analysis: the computational, algorithmic and implementational levels. Many vision scientists, including Tomaso Poggio, have embraced these levels of analysis and employed them to further characterize vision from a computational perspective.",
+          "The computational level addresses, at a high level of abstraction, the problems that the visual system must overcome. The algorithmic level attempts to identify the strategy that may be used to solve these problems. Finally, the implementational level attempts to explain how solutions to these problems are realized in neural circuitry.",
+          "Marr suggested that it is possible to investigate vision at any of these levels independently. Marr described vision as proceeding from a two-dimensional visual array (on the retina) to a three-dimensional description of the world as output. His stages of vision include:",
+          "A 2D or primal sketch of the scene, based on feature extraction of fundamental components of the scene, including edges, regions, etc. Note the similarity in concept to a pencil sketch drawn quickly by an artist as an impression.; A 21⁄2 D sketch of the scene, where textures are acknowledged, etc. Note the similarity in concept to the stage in drawing where an artist highlights or shades areas of a scene, to provide depth.; A 3 D model, where the scene is visualized in a continuous, 3-dimensional map..",
+          "Marr's 21⁄2D sketch assumes that a depth map is constructed, and that this map is the basis of 3D shape perception. However, both stereoscopic and pictorial perception, as well as monocular viewing, make clear that the perception of 3D shape precedes, and does not rely on, the perception of the depth of points. It is not clear how a preliminary depth map could, in principle, be constructed, nor how this would address the question of figure-ground organization, or grouping. The role of perceptual organizing constraints, overlooked by Marr, in the production of 3D shape percepts from binocularly-viewed 3D objects has been demonstrated empirically for the case of 3D wire objects, e.g. For a more detailed discussion, see Pizlo (2008).",
+          "A more recent, alternative framework proposes that vision is composed instead of the following three stages: encoding, selection, and decoding. Encoding is to sample and represent visual inputs (e.g., to represent visual inputs as neural activities in the retina). Selection, or attentional selection, is to select a tiny fraction of input information for further processing, e.g., by shifting gaze to an object or visual location to better process the visual signals at that location. Decoding is to infer or recognize the selected input signals, e.g., to recognize the object at the center of gaze as somebody's face. In this framework, attentional selection starts at the primary visual cortex along the visual pathway, and the attentional constraints impose a dichotomy between the central and peripheral visual fields for visual recognition or decoding."
+        ]
+      },
+      {
+        "heading": "Transduction",
+        "paragraphs": [
+          "Transduction is the process through which energy from environmental stimuli is converted to neural activity. The retina contains three different cell layers: photoreceptor layer, bipolar cell layer, and ganglion cell layer. The photoreceptor layer where transduction occurs is farthest from the lens. It contains photoreceptors with different sensitivities called rods and cones. The cones are responsible for color perception and are of three distinct types labeled red, green, and blue. Rods are responsible for the perception of objects in low light. Photoreceptors contain within them a special chemical called a photopigment, which is embedded in the membrane of the lamellae; a single human rod contains approximately 10 million of them. The photopigment molecules consist of two parts: an opsin (a protein) and retinal (a lipid). There are 3 specific photopigments (each with their own wavelength sensitivity) that respond across the spectrum of visible light. When the appropriate wavelengths (those that the specific photopigment is sensitive to) hit the photoreceptor, the photopigment splits into two, which sends a signal to the bipolar cell layer, which in turn sends a signal to the ganglion cells, the axons of which form the optic nerve and transmit the information to the brain. If a particular cone type is missing or abnormal, due to a genetic anomaly, a color vision deficiency, sometimes called color blindness will occur."
+        ]
+      },
+      {
+        "heading": "Opponent process",
+        "paragraphs": [
+          "Transduction involves chemical messages sent from the photoreceptors to the bipolar cells to the ganglion cells. Several photoreceptors may send their information to one ganglion cell. There are two types of ganglion cells: red/green and yellow/blue. These neurons constantly fire—even when not stimulated. The brain interprets different colors (and with a lot of information, an image) when the rate of firing of these neurons alters. Red light stimulates the red cone, which in turn stimulates the red/green ganglion cell. Likewise, green light stimulates the green cone, which stimulates the green/red ganglion cell and blue light stimulates the blue cone which stimulates the blue/yellow ganglion cell. The rate of firing of the ganglion cells is increased when it is signaled by one cone and decreased (inhibited) when it is signaled by the other cone. The first color in the name of the ganglion cell is the color that excites it and the second is the color that inhibits it. i.e.: A red cone would excite the red/green ganglion cell and the green cone would inhibit the red/green ganglion cell. This is an opponent process. If the rate of firing of a red/green ganglion cell is increased, the brain would know that the light was red, if the rate was decreased, the brain would know that the color of the light was green."
+        ]
+      },
+      {
+        "heading": "Artificial visual perception",
+        "paragraphs": [
+          "Artificial visual perception is teaching machines to understand scenes.",
+          "Theories and observations of visual perception have been the main source of inspiration for computer vision (also called machine vision, or computational vision). Special hardware structures and software algorithms provide machines with the capability to interpret the images coming from a camera or a sensor."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:24:05+00:00",
+    "notes": ""
+  }
+}

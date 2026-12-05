@@ -1,0 +1,156 @@
+{
+  "slug": "thirteen-colonies",
+  "title": "Thirteen Colonies",
+  "aliases": [
+    "Thirteen Colonies"
+  ],
+  "packs": [
+    "thirteen-american-colonies"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "simple",
+    "title": "Thirteen Colonies",
+    "revision": 10900908,
+    "url": "https://simple.wikipedia.org/wiki/Thirteen_Colonies",
+    "history_url": "https://simple.wikipedia.org/w/index.php?title=Thirteen_Colonies&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:16:59+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "The Thirteen Colonies were early colonies in British North America. They later became the United States of America.",
+  "sections": [
+    {
+      "heading": "Why the Colonies Began",
+      "paragraphs": [
+        "The Thirteen Colonies were [[Colony|colonies]] in [[British North America|British North America]]. They were in what is now the eastern [[United States|United States]].",
+        "People started the colonies for different reasons. Some hoped to make money from goods not found in [[Europe|Europe]], such as [[Tobacco|tobacco]].",
+        "Others wanted [[Freedom of religion|freedom of religion]] or a new start. Some wanted to change things they did not like in [[England|England]]."
+      ]
+    },
+    {
+      "heading": "The First Colonies",
+      "paragraphs": [
+        "The first colony was [[Virginia|Virginia]]. It started in 1607 at [[Jamestown, Virginia|Jamestown]].",
+        "The last of the thirteen to start was [[Georgia (U.S. state)|Georgia]], in 1732."
+      ]
+    },
+    {
+      "heading": "Three Groups of Colonies",
+      "paragraphs": [
+        "The colonies are often split into three groups. They are listed from north to south.",
+        "The [[New England|New England]] group included [[New Hampshire|New Hampshire]], [[Massachusetts|Massachusetts]], [[Rhode Island|Rhode Island]], and [[Connecticut|Connecticut]].",
+        "There were four Middle Colonies: [[New York (state)|New York]], [[New Jersey|New Jersey]], [[Pennsylvania|Pennsylvania]], and [[Delaware|Delaware]].",
+        "The South had five colonies: [[Maryland|Maryland]], [[Virginia|Virginia]], [[North Carolina|North Carolina]], [[South Carolina|South Carolina]], and [[Georgia (U.S. state)|Georgia]]."
+      ]
+    },
+    {
+      "heading": "Work and Trade",
+      "paragraphs": [
+        "New England had small farms. People there fished, cut [[Forestry|forestry]] trees for [[Lumber|lumber]], shipped goods, and ran small industries.",
+        "The South had large [[Plantation|plantation]] farms. They grew tobacco and later [[Cotton|cotton]]. At first, [[Indentured servant|indentured servants]] worked these farms for a set number of years.",
+        "The Middle Colonies had medium-sized farms. People from many cultures and beliefs lived there.",
+        "All three regions were tied to the \"[[Atlantic economy|Atlantic economy]]\". Colonists built [[Merchant vessel|merchant vessels]]. [[Merchant|Merchants]] traded goods like [[Gold|gold]], fish, lumber, and [[Manufacturing|manufactured goods]]. Trade reached the [[West Indies|West Indies]], [[Europe|Europe]], and [[Africa|Africa]]."
+      ]
+    },
+    {
+      "heading": "Becoming Independent",
+      "paragraphs": [
+        "After the [[French and Indian War|French and Indian War]], [[Great Britain|Great Britain]] made new [[Tax|taxes]] and laws. Some colonists were angry about them.",
+        "This led to a [[War|war]] with Great Britain. It was the [[American Revolutionary War|American Revolutionary War]].",
+        "On July 4, 1776, the colonies explained why they wanted to be independent. This was the [[United States Declaration of Independence|Declaration of Independence]]. The colonies became known as the [[United States of America|United States of America]]."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "colonies",
+      "definition": "Places that people settle far from home, and that are ruled by another country."
+    },
+    {
+      "word": "plantation",
+      "definition": "A large farm that grows one main crop, like tobacco or cotton."
+    },
+    {
+      "word": "indentured servants",
+      "definition": "People who worked for a set number of years to pay for their trip and land."
+    },
+    {
+      "word": "taxes",
+      "definition": "Money that people must pay to their government."
+    },
+    {
+      "word": "merchants",
+      "definition": "People who buy and sell goods to make money."
+    },
+    {
+      "word": "independent",
+      "definition": "Free from being ruled by another country or person."
+    }
+  ],
+  "images": [],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "References"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "Some hoped to make money from goods not found in Europe, such as tobacco.",
+      "grade": 1.8,
+      "longest_sentence_words": 14,
+      "paragraphs": 16,
+      "words": 285
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "The Thirteen Colonies were colonies in British North America in what is now the Eastern Seaboard of the United States. They were founded for different reasons. Some people thought that they would make a lot of money in new goods in America that could not be found in Europe, such as tobacco. Others left to find freedom of religion or just to make a new start. Some wanted to be in charge and to change things that they did not like back at England.",
+          "The first colony was Virginia, which was started in 1607 at Jamestown. The last colony of the thirteen to be started was Georgia in 1732.",
+          "The Thirteen Colonies (listed from north to south):",
+          "The colonies are often divided into three groups. The northern group was called New England and included New Hampshire, Massachusetts, Rhode Island, and Connecticut.",
+          "There were four Middle Colonies: New York, New Jersey, Pennsylvania, and Delaware.",
+          "The South had five colonies: Maryland, Virginia, North Carolina, South Carolina, and Georgia.",
+          "New England had small farms and focused on fishing, forestry (trees and lumber), shipping, and small industry to make money.",
+          "The South had large plantation farms that grew tobacco and later cotton. Plantations were farmed first by indentured servants, who would work for a period of years in return for their passage to America and land. They were later replaced by slaves.",
+          "The Middle Colonies had medium-sized farms. They also had people from many different cultures with many different beliefs.",
+          "All three regions were tied to the \"Atlantic economy\". Colonists built merchant vessels, and merchants traded slaves, agricultural goods, gold, fish, lumber, and manufactured goods between America, the West Indies, Europe and Africa.",
+          "After the French and Indian War, Great Britain made new taxes and other laws that angered some people in the colonies. That led to a war between Great Britain and its former colonies: the American Revolutionary War.",
+          "The colonies said why they wanted to become independent of Great Britain on July 4, 1776 at the Declaration of Independence and became known as the United States of America."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:17:25+00:00",
+    "notes": ""
+  }
+}

@@ -5,7 +5,8 @@
     "Hearing"
   ],
   "packs": [
-    "sound"
+    "sound",
+    "senses"
   ],
   "tier": "age8",
   "source": {

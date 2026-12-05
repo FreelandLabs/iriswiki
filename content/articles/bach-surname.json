@@ -1,0 +1,114 @@
+{
+  "slug": "bach-surname",
+  "title": "Bach (surname)",
+  "aliases": [
+    "Bach (surname)"
+  ],
+  "packs": [
+    "bach"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Bach (surname)",
+    "revision": 1375996061,
+    "url": "https://en.wikipedia.org/wiki/Bach_(surname)",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Bach_(surname)&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:19:25+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Bach is a family name, called a surname. It is of German-language origin.",
+  "sections": [
+    {
+      "heading": "About the Name Bach",
+      "paragraphs": [
+        "Bach is a surname. A surname is the family name that people share.",
+        "The name Bach has German-language origin. This page was meant to list famous people with this name. No names are given in this text."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "surname",
+      "definition": "A family name that people in the same family share."
+    },
+    {
+      "word": "origin",
+      "definition": "The place or language where something first started."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "1abef34ca0544e9a-640.webp",
+        "320": "1abef34ca0544e9a-320.webp"
+      },
+      "width": 640,
+      "height": 480,
+      "alt": "A calm, muddy-brown stream winds between grassy banks, with fallen leaves on the left and tall trees reflected in the water.",
+      "caption": "A quiet stream flows through the trees.",
+      "has_person": false,
+      "credit": "Johnragla, CC BY-SA 4.0",
+      "source_file": "File:Waitawhiriwhiri Stream.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waitawhiriwhiri_Stream.jpg",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 0,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [],
+    "dropped_sections": [
+      "See also"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [],
+    "readability": {
+      "longest_sentence": "This page was meant to list famous people with this name.",
+      "grade": 0.9,
+      "longest_sentence_words": 11,
+      "paragraphs": 2,
+      "words": 37
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Bach is a surname of German-language origin. Notable people with the surname include:"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "pending",
+    "reasons": [
+      "too thin after cuts (2 paragraphs, 37 words)",
+      "reading grade 0.9 outside 1.0-4.5"
+    ],
+    "by": "",
+    "at": "",
+    "notes": ""
+  }
+}

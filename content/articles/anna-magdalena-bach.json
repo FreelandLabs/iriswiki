@@ -1,0 +1,260 @@
+{
+  "slug": "anna-magdalena-bach",
+  "title": "Anna Magdalena Bach",
+  "aliases": [
+    "Anna Magdalena Bach"
+  ],
+  "packs": [
+    "bach"
+  ],
+  "tier": "age8",
+  "source": {
+    "wiki": "en",
+    "title": "Anna Magdalena Bach",
+    "revision": 1379167776,
+    "url": "https://en.wikipedia.org/wiki/Anna_Magdalena_Bach",
+    "history_url": "https://en.wikipedia.org/w/index.php?title=Anna_Magdalena_Bach&action=history",
+    "license": "CC BY-SA 4.0"
+  },
+  "processed_at": "2026-12-05T15:22:03+00:00",
+  "model": "claude-haiku-5-5",
+  "summary": "Anna Magdalena Bach was a German singer. She was the second wife of Johann Sebastian Bach, and she worked as a musician herself.",
+  "sections": [
+    {
+      "heading": "Early Life",
+      "paragraphs": [
+        "Anna Magdalena Wilcke was born in [[Zeitz|Zeitz]], in the [[Saxe-Zeitz|Duchy of Saxe-Zeitz]]. Little is known about her early music lessons.",
+        "Her family was musical. Her father was a trumpet player at the courts of Zeitz and Weißenfels. Her mother was the daughter of an [[Organist|organist]]."
+      ]
+    },
+    {
+      "heading": "Marriage and Music",
+      "paragraphs": [
+        "By 1721, Anna Magdalena sang as a [[Soprano|soprano]] at the court of Anhalt-Cöthen. [[Johann Sebastian Bach|Johann Sebastian Bach]] worked there as Capellmeister, or director of music.",
+        "In May 1723, the Bachs moved to [[Leipzig|Leipzig]]. Johann Sebastian became [[Cantor (Christianity)|Cantor]] of the Thomasschule and music director of the town.",
+        "Anna Magdalena kept singing after her marriage. In 1729 she went back to Köthen to sing at Prince Leopold's funeral."
+      ]
+    },
+    {
+      "heading": "A Large Family",
+      "paragraphs": [
+        "Seven of her 13 children did not live to grow up. Only in the summer of 1732 were five of the children under 10 at home."
+      ]
+    },
+    {
+      "heading": "Running a Busy Home",
+      "paragraphs": [
+        "Anna Magdalena was called Frau Capellmeisterin Bach. The Bach home was busy. It had children, private students and servants. The family earned its living through music.",
+        "Anna Magdalena helped copy her husband's works. She helped prepare performances and traded music. She also rented out and sold instruments. When her husband was away, she ran the business. Apart from music, she was interested in flowers.",
+        "Several copies of her husband's works made by her still exist. Some are very important, because many of his own manuscripts are lost."
+      ]
+    },
+    {
+      "heading": "After Johann Sebastian's Death",
+      "paragraphs": [
+        "Johann Sebastian Bach died on 28 July 1750. His will could not simply give everything to his wife, because some children were still young.",
+        "Anna Magdalena managed the children's shares of the inheritance. She cared for her two youngest daughters and her son Gottfried Heinrich. Her stepson Johann Christian moved to Berlin to continue his education.",
+        "Without her husband's income, life was harder. She rented out furnished rooms and sold music. She sold copies of the Art of Fugue, which she had published with her sons. She died on 27 February 1760."
+      ]
+    },
+    {
+      "heading": "Claims About Her Composing",
+      "paragraphs": [
+        "Recently, some people said Anna Magdalena wrote several pieces under her husband's name. Professor [[Martin Jarvis (conductor)|Martin Jarvis]] of [[Charles Darwin University|Charles Darwin University]] in Australia made this claim.",
+        "He said she wrote the six [[Cello Suites (Bach)|cello suites]]. Almost all Bach experts and performers reject these claims.",
+        "Bach scholar Ruth Tatlow wrote a long reply. She called Jarvis's claims \"flawed and untenable.\""
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "soprano",
+      "definition": "A singer with a high voice."
+    },
+    {
+      "word": "organist",
+      "definition": "A person who plays the organ, a large instrument with pipes."
+    },
+    {
+      "word": "court",
+      "definition": "The home and group of helpers of a king, prince, or other ruler."
+    },
+    {
+      "word": "manuscripts",
+      "definition": "Handwritten copies of music or writing, made before printing."
+    },
+    {
+      "word": "inheritance",
+      "definition": "Money or things a person receives after someone else has died."
+    },
+    {
+      "word": "cellist",
+      "definition": "A person who plays the cello, a large stringed instrument."
+    }
+  ],
+  "images": [
+    {
+      "files": {
+        "640": "1055a5edde84680c-640.webp",
+        "320": "1055a5edde84680c-320.webp"
+      },
+      "width": 640,
+      "height": 183,
+      "alt": "A close-up of old printed German text in curly letters on yellowed paper, describing a painting.",
+      "caption": "An old printed description of a painting of Anna Magdalena Bach.",
+      "has_person": false,
+      "credit": "heirs of Carl Philipp Emanuel Bach, Public domain",
+      "source_file": "File:Gemälde von Anna Magdalena Bach im Nachlass von Carl Philipp Emanuel Bach.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gem%C3%A4lde_von_Anna_Magdalena_Bach_im_Nachlass_von_Carl_Philipp_Emanuel_Bach.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "f28ddf140207b032-640.webp",
+        "320": "f28ddf140207b032-320.webp"
+      },
+      "width": 640,
+      "height": 606,
+      "alt": "A black-and-white photo of a large old stone building with a tall pointed roof and a small tower, seen across a open square lined with bare trees and street lamps.",
+      "caption": "This is St. Thomas School in Leipzig, as it looked long ago, with its tall tower and trees in the square.",
+      "has_person": false,
+      "credit": "Hermann Walter, Public domain",
+      "source_file": "File:Thomasschule Leipzig vor 1885.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thomasschule_Leipzig_vor_1885.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "55e650f152ab3be8-640.webp",
+        "320": "55e650f152ab3be8-320.webp"
+      },
+      "width": 640,
+      "height": 841,
+      "alt": "A painted portrait of a man with a powdered white wig and a soft tan coat over a white collar, looking calmly toward the viewer against a grey background.",
+      "caption": "Carl Philipp Emanuel Bach, who stayed in contact with his stepmother, Anna Magdalena Bach, until the end of her life.",
+      "has_person": false,
+      "credit": "After Johann Philipp Bach, Public domain",
+      "source_file": "File:Carl Philipp Emanuel Bach.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Philipp_Emanuel_Bach.jpg",
+      "keep": true
+    },
+    {
+      "files": {
+        "640": "8d8711226c959333-640.webp",
+        "320": "8d8711226c959333-320.webp"
+      },
+      "width": 566,
+      "height": 774,
+      "alt": "A page of handwritten sheet music with many staves of dense notes, a title at the top and the word 'Prelude' written in the middle of the page.",
+      "caption": "This is the first page of a famous piece of music, written out by hand.",
+      "has_person": false,
+      "credit": "Unknown author, Public domain",
+      "source_file": "File:Bachs1a.gif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bachs1a.gif",
+      "keep": true
+    }
+  ],
+  "checks": {
+    "gate": "pass",
+    "gate_reason": "",
+    "limits": {
+      "violence": 1,
+      "sexual": 0,
+      "drugs": 1,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "max_scores": {
+      "violence": 0,
+      "sexual": 0,
+      "drugs": 0,
+      "self_harm": 0,
+      "scary": 1,
+      "hate": 0,
+      "profanity": 0
+    },
+    "cut": [
+      {
+        "paragraph": "They married in December. Johann Sebastian was 36. Anna Magdalena was 20. Seventeen months earlier, his first wife had died.",
+        "why": "after rewrite: sexual=1 (Marriage mentioned; first wife's death mentioned briefly (mild).)"
+      },
+      {
+        "paragraph": "Johann Sebastian brought four children into the marriage. Between 1723 and 1742, Anna Magdalena had more children.",
+        "why": "after rewrite: sexual=1 (Basic mention of having children.)"
+      },
+      {
+        "paragraph": "Writing in The Guardian, cellist Steven Isserlis called the theory \"pure rubbish.\"",
+        "why": "after rewrite: profanity=1 ('Rubbish' is mild informal language, not a swear word.)"
+      }
+    ],
+    "dropped_sections": [
+      "Further reading",
+      "See also",
+      "Notes and references",
+      "External links"
+    ],
+    "images_dropped": [],
+    "factcheck_issues": [],
+    "fixes_applied": [
+      {
+        "claim": "Apart from music, she loved flowers.",
+        "problem": "The source says only that she was interested in flowers. \"Loved\" overstates it.",
+        "fix": "Apart from music, she was interested in flowers."
+      },
+      {
+        "claim": "Her family loved music.",
+        "problem": "The source says the family was musical, meaning they had musical skill and careers. It does not say they loved music.",
+        "fix": "Her family was musical."
+      }
+    ],
+    "readability": {
+      "longest_sentence": "His will could not simply give everything to his wife, because some children were still young.",
+      "grade": 3.9,
+      "longest_sentence_words": 16,
+      "paragraphs": 15,
+      "words": 372
+    }
+  },
+  "original": {
+    "sections": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Anna Magdalena Bach (née Wilcke; 22 September 1701 – 27 February 1760) was a German professional singer and the second wife of Johann Sebastian Bach."
+        ]
+      },
+      {
+        "heading": "Biography",
+        "paragraphs": [
+          "Anna Magdalena Wilcke was born at Zeitz, in the Duchy of Saxe-Zeitz. While little is known about her early musical education, the family was musical. Her father, Johann Caspar Wilcke (c. 1660–1733), was a trumpet player, who had a career at the courts of Zeitz and Weißenfels. Her mother, Margaretha Elisabeth Liebe, was the daughter of an organist.",
+          "By 1721, Anna Magdalena was employed as a soprano singer at the princely court of Anhalt-Cöthen. Johann Sebastian Bach had been working there as Capellmeister (director of music) since December 1717. Johann Sebastian, 36, married the 20-year-old Anna Magdalena on 3 December of that year, seventeen months after the death of his first wife, Maria Barbara Bach. Later that month, the couple's employer, Prince Leopold of Anhalt-Cöthen, married Frederica Henriette of Anhalt-Bernburg. Bach believed the princess' lack of interest in music caused the musical life at the court to decline, although there is evidence that other factors were involved. There were budgetary constraints of which Bach may have had limited knowledge, as it is unlikely that the prince would have discussed his financial problems with Bach. In May 1723, the Bachs moved to Leipzig, where Johann Sebastian had been appointed Cantor of the Thomasschule and music director of the town.",
+          "Anna Magdalena continued to sing professionally after her marriage. In one notable example of her continuing involvement with music, she returned to Köthen in 1729 to sing at Prince Leopold's funeral.",
+          "Her husband brought four children into the marriage. Between 1723 and 1742, she gave birth to the following children: Christiana Sophia Henrietta (⁕spring 1723 †29 June 1726); Gottfried Heinrich (⁕26 February 1724 ⚰12 February 1763); Christian Gottlieb (〰14 April 1725 †21 September 1728); Elisabeth Juliana Friderica, called \"Liesgen\", who married Bach's pupil Johann Christoph Altnickol (〰5 April 1726 †24 August 1781); Ernestus Andreas (〰30 October 1727 †1 November 1727); Regina Johanna (〰10 October 1728 †25 April 1733); Christiana Benedicta (〰1 January 1730 †4 January 1730); Christiana Dorothea (〰18 March 1731 †31 August 1732); Johann Christoph Friedrich, called \"Friedrich\", the 'Bückeburg' Bach (⁕21 June 1732 †26 January 1795); Johann August Abraham (〰5 November 1733 †6 November 1733); Johann Christian, called \"Christel\", the 'London' Bach (⁕5 September 1735 – †1 January 1782); Johanna Carolina (〰30 October 1737 †18 August 1781) and Regina Susanna (〰22 February 1742 †14 December 1809)",
+          "As can be seen from the dates, seven of her 13 children died before reaching adulthood. Only during the ten weeks from June to August 1732 were five of the couple’s children younger than 10 years of age living in the household. Otherwise, there were four or less. Anna Magdalena was seriously ill seven months before the birth of her last daughter Regina Susanna, and it is not known whether this was related to the pregnancy.",
+          "With the marriage Anna Magdalena became Frau Capellmeisterin Bach, because she had the right to bear the title of her husband. It was not the job of a lady of her standing to cook, clean the apartment or do the washing. There were service personnel for this. Infants were nourished by wet nurses. Together with her husband, Anna Magdalena Bach commanded a household to which not only the children belonged, but also private students and servants. In this household the livelihood was earned through music. As a musician herself and the daughter of a court trumpeter, Anna Magdalena had the abilities and experience to monitor and participate in the activities. In the Bach family household works composed by Johann Sebastian were copied and prepared for performance. Performances were rehearsed, music was traded, private students taught, instruments rented out and sold. Anna Magdalena cooperated in all these areas. When her husband was away examining organs or for other reasons, she was responsible for running the business. The entire household could also have been organised such that she could accompany him. After the death of her husband a cantata for the council election was commissioned from her – proof that she was capable of organising such a performance. Several copies of her husband’s compositions made by her have survived. Some of these are of high musicological significance as many of his own manuscripts are lost. Apart from music, Anna Magdalena was interested in flowers.",
+          "Johann Sebastian Bach died on 28 July 1750.",
+          "As he left immature children, a will naming his wife as sole heir would have been invalid. In the case of the Bach family a committee of executors from Leipzig University ensured that these children were given their share of the inheritance. Anna Magdalena Bach took on the administration of these shares. During the distribution of the estate, she found herself in a position to cover the debts of her sister and paid the other heirs a sum equivalent to a year’s salary of a fully trained miner in Electoral Saxony. In 1751 she supported a mine with at least the equivalent of a week’s pay of such a miner. The widow Anna Magdalena took responsibility for her two youngest daughters, aged 8 and 12 years on their father’s death, and her 26-year-old mentally disabled son Gottfried Heinrich. She moved with them to the Neuer Kirchhof in Leipzig. The only child who left home was Johann Christian who moved to his half-brother Carl Philipp Emanuel in Berlin for his further education.",
+          "While her husband was alive the family had an income many times higher than that of a craftsman. The widowed Anna Magdalena was not able to maintain her previous standard of living. She therefore received support from various institutions. She also worked for her living. With the distribution of the estate, she enabled herself to rent out furnished accommodation. There is evidence for her music trading activities. Among others she sold copies of the Art of Fugue, which she had published together with her sons, as well as the textbook The True Art of Playing the Keyboards by Carl Philipp Emanuel Bach, her stepson with whom she stayed in contact until the end of her life. As she also possessed manuscripts from her husband, she was able to offer copies of these works. How her life developed in the subsequent years, especially during the Seven Years' War, is not known. She died on 27 February 1760 and was buried on 29 February in St. John’s cemetery in Leipzig."
+        ]
+      },
+      {
+        "heading": "Dismissed claim of composership",
+        "paragraphs": [
+          "Recently, it was suggested Anna Magdalena Bach composed several musical pieces bearing her husband's name: Professor Martin Jarvis of the School of Music at Charles Darwin University in Darwin, Australia, claims she composed the famed six cello suites (BWV 1007–1012) and was involved with the composition of the aria from the Goldberg Variations (BWV 988) and the opening prelude of The Well-Tempered Clavier. These ideas were also made into a TV documentary Written by Mrs Bach.",
+          "These claims are virtually unanimously dismissed by Bach scholars and performers. Christoph Wolff said:",
+          "Writing in The Guardian, cellist Steven Isserlis said, \"I'm afraid that his theory is pure rubbish,\" and continued, \"How can anybody take this shoddy material seriously?\"",
+          "Bach scholar Ruth Tatlow has written a refutation at length, centred on the TV documentary, in the journal Understanding Bach, where she calls Jarvis's claims \"flawed and untenable\"."
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "auto-approved",
+    "reasons": [],
+    "by": "pipeline",
+    "at": "2026-12-05T15:22:52+00:00",
+    "notes": ""
+  }
+}

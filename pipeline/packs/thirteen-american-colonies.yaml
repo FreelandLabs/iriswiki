@@ -1,0 +1,49 @@
+# Topic pack: Thirteen American colonies
+# Created from a topic typed into the workflow on 2026-12-05.
+# Titles were suggested by the LLM and checked to exist on Wikipedia.
+# Trim anything you don't want before publishing.
+pack: thirteen-american-colonies
+title: "Thirteen American colonies"
+tier: age8
+status: in-review            # draft -> in-review -> published
+iris_pose: curious
+articles:
+  - "Thirteen Colonies"
+  - "Colony of Virginia"
+  - "Massachusetts Bay Colony"
+  - "Plymouth Colony"
+  - "Connecticut Colony"
+  - "Province of New Hampshire"
+  - "Province of New York"
+  - "Province of New Jersey"
+  - "Province of Pennsylvania"
+  - "Delaware Colony"
+  - "Province of Maryland"
+  - "Province of North Carolina"
+  - "Province of South Carolina"
+  - "Province of Georgia"
+  - "Colony of Rhode Island and Providence Plantations"
+  - "New Netherland"
+  - "Roanoke Colony"
+  - "Jamestown"
+  - "Plymouth, Massachusetts"
+  - "Mayflower"
+  - "Pocahontas"
+  - "John Smith (explorer)"
+  - "William Penn"
+  - "Roger Williams"
+  - "Squanto"
+  - "Benjamin Franklin"
+  - "Quakers"
+  - "Colonial Williamsburg"
+  - "Colonial history of the United States"
+  - "Conestoga wagon"
+  - "Log cabin"
+  - "Maize"
+  - "Printing press"
+  - "Poor Richard's Almanack"
+  - "Hudson River"
+  - "Wampanoag"
+  - "Thanksgiving"
+  - "Candle"
+  - "Plough"
